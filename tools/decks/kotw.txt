@@ -1,0 +1,140 @@
+// Atasözleri (ことわざ): günlük Japoncada sık kullanılan, eğlenceli/ironik 20 ifade.
+// Seçim: ことわざ・慣用句の百科事典 (proverb-encyclopedia.com) "日常でよく使うことわざランキング 2026" ve "面白いことわざ" listeleri.
+// Cümleler sitenin ilgili madde sayfasındaki 例文'den aynen alındı (her yorumun üstünde sayfanın adresi). İlk kart her zaman ifadenin kendisi.
+@ kotw ことわざ | よく使う・おもしろい 20
+// /haragahetehaikusagadekinu/
+1 長{なが}い会議{かいぎ}が続{つづ}く前{まえ}に食事{しょくじ}を済{す}ませようと、部長{ぶちょう}は「腹{はら}が減{へ}っては戦{いくさ}ができぬからね」と休憩{きゅうけい}を提案{ていあん}した。
+= Uzun toplantı sür-me-den önce yemeğ-i hallet-elim diye müdür "Aç karın-la savaş-ıl-maz, değil mi" de-yip mola öner-di.
++ 腹が減っては戦ができぬ|はらがへってはいくさができぬ|aç karınla savaşılmaz: işe girişmeden önce karnını doyur
++ 済ませる|すませる|bitirmek, halletmek|済ませよう
++ 休憩|きゅうけい|mola, dinlenme
++ 提案|ていあん|öneri (提案する: önermek)
+// /oninoinumani/
+2 口{くち}うるさい兄{あに}が合宿{がっしゅく}へ出{で}かけたので、弟{おとうと}は鬼{おに}の居{い}ぬ間{ま}に洗濯{せんたく}とばかりに自分{じぶん}の部屋{へや}で音楽{おんがく}を楽{たの}しんだ。
+= Dırdırcı ağabey kamp-a git-tiğ-i için, küçük kardeş "kedi yok, fare-ler cirit atar" der-cesine kendi oda-sın-da müziğ-in keyf-in-i çıkar-dı.
++ 鬼の居ぬ間に洗濯|おにのいぬまにせんたく|kedi yokken fareler cirit atar (lit. iblis yokken çamaşır yıka): korkulan kişi yokken rahatlamak
++ 口うるさい|くちうるさい|dırdırcı, her şeye laf eden
++ 合宿|がっしゅく|kamp (eğitim/spor kampı)
++ とばかりに|とばかりに|der gibi, -cesine
+// /uwsawo/
+3 会議{かいぎ}で担当者{たんとうしゃ}の名前{なまえ}が出{で}たとたん本人{ほんにん}が資料{しりょう}を持{も}って現{あらわ}れ、噂{うわさ}をすれば影{かげ}がさすという雰囲気{ふんいき}になった。
+= Toplantı-da sorumlu-nun ad-ı geç-er geç-mez kendi-si belge-ler-le ortaya çık-tı; tam "iti an, çomağ-ı hazırla" hava-sı ol-du.
++ 噂をすれば影がさす|うわさをすればかげがさす|iti an çomağı hazırla (lit. birinin dedikodusunu yaparsan gölgesi düşer); kısaca 噂をすれば
++ 担当者|たんとうしゃ|sorumlu kişi, yetkili
++ 本人|ほんにん|kişinin kendisi, söz konusu kişi
++ 現れる|あらわれる|ortaya çıkmak, belirmek|現れ
++ 雰囲気|ふんいき|hava, atmosfer
+// /tanakara/
+4 応募{おうぼ}したことさえ忘{わす}れていた懸賞{けんしょう}の当選品{とうせんひん}が届{とど}き、棚{たな}から牡丹餅{ぼたもち}のような喜{よろこ}びを味{あじ}わった。
+= Başvur-duğ-um-u bile unut-tuğ-um çekiliş-in ödül-ü gel-di; ağz-ım-a bal damla-mış gibi bir sevinç yaşa-dı-m.
++ 棚から牡丹餅|たなからぼたもち|ağzına bal damlamak, beklenmedik şans (lit. raftan botamochi düşmesi); kısaca 棚ぼた
++ 応募|おうぼ|başvuru, katılma (yarışma/çekiliş)
++ 懸賞|けんしょう|ödüllü yarışma, çekiliş
++ 当選品|とうせんひん|kazanılan ödül
++ 味わう|あじわう|tatmak; (duygu) yaşamak|味わっ
+// /toranutanuki/
+5 抽選{ちゅうせん}に当{あ}たる前{まえ}から賞金{しょうきん}の使{つか}い道{みち}を決{き}めるのは、まさに捕{と}らぬ狸{たぬき}の皮算用{かわざんよう}だ。
+= Çekiliş-i kazan-ma-dan önce-den ödül para-sı-nın nasıl harcan-acağ-ı-nı belirle-mek, tam "dere-yi gör-me-den paça-lar-ı sıva-mak"tır.
++ 捕らぬ狸の皮算用|とらぬたぬきのかわざんよう|dereyi görmeden paçaları sıvamak (lit. yakalanmamış tanukinin postunun hesabı)
++ 抽選|ちゅうせん|çekiliş, kura
++ 賞金|しょうきん|ödül parası
++ 使い道|つかいみち|kullanım yeri, nereye harcanacağı
+// /irokeyorikuike/
+6 友人{ゆうじん}は初{はじ}めてのデートでもしゃれた店{みせ}の雰囲気{ふんいき}より大盛{おおも}りの定食{ていしょく}を喜{よろこ}び、色気{いろけ}より食{く}い気{け}を地{じ}で行{い}っていた。
+= Arkadaş-ım ilk buluşma-da bile şık mekân-ın hava-sı-ndan çok büyük porsiyon set menü-ye sevin-di; "aşk-tan önce karın" söz-ün-ü bizzat yaşı-yor-du.
++ 色気より食い気|いろけよりくいけ|aşktan/cazibeden önce karın doyurmak
++ しゃれた|しゃれた|şık, zarif
++ 大盛り|おおもり|büyük porsiyon
++ 定食|ていしょく|set menü (pilav, çorba ve ana yemek)
++ 地で行く|じでいく|(bir sözü) gerçek hayatta aynen yaşamak|地で行っ
+// /hanayoridango/
+7 美{うつく}しい景色{けしき}には目{め}もくれず、食{た}べ物{もの}の店{みせ}を探{さが}す友人{ゆうじん}に「花{はな}より団子{だんご}だね」と冗談{じょうだん}を言{い}った。
+= Güzel manzara-ya göz bile at-ma-dan yemek dükkân-ı ara-yan arkadaş-ım-a "Çiçek-ten önce dango, ha" diye şaka yap-tı-m.
++ 花より団子|はなよりだんご|çiçekten önce dango: güzel olandan çok işe yarayanı (yenecek olanı) tercih etmek
++ 景色|けしき|manzara
++ 目もくれない|めもくれない|dönüp bakmamak, hiç ilgilenmemek|目もくれず
++ 冗談|じょうだん|şaka
+// /mekusohanakuso/
+8 自分{じぶん}も宿題{しゅくだい}を忘{わす}れたことがあるのに、友達{ともだち}の忘{わす}れ物{もの}を笑{わら}うのは、目糞{めくそ}鼻糞{はなくそ}を笑{わら}うというものだ。
+= Kendi-n de ödev-in-i unut-tuğ-un ol-duğ-u halde arkadaş-ın-ın unuttuk-lar-ın-a gül-mek, "tencere dib-in kara" de-mek-tir.
++ 目糞鼻糞を笑う|めくそはなくそをわらう|tencere dibin kara, seninki benden kara (lit. göz çapağı burun kirine güler)
++ 忘れ物|わすれもの|unutulan eşya
++ というものだ|というものだ|işte buna … denir, … demektir
+// /kamonegi/
+9 犯人{はんにん}が盗品{とうひん}を持{も}ったまま交番{こうばん}の前{まえ}に現{あらわ}れるとは、警察{けいさつ}には鴨{かも}が葱{ねぎ}を背負{しょ}って来{く}るようなものだった。
+= Suçlu-nun çalıntı mal-lar elinde karakol-un önü-ne gel-me-si, polis için "av ayağ-ı-yla gel-di" gibi bir şey-di.
++ 鴨が葱を背負って来る|かもがねぎをしょってくる|av ayağıyla geldi (lit. ördek sırtında pırasayla gelir); kısaca 鴨ネギ
++ 犯人|はんにん|suçlu, fail
++ 盗品|とうひん|çalıntı mal
++ 交番|こうばん|polis kulübesi, karakol
+// /kahouhanetemate/
+10 面接{めんせつ}で話{はな}すべきことは話{はな}したのだから、果報{かほう}は寝{ね}て待{ま}てと思{おも}って結果{けっか}を待{ま}つしかない。
+= Mülakat-ta söyle-me-m gereken-ler-i söyle-di-m; "hayırlı haber-i uyu-yarak bekle" diye düşün-üp sonuc-u bekle-mek-ten başka çare yok.
++ 果報は寝て待て|かほうはねてまて|elinden geleni yaptıysan sabırla bekle (lit. hayırlı haberi uyuyarak bekle)
++ 面接|めんせつ|mülakat, görüşme
++ しかない|しかない|-mekten başka çare yok
+// /siranugahotoke/
+11 自分{じぶん}の料理{りょうり}が少{すこ}し焦{こ}げていたことに客{きゃく}は気{き}づかず、知{し}らぬが仏{ほとけ}でおいしそうに食{た}べていた。
+= Yemeğ-im-in biraz yan-mış ol-duğ-un-u misafir fark et-me-di; "bil-me-mek huzur-dur" misali iştah-la yi-yor-du.
++ 知らぬが仏|しらぬがほとけ|bilmemek huzurdur (lit. bilmeyen Buda gibi sakindir)
++ 焦げる|こげる|yanmak (yemek)|焦げ
++ 気づく|きづく|fark etmek|気づか
+// /kusaimono/
+12 失敗{しっぱい}を報告{ほうこく}せずに数字{すうじ}を書{か}き換{か}えるのは、臭{くさ}い物{もの}に蓋{ふた}をする卑怯{ひきょう}な行為{こうい}だ。
+= Hata-yı rapor et-me-den rakam-lar-ı değiştir-mek, "kokan şey-in üst-ün-ü kapat-mak" türünden alçakça bir davranış-tır.
++ 臭い物に蓋をする|くさいものにふたをする|kokan şeyin üstünü örtmek: sorunu çözmek yerine gizlemek
++ 書き換える|かきかえる|yeniden yazmak, (kaydı) değiştirmek
++ 卑怯|ひきょう|alçakça, korkakça
++ 行為|こうい|davranış, eylem
+// /yasumonogai/
+13 安{やす}い物{もの}に飛{と}びついて、修理代{しゅうりだい}の方{ほう}が高{たか}かった。典型的{てんけいてき}な安物{やすもの}買{が}いの銭{ぜに}失{うしな}いになってしまった。
+= Ucuz şey-e atla-dı-m, tamir para-sı daha pahalı tut-tu. Tipik bir "ucuz et-in yahni-si yavan olur" vaka-sı ol-du.
++ 安物買いの銭失い|やすものがいのぜにうしない|ucuz etin yahnisi yavan olur (lit. ucuz mal alan para kaybeder)
++ 飛びつく|とびつく|üstüne atlamak (fırsata)|飛びつい
++ 修理代|しゅうりだい|tamir ücreti
++ 典型的|てんけいてき|tipik
+// /nakituranihati/
+14 試合{しあい}で負{ま}けたあとに自転車{じてんしゃ}のタイヤまでパンクし、泣{な}きっ面{つら}に蜂{はち}の一日{いちにち}だった。
+= Maç-ı kaybet-tik-ten sonra bisiklet-in lastiğ-i de patla-dı; "ağla-yan yüz-e bir de arı" (kötü-nün üst-ün-e kötü) bir gün-dü.
++ 泣きっ面に蜂|なきっつらにはち|kötünün üstüne kötü, felaket üstüne felaket (lit. ağlayan yüze bir de arı)
++ パンク|ぱんく|lastik patlaması (パンクする: lastik patlamak)
+// /nodomoto/
+15 あれほど試験{しけん}前{まえ}に困{こま}ったのに、喉元{のどもと}過{す}ぎれば熱{あつ}さを忘{わす}れるように、また勉強{べんきょう}を後回{あとまわ}しにしている。
+= Sınav-dan önce o kadar sıkıntı çek-tiğ-im halde, "boğaz-dan geç-ince sıcağ-ı unut-ur-sun" misali yine ders-i erteli-yor-um.
++ 喉元過ぎれば熱さを忘れる|のどもとすぎればあつさをわすれる|dert geçince ders de unutulur (lit. sıcak şey boğazdan geçince sıcaklığı unutulur)
++ あれほど|あれほど|o kadar
++ 後回し|あとまわし|sonraya bırakma, erteleme
+// /nidoarukoto/
+16 二回{にかい}続{つづ}けて弁当{べんとう}を忘{わす}れた兄{あに}は、二度{にど}あることは三度{さんど}あると思{おも}い、前{まえ}の晩{ばん}に準備{じゅんび}した。
+= İki kez üst üste bentō-su-nu unut-an ağabey, "iki kez ol-an üç kez de olur" diye düşün-üp bir önceki akşam hazırla-dı.
++ 二度あることは三度ある|にどあることはさんどある|iki kez olan üçüncü kez de olur
++ 弁当|べんとう|bentō, yemek kutusu
++ 晩|ばん|akşam
+// /derukui/
+17 出{で}る杭{くい}は打{う}たれるなのか、私{わたし}の案{あん}が採用{さいよう}されたと知{し}れ渡{わた}ると、途端{とたん}に同僚{どうりょう}からの風当{かぜあ}たりが強{つよ}くなった。
+= "Sivri-len kazık çakıl-ır" ne-dir, benim fikr-im-in kabul edil-diğ-i duyul-ur duyul-maz iş arkadaş-lar-ım-ın tepki-si sertleş-ti.
++ 出る杭は打たれる|でるくいはうたれる|öne çıkan kazık çakılır: sivrilen kişi hedef olur
++ 案|あん|fikir, öneri, plan
++ 採用|さいよう|kabul etme, benimseme; işe alma
++ 知れ渡る|しれわたる|herkesçe duyulmak
++ 途端|とたん|tam o anda, -ır -maz
++ 同僚|どうりょう|iş arkadaşı
++ 風当たり|かぜあたり|eleştiri, tepki (lit. rüzgârın vurması)
+// /nikumarekko/
+18 あの人{ひと}は信{しん}じられないくらい性格{せいかく}が悪{わる}いのに、どうして人生{じんせい}順風満帆{じゅんぷうまんぱん}なのか、憎{にく}まれっ子{こ}世{よ}に憚{はばか}ると言{い}うけど不思議{ふしぎ}なものだよ。
+= O kişi-nin karakter-i inanılmaz kötü, yine de hayat-ı nasıl bu kadar tıkırında; "sevil-me-yen çocuk dünya-da at koştur-ur" der-ler ama tuhaf şey.
++ 憎まれっ子世に憚る|にくまれっこよにはばかる|sevilmeyen insan dünyada at koşturur: kötüler hep sivrilir/uzun yaşar
++ 性格|せいかく|karakter, mizaç
++ 順風満帆|じゅんぷうまんぱん|her şey yolunda, tıkırında (lit. pupa yelken)
++ 不思議|ふしぎ|tuhaf, gizemli
+// /nouarutak/
+19 能{のう}ある鷹{たか}は爪{つめ}を隠{かく}すと言{い}うが、友人{ゆうじん}は英語{えいご}が得意{とくい}なことを最後{さいご}まで話{はな}さなかった。
+= "Yetenekli şahin pençe-sin-i sakla-r" der-ler ya, arkadaş-ım İngilizce-de iyi ol-duğ-un-u son-un-a kadar söyle-me-di.
++ 能ある鷹は爪を隠す|のうあるたかはつめをかくす|yetenekli şahin pençesini saklar: gerçekten yetenekli olan böbürlenmez
++ 得意|とくい|iyi olduğu şey, -de usta
+// /toudaimoto/
+20 探{さが}していた鍵{かぎ}が上着{うわぎ}のポケットにあり、灯台{とうだい}下{もと}暗{くら}しとはこのことだと思{おも}った。
+= Ara-dığ-ım anahtar ceket-im-in cep-i-nde-ydi; "mum dib-in-e ışık ver-mez" işte bu-dur diye düşün-dü-m.
++ 灯台下暗し|とうだいもとくらし|mum dibine ışık vermez: en yakındaki şey en zor fark edilir
++ 上着|うわぎ|ceket, üst giysi
++ とはこのことだ|とはこのことだ|işte buna … denir

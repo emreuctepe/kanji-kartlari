@@ -19,7 +19,7 @@
     DECKS = DECKS.concat([TATO]);
   })();
   // kilide girmeyen, her zaman açık desteler
-  var FREE = ['tato', 'ono'];
+  var FREE = ['tato', 'ono', 'kotw', 'kany'];
 
   // ---------- model ----------
   var WORDS = new Map(); // "word|reading" -> {w, r, m, decks:[]}

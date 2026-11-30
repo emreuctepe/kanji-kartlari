@@ -1,0 +1,121 @@
+// Deyimler (慣用句): günlük Japoncada sık kullanılan, eğlenceli 20 ifade.
+// Seçim ve cümleler: ことわざ・慣用句の百科事典 (proverb-encyclopedia.com) madde sayfalarındaki 例文 (11. cümle sayfadaki kısa diyalogdan).
+// Cümleler aynen alındı (her yorumun üstünde sayfanın adresi). İlk kart her zaman ifadenin kendisi.
+@ kany 慣用句 | よく使う・おもしろい 20
+// /nekonote/
+1 秋頃{あきごろ}までは暇{ひま}を持{も}て余{あま}していたのに、年末{ねんまつ}になって急{きゅう}に猫{ねこ}の手{て}も借{か}りたいほど忙{いそが}しくなった。
+= Sonbahar-a kadar boş vakt-im-i ne yap-acağ-ım-ı bil-mi-yor-du-m, yıl son-u gel-ince birden kedi-nin el-in-i bile ödünç al-mak iste-yecek kadar yoğun-laş-tı-m.
++ 猫の手も借りたい|ねこのてもかりたい|kedinin elini bile ödünç almak istemek: başını kaşıyacak vakti olmamak
++ 持て余す|もてあます|ne yapacağını bilememek (暇を持て余す: boş vakitten canı sıkılmak)|持て余し
++ 年末|ねんまつ|yıl sonu
+// /nekowokaburu/
+2 健太{けんた}くんは、普段{ふだん}、俺{おれ}というが、猫{ねこ}を被{かぶ}るときには僕{ぼく}という。
+= Kenta normalde "ore" der ama uslu kedi-yi oyna-dığ-ı zaman "boku" der.
++ 猫を被る|ねこをかぶる|kedi gibi uslu görünmek: gerçek yüzünü gizleyip masum/kibar taklidi yapmak
++ 普段|ふだん|normalde, her zaman
++ 俺|おれ|ben (erkek, kaba/samimi)
++ 僕|ぼく|ben (erkek, kibar)
+// /sabawoyomu/
+3 お母{かあ}さんは年齢{ねんれい}をきかれると、本当{ほんとう}は四十歳{よんじゅっさい}なのに、三十五歳{さんじゅうごさい}だと鯖{さば}を読{よ}んだ。
+= Anne-m yaş-ı sorul-unca, aslında kırk yaşında ol-duğ-u halde otuz beş diye yaş-ın-ı küçült-tü.
++ 鯖を読む|さばをよむ|sayıyı (yaş, kilo vb.) işine geldiği gibi değiştirmek (lit. uskumru saymak)|鯖を読ん
++ 年齢|ねんれい|yaş
+// /aburawouru/
+4 君{きみ}は、朝{あさ}から席{せき}を外{はず}して、どこで油{あぶら}を売{う}っていたのか。
+= Sen sabah-tan beri yer-in-de yok-sun, nere-de laklak-la vakit öldür-üyor-du-n?
++ 油を売る|あぶらをうる|iş vaktinde boş boş oyalanmak, sohbetle vakit öldürmek (lit. yağ satmak)|油を売っ
++ 席を外す|せきをはずす|yerinden ayrılmak, masasında olmamak|席を外し
+// /gomawosuru/
+5 「お父{とう}さん、いつもお仕事{しごと}頑張{がんば}ってるから肩{かた}を揉{も}むよ」と胡麻{ごま}をすって、おこづかいをもらった。
+= "Baba, hep çok çalış-ıyor-sun, omuz-lar-ın-ı ov-ayım" diye yağ çek-ip harçlık kopar-dı-m.
++ 胡麻をする|ごまをする|yağ çekmek, yaranmak (lit. susam ezmek); ごますり: dalkavuk|胡麻をすっ
++ 揉む|もむ|ovmak, masaj yapmak
++ おこづかい|おこづかい|harçlık
+// /kutigasuberu/
+6 母親{ははおや}が、つい口{くち}が滑{すべ}って、僕{ぼく}が小学校{しょうがっこう}６年生{ねんせい}までおねしょをしていたことを彼女{かのじょ}にばらしてしまった。
+= Anne-m ağz-ın-dan kaçır-ıp ilkokul altı-ya kadar yatağ-ı ıslat-tığ-ım-ı kız arkadaş-ım-a yumurtla-yı-ver-di.
++ 口が滑る|くちがすべる|ağzından kaçırmak|口が滑っ
++ つい|つい|istemeden, farkında olmadan
++ おねしょ|おねしょ|yatak ıslatma (çocuk)
++ ばらす|ばらす|ifşa etmek, sırrı açmak|ばらし
+// /asiwohiparu/
+7 もうすぐ運動会{うんどうかい}。走{はし}るのが苦手{にがて}なので、みんなの足{あし}を引{ひ}っ張{ぱ}らないように、がんばって練習{れんしゅう}しよう。
+= Yakında spor şenliğ-i var. Koş-ma-da iyi değil-im, herkes-e köstek ol-ma-mak için sıkı çalış-ayım.
++ 足を引っ張る|あしをひっぱる|köstek olmak, ayağına bağ olmak|足を引っ張ら
++ 運動会|うんどうかい|okul spor şenliği
++ 苦手|にがて|iyi olmadığı, beceremediği şey
+// /tananiageru/
+8 彼{かれ}は、自分{じぶん}のミスは棚{たな}に上{あ}げて、人{ひと}のミスはどんなに些細{ささい}なものでも許{ゆる}さない。
+= O, kendi hata-lar-ın-ı rafa kaldır-ıp başka-lar-ın-ın hata-sı-nı ne kadar ufak ol-ur-sa ol-sun affet-mez.
++ 棚に上げる|たなにあげる|(kendi kusurunu) rafa kaldırmak, görmezden gelmek|棚に上げ
++ 些細|ささい|önemsiz, ufak
++ 許す|ゆるす|affetmek; izin vermek|許さ
+// /nenimotu/
+9 あいつは僕{ぼく}を馬鹿{ばか}にするようなことを言{い}うものだから、いまだに僕{ぼく}はそれを根{ね}に持{も}っている。
+= O herif ben-i aşağıla-yan şey-ler söyle-diğ-i için hâlâ ona kin tut-uyor-um.
++ 根に持つ|ねにもつ|kin tutmak, içine atıp unutmamak|根に持っ
++ 馬鹿にする|ばかにする|aşağılamak, alay etmek
++ いまだに|いまだに|hâlâ
+// /umagaau/
+10 自分{じぶん}は年上{としうえ}の男性{だんせい}の方{ほう}が馬{うま}が合{あ}うと気{き}づいた。
+= Yaşça büyük erkek-ler-le daha iyi anlaş-tığ-ım-ı fark et-ti-m.
++ 馬が合う|うまがあう|iyi anlaşmak, kafa dengi olmak (lit. at ile binicisi uyuşur)
++ 年上|としうえ|yaşça büyük
+// /harawowaru/
+11 自分{じぶん}が疲{つか}れきって倒{たお}れてしまう前{まえ}に、みんなにどういう空手部{からてぶ}にしたいかを腹{はら}を割{わ}って話{はな}し合{あ}うべきだわ。
+= Bitap düş-üp yığıl-ma-dan önce, nasıl bir karate kulüb-ü iste-diğ-in-i herkes-le açık yürek-le konuş-malı-sın.
++ 腹を割る|はらをわる|içini dökmek, açık yürekle konuşmak (腹を割って話す)|腹を割っ
++ 疲れきる|つかれきる|bitap düşmek|疲れきっ
++ 話し合う|はなしあう|konuşup tartışmak
+// /no-match-for/
+12 母{はは}は子供{こども}のころ友人{ゆうじん}と喧嘩{けんか}ばかりして、祖母{そぼ}を心配{しんぱい}させていたので、祖母{そぼ}には頭{あたま}が上{あ}がらないそうだ。
+= Anne-m çocuk-ken arkadaş-lar-ı-yla hep kavga ed-ip anneanne-m-i endişe-len-dir-diğ-i için, anneanne-m-in karşı-sın-da boyn-u bükük-müş.
++ 頭が上がらない|あたまがあがらない|(minnet/mahcubiyet yüzünden) birinin karşısında boynu bükük olmak, sözünden çıkamamak
++ 喧嘩|けんか|kavga
+// /anagaatara/
+13 親戚{しんせき}の集{あつ}まりで人{ひと}の名前{なまえ}を取{と}り違{ちが}え、穴{あな}があったら入{はい}りたいほど恥{は}ずかしかった。
+= Akraba toplantı-sı-nda biri-nin ad-ın-ı karıştır-dı-m; yer yarıl-sa da için-e gir-se-m diye-cek kadar utan-dı-m.
++ 穴があったら入りたい|あながあったらはいりたい|yer yarılsa da içine girsem (çok utanmak)
++ 親戚|しんせき|akraba
++ 取り違える|とりちがえる|karıştırmak, yanlış almak|取り違え
+// /tumenoaka/
+14 健太{けんた}くんはずるいところがあるから、正直{しょうじき}なともこちゃんの爪{つめ}の垢{あか}を煎{せん}じて飲{の}ませたい。
+= Kenta-nın kurnaz bir yan-ı var; dürüst Tomoko-nun tırnak kir-in-i kaynat-ıp ona içir-mek isti-yor-um.
++ 爪の垢を煎じて飲む|つめのあかをせんじてのむ|birinin tırnak kirini kaynatıp içmek: ondan biraz örnek almak (çoğu zaman iğneleyici)|爪の垢を煎じて飲ませ
++ ずるい|ずるい|kurnaz, hileci
++ 正直|しょうじき|dürüst
+// /aitakuti/
+15 提出{ていしゅつ}していない報告書{ほうこくしょ}を完成{かんせい}したと言{い}い張{は}る同僚{どうりょう}には、開{あ}いた口{くち}が塞{ふさ}がらない。
+= Teslim et-me-diğ-i rapor-u bitir-di-m diye diret-en iş arkadaş-ım karşı-sın-da ağz-ım açık kal-ıyor.
++ 開いた口が塞がらない|あいたくちがふさがらない|ağzı açık kalmak (hayret/öfkeyle, olumsuz durumlarda)
++ 提出|ていしゅつ|teslim (ödev, rapor)
++ 言い張る|いいはる|diretmek, ısrarla iddia etmek
+// /kitunenitumamareru/
+16 地図{ちず}通{どお}りの場所{ばしょ}に来{き}たのに、家{いえ}がないので狐{きつね}につままれた気分{きぶん}だ。
+= Harita-daki yer-e gel-di-m ama ev yok; tilki-ye kandırıl-mış gibi şaşkın-ım.
++ 狐につままれる|きつねにつままれる|ne olduğunu anlayamayıp şaşkına dönmek (lit. tilki tarafından kandırılmak)|狐につままれ
++ 通り|どおり|-e göre, -deki gibi (地図通り: haritadaki gibi)
++ 気分|きぶん|his, ruh hali
+// /otyawonigosu/
+17 相手{あいて}の質問{しつもん}があまりにしつこいので、途中{とちゅう}からお茶{ちゃ}を濁{にご}した。
+= Karşı-m-daki-nin soru-lar-ı çok ısrarcı ol-duğ-u için bir yer-den sonra lafı gevele-yip geçiştir-di-m.
++ お茶を濁す|おちゃをにごす|lafı geveleyip geçiştirmek, işi yarım yamalak idare etmek|お茶を濁し
++ しつこい|しつこい|ısrarcı, yapışkan
++ 途中|とちゅう|yarıda, ortasında
+// /kigaokenai/
+18 気{き}が置{お}けない友人{ゆうじん}たちと過{す}ごす休日{きゅうじつ}は、心{こころ}からくつろげる。
+= Hiç çekin-me-diğ-im arkadaş-lar-ım-la geçir-diğ-im tatil gün-ler-i-nde içten-ce rahatla-r-ım.
++ 気が置けない|きがおけない|çekinmeye gerek olmayan, rahat olunan (DİKKAT: "güvenilmez" değil; Japonların da sık yanlış anladığı ifade)
++ くつろぐ|くつろぐ|rahatlamak, keyif yapmak|くつろげる
+// /zuninoru/
+19 彼{かれ}は歌{うた}が下手{へた}なのだが、周{まわ}りの人{ひと}が優{やさ}しくて、褒{ほ}めるものだから図{ず}に乗{の}って、ますます歌{うた}を披露{ひろう}したがる。
+= Şarkı-da kötü ama çevre-si nazik ol-up öv-düğ-ü için şımar-ıp gitgide daha çok şarkı söyle-mek isti-yor.
++ 図に乗る|ずにのる|şımarmak, havaya girip ileri gitmek|図に乗っ
++ 褒める|ほめる|övmek
++ ますます|ますます|gitgide daha
++ 披露|ひろう|sergileme, gösterme (披露する)
+// /sazi/
+20 ペットの猫{ねこ}に芸{げい}を教{おし}えようとしたけれど、全然{ぜんぜん}覚{おぼ}えてくれなくて匙{さじ}を投{な}げた。
+= Kedi-m-e numara öğret-me-ye çalış-tı-m ama hiç öğren-me-di, sonunda pes et-ti-m.
++ 匙を投げる|さじをなげる|umudu kesip vazgeçmek, havlu atmak (lit. kaşığı fırlatmak)|匙を投げ
++ 芸|げい|numara, hüner
