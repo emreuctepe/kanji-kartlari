@@ -58,9 +58,24 @@
   var WK = DECKS.filter(function (d) { return /^wk\d+$/.test(d.id); })
     .sort(function (a, b) { return +a.id.slice(2) - +b.id.slice(2); });
   var WAKAKO = WK.length ? makeFolder('wako', 'Wakako', WK) : null;
+  // 第N回 desteleri onluk klasörlerde (1–10, 11–20, …); klasör ana listede ilk destesinin yerinde durur
+  var FIRST = {}; FIRST[GRAMMAR[0] && GRAMMAR[0].id] = FOLDER;
+  (function () {
+    var groups = {};
+    DECKS.forEach(function (d) {
+      if (!/^\d+$/.test(d.id)) return;
+      var g = Math.floor((+d.id - 1) / 10);
+      (groups[g] = groups[g] || []).push(d);
+    });
+    Object.keys(groups).forEach(function (g) {
+      var kids = groups[g].sort(function (a, b) { return +a.id - +b.id; });
+      var lo = kids[0].id, hi = kids[kids.length - 1].id;
+      FIRST[lo] = makeFolder('kai' + g, '第' + lo + (lo === hi ? '' : '–' + hi) + '回', kids);
+    });
+  })();
   var HOME = (JLPT ? [JLPT] : []).concat(WAKAKO ? [WAKAKO] : []);
   DECKS.forEach(function (d) {
-    if (PARENT[d.id]) { if (d === GRAMMAR[0]) HOME.push(FOLDER); }
+    if (PARENT[d.id]) { if (FIRST[d.id] && PARENT[d.id] === FIRST[d.id]) HOME.push(FIRST[d.id]); }
     else HOME.push(d);
   });
   // kilit sırası: ana listede yukarıdan aşağı, klasörün içindekiler kendi sırasıyla; JLPT kendi zinciri (ana listeyi kilitlemez)
