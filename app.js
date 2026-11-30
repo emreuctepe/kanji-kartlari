@@ -340,15 +340,13 @@
     h += '<div class="legend"><span><i class="dot g"></i>Öğrendim (son ✓, ✓ &gt; ✗)</span><span><i class="dot y"></i>Kısmen (son ✓, ✓ ≤ ✗)</span><span><i class="dot r"></i>Öğrenemedim</span><span><i class="dot n"></i>Yeni</span></div>';
     var rk = loading ? [] : reviewKeys();
     h += '<ul class="decks"><li><button class="deck" id="rev" style="border-color:var(--bad)"' + (rk.length ? '' : ' disabled') + '>' +
-      '<span class="t">Ortak tekrar</span>' +
-      '<span><span class="meta" style="display:block">' + (loading ? 'yükleniyor…' : 'Tüm destelerden en az ' + REV_MIN + ' kez kırmızı basılmış ve son cevabı kırmızı olan kelimeler · karışık · cevap kaydedilmez') + '</span></span>' +
-      '<span class="n tnum">' + rk.length + ' kart</span></button></li></ul>';
+      '<span class="t">Ortak tekrar</span><span class="n tnum">' + rk.length + ' kart</span>' +
+      '<span class="meta">' + (loading ? 'yükleniyor…' : 'Tüm destelerden en az ' + REV_MIN + ' kez kırmızı basılmış ve son cevabı kırmızı olan kelimeler · karışık · cevap kaydedilmez') + '</span></button></li></ul>';
     var lk = locks();
     h += '<ul class="decks">';
     HOME.concat([ALL]).forEach(function (d) { h += deckItemHTML(d, lk, loading); });
-    h += '<li><button class="deck" data-deck="sents"><span class="t">Tüm cümleler</span>' +
-      '<span><span class="meta" style="display:block">Ara · alfabetik ya da en çok yanlış yapılan kelimeye göre sırala · cümleye dokununca furigana ve çeviri</span></span>' +
-      '<span class="n tnum">' + SENTS.length + ' cümle</span></button></li>';
+    h += '<li><button class="deck" data-deck="sents"><span class="t">Tüm cümleler</span><span class="n tnum">' + SENTS.length + ' cümle</span>' +
+      '<span class="meta">Ara · alfabetik ya da en çok yanlış yapılan kelimeye göre sırala · cümleye dokununca furigana ve çeviri</span></button></li>';
     h += '</ul>';
     h += '<p class="storage">' + storageNote() + '<br>Ek örnek cümleler <a href="https://tatoeba.org" target="_blank" rel="noopener">Tatoeba</a>\'dan alındı (CC BY 2.0 FR); Türkçe çevirileri Claude yazdı. Bir kelimeye en az bir kez kırmızı bastıysan kartın arka yüzünde görünür.</p>';
     h += '</div>';
@@ -370,7 +368,7 @@
   }
   function storageNote() {
     if (!store.ready) return 'İlerleme yükleniyor…';
-    return 'Her basış bu tarayıcıda saklanıyor. Başka cihaza taşımak için burada JSON indir, orada JSON yükle; aynı basışlar iki kez sayılmaz. Kart durumu kelimenin son cevabıdır, bir kelime birden çok bölümde geçiyorsa durumu hepsinde ortaktır. Öğrenilmiş (yeşil) bir kelimeye ✗ basarsan ' + FORGOT_W + ' kırmızı sayılır. Kilit açıkken Ortak tekrar, オノマトペ, Tatoeba, Tüm kelimeler ve Tüm cümleler hep açıktır; JLPT ve Wakako desteleri kendi içinde sırayla açılır, diğer destelerin kilidini etkilemez.';
+    return 'Her basış bu tarayıcıda saklanıyor. Başka cihaza taşımak için burada JSON indir, orada JSON yükle; aynı basışlar iki kez sayılmaz. Kart durumu kelimenin son cevabıdır, bir kelime birden çok bölümde geçiyorsa durumu hepsinde ortaktır. Öğrenilmiş (yeşil) bir kelimeye ✗ basarsan ' + FORGOT_W + ' kırmızı sayılır. Kilit açıkken Ortak tekrar, オノマトペ, ことわざ, 慣用句, Tatoeba, Tüm kelimeler ve Tüm cümleler hep açıktır; JLPT ve Wakako desteleri kendi içinde sırayla açılır, diğer destelerin kilidini etkilemez.';
   }
   function deckById(id) { if (id === 'all') return ALL; for (var i = 0; i < DECKS.length; i++) if (DECKS[i].id === id) return DECKS[i]; return null; }
 
@@ -381,8 +379,9 @@
       : c.g + ' öğrendim · ' + c.y + ' kısmen · ' + c.r + ' öğrenemedim · ' + c.n + ' yeni';
     return '<li><button class="deck' + (d.folder ? ' folder' : '') + (locked ? ' locked' : '') + '" data-deck="' + d.id + '"' + (locked ? ' aria-disabled="true"' : '') + '>' +
       '<span class="t">' + esc(d.title) + '</span>' +
-      '<span>' + (d.p ? '<span class="pat">' + esc(d.p) + '</span>' : '') + barHTML(c, total) + '<span class="meta tnum" style="display:block">' + meta + '</span></span>' +
-      '<span class="n tnum">' + (d.folder ? leaves(d).length + ' deste ›' : total + ' kart') + '</span></button></li>';
+      '<span class="n tnum">' + (d.folder ? leaves(d).length + ' deste ›' : total + ' kart') + '</span>' +
+      (d.p ? '<span class="pat">' + esc(d.p) + '</span>' : '') + barHTML(c, total) +
+      '<span class="meta tnum">' + meta + '</span></button></li>';
   }
   function bindDecks() {
     app.querySelectorAll('.deck[data-deck]').forEach(function (b) {
