@@ -54,10 +54,10 @@
   var JL45 = DECKS.filter(function (d) { return /^jl\d+$/.test(d.id); })
     .sort(function (a, b) { return +a.id.slice(2) - +b.id.slice(2); });
   var JLPT = JL45.length ? makeFolder('jlpt', 'JLPT', [makeFolder('jl45', 'N5–N4', JL45)]) : null;
-  // Wakako: 1:1 özel ders desteleri (wkN = ders N), JLPT gibi kendi kilit zinciri
+  // preply (eski adı Wakako): 1:1 özel ders desteleri (wkN = ders N), JLPT gibi kendi kilit zinciri
   var WK = DECKS.filter(function (d) { return /^wk\d+$/.test(d.id); })
     .sort(function (a, b) { return +a.id.slice(2) - +b.id.slice(2); });
-  var WAKAKO = WK.length ? makeFolder('wako', 'Wakako', WK) : null;
+  var WAKAKO = WK.length ? makeFolder('wako', 'preply', WK) : null;
   // 第N回 desteleri onluk klasörlerde (1–10, 11–20, …); klasör ana listede ilk destesinin yerinde durur
   var FIRST = {}; FIRST[GRAMMAR[0] && GRAMMAR[0].id] = FOLDER;
   (function () {
@@ -368,7 +368,7 @@
   }
   function storageNote() {
     if (!store.ready) return 'İlerleme yükleniyor…';
-    return 'Her basış bu tarayıcıda saklanıyor. Başka cihaza taşımak için burada JSON indir, orada JSON yükle; aynı basışlar iki kez sayılmaz. Kart durumu kelimenin son cevabıdır, bir kelime birden çok bölümde geçiyorsa durumu hepsinde ortaktır. Öğrenilmiş (yeşil) bir kelimeye ✗ basarsan ' + FORGOT_W + ' kırmızı sayılır. Kilit açıkken Ortak tekrar, オノマトペ, ことわざ, 慣用句, Tatoeba, Tüm kelimeler ve Tüm cümleler hep açıktır; JLPT ve Wakako desteleri kendi içinde sırayla açılır, diğer destelerin kilidini etkilemez.';
+    return 'Her basış bu tarayıcıda saklanıyor. Başka cihaza taşımak için burada JSON indir, orada JSON yükle; aynı basışlar iki kez sayılmaz. Kart durumu kelimenin son cevabıdır, bir kelime birden çok bölümde geçiyorsa durumu hepsinde ortaktır. Öğrenilmiş (yeşil) bir kelimeye ✗ basarsan ' + FORGOT_W + ' kırmızı sayılır. Kilit açıkken Ortak tekrar, オノマトペ, ことわざ, 慣用句, Tatoeba, Tüm kelimeler ve Tüm cümleler hep açıktır; JLPT ve preply desteleri kendi içinde sırayla açılır, diğer destelerin kilidini etkilemez.';
   }
   function deckById(id) { if (id === 'all') return ALL; for (var i = 0; i < DECKS.length; i++) if (DECKS[i].id === id) return DECKS[i]; return null; }
 
