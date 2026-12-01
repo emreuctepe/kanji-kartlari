@@ -1,0 +1,101 @@
+// Edebiyat bilimine giriş: ders okumaları. Cümleler kaynaklarından olduğu gibi alındı (başlıklar, eser listeleri, kaynakça ve İngilizce alıntı hariç).
+// 1–88: 「漱石も考えた」; 89–: 小野正嗣「文学を学ぶことの意味」(2011/6/17, 資料1).
+@ edeb8 Edebiyat 8 | 106–120. cümle
+106 絶滅{ぜつめつ}収容所{しゅうようじょ}が人間{にんげん}から人間性{にんげんせい}を剥奪{はくだつ}する場所{ばしょ}である以上{いじょう}、遊{あそ}びが人間{にんげん}を人間{にんげん}たらしめるための最後{さいご}の拠{よ}りどころであるということがわかる。
+= İmha kamp-ı insan-dan insanlığ-ı-nı sök-üp al-an bir yer ol-duğ-u-na göre, oyun-un insan-ı insan yap-an son dayanak ol-duğ-u anlaşıl-ır.
++ 人間性|にんげんせい|insanlık, insani nitelik
++ 剥奪|はくだつ|elinden alma, yoksun bırakma
++ 以上|いじょう|…dığına göre; …den fazla
++ 拠りどころ|よりどころ|dayanak, sığınak|拠りどころ
+107 文学{ぶんがく}がやっていることも、子供{こども}にとっての遊{あそ}びと基本的{きほんてき}には同{おな}じことだ。想像力{そうぞうりょく}の動{うご}きがより大{おお}きく、より精緻{せいち}に、より複雑{ふくざつ}に、より構造的{こうぞうてき}になっているだけである。
+= Edebiyat-ın yap-tığ-ı şey de temelde çocuk için oyun-la aynı-dır. Sadece hayal gücü-nün hareket-i daha büyük, daha ince, daha karmaşık ve daha yapısal ol-muş-tur.
++ 基本的|きほんてき|temel
++ 大きい|おおきい|büyük|大き
++ 精緻|せいち|ince, titiz, ayrıntılı
++ 複雑|ふくざつ|karmaşık
++ 構造的|こうぞうてき|yapısal
+108 遊{あそ}びが子供{こども}にとって不可欠{ふかけつ}なように、文学{ぶんがく}に代表{だいひょう}される創造的{そうぞうてき}活動{かつどう}、芸術{げいじゅつ}は、人間{にんげん}が人間{にんげん}であるために不可欠{ふかけつ}な本質的{ほんしつてき}活動{かつどう}である（『神曲{しんきょく}』の詩句{しく}を暗誦{あんしょう}することで、アウシュビッツの地獄{じごく}に沈{しず}むことなく、この世界{せかい}にとどまることのできたプリモ・レーヴィの例{れい}を思{おも}い出{だ}してもよいかもしれない）。
+= Oyun çocuk için ne kadar vazgeçilmez-se, edebiyat-ın temsil et-tiğ-i yaratıcı etkinlik-ler, sanat da insan-ın insan ol-ma-sı için vazgeçilmez özsel etkinlik-ler-dir ("İlahi Komedya"-nın dize-ler-i-ni ezber-den oku-yarak Auschwitz cehennem-i-ne bat-ma-dan bu dünya-da kal-abil-en Primo Levi örneğ-i-ni hatırla-ya-bil-ir-iz).
++ 不可欠|ふかけつ|vazgeçilmez
++ 代表|だいひょう|temsil, temsilci
++ 創造的|そうぞうてき|yaratıcı
++ 神曲|しんきょく|İlahi Komedya (Dante)
++ 詩句|しく|dize
++ 暗誦|あんしょう|ezberden okuma
++ 地獄|じごく|cehennem
++ 沈む|しずむ|batmak|沈む
++ 例|れい|örnek
++ 思い出す|おもいだす|hatırlamak|思い出して
+109 アメリカの哲学者{てつがくしゃ}のマーサ・ヌスバウムは、宗教{しゅうきょう}、ジェンダー、人種{じんしゅ}、階級{かいきゅう}、国民性{こくみんせい}などの差異{さい}を持{も}つ人々{ひとびと}を理解{りかい}するために、文学{ぶんがく}が最良{さいりょう}の手段{しゅだん}を提供{ていきょう}してくれると考{かんが}えている。
+= Amerikalı filozof Martha Nussbaum, din, toplumsal cinsiyet, ırk, sınıf, ulusal karakter gibi farklılık-lar-a sahip insan-lar-ı anla-mak için edebiyat-ın en iyi araç-ı sun-duğ-u-nu düşün-ür.
++ 哲学者|てつがくしゃ|filozof
++ 人種|じんしゅ|ırk
++ 階級|かいきゅう|sınıf (toplumsal)
++ 国民性|こくみんせい|ulusal karakter
++ 差異|さい|farklılık, ayrım
++ 人々|ひとびと|insanlar
+110 すぐれた文学{ぶんがく}作品{さくひん}は、そこに私{わたし}たちが没入{ぼつにゅう}するとき、私{わたし}たちが他者{たしゃ}の身{み}に自分{じぶん}を置{お}くことを、そのようにして私{わたし}たちのものとは異{こと}なる世界{せかい}の風景{ふうけい}を眺{なが}め、異{こと}なる社会{しゃかい}を観察{かんさつ}することを可能{かのう}にする。
+= Seçkin edebiyat eser-ler-i, kendi-miz-i on-a kaptır-dığ-ı-mız-da, kendi-miz-i öteki-nin yer-i-ne koy-ma-mız-ı ve böylece bizim-kin-den farklı bir dünya-nın manzara-sı-nı seyret-me-miz-i, farklı bir toplum-u gözlemle-me-miz-i mümkün kıl-ar.
++ 没入|ぼつにゅう|kendini kaptırma, dalma
++ 置く|おく|koymak|置く
++ 風景|ふうけい|manzara
++ 眺める|ながめる|seyretmek, bakmak|眺め
++ 観察|かんさつ|gözlem
+111 そこに生{い}きる人々{ひとびと}もまた、私{わたし}たち同様{どうよう}に、喜{よろこ}びと悲{かな}しみ、希望{きぼう}や苦悩{くのう}を抱{かか}えた人間{にんげん}なのだと実感{じっかん}させてくれる。
+= Ora-da yaşa-yan insan-lar-ın da tıpkı biz-im gibi sevinç ve hüzün, umut ve ıstırap taşı-yan insan-lar ol-duğ-u-nu içten hisset-tir-ir.
++ 同様|どうよう|aynı şekilde, gibi
++ 喜び|よろこび|sevinç|喜び
++ 悲しみ|かなしみ|hüzün, keder|悲しみ
++ 希望|きぼう|umut
++ 苦悩|くのう|ıstırap, dert
++ 抱える|かかえる|taşımak, (sorun) yüklenmek|抱えた
++ 実感|じっかん|içten hissetme, somut olarak duyma
+112 文学{ぶんがく}作品{さくひん}を読{よ}むことで、私{わたし}たちは、宗教{しゅうきょう}やジェンダーや人種{じんしゅ}や階級{かいきゅう}や国民性{こくみんせい}における「差異{さい}」に出会{であ}い、それらを学{まな}びつつ、そのような差異{さい}を持{も}った他者{たしゃ}の感情{かんじょう}、思考{しこう}、世界{せかい}の見方{みかた}に触{ふ}れることができる。
+= Edebiyat eser-ler-i-ni oku-yarak din, toplumsal cinsiyet, ırk, sınıf ve ulusal karakter-de-ki "farklılık"-lar-la karşılaş-ır, bun-lar-ı öğren-ir-ken, böyle farklılık-lar-a sahip öteki-ler-in duygu-lar-ı-na, düşünce-ler-i-ne, dünya-ya bakış-ı-na temas ed-ebil-ir-iz.
++ 出会う|であう|karşılaşmak|出会い
++ 思考|しこう|düşünce, düşünme
+113 そしてあらゆる差異{さい}を超{こ}えて、自分{じぶん}と同{おな}じ「内面{ないめん}」を備{そな}えた他者{たしゃ}に、人間{にんげん}として「共感{きょうかん}」することができる。
+= Ve tüm farklılık-lar-ı aş-arak, kendi-miz-le aynı "iç dünya"-ya sahip öteki-ne insan olarak "empati" kur-abil-ir-iz.
++ 超える|こえる|aşmak|超えて
++ 内面|ないめん|iç dünya, iç
+114 他者{たしゃ}への共感{きょうかん}ということを考{かんが}えるとき、文学{ぶんがく}はきわめて有効{ゆうこう}な手段{しゅだん}である。文学{ぶんがく}作品{さくひん}、とりわけ小説{しょうせつ}ほど、他者{たしゃ}の体験{たいけん}をその内部{ないぶ}から生{い}きることがごく当{あ}たり前{まえ}に実践{じっせん}される場{ば}はないからだ。
+= Öteki-ne empati üzerine düşün-düğ-ü-müz-de, edebiyat son derece etkili bir araç-tır. Çünkü öteki-nin deneyim-i-ni iç-in-den yaşa-ma-nın edebiyat eser-ler-i, özellikle de roman kadar doğal bir şekil-de uygula-n-dığ-ı bir yer yok-tur.
++ 当たり前|あたりまえ|olağan, doğal|当たり前
++ 実践|じっせん|uygulama, pratik
++ 場|ば|yer, ortam
+115 人間{にんげん}はふつう絶対{ぜったい}に他者{たしゃ}の「内面{ないめん}」を見{み}ることはできない。ところがそれを「透明{とうめい}」にしてくれる表現{ひょうげん}手段{しゅだん}がある。フィクション＝虚構{きょこう}である。
+= İnsan normal-de öteki-nin "iç dünya"-sı-nı asla gör-e-mez. Oysa bun-u "saydam" kıl-an bir ifade araç-ı var. Kurmaca = hayal ürün-ü kurgu-dur.
++ 絶対|ぜったい|kesinlikle, asla (olumsuzla)
++ 透明|とうめい|saydam
++ 虚構|きょこう|kurgu, kurmaca
+116 アメリカの文学{ぶんがく}理論家{りろんか}のドリット・コーンが指摘{してき}しているように、小説{しょうせつ}においては、小説{しょうせつ}内{ない}の登場{とうじょう}人物{じんぶつ}の頭{あたま}のなかを、思考{しこう}や感情{かんじょう}を読者{どくしゃ}が見{み}ることができる。
+= Amerikalı edebiyat kuramcı-sı Dorrit Cohn-un belirt-tiğ-i gibi, roman-da okur, roman-daki karakter-ler-in kafa-sı-nın iç-i-ni, düşünce-ler-i-ni ve duygu-lar-ı-nı gör-ebil-ir.
++ 理論家|りろんか|kuramcı
++ 頭|あたま|kafa, baş
+117 「彼{かれ}は……と思{おも}った」、「彼女{かのじょ}は……と願{ねが}った」などの言語{げんご}形式{けいしき}によって、登場{とうじょう}人物{じんぶつ}の内面{ないめん}が透明{とうめい}になる。それは三人称{さんにんしょう}の小説{しょうせつ}に限{かぎ}らない。
+= "O …… diye düşün-dü", "O (kadın) …… diye dile-di" gibi dil biçim-ler-i aracılığıyla karakter-in iç dünya-sı saydam-laş-ır. Bu yalnızca üçüncü şahıs roman-lar-a özgü değil-dir.
++ 彼女|かのじょ|o (kadın)
++ 願う|ねがう|dilemek|願った
++ 言語|げんご|dil
+118 「わたし」や「ぼく」で語{かた}られる小説{しょうせつ}にしても、その語{かた}り手{て}は、読者{どくしゃ}にとっては、現実{げんじつ}生活{せいかつ}においてはその内面{ないめん}に絶対{ぜったい}にアクセスできない他者{たしゃ}である。
+= "Ben (watashi)" ya da "ben (boku)" ile anlat-ıl-an roman-lar-da da o anlatıcı, okur için gerçek hayat-ta iç dünya-sı-na asla eriş-e-me-yeceğ-i bir öteki-dir.
++ 生活|せいかつ|hayat, yaşam
+119 しかし読{よ}んでいるうちに知{し}らずのうちに読者{どくしゃ}はおのれとは異{こと}なるその「わたし」や「ぼく」に同化{どうか}している。
+= Ama oku-dukça, farkında ol-ma-dan, okur kendi-sin-den farklı ol-an o "ben"-le özdeşleş-ir.
++ 同化|どうか|özdeşleşme, benzeşme
+120 フロイトの精神{せいしん}分析{ぶんせき}の著述{ちょじゅつ}が、しばしば疑似{ぎじ}科学的{かがくてき}なもの、小説的{しょうせつてき}だと言{い}われていることについて、コーンはフロイトが決{けっ}して第三者{だいさんしゃ}の内面{ないめん}を記述{きじゅつ}していないことに注目{ちゅうもく}し、文体的{ぶんたいてき}な観点{かんてん}から、その理論{りろん}のほとんどをギリシア神話{しんわ}やシェークスピアなど文学{ぶんがく}作品{さくひん}の独自{どくじ}の読解{どっかい}によって構築{こうちく}したフロイトが、精神{せいしん}分析的{ぶんせきてき}言説{げんせつ}の科学性{かがくせい}にこだわっていたことを明{あき}らかにしている（そこからフロイトのシュールレアリスムに対{たい}する冷{ひ}ややかな距離{きょり}が理解{りかい}される）。
+= Freud-un psikanaliz yazı-lar-ı-nın sık sık sahte bilim-sel, roman-sı diye nitele-n-me-si konu-sun-da Cohn, Freud-un üçüncü bir kişi-nin iç dünya-sı-nı asla betimle-me-diğ-i-ne dikkat çek-er ve üslup açı-sı-ndan, kuram-ı-nın çoğ-u-nu Yunan mitoloji-si ve Shakespeare gibi edebiyat eser-ler-i-nin özgün okuma-lar-ı-yla kur-an Freud-un psikanalitik söylem-in bilim-sel-liğ-i-ne sıkı sıkıya bağlı ol-duğ-u-nu ortaya koy-ar (bura-dan Freud-un gerçeküstücülüğ-e karşı soğuk mesafe-si de anlaşıl-ır).
++ 分析|ぶんせき|analiz
++ 著述|ちょじゅつ|yazı, eser yazma
++ 疑似|ぎじ|sahte, sözde
++ 科学的|かがくてき|bilimsel
++ 小説的|しょうせつてき|romansı
++ 第三者|だいさんしゃ|üçüncü kişi
++ 文体的|ぶんたいてき|üslupsal
++ 観点|かんてん|bakış açısı
++ 読解|どっかい|okuma, okuyup anlama
++ 構築|こうちく|kurma, inşa
++ 言説|げんせつ|söylem
++ 科学性|かがくせい|bilimsellik
++ 対する|たいする|karşı (…に対する: …e karşı)|対する
++ 冷ややか|ひややか|soğuk, mesafeli

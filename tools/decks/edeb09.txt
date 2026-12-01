@@ -1,0 +1,105 @@
+// Edebiyat bilimine giriş: ders okumaları. Cümleler kaynaklarından olduğu gibi alındı (başlıklar, eser listeleri, kaynakça ve İngilizce alıntı hariç).
+// 1–88: 「漱石も考えた」; 89–: 小野正嗣「文学を学ぶことの意味」(2011/6/17, 資料1).
+@ edeb9 Edebiyat 9 | 121–135. cümle
+121 また、歴史学{れきしがく}の言説{げんせつ}と歴史{れきし}小説{しょうせつ}の言説{げんせつ}を区別{くべつ}するのは、内面{ないめん}の透明性{とうめいせい}だと指摘{してき}している（歴史学{れきしがく}の言説{げんせつ}では、「ナポレオンは……と考{かんが}えたにちがいない」とは書{か}けても、「ナポレンは……と思{おも}った」とは書{か}けない）。
+= Ayrıca, tarih bilim-i söylem-i ile tarihî roman söylem-i-ni ayır-an şey-in iç dünya-nın saydamlığ-ı ol-duğ-u-nu belirt-ir (tarih bilim-i söylem-i-nde "Napolyon mutlaka …… diye düşün-müş ol-malı" yaz-ıl-abil-ir ama "Napolyon …… diye düşün-dü" yaz-ıl-a-maz).
++ 歴史学|れきしがく|tarih bilimi
++ 透明性|とうめいせい|saydamlık
+122 小説{しょうせつ}を読{よ}むことは、他者{たしゃ}の内面{ないめん}を覗{のぞ}き見{み}ることであり、それは他者{たしゃ}が自分{じぶん}と同{おな}じように、欲望{よくぼう}や苦悩{くのう}や矛盾{むじゅん}に満{み}ちた、深{ふか}い奥行{おくゆ}きを持{も}った複雑{ふくざつ}な「心{こころ}」を持{も}っていることを発見{はっけん}することだ。
+= Roman oku-mak öteki-nin iç dünya-sı-na göz at-mak-tır; bu da öteki-nin de tıpkı ben gibi arzu, ıstırap ve çelişki-yle dolu, derin-liğ-i ol-an karmaşık bir "gönül"-e sahip ol-duğ-u-nu keşfet-mek-tir.
++ 覗き見る|のぞきみる|gizlice bakmak, göz atmak|覗き見る
++ 欲望|よくぼう|arzu
++ 矛盾|むじゅん|çelişki
++ 満ちる|みちる|dolmak (…に満ちた: …le dolu)|満ちた
++ 奥行き|おくゆき|derinlik|奥行き
+123 同時{どうじ}に、小説{しょうせつ}を読{よ}むことは当然{とうぜん}、そのようなそれぞれに独自{どくじ}の「内面{ないめん}」、「主観性{しゅかんせい}」を形成{けいせい}させた外的{がいてき}環境{かんきょう}――社会的{しゃかいてき}、文化的{ぶんかてき}、歴史的{れきしてき}コンテクスト――の固有性{こゆうせい}を理解{りかい}することにつながる。
+= Aynı zamanda roman oku-mak elbette, her bir-i-nin özgün "iç dünya"-sı-nı, "öznellik"-i-ni biçimlendir-en dış çevre-nin –toplumsal, kültürel, tarihsel bağlam-ın– kendi-ne özgü-lüğ-ü-nü anla-ma-ya da bağlan-ır.
++ 主観性|しゅかんせい|öznellik
++ 形成|けいせい|biçimlendirme, oluşum
++ 外的|がいてき|dış, dışsal
++ 固有性|こゆうせい|özgüllük, kendine özgülük
+124 文学{ぶんがく}作品{さくひん}が産出{さんしゅつ}される外的{がいてき}環境{かんきょう}――作品{さくひん}がそこか生{う}み出{だ}され、作品{さくひん}が主題{しゅだい}あるいは背景{はいけい}として描{えが}く社会的{しゃかいてき}・文化的{ぶんかてき}な風土{ふうど}――について理解{りかい}するということが、近代{きんだい}の大学{だいがく}における文学{ぶんがく}研究{けんきゅう}の中心的{ちゅうしんてき}課題{かだい}の一{ひと}つであった。
+= Edebiyat eser-ler-i-nin üret-il-diğ-i dış çevre-yi –eser-in ora-dan doğ-duğ-u ve eser-in konu ya da arka plan olarak betimle-diğ-i toplumsal ve kültürel iklim-i– anla-mak, modern üniversite-de-ki edebiyat araştırma-sı-nın merkezî görev-ler-in-den bir-i-ydi.
++ 産出|さんしゅつ|üretme, ortaya çıkarma
++ 主題|しゅだい|konu, tema
++ 描く|えがく|betimlemek, tasvir etmek|描く
++ 風土|ふうど|iklim, ortam
++ 中心的|ちゅうしんてき|merkezî
++ 課題|かだい|görev, mesele
+125 近代{きんだい}の国民{こくみん}国家{こっか}の成立{せいりつ}の歴史{れきし}からも明{あき}らかなように、近代{きんだい}国家{こっか}の成立{せいりつ}と、「国語{こくご}」の成立{せいりつ}が不可分{ふかぶん}であるとしたら、「国語{こくご}」を形成{けいせい}するために大{おお}きく寄与{きよ}したのは文学{ぶんがく}である。
+= Modern ulus devlet-in oluşum tarih-in-den de anlaşıl-dığ-ı gibi, modern devlet-in kuruluş-u ile "ulusal dil"-in oluşum-u ayrılmaz ise, "ulusal dil"-in biçimlen-me-si-ne büyük katkı yap-an edebiyat-tır.
++ 国民国家|こくみんこっか|ulus devlet|国民国家
++ 国家|こっか|devlet
++ 国語|こくご|ulusal dil; Japonca (ders)
++ 不可分|ふかぶん|ayrılmaz
++ 寄与|きよ|katkı
+126 ナショナリズム論{ろん}の古典{こてん}中{ちゅう}の古典{こてん}となったベネディクト・アンダーソンの『想像{そうぞう}の共同体{きょうどうたい}』において強調{きょうちょう}されるのは、国民{こくみん}（ネイション）形成{けいせい}における出版{しゅっぱん}資本{しほん}主義{しゅぎ}の重要性{じゅうようせい}であった。
+= Milliyetçilik kuram-ı-nın klasik-ler-i-nin klasiğ-i ol-an Benedict Anderson-un "Hayali Cemaatler" eser-i-nde vurgula-n-an, ulus (nation) oluşum-u-nda matbaa kapitalizm-i-nin önem-i-ydi.
++ 論|ろん|kuram, tez
++ 古典|こてん|klasik
++ 共同体|きょうどうたい|cemaat, topluluk
++ 強調|きょうちょう|vurgu
++ 国民|こくみん|ulus, halk
++ 資本主義|しほんしゅぎ|kapitalizm|資本主義
++ 重要性|じゅうようせい|önem
+127 小説{しょうせつ}や新聞{しんぶん}の流通{りゅうつう}によって「口語{こうご}俗語{ぞくご}」が「国語{こくご}」として形成{けいせい}され、それを読{よ}む相互{そうご}に無関係{むかんけい}な多数{たすう}の人々{ひとびと}が、地縁的{ちえんてき}・血縁的{けつえんてき}なつながりを越{こ}えたある一{ひと}つの共同体{きょうどうたい}に属{ぞく}しているという意識{いしき}を共有{きょうゆう}するようになる。
+= Roman ve gazete-ler-in dolaşım-ı yoluyla "konuşma dil-i ve halk dil-i" "ulusal dil" olarak biçimlen-ir ve bun-u oku-yan, birbir-i-yle ilgisiz çok sayıda insan, yer ve kan bağ-lar-ı-nı aş-an tek bir topluluğ-a ait ol-duk-lar-ı bilinc-i-ni paylaş-ır hale gel-ir.
++ 流通|りゅうつう|dolaşım
++ 口語|こうご|konuşma dili
++ 俗語|ぞくご|halk dili, argo
++ 相互|そうご|karşılıklı
++ 無関係|むかんけい|ilgisiz
++ 多数|たすう|çok sayıda
++ 地縁的|ちえんてき|yer bağına dayalı
++ 血縁的|けつえんてき|kan bağına dayalı
++ 越える|こえる|aşmak, geçmek|越えた
++ 共有|きょうゆう|paylaşma, ortak olma
+128 自分{じぶん}たちのことを「私{わたし}たち」と言{い}えるような人々{ひとびと}の集団{しゅうだん}＝国民{こくみん}を創出{そうしゅつ}するために、近代{きんだい}の国家{こっか}は何{なに}よりも共通{きょうつう}の言語{げんご}を必要{ひつよう}としたのである。
+= Kendi-ler-i için "biz" diy-ebil-en bir insan topluluğ-u-nu = ulus-u yarat-mak için modern devlet her şey-den önce ortak bir dil-e ihtiyaç duy-du.
++ 集団|しゅうだん|grup, topluluk
++ 創出|そうしゅつ|yaratma, ortaya çıkarma
++ 共通|きょうつう|ortak
+129 十九{じゅうきゅう}世紀{せいき}の後半{こうはん}にそのような国民{こくみん}国家{こっか}をいちはやく形成{けいせい}することに成功{せいこう}し、世界{せかい}において支配的{しはいてき}な地位{ちい}を確立{かくりつ}していたのが、イギリスやアメリカ、ドイツ、フランス、ロシアといった国{くに}なのであり、世界{せかい}のその他{た}の地域{ちいき}にとって、近代化{きんだいか}とはこうした西洋{せいよう}の列強{れっきょう}を模倣{もほう}することだった。
+= 19. yüzyıl-ın ikinci yarı-sı-nda böyle bir ulus devlet-i ilk kur-ma-yı başar-ıp dünya-da egemen bir konum edin-en-ler İngiltere, Amerika, Almanya, Fransa, Rusya gibi ülke-ler-di; dünya-nın diğer bölge-ler-i için modernleş-me, bu Batılı büyük güç-ler-i taklit et-mek-ti.
++ 後半|こうはん|ikinci yarı
++ 成功|せいこう|başarı
++ 支配的|しはいてき|egemen, hâkim
++ 地位|ちい|konum, statü
++ 確立|かくりつ|kurma, sağlamlaştırma
++ 地域|ちいき|bölge
++ 近代化|きんだいか|modernleşme
++ 西洋|せいよう|Batı
++ 列強|れっきょう|büyük güçler
++ 模倣|もほう|taklit
+130 大学{だいがく}に設置{せっち}された文学部{ぶんがくぶ}において、英文学{えいぶんがく}やドイツ文学{ぶんがく}やフランス文学{ぶんがく}が読{よ}まれ学{まな}ばれたのは、それぞれの国々{くにぐに}の風俗{ふうぞく}、人情{にんじょう}、習慣{しゅうかん}、国民{こくみん}性格{せいかく}などをより深{ふか}く理解{りかい}するためだったのである。
+= Üniversite-ler-de kur-ul-an edebiyat fakülte-ler-i-nde İngiliz, Alman ve Fransız edebiyat-lar-ı-nın oku-n-up öğren-il-me-si, o ülke-ler-in her bir-i-nin töre-ler-i-ni, insan-i duygu-lar-ı-nı, alışkanlık-lar-ı-nı ve ulusal karakter-ler-i-ni daha derinden anla-mak için-di.
++ 設置|せっち|kurma, tesis etme
++ 文学部|ぶんがくぶ|edebiyat fakültesi
++ 国々|くにぐに|ülkeler
++ 風俗|ふうぞく|töre, gelenek görenek
++ 人情|にんじょう|insani duygular, gönül
++ 習慣|しゅうかん|alışkanlık, âdet
+131 漱石{そうせき}は「私{わたし}の個人{こじん}主義{しゅぎ}」のなかで、ある文学{ぶんがく}作品{さくひん}に対{たい}する評価{ひょうか}は、それが書{か}かれ、読{よ}まれる国{くに}の風俗{ふうぞく}、人情{にんじょう}、習慣{しゅうかん}、国民性{こくみんせい}によって規定{きてい}されているという趣旨{しゅし}のことを言{い}っている。
+= Sōseki "Benim Bireycilik Anlayış-ım" ad-lı konuşma-sı-nda, bir edebiyat eser-i-ne dair değerlendirme-nin, o eser-in yaz-ıl-ıp oku-n-duğ-u ülke-nin töre-ler-i, insan-i duygu-lar-ı, alışkanlık-lar-ı ve ulusal karakter-i tarafından belirlen-diğ-i yönünde şey-ler söyle-r.
++ 個人主義|こじんしゅぎ|bireycilik|個人主義
++ 評価|ひょうか|değerlendirme
++ 規定|きてい|belirleme, tanımlama
++ 趣旨|しゅし|ana fikir, maksat
+132 そこには、文学{ぶんがく}作品{さくひん}には、それぞれの国{くに}の「風俗{ふうぞく}、人情{にんじょう}、習慣{しゅうかん}、国民性{こくみんせい}」が表現{ひょうげん}されている考{かんが}え方{かた}が前提{ぜんてい}とされている。
+= Bura-da, edebiyat eser-ler-i-nde her ülke-nin "töre-ler-i, insan-i duygu-lar-ı, alışkanlık-lar-ı, ulusal karakter-i"-nin ifade ed-il-diğ-i düşünce-si ön kabul olarak al-ın-mış-tır.
+133 国民{こくみん}国家{こっか}の時代{じだい}においては、文学{ぶんがく}作品{さくひん}は、その国民{こくみん}なり民族{みんぞく}の「声{こえ}」として理解{りかい}される。
+= Ulus devlet çağ-ı-nda edebiyat eser-ler-i o ulus-un ya da halk-ın "ses-i" olarak anlaşıl-ır.
++ 民族|みんぞく|millet, etnik topluluk
+134 そのことは一九{いちきゅう}世紀{せいき}初頭{しょとう}以降{いこう}のナショナリズムが、民族{みんぞく}や民衆{みんしゅう}の「声{こえ}」の発見{はっけん}を必要{ひつよう}としたこともからも明{あき}らかである。
+= Bu, 19. yüzyıl-ın başı-ndan itibaren milliyetçiliğ-in millet-in ve halk-ın "ses-i"-nin keşf-i-ne ihtiyaç duy-ma-sın-dan da açık-tır.
++ 民衆|みんしゅう|halk, halk kitleleri
+135 ところが、われわれが生{い}きる現代{げんだい}のグローバル化{か}の世界{せかい}にあっては、国民{こくみん}国家{こっか}や国文学{こくぶんがく}という枠組{わくぐ}みではうまく説明{せつめい}できない文化{ぶんか}の混淆{こんこう}現象{げんしょう}がますます増大{ぞうだい}している。
+= Oysa bizim yaşa-dığ-ı-mız günümüz-ün küresel-leş-en dünya-sı-nda, ulus devlet ya da ulusal edebiyat çerçeve-si-yle iyi açıkla-n-a-ma-yan kültürel karışım olgu-lar-ı giderek art-ıyor.
++ 現代|げんだい|günümüz, çağdaş
++ 化|か|…leşme, …laşma (グローバル化: küreselleşme)
++ 国文学|こくぶんがく|ulusal edebiyat; Japon edebiyatı
++ 枠組み|わくぐみ|çerçeve|枠組み
++ 説明|せつめい|açıklama
++ 混淆|こんこう|karışım, melezleşme
++ 現象|げんしょう|olgu, fenomen
++ 増大|ぞうだい|artış, büyüme

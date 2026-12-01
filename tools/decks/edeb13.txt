@@ -1,0 +1,60 @@
+// Edebiyat bilimine giriş: ders okumaları. Cümleler kaynaklarından olduğu gibi alındı (başlıklar, eser listeleri, kaynakça ve İngilizce alıntı hariç).
+// 1–88: 「漱石も考えた」; 89–: 小野正嗣「文学を学ぶことの意味」(2011/6/17, 資料1).
+@ edeb13 Edebiyat 13 | 181–190. cümle
+181 一{ひと}つは公的{こうてき}な言語{げんご}である「父語{ふご}」である。これは公的{こうてき}なディスクールあり、哲学{てつがく}や社会{しゃかい}科学{かがく}などの客観性{きゃっかんせい}を追求{ついきゅう}する言語{げんご}である。
+= Bir-i resmî dil ol-an "baba dil-i"-dir. Bu resmî bir söylem-dir; felsefe ve toplum bilim-ler-i gibi nesnellik peşinde koş-an bir dil-dir.
++ 公的|こうてき|resmî, kamusal
++ 父語|ふご|baba dili (Le Guin)
++ 哲学|てつがく|felsefe
++ 科学|かがく|bilim
++ 客観性|きゃっかんせい|nesnellik
++ 追求|ついきゅう|peşinden gitme, arayış
+182 主体{しゅたい}／客体{きゃくたい}、自己{じこ}／他者{たしゃ}、支配的{しはいてき}／服従的{ふくじゅうてき}、人間{にんげん}／自然{しぜん}、男{おとこ}／女{おんな}など世界{せかい}を二分{にぶん}し、前者{ぜんしゃ}が後者{こうしゃ}を支配{しはい}する「一方{いっぽう}通行{つうこう}の言語{げんご}」である。
+= Özne/nesne, ben/öteki, egemen/boyun eğen, insan/doğa, erkek/kadın gibi dünya-yı ikiye böl-en ve ilk-i-nin ikinci-si-ne hükmet-tiğ-i "tek yön-lü bir dil"-dir.
++ 主体|しゅたい|özne
++ 客体|きゃくたい|nesne
++ 服従的|ふくじゅうてき|boyun eğen, itaatkâr
++ 男|おとこ|erkek
++ 女|おんな|kadın
++ 二分|にぶん|ikiye bölme
++ 前者|ぜんしゃ|ilki, öncekisi
++ 支配|しはい|hükmetme, egemenlik
++ 一方通行|いっぽうつうこう|tek yön|一方通行
+183 それに対{たい}して「母語{ぼご}」というものが存在{そんざい}する。母語{ぼご}は日常{にちじょう}会話{かいわ}のなかで使{つか}われるような平凡{へいぼん}で、口語的{こうごてき}な言語{げんご}である。
+= Buna karşılık "ana dil" diye bir şey var-dır. Ana dil, gündelik konuşma-da kullan-ıl-an türden sıradan, konuşma dil-i-ne özgü bir dil-dir.
++ 会話|かいわ|konuşma, sohbet
++ 平凡|へいぼん|sıradan
++ 口語的|こうごてき|konuşma diline özgü
+184 答{こた}えを期待{きたい}し、「一緒{いっしょ}に考{かんが}え」、関係{かんけい}や関連{かんれん}を作{つく}り出{だ}する言語{げんご}であり、「私{わたし}たちが母親{ははおや}から学{まな}び、子供{こども}たちに語{かた}りかける言葉{ことば}」、「物語{ものがたり}が語{かた}られる言葉{ことば}」であるという。
+= Cevap bekle-yen, "birlikte düşün-en", ilişki ve bağlantı kur-an bir dil-dir; "anne-miz-den öğren-ip çocuk-lar-ımız-a seslen-diğ-imiz dil", "öykü-ler-in anlat-ıl-dığ-ı dil"-dir der.
++ 答え|こたえ|cevap|答え
++ 一緒|いっしょ|birlikte
++ 関連|かんれん|bağlantı, ilişki
++ 母親|ははおや|anne
+185 つまり母語{ぼご}は、より私的{してき}で、より情動{じょうどう}に結{むす}びついた言語{げんご}である。
+= Yani ana dil daha özel, duygulanım-la daha çok bağlantı-lı bir dil-dir.
++ 私的|してき|özel, kişisel
++ 情動|じょうどう|duygulanım, duygu
++ 結びつく|むすびつく|bağlanmak|結びついた
+186 そして三{みっ}つ目{め}の言語{げんご}が、詩{し}や文学{ぶんがく}の言語{げんご}だとル＝グウィンは言{い}う。
+= Ve üçüncü dil-in de şiir-in ve edebiyat-ın dil-i ol-duğ-u-nu söyle-r Le Guin.
++ 目|め|…üncü (sıra eki: 三つ目)|目
+187 二{ふた}つの相反{あいはん}する言語{げんご}、つまり「父語{ふご}」＝「公{おおやけ}のディスクール」と「母語{ぼご}」＝「私的{してき}な体験{たいけん}」とが結{むす}びつけられたものが、文学{ぶんがく}や詩{し}などの芸術的{げいじゅつてき}表現{ひょうげん}だと言{い}うのである。
+= Birbir-i-ne zıt iki dil-in, yani "baba dil-i" = "kamusal söylem" ile "ana dil" = "özel deneyim"-in birleştir-il-diğ-i şey, edebiyat ve şiir gibi sanat-sal ifade-ler-dir der.
++ 相反|あいはん|birbirine zıt olma
++ 公|おおやけ|kamu, resmî
++ 結びつける|むすびつける|birleştirmek, bağlamak|結びつけ
++ 芸術的|げいじゅつてき|sanatsal
+188 この第三{だいさん}の言語{げんご}をル＝グウィンは「赤{あか}ちゃん語{ご}」と呼{よ}んでいる（ウィニコットの「中間{ちゅうかん}領域{りょういき}」の概念{がいねん}が、まさに赤{あか}ちゃんの観察{かんさつ}から生{う}まれたものであるだけに、この呼称{こしょう}はきわめて興味{きょうみ}深{ぶか}く思{おも}われる）。
+= Bu üçüncü dil-e Le Guin "bebek dil-i" di-yor (Winnicott-un "ara alan" kavram-ı tam da bebek-ler-in gözlem-in-den doğ-duğ-u için bu adlandırma son derece ilginç görün-üyor).
++ 呼称|こしょう|ad, adlandırma
+189 文学{ぶんがく}のなかには、公的{こうてき}な論理{ろんり}の言語{げんご}の要素{ようそ}も、感性{かんせい}や情動{じょうどう}に関{かか}わる要素{ようそ}もいっさいが含{ふく}まれている。
+= Edebiyat-ın için-de kamusal mantık dil-i-nin öğe-ler-i de, duyarlılık ve duygulanım-la ilgili öğe-ler de tümüyle bulun-ur.
++ 論理|ろんり|mantık
++ 要素|ようそ|öğe, unsur
++ 感性|かんせい|duyarlılık, duyumsama
++ 関わる|かかわる|ilgili olmak|関わる
++ 含む|ふくむ|içermek|含まれ
+190 文学{ぶんがく}にはこの世界{せかい}に生{い}きる人間{にんげん}の経験{けいけん}にかかわるすべてが包摂{ほうせつ}されているのである。
+= Edebiyat-ta, bu dünya-da yaşa-yan insan-ın deneyim-i-yle ilgili her şey kapsan-ır.
++ 包摂|ほうせつ|kapsama

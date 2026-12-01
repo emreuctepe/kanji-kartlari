@@ -1,0 +1,139 @@
+// Edebiyat bilimine giriş: ders okumaları. Cümleler kaynaklarından olduğu gibi alındı (başlıklar, eser listeleri, kaynakça ve İngilizce alıntı hariç).
+// 1–88: 「漱石も考えた」; 89–: 小野正嗣「文学を学ぶことの意味」(2011/6/17, 資料1).
+@ edeb2 Edebiyat 2 | 16–30. cümle
+16 漱石{そうせき}は、面白{おもしろ}いとか、悲{かな}しいとか、楽{たの}しいとか、気味{きみ}が悪{わる}いとか、怖{こわ}いとか、落{お}ち着{つ}かないとか、ウザイとか、さまざまに感{かん}じること、そうした効果{こうか}・役割{やくわり}を持{も}つものこそが「文学{ぶんがく}」であると定義{ていぎ}しました。
+= Sōseki, ilginç, üzücü, eğlenceli, ürkütücü, korkutucu, huzursuz edici, sinir bozucu gibi çeşit çeşit hisset-tir-me, işte böyle bir etki ve işlev-e sahip ol-an şey-in "edebiyat" ol-duğ-u-nu tanımla-dı.
++ 面白い|おもしろい|ilginç, eğlenceli|面白い
++ 悲しい|かなしい|üzücü, hüzünlü|悲しい
++ 楽しい|たのしい|keyifli, eğlenceli|楽しい
++ 気味が悪い|きみがわるい|ürkütücü, tekinsiz|気味が悪い
++ 怖い|こわい|korkutucu|怖い
++ 落ち着く|おちつく|sakinleşmek (落ち着かない: huzursuz)|落ち着か
++ 効果|こうか|etki, etkinlik
++ 役割|やくわり|rol, işlev
++ 持つ|もつ|sahip olmak|持つ
++ 定義|ていぎ|tanım, tanımlama
+17 作品{さくひん}の種類{しゅるい}や形式{けいしき}によってではなく、人間{にんげん}の心理{しんり}に具体的{ぐたいてき}に働{はたら}きかけ作用{さよう}する「力{ちから}(ダイナミズム）」をもつものとして捉{とら}えていたことがわかります。
+= Eser-in tür-ü ya da biçim-i-ne göre değil, insan ruh-u-na somut olarak etki ed-en ve iş gör-en bir "güç (dinamizm)"-e sahip şey olarak kavra-dığ-ı anlaşıl-ır.
++ 形式|けいしき|biçim, form
++ 具体的|ぐたいてき|somut
++ 働きかける|はたらきかける|etki etmek, yönelmek|働きかけ
++ 作用|さよう|etki, işlev
++ 力|ちから|güç
++ 捉える|とらえる|kavramak, ele almak|捉えて
+18 漱石{そうせき}は、そうした効力{こうりょく}・役割{やくわり}の「もと(ネタ)を四{よっ}つに分類{ぶんるい}します。
+= Sōseki bu etki-nin ve işlev-in "kaynak-ı-nı (malzeme-si-ni)" dört-e ayır-ır.
++ 効力|こうりょく|etki, güç, tesir
++ 四つ|よっつ|dört (adet)|四つ
++ 分類|ぶんるい|sınıflandırma
+19 「感覚{かんかく}」‥見{み}たり触{さわ}ったりした感{かん}じや温度{おんど}や味覚{みかく}など感覚{かんかく}に関{かん}するもの
+= "Duyu": gör-üp dokun-unca ed-in-ilen his, sıcaklık, tat gibi duyu-lar-la ilgili şey-ler
++ 感覚|かんかく|duyu, his
++ 触る|さわる|dokunmak|触った
++ 感じ|かんじ|his, izlenim|感じ
++ 温度|おんど|sıcaklık
++ 味覚|みかく|tat alma duyusu
++ 関する|かんする|ilgili olmak (…に関する: …ile ilgili)|関する
+20 「人事{じんじ}」‥人間{にんげん}に関{かん}するあらゆる事柄{ことがら}、事件{じけん}、出来事{できごと}、そこから生{う}まれる感情{かんじょう}
+= "İnsan işleri": insan-la ilgili her tür mesele, olay, hadise ve bun-lar-dan doğ-an duygu-lar
++ 人事|じんじ|insan işleri, beşerî olaylar
++ 事柄|ことがら|mesele, husus
++ 事件|じけん|olay, vaka
++ 出来事|できごと|olay, hadise
++ 生まれる|うまれる|doğmak, ortaya çıkmak|生まれる
++ 感情|かんじょう|duygu
+21 「超自然{ちょうしぜん}」‥神{かみ}や仏{ほとけ}、鬼{おに}や妖精{ようせい}など、この4つのものでないもの、不思議{ふしぎ}なもの
+= "Doğaüstü": tanrı-lar, Buda-lar, iblis-ler, peri-ler gibi, bu 4 şey-e gir-me-yen, gizemli şey-ler
++ 超自然|ちょうしぜん|doğaüstü
++ 神|かみ|tanrı
++ 仏|ほとけ|Buda
++ 鬼|おに|iblis, oni
++ 妖精|ようせい|peri
++ 不思議|ふしぎ|gizemli, tuhaf
+22 「知識{ちしき}」‥公式{こうしき}や定理{ていり}、事典{じてん}や教科書{きょうかしょ}の記述{きじゅつ}、作者{さくしゃ}によってあらたに提供{ていきょう}される知識{ちしき}
+= "Bilgi": formül-ler, teorem-ler, ansiklopedi ve ders kitab-ı anlatım-lar-ı, yazar tarafından yeni-den sun-ul-an bilgi
++ 知識|ちしき|bilgi
++ 公式|こうしき|formül
++ 定理|ていり|teorem
++ 事典|じてん|ansiklopedi
++ 教科書|きょうかしょ|ders kitabı
++ 記述|きじゅつ|betimleme, anlatım, yazılı açıklama
++ 作者|さくしゃ|yazar (eserin)
++ 提供|ていきょう|sunma, sağlama
+23 さらに今度{こんど}は、作者{さくしゃ}と読者{どくしゃ}の双方{そうほう}に目配{めくば}りしつつ、そうした効力{こうりょく}を生{う}み出{だ}すために創作{そうさく}をする作者{さくしゃ}の側{がわ}はそのどのような仕掛{しか}けをこしらえているか、また読者{どくしゃ}の側{がわ}はどの様{よう}な気持{きも}ちの変化{へんか}を体験{たいけん}しながら作品{さくひん}を理解{りかい}するかをまとめています。
+= Ayrıca bu kez hem yazar-a hem okur-a göz kulak ol-arak, bu etki-yi ortaya çıkar-mak için yarat-an yazar tarafı-nın nasıl bir düzenek kur-duğ-u-nu, okur tarafı-nın da nasıl bir duygu değişim-i yaşa-yarak eser-i anla-dığ-ı-nı toparla-r.
++ 今度|こんど|bu sefer
++ 双方|そうほう|her iki taraf
++ 目配り|めくばり|göz kulak olma, dikkat etme
++ 創作|そうさく|yaratım, yaratıcı yazma
++ 側|がわ|taraf
++ 仕掛け|しかけ|düzenek, tertip, hile
++ 気持ち|きもち|duygu, his
++ 変化|へんか|değişim
++ 体験|たいけん|deneyim, yaşantı
++ 理解|りかい|anlama
+24 そして最終章{さいしゅうしょう}では、「文学{ぶんがく}」と「文化的{ぶんかてき}・社会的{しゃかいてき}・政治的{せいじてき}状況{じょうきょう}との関{かか}わり」について論{ろん}じています。
+= Ve son bölüm-de "edebiyat" ile "kültürel, toplumsal ve siyasal koşul-lar arasındaki ilişki"-yi tartış-ır.
++ 最終章|さいしゅうしょう|son bölüm
++ 文化的|ぶんかてき|kültürel
++ 社会的|しゃかいてき|toplumsal
++ 政治的|せいじてき|siyasal
++ 状況|じょうきょう|durum, koşullar
++ 関わり|かかわり|ilişki, ilgi
++ 論じる|ろんじる|tartışmak, ele almak|論じ
+25 人{ひと}は作品{さくひん}を読{よ}み終{お}わったとき、好{す}き、嫌{きら}い、むかつく、ビミョウなど、何{なん}らかの形{かたち}で自分{じぶん}にとっての価値{かち}を判断{はんだん}します。読書{どくしょ}以外{いがい}の場面{ばめん}でも同{おな}じです。
+= İnsan bir eser-i oku-yup bitir-diğ-in-de, sev-di-m, sev-me-di-m, sinir ol-du-m, ara-da kal-dı-m gibi bir şekil-de kendi-si için-deki değer-i-ni yargıla-r. Okuma dışındaki durum-lar-da da aynı-dır.
++ 読み終わる|よみおわる|okuyup bitirmek|読み終わった
++ 好き|すき|sevilen, hoşa giden
++ 嫌い|きらい|sevilmeyen, hoşa gitmeyen
++ 何らか|なんらか|bir şekilde, bir tür
++ 形|かたち|şekil, biçim
++ 価値|かち|değer
++ 判断|はんだん|yargı, karar verme
++ 読書|どくしょ|kitap okuma
++ 以外|いがい|…dışında
++ 場面|ばめん|sahne, durum
++ 同じ|おなじ|aynı|同じ
+26 買{か}い物{もの}に出{で}かけ、あれにしようか、それともこれにしようか、と悩{なや}んだときには、どちらが好{す}きか、自分{じぶん}に価値{かち}があるかをよくよく考{かんが}えて判断{はんだん}します。
+= Alışveriş-e çık-ıp "Şu-nu mu al-sa-m, yoksa bu-nu mu?" diye kararsız kal-dığ-ı-mız-da, hangi-si-ni daha çok sev-diğ-imiz-i, hangi-si-nin bizim için değer-i ol-duğ-u-nu iyice düşün-üp karar ver-ir-iz.
++ 買い物|かいもの|alışveriş
++ 出かける|でかける|dışarı çıkmak|出かけ
++ 悩む|なやむ|kafa yormak, kararsız kalmak, dertlenmek|悩んだ
+27 それは一見{いっけん}、個人的{こじんてき}な感覚{かんかく}であり、自分{じぶん}一人{ひとり}で決{き}めているように思{おも}われますが、実{じつ}は所属{しょぞく}している社会{しゃかい}の有{あ}り様{よう}や時代{じだい}の流{なが}れに常{つね}に左右{さゆう}されていると言{い}うのです。
+= Bu ilk bakış-ta kişisel bir his-miş ve tek başı-mız-a karar ver-iyor-muş-uz gibi görün-se de, aslında ait ol-duğ-u-muz toplum-un durum-u ve çağ-ın akış-ı tarafından sürekli etkilen-diğ-i söylen-ir.
++ 一見|いっけん|ilk bakışta
++ 個人的|こじんてき|kişisel
++ 決める|きめる|karar vermek|決め
++ 実は|じつは|aslında|実は
++ 社会|しゃかい|toplum
++ 有り様|ありよう|durum, hal, gerçek durum
++ 流れ|ながれ|akış|流れ
++ 常に|つねに|her zaman, sürekli|常に
++ 左右|さゆう|etkilemek, belirlemek (左右される: etkilenmek)
+28 漱石{そうせき}が「文学論{ぶんがくろん}」で、人{ひと}の好{この}みは、それぞれの背後{はいご}に存在{そんざい}する国籍{こくせき}・性別{せいべつ}・受{う}けた教育{きょういく}・宗教{しゅうきょう}・実{じつ}体験{たいけん}・読書{どくしょ}体験{たいけん}・生育{せいいく}した社会{しゃかい}の政治的{せいじてき}状況{じょうきょう}や家庭{かてい}環境{かんきょう}に由来{ゆらい}していると書{か}いているのも、理解{りかい}できることと思{おも}います。
+= Sōseki-nin "Bungakuron"-da insan-ın zevk-i-nin, her bir-i-nin arka plan-ı-nda bulun-an milliyet, cinsiyet, al-dığ-ı eğitim, din, gerçek yaşantı, okuma deneyim-i, büyü-düğ-ü toplum-un siyasal durum-u ve aile ortam-ı-ndan kaynaklan-dığ-ı-nı yaz-ma-sı da anlaşıl-ır bir şey-dir bence.
++ 好み|このみ|zevk, beğeni
++ 背後|はいご|arka plan, arka
++ 存在|そんざい|var olma, varlık
++ 国籍|こくせき|vatandaşlık, milliyet
++ 性別|せいべつ|cinsiyet
++ 教育|きょういく|eğitim
++ 宗教|しゅうきょう|din
++ 生育|せいいく|büyüme, yetişme
++ 家庭|かてい|aile, ev
++ 環境|かんきょう|çevre, ortam
++ 由来|ゆらい|kaynaklanma, köken
+29 漱石{そうせき}の凄{すご}いところは、「文学{ぶんがく}」には作者{さくしゃ}だけではだめで、その作品{さくひん}の価値{かち}を発見{はっけん}する「読者{どくしゃ}」が必要{ひつよう}である、と主張{しゅちょう}した点{てん}にあります。
+= Sōseki-nin müthiş yan-ı, "edebiyat" için yalnızca yazar-ın yet-me-diğ-i-ni, o eser-in değer-i-ni keşfed-en bir "okur"-un gerek-li ol-duğ-u-nu savun-muş ol-ma-sı-dır.
++ 凄い|すごい|müthiş, harika|凄い
++ 発見|はっけん|keşif, keşfetme
++ 必要|ひつよう|gerekli
++ 主張|しゅちょう|iddia, savunma
++ 点|てん|nokta, yön
+30 「文学{ぶんがく}は作者{さくしゃ}が作{つく}り出{だ}し、作者{さくしゃ}の主張{しゅちょう}したいことを集約{しゅうやく}したものである」と言{い}う当時{とうじ}の一般的{いっぱんてき}な考{かんが}え方{かた}にとらわれなかったからこそ、出{で}てきた考{かんが}え方{かた}です。
+= "Edebiyat-ı yazar yarat-ır ve o, yazar-ın savun-mak iste-diğ-i şey-ler-in özet-i-dir" diye-n o zaman-ki yaygın düşünce-ye kapıl-ma-dığ-ı için ortaya çık-ab-il-en bir düşünce-dir.
++ 作り出す|つくりだす|yaratmak, ortaya koymak|作り出し
++ 集約|しゅうやく|toplama, özetleme
++ 一般的|いっぱんてき|genel, yaygın
++ 考え方|かんがえかた|düşünce tarzı, görüş|考え方
++ 出る|でる|çıkmak|出て

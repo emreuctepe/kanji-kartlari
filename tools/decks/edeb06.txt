@@ -1,0 +1,67 @@
+// Edebiyat bilimine giriş: ders okumaları. Cümleler kaynaklarından olduğu gibi alındı (başlıklar, eser listeleri, kaynakça ve İngilizce alıntı hariç).
+// 1–88: 「漱石も考えた」; 89–: 小野正嗣「文学を学ぶことの意味」(2011/6/17, 資料1).
+@ edeb6 Edebiyat 6 | 76–90. cümle
+76 最後{さいご}の「明暗{めいあん}」を執筆{しっぴつ}している途中{とちゅう}で、漱石{そうせき}は亡{な}くなります。ちょうど50歳{さい}でした。
+= Son eser-i "Meian"-ı yaz-ar-ken Sōseki vefat et-ti. Tam 50 yaşında-ydı.
++ 明暗|めいあん|aydınlık ve karanlık; Sōseki'nin "Meian" romanı
++ 執筆|しっぴつ|yazma (eser)
++ 途中|とちゅう|yarı yolda, sırasında
+77 この12作品{さくひん}についてどのような「語{かた}り」が採用{さいよう}されているかに着目{ちゃくもく}してみます。
+= Bu 12 eser-de nasıl bir "anlatı"-nın benimsen-diğ-i-ne bak-alım.
++ 採用|さいよう|benimseme, kullanma
+78 先{さき}の「語{かた}り」の技法{ぎほう}別{べつ}に分類{ぶんるい}すると、まぁなんと見事{みごと}に、順番{じゅんばん}通{どお}り4つに分類{ぶんるい}できるのです。
+= Az önce-ki "anlatı" teknik-ler-i-ne göre sınıflandır-ırsa-k, vay ne kadar güzel bir şekil-de, sıra-sı-yla 4-e ayrıl-ıyor.
++ 見事|みごと|harika, kusursuz
++ 順番|じゅんばん|sıra
++ 通り|どおり|…e göre, …olduğu gibi|通り
+79 第一期{だいいっき}…1人称{にんしょう}の「語{かた}り」の物語群{ものがたりぐん}
+= Birinci dönem… 1. şahıs "anlatı"-lı öykü-ler
++ 第一期|だいいっき|birinci dönem
++ 物語群|ものがたりぐん|öyküler grubu
+80 第二期{だいにき}…3人称{にんしょう}の「語{かた}り」の物語群{ものがたりぐん}
+= İkinci dönem… 3. şahıs "anlatı"-lı öykü-ler
+81 第三期{だいさんき}…複数{ふくすう}の視点{してん}による「語{かた}り」の物語群{ものがたりぐん}
+= Üçüncü dönem… birden çok bakış açı-sı-yla "anlatı"-lı öykü-ler
++ 複数|ふくすう|birden çok, çoğul
+82 第四期{だいよんき}…神様{かみさま}のような視点{してん}による「語{かた}り」の物語群{ものがたりぐん}
+= Dördüncü dönem… Tanrı gibi bir bakış açı-sı-yla "anlatı"-lı öykü-ler
++ 神様|かみさま|Tanrı
+83 漱石{そうせき}が「語{かた}り」の技法{ぎほう}を意識{いしき}していたことがよくわかります。まるで、「語{かた}り方{かた}」の実験{じっけん}を、生涯{しょうがい}を通{つう}じて進{すす}めていったかのようです。
+= Sōseki-nin "anlatı" teknik-ler-i-nin bilinc-i-nde ol-duğ-u açıkça anlaşıl-ıyor. Sanki "anlatma biçim-i" deney-i-ni ömr-ü boyunca sürdür-müş gibi.
++ 語り方|かたりかた|anlatma biçimi|語り方
++ 生涯|しょうがい|ömür, hayat boyu
++ 通じる|つうじる|boyunca (…を通じて)|通じて
++ 進める|すすめる|ilerletmek, sürdürmek|進めて
+84 第{だい}1期{き}の一人称{いちにんしょう}の「語{かた}り」の物語群{ものがたりぐん}では、作品{さくひん}中{ちゅう}の1人{ひとり}の人物{じんぶつ}（猫{ねこ}もいます）が「視点{してん}人物{じんぶつ}」と「語{かた}り手{て}」の双方{そうほう}を担{にな}う者{もの}として設定{せってい}されています。カメラは1台{だい}。その人物{じんぶつ}の目{め}がそのままカメラになります。
+= 1. dönem-in birinci şahıs "anlatı"-lı öykü-ler-i-nde, eser-deki bir kişi (kedi de var) hem "bakış açı-sı kişi-si" hem de "anlatıcı" rol-ü-nü üstlen-en kişi olarak kurgula-n-mış-tır. Kamera tek. O kişi-nin göz-ü doğrudan kamera ol-ur.
++ 期|き|dönem
++ 担う|になう|üstlenmek, taşımak|担う
++ 者|もの|kişi
+85 「視点{してん}人物{じんぶつ}」と「語{かた}り手{て}」が一致{いっち}する場合{ばあい}、物語{ものがたり}内{ない}の出来事{できごと}は全{すべ}て「視点{してん}人物{じんぶつ}」を通{とお}して語{かた}られます。
+= "Bakış açı-sı kişi-si" ile "anlatıcı" örtüş-tüğ-ü durum-da, öykü-deki olay-lar-ın hepsi "bakış açı-sı kişi-si" aracılığıyla anlat-ıl-ır.
++ 一致|いっち|örtüşme, uyuşma
++ 場合|ばあい|durum, hal
++ 全て|すべて|hepsi, tümü|全て
+86 読者{どくしゃ}は「語{かた}り手{て}」の見方{みかた}に完全{かんぜん}に左右{さゆう}されることを前提{ぜんてい}として読{よ}み進{すす}めることになります。
+= Okur, "anlatıcı"-nın bakış-ı tarafından tamamen yönlendiril-eceğ-i-ni ön kabul ed-erek oku-ma-yı sürdür-ür.
++ 見方|みかた|bakış, görüş
++ 完全|かんぜん|tam, eksiksiz
++ 前提|ぜんてい|ön koşul, varsayım
+87 手紙{てがみ}や日記{にっき}の形{かたち}で語{かた}られる場合{ばあい}も同{おな}じです。私{わたし}が書{か}く手紙{てがみ}は、私{わたし}の視点{してん}を通{とお}して書{か}かれています。
+= Mektup ya da günlük biçim-i-nde anlat-ıl-dığ-ı durum-da da aynı-dır. Benim yaz-dığ-ım mektup benim bakış açı-m-dan yaz-ıl-mış-tır.
++ 手紙|てがみ|mektup
+88 誰{だれ}に宛{あ}てた手紙{てがみ}だとしても、その誰{だれ}かに伝{つた}えたいこと、私{わたし}が書{か}きたいことしか書{か}きません。日記{にっき}もそうです。
+= Kim-e yaz-ıl-mış bir mektup ol-ur-sa ol-sun, yalnızca o kişi-ye aktar-mak iste-diğ-im-i, benim yaz-mak iste-diğ-im-i yaz-ar-ım. Günlük de öyle-dir.
++ 宛てる|あてる|(mektubu birine) göndermek, hitaben yazmak|宛てた
+// ── 文学を学ぶことの意味 ──
+89 文学{ぶんがく}は他者{たしゃ}への共感{きょうかん}を可能{かのう}にする有効{ゆうこう}な（最良{さいりょう}の）手段{しゅだん}である。
+= Edebiyat, öteki-ne empati kur-ma-yı mümkün kıl-an etkili (en iyi) araç-tır.
++ 他者|たしゃ|öteki, başkası
++ 共感|きょうかん|empati, duygudaşlık
++ 可能|かのう|mümkün
++ 有効|ゆうこう|etkili, geçerli
++ 最良|さいりょう|en iyi
+90 文学{ぶんがく}は世界{せかい}について知{し}るための有効{ゆうこう}な（最良{さいりょう}の）手段{しゅだん}である。
+= Edebiyat, dünya hakkında bilgi edin-mek için etkili (en iyi) araç-tır.
++ 世界|せかい|dünya
++ 知る|しる|bilmek, öğrenmek|知る

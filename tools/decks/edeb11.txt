@@ -1,0 +1,82 @@
+// Edebiyat bilimine giriş: ders okumaları. Cümleler kaynaklarından olduğu gibi alındı (başlıklar, eser listeleri, kaynakça ve İngilizce alıntı hariç).
+// 1–88: 「漱石も考えた」; 89–: 小野正嗣「文学を学ぶことの意味」(2011/6/17, 資料1).
+@ edeb11 Edebiyat 11 | 151–165. cümle
+151 川端{かわばた}や谷崎{たにざき}の例{れい}をあげるまでもなく、日本{にほん}の作家{さっか}もまた海外{かいがい}では、「日本{にほん}らしさ」、「日本的{にほんてき}なもの」という物差{ものさ}しに基{もと}づいて読{よ}まれがちだということは思{おも}い出{だ}してもよいだろう。
+= Kawabata ya da Tanizaki örneğ-i-ni ver-me-ye bile gerek yok; Japon yazar-lar-ın da yurt dışı-nda "Japon-luk", "Japon-a özgü şey" ölçü-sü-ne göre oku-n-ma-ya yatkın ol-duğ-u-nu hatırla-sa-k iyi ol-ur.
++ 日本|にほん|Japonya
++ 海外|かいがい|yurt dışı
++ 日本的|にほんてき|Japon'a özgü, Japonvari
++ 物差し|ものさし|cetvel; ölçü, ölçüt|物差し
++ 基づく|もとづく|dayanmak|基づいて
+152 アディーチェもそうだが、作家{さっか}はシングル・ストーリーに抗{こう}して書{か}くものだ。作家{さっか}は独自{どくじ}の文学{ぶんがく}言語{げんご}を確立{かくりつ}しようとしている。
+= Adichie de öyle-dir; yazar tek hikâye-ye karşı direne-rek yaz-ar. Yazar kendi-ne özgü bir edebi dil kur-ma-ya çalış-ır.
++ 抗する|こうする|karşı koymak, direnmek|抗して
+153 すぐれた小説{しょうせつ}とは、多{おお}かれ少{すく}なかれ、国籍{こくせき}を離脱{りだつ}し、国語{こくご}を外国語{がいこくご}にする。規範{きはん}を壊{こわ}したり、ずらしたりするものである。
+= Seçkin roman, az ya da çok, milliyet-i terk ed-er, ulusal dil-i yabancı dil-e dönüştür-ür. Norm-lar-ı yık-an, kaydır-an bir şey-dir.
++ 多かれ少なかれ|おおかれすくなかれ|az ya da çok|多かれ少なかれ
++ 離脱|りだつ|ayrılma, terk etme
++ 外国語|がいこくご|yabancı dil
++ 規範|きはん|norm, kural
++ 壊す|こわす|yıkmak, bozmak|壊した
+154 ナイジェリアとアメリカのあいだで、母語{ぼご}ではない英語{えいご}で書{か}いているという意味{いみ}は、アディーチェの作品{さくひん}は、国籍{こくせき}や国語{こくご}にはとうてい還元{かんげん}できない。
+= Nijerya ile Amerika arası-nda, ana dil-i ol-ma-yan İngilizce-yle yaz-ıyor ol-ma-sı bakımından, Adichie-nin eser-ler-i milliyet-e ya da ulusal dil-e asla indirge-n-e-mez.
+155 すぐれた作品{さくひん}は、アディーチェの作品{さくひん}がそうであるように、読者{どくしゃ}の心{こころ}を揺{ゆ}さぶることによって、読者{どくしゃ}の目{め}を複雑{ふくざつ}で多様{たよう}で矛盾{むじゅん}に満{み}ちた現実{げんじつ}から遠{とお}ざけ思考{しこう}を停止{ていし}させるシングル・ストーリーの遮蔽{しゃへい}を取{と}り除{のぞ}いてくれる。
+= Seçkin eser-ler, Adichie-nin eser-ler-i gibi, okur-un yüreğ-i-ni sars-arak, okur-un göz-ü-nü karmaşık, çeşitli ve çelişki-ler-le dolu gerçeklik-ten uzaklaştır-ıp düşünce-yi durdur-an tek hikâye perde-si-ni kaldır-ır.
++ 揺さぶる|ゆさぶる|sarsmak|揺さぶる
++ 遠ざける|とおざける|uzaklaştırmak|遠ざけ
++ 停止|ていし|durdurma
++ 遮蔽|しゃへい|perde, örtü, engelleme
++ 取り除く|とりのぞく|kaldırmak, gidermek|取り除いて
+156 非{ひ}西洋{せいよう}地域{ちいき}の文学{ぶんがく}を読{よ}み、教{おし}える人間{にんげん}は、自{みずか}らの読解{どっかい}が学生{がくせい}を「シングル・ストリーリー」に導{みちび}くものになっていないかどうか、絶{た}えず自己{じこ}検証{けんしょう}を行{おこ}なう必要{ひつよう}がある。
+= Batı dışı bölge-ler-in edebiyat-ı-nı oku-yan ve öğret-en kişi, kendi okuma-sı-nın öğrenci-ler-i "tek hikâye"-ye yönelt-ip yönelt-me-diğ-i-ni sürekli olarak sorgula-malı-dır.
++ 教える|おしえる|öğretmek|教える
++ 学生|がくせい|öğrenci
++ 導く|みちびく|yöneltmek, yol göstermek|導く
++ 絶えず|たえず|sürekli, durmadan|絶えず
++ 検証|けんしょう|doğrulama, sınama (自己検証: öz sorgulama)
+157 作家{さっか}は自{みずか}らが生{い}きる外部{がいぶ}環境{かんきょう}に大{おお}きく規定{きてい}されつつも、彼{かれ}・彼女{かのじょ}の書{か}くものはその外的{がいてき}な制約{せいやく}や条件{じょうけん}を超出{ちょうしゅつ}する（そこにマルクス主義{しゅぎ}的{てき}読解{どっかい}や精神{せいしん}分析的{ぶんせきてき}読解{どっかい}、あるいは社会学的{しゃかいがくてき}読解{どっかい}の限界{げんかい}がある――少{すく}なくとも、そうした読解{どっかい}のみによって作品{さくひん}の魅力{みりょく}を論{ろん}じ尽{つ}くすことはできない）。
+= Yazar, yaşa-dığ-ı dış çevre tarafından büyük ölçüde belirlen-se de, onun yaz-dık-lar-ı bu dış kısıt-lar-ı ve koşul-lar-ı aş-ar (Marksist okuma-nın, psikanalitik okuma-nın ya da sosyolojik okuma-nın sınır-ı bura-dadır – en azından yalnızca bu tür okuma-lar-la eser-in çekicilik-i-ni tam olarak tartış-mak mümkün değil-dir).
++ 制約|せいやく|kısıtlama
++ 条件|じょうけん|koşul
++ 超出|ちょうしゅつ|aşma, öte geçme
++ 主義|しゅぎ|…izm, doktrin
++ 社会学的|しゃかいがくてき|sosyolojik
++ 限界|げんかい|sınır
++ 少なくとも|すくなくとも|en azından|少なくとも
++ 魅力|みりょく|çekicilik, cazibe
++ 尽くす|つくす|tüketmek (論じ尽くす: tamamen tartışmak)|尽くす
+158 「美{うつく}しい本{ほん}は一種{いっしゅ}の外国語{がいこくご}で書{か}かれている」というプルーストの言葉{ことば}にあるように、近代{きんだい}以降{いこう}の文学{ぶんがく}において、個々{ここ}の作家{さっか}は母語{ぼご}をいわば外国語{がいこくご}のように書{か}くことによって独自{どくじ}の文学{ぶんがく}言語{げんご}を確立{かくりつ}しようとしてきた。
+= Proust-un "Güzel kitap-lar bir tür yabancı dil-de yaz-ıl-ır" söz-ü-nde ol-duğ-u gibi, modern dönem sonrası edebiyat-ta her bir yazar ana dil-i-ni adeta yabancı bir dil-miş gibi yaz-arak kendi-ne özgü bir edebi dil kur-ma-ya çalış-mış-tır.
++ 美しい|うつくしい|güzel|美しい
++ 本|ほん|kitap
++ 一種|いっしゅ|bir tür
++ 個々|ここ|her bir, tek tek
+159 中央{ちゅうおう}アフリカのチャド出身{しゅっしん}の詩人{しじん}・小説家{しょうせつか}のニムロードは、文学{ぶんがく}エッセイ論集{ろんしゅう}La Nouvelles Chose françaiseのなかで、母語{ぼご}ではなく、学校{がっこう}で学{まな}んだ書{か}き言葉{ことば}としてフランス語{ご}を学{まな}んだアフリカの人間{にんげん}がフランス語{ご}で詩{し}や小説{しょうせつ}を書{か}いていることに驚{おどろ}く読者{どくしゃ}の反応{はんのう}に対{たい}して、逆{ぎゃく}に驚{おどろ}いて見{み}せる。
+= Orta Afrika-da-ki Çad-lı şair ve romancı Nimrod, edebi deneme derleme-si La Nouvelle Chose française-de, Fransızca-yı ana dil-i olarak değil okul-da öğren-il-en yazı dil-i olarak öğren-miş bir Afrikalı-nın Fransızca şiir ve roman yaz-ma-sı-na şaşır-an okur-lar-ın tepki-si-ne karşı, asıl kendi-si şaşır-dığ-ı-nı göster-ir.
++ 中央|ちゅうおう|orta, merkez
++ 詩人|しじん|şair
++ 論集|ろんしゅう|makale derlemesi
++ 書き言葉|かきことば|yazı dili|書き言葉
++ 語|ご|dil (フランス語: Fransızca)|語#2
++ 反応|はんのう|tepki
++ 逆|ぎゃく|ters, tersine
+160 作家{さっか}にとって書{か}くことは、たとえ母語{ぼご}を使用{しよう}していても、つねに外国語{がいこくご}で書{か}くことなのだと主張{しゅちょう}している。
+= Yazar için yaz-mak, ana dil-i-ni kullan-sa bile, her zaman yabancı bir dil-de yaz-mak-tır diye savun-ur.
++ 使用|しよう|kullanım
+161 母語{ぼご}であろうが外国語{がいこくご}であろうが、自分{じぶん}が表現{ひょうげん}したいと欲望{よくぼう}していることと、実現{じつげん}されたものとのあいだにはつねにズレが生{しょう}じる。
+= Ana dil ol-sun yabancı dil ol-sun, ifade et-mek iste-diğ-imiz şey ile gerçekleş-en şey arası-nda her zaman bir kayma ol-ur.
++ 実現|じつげん|gerçekleştirme
+162 これは実{じつ}は私{わたし}たちの誰{だれ}もが、どのような形{かたち}であれ言葉{ことば}を使{つか}って何{なに}かを表現{ひょうげん}しようとするときにつねに経験{けいけん}していることである。
+= Bu aslında her birimiz-in, hangi biçim-de ol-ur-sa ol-sun söz-ü kullan-arak bir şey ifade et-me-ye çalış-tığ-ı-mız-da hep yaşa-dığ-ı-mız bir şey-dir.
+163 書{か}くことができるために、外国語{がいこくご}を経由{けいゆ}しなければならなかったサミュエル・ベケットのような作家{さっか}もいる。ベケットはフランス語{ご}であれば「非人称的{ひにんしょうてき}に書{か}く」ことができると言{い}っている。
+= Yaz-abil-mek için yabancı bir dil-den geç-mek zorunda kal-an Samuel Beckett gibi yazar-lar da var. Beckett, Fransızca-yla "kişisel ol-ma-yan bir şekil-de yaz-abil-diğ-i-ni" söyle-r.
++ 経由|けいゆ|üzerinden geçme, aracılığıyla
++ 非人称的|ひにんしょうてき|kişisel olmayan, gayri şahsi
+164 母語{ぼご}であれば自由{じゆう}に何{なん}でも表現{ひょうげん}できるというのは必{かなら}ずしも正{ただ}しくはない。
+= Ana dil-de her şey-i özgürce ifade ed-ebil-ir-iz diye düşün-mek her zaman doğru değil-dir.
++ 自由|じゆう|özgür, serbest
++ 正しい|ただしい|doğru|正しく
+165 ベケットにとっては、母語{ぼご}があまりに近過{ちかす}ぎる、親密{しんみつ}しすぎるがゆえに、かえって書{か}くことができなかったのである。
+= Beckett için ana dil fazla-sı-yla yakın, fazla-sı-yla samimi ol-duğ-u için tersine yaz-a-ma-mış-tı.
++ 近過ぎる|ちかすぎる|fazla yakın olmak|近過ぎる
++ 親密|しんみつ|samimi, yakın

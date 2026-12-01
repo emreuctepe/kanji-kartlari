@@ -1,0 +1,88 @@
+// Edebiyat bilimine giriş: ders okumaları. Cümleler kaynaklarından olduğu gibi alındı (başlıklar, eser listeleri, kaynakça ve İngilizce alıntı hariç).
+// 1–88: 「漱石も考えた」; 89–: 小野正嗣「文学を学ぶことの意味」(2011/6/17, 資料1).
+@ edeb12 Edebiyat 12 | 166–180. cümle
+166 若{わか}きベケットは、ドイツの編集者{へんしゅうしゃ}の知人{ちじん}にあてた手紙{てがみ}をこう書{か}き出{だ}している。
+= Genç Beckett, Alman bir editör tanıdığ-ı-na yaz-dığ-ı mektub-a şöyle başla-r.
++ 編集者|へんしゅうしゃ|editör
++ 知人|ちじん|tanıdık
++ 書き出す|かきだす|yazmaya başlamak|書き出して
+167 母語{ぼご}がヴェールとなって、作家{さっか}がその向{む}こうで表現{ひょうげん}されるべく待{ま}っているものに到達{とうたつ}することを妨{さまた}げてしまう。
+= Ana dil bir peçe-ye dönüş-üp, yazar-ın onun ardında ifade ed-il-mek üzere bekle-yen şey-e ulaş-ma-sı-nı engell-er.
++ 待つ|まつ|beklemek|待って
++ 到達|とうたつ|ulaşma
++ 妨げる|さまたげる|engellemek|妨げて
+168 実{じつ}に興味{きょうみ}深{ぶか}いことに、この手紙{てがみ}はドイツ語{ご}で書{か}かれているのである（引用{いんよう}はその英訳{えいやく}）。作家{さっか}にとって、そもそも言語{げんご}は透明{とうめい}な媒体{ばいたい}たりえない。
+= İşin gerçekten ilginç yan-ı, bu mektup Almanca yaz-ıl-mış-tır (alıntı onun İngilizce çeviri-si-dir). Yazar için zaten dil saydam bir araç ol-a-maz.
++ 実に|じつに|gerçekten, hakikaten|実に
++ 興味深い|きょうみぶかい|ilginç|興味深い
++ 引用|いんよう|alıntı
++ 英訳|えいやく|İngilizce çeviri
++ 媒体|ばいたい|araç, ortam, medya
+169 先頃{さきごろ}亡{な}くなったカリブ海{かい}の海外{かいがい}県{けん}マルティニクの詩人{しじん}・文化{ぶんか}理論家{りろんか}のエドゥアール・グリッサンは、人{ひと}と物{もの}と情報{じょうほう}の国境{こっきょう}を越{こ}えた移動{いどう}が容易{ようい}になり、いたるところで言語{げんご}や文化{ぶんか}や人種{じんしゅ}の異種{いしゅ}混淆{こんこう}＝「クレオール化{か}」が起{お}こり、「予見{よけん}不可能{ふかのう}なもの」が生{う}み出{だ}されている現代{げんだい}の世界{せかい}において、作家{さっか}は過去{かこ}のいかなる時代{じだい}にも増{ま}して「単一{たんいつ}言語的{げんごてき}に書{か}く」ことはできなっているとくり返{かえ}し言{い}っている。
+= Geçen-ler-de vefat ed-en, Karayip-ler-de-ki denizaşırı departman Martinik-li şair ve kültür kuramcı-sı Édouard Glissant, insan-lar-ın, eşya-nın ve bilgi-nin sınır ötesi hareket-i-nin kolaylaş-tığ-ı, her yer-de dil-ler-in, kültür-ler-in ve ırk-lar-ın melezleş-me-si = "kreolleşme"-nin yaşa-n-dığ-ı ve "öngörü-le-me-yen şey-ler"-in doğ-duğ-u günümüz dünya-sı-nda, yazar-ın geçmiş-in hiçbir dönem-i-nde ol-ma-dığ-ı kadar "tek dil-li yaz-a-ma-z" hale gel-diğ-i-ni tekrar tekrar söyle-r.
++ 先頃|さきごろ|geçenlerde
++ 海|かい|deniz (カリブ海: Karayip Denizi)
++ 県|けん|il; (Fransa'da) departman
++ 情報|じょうほう|bilgi, enformasyon
++ 国境|こっきょう|sınır (ülke)
++ 移動|いどう|hareket, yer değiştirme
++ 容易|ようい|kolay
++ 異種|いしゅ|farklı tür
++ 予見|よけん|öngörü
++ 不可能|ふかのう|imkânsız
++ 増す|ます|artmak (…にも増して: …den daha fazla)|増して
++ 単一|たんいつ|tek, tekil
++ くり返す|くりかえす|tekrarlamak|くり返し
+170 本当{ほんとう}の意味{いみ}で複数{ふくすう}の言語{げんご}で書{か}ける作家{さっか}は少{すく}ないが、しかしどのような作家{さっか}であれ、もはや他{た}の諸{しょ}言語{げんご}の現前{げんぜん}を意識{いしき}せずして書{か}くことはできないというのだ。
+= Gerçek anlam-da birden çok dil-de yaz-abil-en yazar az-dır, ama hangi yazar ol-ur-sa ol-sun artık başka dil-ler-in varlığ-ı-nı hisset-me-den yaz-a-maz di-yor.
++ 本当|ほんとう|gerçek
++ 少ない|すくない|az|少ない
++ 他|た|diğer, başka
++ 諸|しょ|çeşitli, birçok (諸言語: diller)
++ 現前|げんぜん|mevcudiyet, göz önünde olma
+171 実際{じっさい}、ますます多{おお}くの作家{さっか}にとって外国語{がいこくご}の体験{たいけん}が重要{じゅうよう}な次元{じげん}を占{し}めるようになっている。
+= Gerçekten de giderek daha çok yazar için yabancı dil deneyim-i önemli bir boyut kapla-r hale gel-iyor.
++ 重要|じゅうよう|önemli
++ 次元|じげん|boyut
++ 占める|しめる|kaplamak, işgal etmek|占める
+172 村上{むらかみ}春樹{はるき}の文体{ぶんたい}の形成{けいせい}に、アメリカ現代{げんだい}文学{ぶんがく}を読{よ}み翻訳{ほんやく}する経験{けいけん}が決定的{けっていてき}な役割{やくわり}を果{は}たしていることは知{し}られている。
+= Murakami Haruki-nin üslub-u-nun oluşum-u-nda çağdaş Amerikan edebiyat-ı-nı oku-yup çevir-me deneyim-i-nin belirleyici bir rol oyna-dığ-ı bilin-ir.
++ 翻訳|ほんやく|çeviri
++ 決定的|けっていてき|belirleyici, kesin
+173 多和田{たわだ}葉子{ようこ}は、ドイツ語{ご}と日本語{にほんご}で書{か}くバイリンガル作家{さっか}であるが、『エクソフォニー』を読{よ}むと、彼女{かのじょ}がむしろ意識的{いしきてき}にドイツ語{ご}と日本語{にほんご}の「はざま」に身{み}を置{お}いて書{か}こうとしていることがわかる。
+= Tawada Yōko Almanca ve Japonca yaz-an iki dil-li bir yazar-dır; "Exophonie"-yi oku-yunca, onun daha çok bilinçli olarak Almanca ile Japonca-nın "ara-sı"-na kendi-ni yerleştir-ip yaz-ma-ya çalış-tığ-ı anlaşıl-ır.
++ 日本語|にほんご|Japonca
++ 意識的|いしきてき|bilinçli
+174 外国語{がいこくご}を読{よ}むときには、言語{げんご}の物質性{ぶっしつせい}が、母語{ぼご}を読{よ}むときよりも際立{きわだ}って感{かん}じられるものだが、多和田{たわだ}葉子{ようこ}の日本語{にほんご}の作品{さくひん}には、ただ意味{いみ}を伝達{でんたつ}する手段{しゅだん}ではなく、「音{おと}」や「物{もの}」としての言葉{ことば}の質感{しつかん}が感{かん}じられるような表現{ひょうげん}が頻出{ひんしゅつ}している。
+= Yabancı dil oku-r-ken dil-in maddesel-liğ-i ana dil-i oku-duğ-umuz zaman-dan daha belirgin hisse-dil-ir; Tawada Yōko-nun Japonca eser-ler-i-nde de söz-ün yalnızca anlam aktar-an bir araç değil, "ses" ve "nesne" olarak doku-su-nun hisse-dil-diğ-i ifade-ler-e sık sık rastla-n-ır.
++ 物質性|ぶっしつせい|maddesellik
++ 際立つ|きわだつ|belirginleşmek, göze çarpmak|際立って
++ 伝達|でんたつ|aktarma, iletme
++ 音|おと|ses
++ 質感|しつかん|doku, dokunsal nitelik
++ 頻出|ひんしゅつ|sık görülme
+175 外国語{がいこくご}を学{まな}ぶことには、他者{たしゃ}の文化{ぶんか}や社会{しゃかい}への入{い}り口{ぐち}という有用性{ゆうようせい}ばかりではなく、異{こと}なる語{ご}の響{ひび}きや異{こと}なる言葉{ことば}のつくりに触{ふ}れる喜{よろこ}びがある。
+= Yabancı dil öğren-mek, yalnızca başka-lar-ı-nın kültür-ü-ne ve toplum-u-na açıl-an bir kapı ol-ma yarar-ı-yla kalm-az, farklı sözcük-ler-in tını-sı-na ve farklı dil-ler-in yapı-sı-na dokun-ma-nın sevinc-i-ni de taşı-r.
++ 入り口|いりぐち|giriş, kapı|入り口
++ 有用性|ゆうようせい|yararlılık
++ 響き|ひびき|tını, yankı|響き
+176 詩{し}を読{よ}むときに、私{わたし}たちは言葉{ことば}が伝達{でんたつ}する意味{いみ}だけではなく、言葉{ことば}の響{ひび}き、リズム、配列{はいれつ}に注意{ちゅうい}を傾{かたむ}ける。
+= Şiir oku-r-ken söz-ün aktar-dığ-ı anlam-a değil, söz-ün tını-sı-na, ritm-i-ne ve dizilim-i-ne de dikkat ed-er-iz.
++ 配列|はいれつ|dizilim, düzen
++ 注意|ちゅうい|dikkat
++ 傾ける|かたむける|eğmek; (dikkat) vermek|傾ける
+177 よく考{かんが}えると、これは外国語{がいこくご}を学{まな}ぶときの経験{けいけん}に近{ちか}い（言葉{ことば}そのものへの意識{いしき}という点{てん}で、文学{ぶんがく}を学{まな}ぶことと外国語{がいこくご}を学{まな}ぶことには深{ふか}い親近性{しんきんせい}がある）。
+= İyice düşün-ül-ünce, bu yabancı dil öğren-ir-ken-ki deneyim-e yakın-dır (söz-ün kendi-si-ne yönelik bilinç açı-sı-ndan, edebiyat öğren-mek-le yabancı dil öğren-mek arası-nda derin bir yakınlık var-dır).
++ 近い|ちかい|yakın|近い
++ 親近性|しんきんせい|yakınlık, akrabalık
+178 外国語{がいこくご}を学{まな}んでいくにつれて、母語{ぼご}の見方{みかた}、母語{ぼご}への接{せっ}し方{かた}も当然{とうぜん}変化{へんか}してくる――母語{ぼご}に対{たい}する感度{かんど}がより研{と}ぎ澄{す}まされていくはずだ。
+= Yabancı dil öğren-dikçe ana dil-e bakış-ımız ve ana dil-le ilişki-miz de doğal olarak değiş-ir; ana dil-e karşı duyarlılığ-ımız da giderek keskinleş-ecek-tir.
++ 接し方|せっしかた|davranış biçimi, ilişki kurma tarzı|接し方
++ 研ぎ澄ます|とぎすます|bilemek, keskinleştirmek|研ぎ澄まさ
+179 文学{ぶんがく}とは懐{ふところ}が深{ふか}い。
+= Edebiyat-ın bağr-ı geniş-tir.
++ 懐|ふところ|bağır, kucak (懐が深い: hoşgörülü, kapsayıcı)
+180 『ゲド戦記{せんき}』の作者{さくしゃ}として知{し}られるアメリカの女性{じょせい}作家{さっか}アーシュラ・K・ル＝グウィンは人間{にんげん}の言語{げんご}を三{みっ}つに分{わ}けて考{かんが}えている。
+= "Yerdeniz Büyücüsü"-nün yazar-ı olarak bilin-en Amerikalı kadın yazar Ursula K. Le Guin, insan dil-i-ni üç-e ayır-arak düşün-ür.
++ 戦記|せんき|savaş öyküsü (ゲド戦記: Yerdeniz)
++ 三つ|みっつ|üç (adet)|三つ

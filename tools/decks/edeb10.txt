@@ -1,0 +1,90 @@
+// Edebiyat bilimine giriş: ders okumaları. Cümleler kaynaklarından olduğu gibi alındı (başlıklar, eser listeleri, kaynakça ve İngilizce alıntı hariç).
+// 1–88: 「漱石も考えた」; 89–: 小野正嗣「文学を学ぶことの意味」(2011/6/17, 資料1).
+@ edeb10 Edebiyat 10 | 136–150. cümle
+136 西洋{せいよう}の旧{きゅう}植民地{しょくみんち}出身{しゅっしん}の作家{さっか}たちが書{か}く文学{ぶんがく}作品{さくひん}、たとえばサルマン・ラシュディの作品{さくひん}やパトリック・シャモワゾーの作品{さくひん}を、それぞれ単純{たんじゅん}にイギリスの「声{こえ}」、フランスの「声{こえ}」として読{よ}むことはできない。
+= Batı-nın eski sömürge-ler-in-den gel-en yazar-lar-ın yaz-dığ-ı edebiyat eser-ler-i-ni, örneğin Salman Rushdie-nin ya da Patrick Chamoiseau-nun eser-ler-i-ni, basitçe İngiltere-nin "ses-i", Fransa-nın "ses-i" olarak oku-ya-ma-yız.
++ 旧|きゅう|eski
++ 植民地|しょくみんち|sömürge
++ 出身|しゅっしん|…lı, …den gelme (memleket, okul)
++ 作家|さっか|yazar
++ 単純|たんじゅん|basit
+137 西洋{せいよう}の文学{ぶんがく}が「世界{せかい}文学{ぶんがく}」と考{かんが}えられていた時代{じだい}はすでに過去{かこ}のものなってしまった。
+= Batı edebiyat-ı-nın "dünya edebiyat-ı" sayıl-dığ-ı dönem artık geçmiş-te kal-dı.
++ 過去|かこ|geçmiş
+138 世界{せかい}を理解{りかい}するためにも、世界{せかい}のさまざまな地域{ちいき}から響{ひび}いてくる異{こと}なる「声{こえ}」をどうやって聞{き}き届{とど}けるかということが急務{きゅうむ}の課題{かだい}になっている。
+= Dünya-yı anla-mak için de, dünya-nın çeşitli bölge-ler-in-den yankı-la-n-an farklı "ses"-ler-e nasıl kulak ver-eceğ-imiz acil bir mesele ol-muş-tur.
++ 響く|ひびく|yankılanmak, çınlamak|響いて
++ 聞き届ける|ききとどける|dinleyip karşılık vermek, kulak vermek|聞き届ける
++ 急務|きゅうむ|acil iş
+139 ただ、非{ひ}西洋{せいよう}地域{ちいき}の作品{さくひん}を読{よ}むときに、作品{さくひん}が書{か}かれた国{くに}の社会{しゃかい}や文化{ぶんか}のネイティブ・インフォーマントとして読{よ}むようなアプローチを避{さ}けなければならない。
+= Ancak Batı dışı bölge-ler-in eser-ler-i-ni oku-r-ken, eser-i yaz-ıl-dığ-ı ülke-nin toplum ve kültür-ü hakkında yerli bilgi kaynağ-ı (native informant) gibi oku-yan bir yaklaşım-dan kaçın-mak gerek-ir.
++ 非|ひ|…dışı, gayri (非西洋: Batı dışı)
++ 避ける|さける|kaçınmak|避け
+140 まず自分{じぶん}たちの社会{しゃかい}や文化{ぶんか}との差異{さい}を理解{りかい}する、そして差異{さい}を超{こ}えて普遍的{ふへんてき}な人間{にんげん}の経験{けいけん}を共有{きょうゆう}する、というこの二{ふた}つのことが同時{どうじ}になされなくてはならない。
+= Önce kendi toplum ve kültür-ümüz-le ara-da-ki farklılık-lar-ı anla-mak, sonra da farklılık-lar-ı aş-arak evrensel insan deneyim-i-ni paylaş-mak; bu iki şey aynı anda yap-ıl-malı-dır.
++ 普遍的|ふへんてき|evrensel
++ 経験|けいけん|deneyim
+141 アラブ文学{ぶんがく}研究者{けんきゅうしゃ}の岡{おか}真理{まり}が指摘{してき}しているように、私{わたし}たちは西洋{せいよう}の小説{しょうせつ}を読{よ}むときには、この二{ふた}つを行{おこ}なっている、むしろ後者{こうしゃ}の体験{たいけん}を重視{じゅうし}しているのに対{たい}して、第三{だいさん}世界{せかい}出身{しゅっしん}の作家{さっか}の小説{しょうせつ}を読{よ}むときには、そこで描{えが}かれる社会{しゃかい}や文化{ぶんか}についての知識{ちしき}があまり共有{きょうゆう}されていないがゆえに、自分{じぶん}たちの社会{しゃかい}や文化{ぶんか}との「違{ちが}い」と「距離{きょり}」が強調{きょうちょう}されがちである。
+= Arap edebiyat-ı araştırmacı-sı Oka Mari-nin belirt-tiğ-i gibi, Batı roman-lar-ı-nı oku-r-ken bu iki şey-i yap-ar, hatta ikinci-si-nin deneyim-i-ne önem ver-ir-iz; buna karşılık Üçüncü Dünya-lı yazar-lar-ın roman-lar-ı-nı oku-r-ken, ora-da betimle-n-en toplum ve kültür hakkında-ki bilgi pek paylaş-ıl-ma-dığ-ı için, kendi toplum ve kültür-ümüz-le ara-da-ki "fark" ve "mesafe" vurgula-n-ma-ya eğilim-li-dir.
++ 研究者|けんきゅうしゃ|araştırmacı
++ 行う|おこなう|yapmak, gerçekleştirmek|行なって
++ 後者|こうしゃ|ikincisi, sonraki
++ 重視|じゅうし|önem verme
++ 第三世界|だいさんせかい|Üçüncü Dünya|第三世界
++ 違い|ちがい|fark|違い
+142 同{おな}じ小説{しょうせつ}というもの対{たい}して異{こと}なる二{ふた}つのアプローチが存在{そんざい}する。岡{おか}はこれを「知{ち}の二重{にじゅう}基準{きじゅん}」と呼{よ}んでいる。
+= Aynı roman denilen şey-e karşı iki farklı yaklaşım var-dır. Oka bun-a "bilgi-nin çifte standart-ı" di-yor.
++ 知|ち|bilgi, bilme
++ 二重|にじゅう|çifte, iki katlı
++ 基準|きじゅん|ölçüt, standart
+143 非{ひ}西洋{せいよう}の文学{ぶんがく}を読{よ}むときの危険{きけん}は、読{よ}み手{て}が対象{たいしょう}となる文化{ぶんか}や社会{しゃかい}に関{かん}してあらかじめ抱{いだ}いているイメージに当{あ}てはまるようなイメージを暗黙{あんもく}のうちに要請{ようせい}してしまうことである。
+= Batı dışı edebiyat oku-r-ken-ki tehlike, okur-un konu ol-an kültür ve toplum hakkında önceden taşı-dığ-ı imge-ye uy-an bir imge-yi örtük olarak talep ed-iver-me-si-dir.
++ 危険|きけん|tehlike
++ 読み手|よみて|okur, okuyan|読み手
++ 対象|たいしょう|nesne, konu, hedef
++ 抱く|いだく|(duygu, düşünce) beslemek, taşımak|抱いて
++ 当てはまる|あてはまる|uymak, geçerli olmak|当てはまる
++ 暗黙|あんもく|örtük, zımni
++ 要請|ようせい|talep, istek
+144 その危険性{きけんせい}を、ナイジェリア生{う}まれで、英語{えいご}で書{か}く女性{じょせい}作家{さっか}チママンダ・ンゴズィ・アディーチェは「シングル・ストーリー」という言葉{ことば}で表現{ひょうげん}している。
+= Bu tehlike-yi Nijerya doğumlu, İngilizce yaz-an kadın yazar Chimamanda Ngozi Adichie "tek hikâye" söz-ü-yle ifade ed-er.
++ 危険性|きけんせい|tehlike, risk
++ 生まれ|うまれ|doğumlu|生まれ
++ 女性|じょせい|kadın
++ 言葉|ことば|söz, sözcük, dil
+145 アディーチェは自{みずか}らの経験{けいけん}をもとに、第三{だいさん}世界{せかい}の作家{さっか}が出身{しゅっしん}地域{ちいき}の「代弁者{だいべんしゃ}」として扱{あつか}われ、その「声{こえ}」が西洋{せいよう}の読者{どくしゃ}の期待{きたい}の地平{ちへい}を充足{じゅうそく}する物語{ものがたり}を紡{つむ}ぐのではなければ否定的{ひていてき}に評価{ひょうか}されてしまう現状{げんじょう}に苛立{いらだ}ちを隠{かく}さない。
+= Adichie kendi deneyim-i-ne dayan-arak, Üçüncü Dünya yazar-ı-nın geldi-ğ-i bölge-nin "sözcü-sü" gibi ele al-ın-dığ-ı ve o "ses" Batılı okur-un beklenti ufk-u-nu doyur-an bir öykü ör-me-dikçe olumsuz değerlendir-il-diğ-i bugün-kü durum-a karşı öfke-si-ni gizle-mez.
++ 代弁者|だいべんしゃ|sözcü
++ 期待|きたい|beklenti
++ 地平|ちへい|ufuk
++ 充足|じゅうそく|doyurma, karşılama
++ 紡ぐ|つむぐ|(iplik) eğirmek; (öykü) örmek|紡ぐ
++ 否定的|ひていてき|olumsuz
++ 現状|げんじょう|mevcut durum
++ 苛立ち|いらだち|sinir, öfke, sabırsızlık|苛立ち
++ 隠す|かくす|gizlemek|隠さ
+146 アディーチェの作品{さくひん}を例{れい}にして言{い}えば、作品{さくひん}が何{なに}よりもまず、読者{どくしゃ}がナイジェリアなりアフリカについてすでに持{も}っているイメージに合致{がっち}するかどうかが作品{さくひん}評価{ひょうか}の尺度{しゃくど}となるのである。
+= Adichie-nin eser-ler-i-ni örnek ver-ir-se-k, eser-in her şey-den önce okur-un Nijerya ya da Afrika hakkında zaten sahip ol-duğ-u imge-ye uy-up uy-ma-dığ-ı eser-i değerlendir-me-nin ölçüt-ü ol-ur.
++ 合致|がっち|uyuşma, örtüşme
++ 尺度|しゃくど|ölçüt
+147 「貧{まず}しいアフリカ」、「かわいそうなアフリカ」――貧困{ひんこん}やエイズ、政治{せいじ}の腐敗{ふはい}、社会{しゃかい}の後進性{こうしんせい}――などアフリカに対{たい}するステレオタイプが存在{そんざい}する。
+= "Yoksul Afrika", "zavallı Afrika" –yoksulluk, AIDS, siyasi yozlaşma, toplumsal geri kalmışlık– gibi Afrika-ya yönelik basmakalıp-lar var-dır.
++ 貧しい|まずしい|yoksul|貧しい
++ 貧困|ひんこん|yoksulluk
++ 政治|せいじ|siyaset
++ 腐敗|ふはい|çürüme, yozlaşma
++ 後進性|こうしんせい|geri kalmışlık
+148 アディーチェはこれを「シングル・ストーリー」と呼{よ}んでいるが、作品{さくひん}がこのようなネガティブなステレオタイプを確認{かくにん}させてくれる内容{ないよう}でないと、これは「真{しん}のアフリカ」ではない、と書{か}き手{て}は批判{ひはん}されるのである。
+= Adichie bun-a "tek hikâye" di-yor; eser böyle olumsuz basmakalıp-lar-ı doğrula-t-an bir içerik-te değil-se, yazar "bu gerçek Afrika değil" diye eleştir-il-ir.
++ 確認|かくにん|doğrulama, teyit
++ 内容|ないよう|içerik
++ 真|しん|gerçek, hakiki
++ 書き手|かきて|yazan, yazar|書き手
++ 批判|ひはん|eleştiri
+149 だがそれぞれの現実{げんじつ}は、そのようなシングル・ストーリーに還元{かんげん}できない複雑{ふくざつ}で多様{たよう}なものであり、小説{しょうせつ}はそれを表現{ひょうげん}しているはずなのに、その部分{ぶぶん}は看過{かんか}されるのである。
+= Oysa her bir gerçeklik böyle bir tek hikâye-ye indirge-n-e-me-yecek kadar karmaşık ve çeşitli-dir; roman da bun-u ifade ed-iyor ol-malı ama o kısım göz ardı ed-il-ir.
++ 還元|かんげん|indirgeme
++ 看過|かんか|göz ardı etme
+150 しかしこのような読{よ}み方{かた}にさらされているのは、何{なに}もアディーチェに限{かぎ}らない。
+= Ama böyle bir okuma biçim-i-ne maruz kal-an yalnızca Adichie değil.
++ 読み方|よみかた|okuma biçimi|読み方

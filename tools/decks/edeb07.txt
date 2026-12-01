@@ -1,0 +1,118 @@
+// Edebiyat bilimine giriş: ders okumaları. Cümleler kaynaklarından olduğu gibi alındı (başlıklar, eser listeleri, kaynakça ve İngilizce alıntı hariç).
+// 1–88: 「漱石も考えた」; 89–: 小野正嗣「文学を学ぶことの意味」(2011/6/17, 資料1).
+@ edeb7 Edebiyat 7 | 91–105. cümle
+91 文学{ぶんがく}は母語{ぼご}の感度{かんど}を高{たか}める有効{ゆうこう}な（最良{さいりょう}の）手段{しゅだん}である。
+= Edebiyat, ana dil-e karşı duyarlılığ-ı artır-an etkili (en iyi) araç-tır.
++ 母語|ぼご|ana dil
++ 感度|かんど|duyarlılık, hassasiyet
++ 高める|たかめる|yükseltmek, artırmak|高める
+92 人間{にんげん}には物語{ものがたり}への欲求{よっきゅう}が内在{ないざい}している。子供{こども}を見{み}れば明{あき}らかである。
+= İnsan-da öykü-ye karşı bir istek doğuştan var-dır. Çocuk-lar-a bak-ınca bu apaçık-tır.
++ 欲求|よっきゅう|istek, arzu, ihtiyaç
++ 内在|ないざい|içkin olma, doğasında bulunma
++ 子供|こども|çocuk
++ 明らか|あきらか|açık, belli
+93 子供{こども}は放{ほう}っておけば、身{み}のまわりにある物{もの}を使{つか}って遊{あそ}び出{だ}す。子供{こども}の遊{あそ}びを見{み}ていると気{き}づくことがある。
+= Çocuk kendi hal-i-ne bırak-ıl-ır-sa, etraf-ı-nda-ki eşya-lar-ı kullan-arak oyna-ma-ya başla-r. Çocuk-lar-ın oyun-u-nu izle-r-ken fark ed-il-en bir şey var.
++ 放っておく|ほうっておく|kendi haline bırakmak|放っておけ
++ 身のまわり|みのまわり|insanın etrafı, yakın çevre|身のまわり
++ 物|もの|eşya, nesne
++ 遊ぶ|あそぶ|oynamak|遊び出す
++ 遊び|あそび|oyun|遊びを
++ 気づく|きづく|fark etmek|気づく
+94 あらゆるものが変身{へんしん}する。ぬいぐるみなどのおもちゃや棒切{ぼうき}れなどの無生物{むせいぶつ}が生{い}き物{もの}になって動{うご}き、しゃべり出{だ}す。
+= Her şey biçim değiştir-ir. Pelüş oyuncak gibi oyuncak-lar ya da çubuk parça-lar-ı gibi cansız nesne-ler canlı-ya dönüş-üp hareket ed-er, konuş-ma-ya başla-r.
++ 変身|へんしん|dönüşüm, kılık değiştirme
++ 棒切れ|ぼうきれ|çubuk parçası, değnek|棒切れ
++ 無生物|むせいぶつ|cansız nesne
++ 生き物|いきもの|canlı|生き物
++ 動く|うごく|hareket etmek|動き
+95 ここが、ここでありながら、ここではない場所{ばしょ}になる。押{お}し入{い}れが謎{なぞ}の洞窟{どうくつ}や船{ふね}の船室{せんしつ}になり、公園{こうえん}が魔法{まほう}の国{くに}になる。
+= Bura-sı, bura ol-duğ-u halde, bura ol-ma-yan bir yer-e dönüş-ür. Dolap gizemli bir mağara-ya ya da gemi kamara-sı-na, park sihirli bir ülke-ye dönüş-ür.
++ 場所|ばしょ|yer
++ 押し入れ|おしいれ|gömme dolap (yatak dolabı)|押し入れ
++ 謎|なぞ|gizem, bilmece
++ 洞窟|どうくつ|mağara
++ 船|ふね|gemi
++ 船室|せんしつ|kamara
++ 公園|こうえん|park
++ 魔法|まほう|sihir, büyü
++ 国|くに|ülke
+96 また子供{こども}自身{じしん}が自分{じぶん}以外{いがい}のものになる。お母{かあ}さんや赤{あか}ちゃんになったり、学校{がっこう}の先生{せんせい}やお医者{いしゃ}さんになったり、子供{こども}番組{ばんぐみ}や漫画{まんが}やアニメの登場{とうじょう}人物{じんぶつ}になったりする。
+= Ayrıca çocuk kendi-si de kendi-si dışında bir şey-e dönüş-ür. Anne ya da bebek, okul öğretmen-i ya da doktor, çocuk program-ı, manga ya da anime karakter-i ol-ur.
++ お母さん|おかあさん|anne|お母さん
++ 赤ちゃん|あかちゃん|bebek|赤ちゃん
++ 学校|がっこう|okul
++ 先生|せんせい|öğretmen
++ 医者|いしゃ|doktor
++ 番組|ばんぐみ|(TV) program
++ 漫画|まんが|manga, çizgi roman
+97 子供{こども}は自分{じぶん}とは異{こと}なる他者{たしゃ}を自分{じぶん}と同{おな}じような存在{そんざい}として扱{あつか}い、同時{どうじ}に自分{じぶん}も他者{たしゃ}となっている。
+= Çocuk kendi-sin-den farklı ol-an öteki-ni kendi-si gibi bir varlık olarak ele al-ır ve aynı zamanda kendi-si de öteki ol-ur.
++ 異なる|ことなる|farklı olmak|異なる
++ 扱う|あつかう|ele almak, muamele etmek|扱い
++ 同時|どうじ|aynı zamanda
+98 子供{こども}たちは想像力{そうぞうりょく}を繰{く}り広{ひろ}げることによって、現実{げんじつ}にありながらも現実{げんじつ}とちがう位相{いそう}にある世界{せかい}を作{つく}り出{だ}している。
+= Çocuk-lar hayal güc-ü-nü serbest bırak-arak, gerçek-te var ol-duk-lar-ı halde gerçek-ten farklı bir düzlem-de bulun-an bir dünya yarat-ır-lar.
++ 想像力|そうぞうりょく|hayal gücü
++ 繰り広げる|くりひろげる|açmak, sergilemek, geliştirmek|繰り広げる
++ 位相|いそう|düzlem, faz
+99 イギリスの小児科医{しょうにかい}・精神科医{せいしんかい}・精神{せいしん}分析家{ぶんせきか}ドナルド・W・ウィニコットは、遊{あそ}びに夢中{むちゅう}になっている子供{こども}が生{い}きる、心的{しんてき}現実{げんじつ}と外部{がいぶ}の客観的{きゃっかんてき}な現実{げんじつ}のどちらに属{ぞく}するのか問{と}いただせない中間{ちゅうかん}領域{りょういき}を通{とお}して、子供{こども}は世界{せかい}との関係{かんけい}を習得{しゅうとく}するのであり、芸術{げいじゅつ}や宗教{しゅうきょう}もまた、この中間{ちゅうかん}領域{りょういき}の体験{たいけん}であると指摘{してき}している。
+= İngiliz çocuk doktor-u, psikiyatrist ve psikanalist Donald W. Winnicott, oyun-a dal-mış bir çocuğ-un yaşa-dığ-ı, psişik gerçeklik-e mi yoksa dış-taki nesnel gerçeklik-e mi ait ol-duğ-u sorgula-n-a-ma-yan ara alan aracılığıyla çocuğ-un dünya-yla ilişki kur-ma-yı öğren-diğ-i-ni, sanat ve din-in de bu ara alan-ın deneyim-i ol-duğ-u-nu belirt-ir.
++ 小児科医|しょうにかい|çocuk doktoru
++ 精神科医|せいしんかい|psikiyatrist
++ 精神分析家|せいしんぶんせきか|psikanalist|精神分析家
++ 夢中|むちゅう|kendini kaptırma, dalma
++ 心的|しんてき|psişik, ruhsal
++ 外部|がいぶ|dış, dışarısı
++ 属する|ぞくする|ait olmak|属する
++ 問いただす|といただす|sorgulamak, sorup soruşturmak|問いただせ
++ 中間領域|ちゅうかんりょういき|ara alan (Winnicott)|中間領域
++ 習得|しゅうとく|öğrenme, edinme
++ 指摘|してき|belirtme, dikkat çekme
+100 子供{こども}の遊{あそ}びには、必{かなら}ず何{なん}らかの物語性{ものがたりせい}が備{そな}えられている。
+= Çocuk oyun-u-nda mutlaka bir tür öykü-sellik bulun-ur.
++ 必ず|かならず|mutlaka|必ず
++ 物語性|ものがたりせい|öyküsellik, anlatısallık
++ 備える|そなえる|donatmak, sahip olmak (備えられる: bulunmak)|備えられ
+101 ままごとでは、食事{しょくじ}を食{た}べたり子供{こども}の世話{せわ}をしたりなど家庭{かてい}の日常{にちじょう}の物語{ものがたり}が演{えん}じられ、漫画{まんが}やアニメの登場{とうじょう}人物{じんぶつ}となりきっている場合{ばあい}には、仲間{なかま}を作{つく}ったり敵{てき}と戦{たたか}ったりなどの冒険{ぼうけん}の物語{ものがたり}が演{えん}じられている。
+= Evcilik oyun-u-nda yemek ye-mek, çocuğ-a bak-mak gibi aile-nin gündelik öykü-ler-i canlandır-ıl-ır; manga ya da anime karakter-i-ne tamamen bürün-ül-düğ-ü durum-da da arkadaş edin-mek, düşman-la savaş-mak gibi macera öykü-ler-i canlandır-ıl-ır.
++ 食事|しょくじ|yemek
++ 食べる|たべる|yemek (fiil)|食べ
++ 世話|せわ|bakım, ilgilenme
++ 日常|にちじょう|gündelik hayat
++ 演じる|えんじる|canlandırmak, oynamak|演じられ
++ 仲間|なかま|arkadaş, yoldaş
++ 敵|てき|düşman
++ 戦う|たたかう|savaşmak|戦った
++ 冒険|ぼうけん|macera
+102 そもそも他者{たしゃ}を演{えん}じている時点{じてん}で、そこにはある種{しゅ}の物語性{ものがたりせい}が生{しょう}じる。遊{あそ}びは、人間{にんげん}にとって本質的{ほんしつてき}な活動{かつどう}である。
+= Zaten öteki-ni canlandır-dığ-ı an-da ora-da bir tür öykü-sellik doğ-ar. Oyun, insan için öz-sel bir etkinlik-tir.
++ 時点|じてん|an, nokta (zamanda)
++ 種|しゅ|tür (ある種の: bir tür)
++ 生じる|しょうじる|meydana gelmek, doğmak|生じる
++ 本質的|ほんしつてき|özsel, temel
++ 活動|かつどう|etkinlik, faaliyet
+103 客観的{きゃっかんてき}現実{げんじつ}と主観的{しゅかんてき}現実{げんじつ}とのあいだに開{ひら}く遊{あそ}びの空間{くうかん}は、子供{こども}が現実{げんじつ}を理解{りかい}し、現実{げんじつ}に参与{さんよ}していくための媒介{ばいかい}・通路{つうろ}となっている。
+= Nesnel gerçeklik ile öznel gerçeklik arası-nda açıl-an oyun alan-ı, çocuğ-un gerçeklik-i anla-yıp gerçeklik-e katıl-ma-sı için bir aracı, bir geçit-tir.
++ 主観的|しゅかんてき|öznel
++ 開く|ひらく|açılmak, açmak|開く
++ 空間|くうかん|alan, uzam
++ 参与|さんよ|katılma, iştirak
++ 媒介|ばいかい|aracı, aracılık
++ 通路|つうろ|geçit, yol
+104 遊{あそ}びによって、子供{こども}はほとんど意識{いしき}しないまま、他者{たしゃ}とは何{なに}かを、つまり他者{たしゃ}が自己{じこ}とは必{かなら}ずしも違{ちが}うものではない、と同時{どうじ}に他者{たしゃ}は必{かなら}ずしも自己{じこ}とは同{おな}じものではない、ということを感{かん}じ取{と}っているのでははないか。
+= Oyun yoluyla çocuk neredeyse farkına var-ma-dan öteki-nin ne ol-duğ-u-nu, yani öteki-nin ben-den mutlaka farklı bir şey ol-ma-dığ-ı-nı, ama aynı zamanda öteki-nin ben-le mutlaka aynı şey de ol-ma-dığ-ı-nı sez-iyor ol-ma-sın?
++ 自己|じこ|benlik, kendi
++ 必ずしも|かならずしも|mutlaka değil, her zaman değil|必ずしも
++ 感じ取る|かんじとる|sezmek, hissetmek|感じ取って
+105 ユダヤ人{じん}大量{たいりょう}虐殺{ぎゃくさつ}＝「ショアー」におけるユダヤ人{じん}の子供{こども}たちを研究{けんきゅう}したジョージ・エイゼンは、膨大{ぼうだい}な証言{しょうげん}から、ワルシャワのゲットーやアウシュビッツ絶滅{ぜつめつ}収容所{しゅうようじょ}において、それもガス室{しつ}へと続{つづ}く列{れつ}のなかでさえ、子供{こども}たちが驚{おどろ}くべき想像力{そうぞうりょく}を発揮{はっき}して子{こ}遊{あそ}び続{つづ}けたことを示{しめ}している。
+= Yahudi soykırım-ı = "Shoah" sırasında-ki Yahudi çocuk-lar-ı-nı araştır-an George Eisen, muazzam tanıklık-lar-dan yola çık-arak, Varşova Getto-su-nda ve Auschwitz imha kamp-ı-nda, hatta gaz oda-sı-na gid-en sıra-nın için-de bile çocuk-lar-ın şaşırtıcı bir hayal gücü göster-ip oyna-ma-yı sürdür-dük-ler-i-ni göster-ir.
++ 大量虐殺|たいりょうぎゃくさつ|soykırım, toplu katliam|大量虐殺
++ 証言|しょうげん|tanıklık
++ 絶滅収容所|ぜつめつしゅうようじょ|imha kampı|絶滅収容所
++ 室|しつ|oda
++ 続く|つづく|devam etmek, uzanmak|続く
++ 列|れつ|sıra, kuyruk
++ 驚く|おどろく|şaşırmak (驚くべき: şaşırtıcı)|驚く
++ 発揮|はっき|(yetenek) gösterme, ortaya koyma

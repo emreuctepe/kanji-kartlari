@@ -1,0 +1,102 @@
+// Edebiyat bilimine giriş: ders okumaları. Cümleler kaynaklarından olduğu gibi alındı (başlıklar, eser listeleri, kaynakça ve İngilizce alıntı hariç).
+// 1–88: 「漱石も考えた」; 89–: 小野正嗣「文学を学ぶことの意味」(2011/6/17, 資料1).
+@ edeb5 Edebiyat 5 | 61–75. cümle
+61 カメラ・アイをどこに設定{せってい}するのか、高{たか}さと方向{ほうこう}に限定{げんてい}するだけでも様々{さまざま}な方法{ほうほう}がある。
+= Kamera göz-ü-nü nereye yerleştir-eceğ-i, yalnızca yükseklik ve yön-le sınırla-sa-k bile çeşitli yöntem-ler var-dır.
++ 設定|せってい|ayarlama, yerleştirme
++ 高さ|たかさ|yükseklik|高さ
++ 方向|ほうこう|yön
++ 限定|げんてい|sınırlama
+62 どちらの方向{ほうこう}から撮{と}るか、そして、登場{とうじょう}人物{じんぶつ}と同{おな}じ目線{めせん}で撮{と}るのか、あるいは上{うえ}から、あるいは下{した}から、はたまた離{はな}れて撮{と}るか、それぞれ、できた作品{さくひん}は全{まった}く違{ちが}う見{み}え方{かた}（語{かた}られ方{かた}）になります。
+= Hangi yön-den çek-eceğ-in, ve karakter-le aynı göz hizası-ndan mı, yoksa yukarı-dan mı, aşağı-dan mı, ya da uzak-tan mı çek-eceğ-in-e göre, ortaya çık-an eser bambaşka bir görünüm (anlatım) kazan-ır.
++ 撮る|とる|(fotoğraf, film) çekmek|撮る
++ 登場人物|とうじょうじんぶつ|karakter, kişi (eserdeki)|登場人物
++ 目線|めせん|bakış, göz hizası
++ 離れる|はなれる|uzaklaşmak, ayrılmak|離れて
++ 全く|まったく|tamamen, bambaşka|全く
++ 違う|ちがう|farklı olmak|違う
++ 見え方|みえかた|görünüş biçimi|見え方
+63 そしてカメラは1台{だい}とは限{かぎ}りません。1カメである登場{とうじょう}人物{じんぶつ}Aの視線{しせん}で向{む}こうから歩{ある}いてくる人物{じんぶつ}Bを撮{と}る。長{なが}いショットで。近{ちか}づくごとにカメラも寄{よ}っていく。
+= Üstelik kamera tek bir tane ol-mak zorunda değil. 1 numara-lı kamera ol-an A karakter-i-nin bakış-ı-yla karşı-dan yürü-yerek gel-en B kişi-si-ni çek-er-iz. Uzun bir çekim-le. Yaklaş-tıkça kamera da yaklaş-ır.
++ 台|だい|(makine, araç için) sayma eki
++ 限る|かぎる|sınırlı olmak (…とは限らない: …olmak zorunda değil)|限り
++ 視線|しせん|bakış
++ 向こう|むこう|karşı taraf
++ 歩く|あるく|yürümek|歩いて
++ 人物|じんぶつ|kişi, şahıs
++ 長い|ながい|uzun|長い
++ 近づく|ちかづく|yaklaşmak|近づく
++ 寄る|よる|yanaşmak, yaklaşmak|寄って
+64 2人{ふたり}が声{こえ}を掛{か}け合{あ}う位{くらい}の距離{きょり}になったところで、2カメにかわり、上{うえ}から2人{ふたり}を撮{と}る、と言{い}うようなことがあります。
+= İki kişi birbiri-ne seslen-ebil-ecek kadar bir mesafe-ye gel-ince 2 numara-lı kamera-ya geç-il-ip iki-si yukarı-dan çek-il-ir, gibi şey-ler ol-ur.
++ 声|こえ|ses
++ 掛け合う|かけあう|karşılıklı (söz) atmak; seslenmek|掛け合う
++ 位|くらい|kadar, civarında
++ 距離|きょり|mesafe
+65 「語{かた}り」の技法{ぎほう}も同{おな}じなのです。
+= "Anlatı" teknik-i de aynı-dır.
+66 ある出来事{できごと}が当事者{とうじしゃ}自身{じしん}によって語{かた}られるか、あるいは当事者{とうじしゃ}以外{いがい}の視点{してん}からかたられるのか、また、偏{かたよ}った一方的{いっぽうてき}な立場{たちば}から語{かた}られるのか、あるいは客観的{きゃっかんてき}な立場{たちば}から語{かた}たるのかなど、まさに、「人称{にんしょう}と視点{してん}の組{く}み合{あ}わせ」によって、「語{かた}られ方{かた}」によって、一{ひと}つの出来事{できごと}からでも多様{たよう}な物語{ものがたり}が生{う}まれます。
+= Bir olay-ın bizzat ilgili kişi tarafından mı, yoksa ilgili kişi dışında bir bakış açı-sı-ndan mı anlat-ıl-dığ-ı; ya da taraflı, tek yönlü bir konum-dan mı, yoksa nesnel bir konum-dan mı anlat-ıl-dığ-ı gibi, tam da "şahıs ve bakış açı-sı birleşim-i"-ne, "anlat-ıl-ış biçim-i"-ne bağlı olarak, tek bir olay-dan bile çok çeşitli öykü-ler doğ-ar.
++ 当事者|とうじしゃ|ilgili kişi, olayın tarafı
++ 自身|じしん|kendisi, bizzat
++ 偏る|かたよる|taraflı olmak, bir yana kaymak|偏った
++ 一方的|いっぽうてき|tek taraflı
++ 客観的|きゃっかんてき|nesnel
++ 組み合わせ|くみあわせ|birleşim, kombinasyon|組み合わせ
++ 語られ方|かたられかた|anlatılış biçimi|語られ方
++ 多様|たよう|çeşitli, çok yönlü
+67 1903年{ねん}（明治{めいじ}36年{ねん})に帰国{きこく}した漱石{そうせき}は、東京{とうきょう}帝国{ていこく}大学{だいがく}と第一{だいいち}高等{こうとう}学校{がっこう}で教師{きょうし}として勤{つと}め始{はじ}めます。
+= 1903-te (Meiji 36) yurd-a dön-en Sōseki, Tokyo İmparatorluk Üniversite-si-nde ve Birinci Yüksek Okul-da öğretmen olarak çalış-ma-ya başla-r.
++ 高等学校|こうとうがっこう|lise; (eski sistemde) yüksek okul|高等学校
++ 教師|きょうし|öğretmen
++ 勤める|つとめる|(bir yerde) çalışmak, görev yapmak|勤め
+68 そして、それまで文学{ぶんがく}の研究{けんきゅう}を自分{じぶん}の仕事{しごと}としてきた漱石{そうせき}が、今度{こんど}は自{みずか}ら小説{しょうせつ}を書{か}くようになります。
+= Ve o zaman-a dek edebiyat araştırma-sı-nı kendi iş-i edin-miş ol-an Sōseki, bu kez kendi-si roman yaz-ma-ya başla-r.
++ 仕事|しごと|iş
++ 自ら|みずから|kendisi, bizzat|自ら
+69 友人{ゆうじん}である高浜{たかはま}虚子{きょし}とともに漱石{そうせき}は「山会{やまかい}」と言{い}う朗読会{ろうどくかい}に参加{さんか}していました「小説{しょうせつ}は、山{やま}がなくてはならない」ので山会{やまかい}です。
+= Sōseki arkadaş-ı Takahama Kyoshi ile birlikte "Yamakai" ad-lı bir okuma toplantı-sı-na katıl-ıyor-du; "roman-da bir doruk (yama) ol-mak zorunda" ol-duğ-u için ad-ı Yamakai-ydi.
++ 朗読会|ろうどくかい|sesli okuma toplantısı
++ 参加|さんか|katılım
++ 山|やま|dağ; (öyküde) doruk noktası|山#2
+70 その朗読会{ろうどくかい}で自作{じさく}の作品{さくひん}を読{よ}んだところ、メンバーに大{おお}いに受{う}けて、高浜{たかはま}虚子{きょし}の勧{すす}めもあり、1905年{ねん}（明治{めいじ}38年{ねん})1月{がつ}、彼{かれ}の主催{しゅさい}する雑誌{ざっし}「ホトトギス」に掲載{けいさい}することになりました。
+= O okuma toplantı-sı-nda kendi eser-i-ni oku-yunca üye-ler çok beğen-di ve Takahama Kyoshi-nin öneri-si-yle de, 1905 (Meiji 38) Ocak-ta onun yönet-tiğ-i "Hototogisu" dergi-si-nde yayımla-n-ma-sı-na karar ver-il-di.
++ 自作|じさく|kendi eseri
++ 大いに|おおいに|çok, büyük ölçüde|大いに
++ 受ける|うける|beğenilmek, tutulmak (espri, eser)|受けて
++ 勧め|すすめ|öneri, tavsiye
++ 主催|しゅさい|düzenleme, ev sahipliği
++ 雑誌|ざっし|dergi
++ 掲載|けいさい|yayımlama (gazete/dergide)
+71 それが「吾輩{わがはい}は猫{ねこ}である」（現在{げんざい}の第{だい}1章{しょう}部分{ぶぶん}）です。38歳{さい}でした。
+= O da "Ben Bir Kedi-yim" (bugün-kü 1. bölüm kısm-ı)-dir. 38 yaşında-ydı.
++ 猫|ねこ|kedi
++ 章|しょう|bölüm (kitapta)
++ 歳|さい|yaş
+72 一回{いっかい}読{よ}み切{き}りの予定{よてい}だったと言{い}いますから、これまで研究{けんきゅう}してきたことを具体的{ぐたいてき}に表{あらわ}す実験{じっけん}のようなものだったのかもしれません。けれどもそれがまたまた大{だい}好評{こうひょう}でした。
+= Tek seferlik bir parça ol-ması planlan-mış-tı deni-yor; belki de o zaman-a dek araştır-dık-lar-ı-nı somut olarak ifade ed-en bir deney gibi bir şey-di. Ama bu da yine büyük beğeni topla-dı.
++ 一回|いっかい|bir kez
++ 読み切り|よみきり|tek bölümlük (yazı), devamı olmayan|読み切り
++ 予定|よてい|plan, program
++ 表す|あらわす|ifade etmek, göstermek|表す
++ 実験|じっけん|deney
++ 好評|こうひょう|beğeni, olumlu eleştiri (大好評: büyük beğeni)
+73 求{もと}められるままに漱石{そうせき}は続編{ぞくへん}を書{か}き、そうしているうちに小説家{しょうせつか}として生{い}きていく道{みち}を探{さぐ}りながら一生{いっしょう}、書{か}き続{つづ}けることになります。
+= İsten-dikçe Sōseki devam-ı-nı yaz-dı ve bu arada romancı olarak yaşa-ma yol-u-nu ara-yarak ömür boyu yaz-ma-yı sürdür-dü.
++ 続編|ぞくへん|devam kitabı, devam bölümü
++ 小説家|しょうせつか|romancı
++ 道|みち|yol
++ 一生|いっしょう|ömür boyu
++ 書き続ける|かきつづける|yazmayı sürdürmek|書き続ける
+74 ちなみに、漱石{そうせき}が東京{とうきょう}帝国{ていこく}大学{だいがく}に勤務{きんむ}しながら書{か}いた作品{さくひん}は、「吾輩{わがはい}は猫{ねこ}である」をはじめ12作品{さくひん}です。その後{ご}、辞職{じしょく}して朝日{あさひ}新聞{しんぶん}に入社{にゅうしゃ}したのが1907年{ねん}（明治{めいじ}40年{ねん}）。
+= Bu arada, Sōseki-nin Tokyo İmparatorluk Üniversite-si-nde çalış-ır-ken yaz-dığ-ı eser-ler, "Ben Bir Kedi-yim" başta olmak üzere 12 eser-dir. Ondan sonra istifa ed-ip Asahi Gazete-si-ne gir-diğ-i yıl 1907 (Meiji 40).
++ 勤務|きんむ|görev, çalışma
++ 辞職|じしょく|istifa
++ 新聞|しんぶん|gazete
++ 入社|にゅうしゃ|şirkete girme
+75 亡{な}くなったのが1916年{ねん}（大正{たいしょう}5年{ねん}）ですが、この10年{ねん}足{た}らずの間{あいだ}に、約{やく}15のおもだった作品{さくひん}を描{か}き続{つづ}けました。
+= Öl-düğ-ü yıl 1916 (Taishō 5) ama bu 10 yıl-ı bul-ma-yan süre içinde yaklaşık 15 önemli eser yaz-ma-yı sürdür-dü.
++ 亡くなる|なくなる|vefat etmek|亡くなった
++ 大正|たいしょう|Taishō dönemi (1912–1926)
++ 足らず|たらず|…den az, …ı bulmayan|足らず
++ 間|あいだ|süre, arada

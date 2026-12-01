@@ -1,0 +1,106 @@
+// Edebiyat bilimine giriş: ders okumaları. Cümleler kaynaklarından olduğu gibi alındı (başlıklar, eser listeleri, kaynakça ve İngilizce alıntı hariç).
+// 1–88: 「漱石も考えた」; 89–: 小野正嗣「文学を学ぶことの意味」(2011/6/17, 資料1).
+@ edeb3 Edebiyat 3 | 31–45. cümle
+31 明治{めいじ}以降{いこう}、近代{きんだい}に入{はい}って昭和{しょうわ}40年{ねん}頃{ごろ}まで、文学{ぶんがく}研究{けんきゅう}では、「作品{さくひん}」ではなく「作者{さくしゃ}」の研究{けんきゅう}が主{しゅ}で、しかも作者{さくしゃ}の意図{いと}を探{さぐ}ることに集中{しゅうちゅう}した時代{じだい}がありました。
+= Meiji-den sonra, modern dönem-e gir-ip Shōwa 40 (1965) civar-ı-na kadar, edebiyat araştırma-lar-ı-nda "eser" değil "yazar" araştırma-sı ağır bas-ar-dı ve üstelik yazar-ın niyet-i-ni araştır-ma-ya yoğunlaş-ıl-an bir dönem ol-muş-tu.
++ 以降|いこう|…den sonra, …den beri
++ 近代|きんだい|modern çağ
++ 入る|はいる|girmek|入って
++ 昭和|しょうわ|Shōwa dönemi (1926–1989)
++ 主|しゅ|asıl, başlıca
++ 意図|いと|niyet, amaç
++ 探る|さぐる|araştırmak, kurcalamak|探る
++ 集中|しゅうちゅう|yoğunlaşma
+32 でも作者{さくしゃ}の意図{いと}したことなど、直接{ちょくせつ}聞{き}いてみなければ結局{けっきょく}はわかりません。
+= Ama yazar-ın amaçla-dığ-ı şey-ler-i, doğrudan sor-ma-dıkça sonuç olarak bil-e-me-yiz.
++ 直接|ちょくせつ|doğrudan
++ 聞く|きく|sormak; dinlemek|聞いて
++ 結局|けっきょく|sonuçta, eninde sonunda
+33 現在{げんざい}生{い}きている作者{さくしゃ}ならともかく、「万葉集{まんようしゅう}」の歌人{かじん}である柿本人麻呂{かきのもとのひとまろ}とか「源氏物語{げんじものがたり}」の紫式部{むらさきしきぶ}とか、私{わたし}たちは彼{かれ}らがどんな顔{かお}をしていたのかも、どのような性格{せいかく}だったのかも、想像{そうぞう}を膨{ふく}らませて楽{たの}しむことができても、実際{じっさい}に会{あ}って確{たし}かめる事{こと}は叶{かな}いません。
+= Hâlâ yaşa-yan bir yazar-ı geç-elim; "Man'yōshū"-nun şair-i Kakinomoto no Hitomaro ya da "Genji Monogatari"-nin yazar-ı Murasaki Shikibu gibi-ler-in nasıl bir yüz-e, nasıl bir karakter-e sahip ol-duk-lar-ı-nı hayal gücü-müz-ü işlet-ip zevk-le düşün-e-bil-sek de, gerçek-ten buluş-up doğrula-mamız mümkün değil.
++ 現在|げんざい|şimdi, günümüz
++ 万葉集|まんようしゅう|Man'yōshū (en eski Japon şiir derlemesi)
++ 歌人|かじん|şair (waka şairi)
++ 源氏物語|げんじものがたり|Genji Monogatari (Genji'nin Hikâyesi)
++ 顔|かお|yüz
++ 性格|せいかく|karakter, mizaç
++ 想像|そうぞう|hayal, hayal gücü
++ 膨らませる|ふくらませる|şişirmek; (hayali) genişletmek|膨らませ
++ 実際|じっさい|gerçekte, fiilen
++ 確かめる|たしかめる|doğrulamak, emin olmak|確かめる
++ 叶う|かなう|gerçekleşmek, mümkün olmak|叶い
+34 だとすると、たとえ作者{さくしゃ}の意図{いと}と言{い}うものはあったとしても、それは残{のこ}された作品{さくひん}から類推{るいすい}するしかないのです。そして作品{さくひん}が単独{たんどく}で私{わたし}たちに語{かた}りかけてくるものは確実{かくじつ}に存在{そんざい}します。
+= Öyle-yse, yazar-ın niyet-i diye bir şey ol-sa bile, bun-u ancak geride kal-an eser-den çıkarsa-yabil-ir-iz. Ve eser-in tek başı-na biz-e seslen-diğ-i şey-ler kesinlikle var-dır.
++ 残す|のこす|bırakmak, geride bırakmak|残さ
++ 類推|るいすい|çıkarsama, analoji
++ 単独|たんどく|tek başına
++ 語りかける|かたりかける|seslenmek, hitap etmek|語りかけて
++ 確実|かくじつ|kesin, kesinlikle
+35 作品{さくひん}をもっと理解{りかい}するために、背景{はいけい}をより詳{くわ}しく知{し}ろうと思{おも}えば作品{さくひん}が成立{せいりつ}した時代{じだい}背景{はいけい}や、歴史的{れきしてき}状況{じょうきょう}を調{しら}べることになります。
+= Eser-i daha iyi anla-mak için arka plan-ı daha ayrıntılı öğren-mek iste-r-se-k, eser-in ortaya çık-tığ-ı dönem-in arka plan-ı-nı ve tarihsel koşul-lar-ı-nı araştır-ır-ız.
++ 背景|はいけい|arka plan
++ 詳しい|くわしい|ayrıntılı|詳しく
++ 歴史的|れきしてき|tarihsel
++ 調べる|しらべる|araştırmak, incelemek|調べる
+36 漱石{そうせき}は、作者{さくしゃ}（発信者{はっしんしゃ}）が創作{そうさく}したものを、作者{さくしゃ}以外{いがい}の人間{にんげん}（受信者{じゅしんしゃ}＝読者{どくしゃ}）が「読{よ}む」ことによって、はじめて意味{いみ}が発見{はっけん}され、価値{かち}が生{う}まれると考{かんが}えました。
+= Sōseki, yazar-ın (gönderici-nin) yarat-tığ-ı şey-i, yazar dışındaki bir insan-ın (alıcı = okur-un) "oku-ma-sı"-yla ancak anlam-ın keşfed-il-ip değer-in doğ-acağ-ı-nı düşün-dü.
++ 発信者|はっしんしゃ|gönderici, verici
++ 受信者|じゅしんしゃ|alıcı
+37 つまり読者{どくしゃ}が「作品{さくひん}に関与{かんよ}する」「作品{さくひん}と関係{かんけい}する」ことによって、作品{さくひん}の価値{かち}と意味{いみ}が生{う}まれると言{い}うことです。
+= Yani okur "eser-e katıl-dığ-ın-da", "eser-le ilişki kur-duğ-un-da" eser-in değer-i ve anlam-ı doğ-ar demek-tir.
++ 関与|かんよ|katılım, müdahil olma
++ 関係|かんけい|ilişki
+38 詩{し}であれ、小説{しょうせつ}であれ、絵画{かいが}であれ、ただ描{か}かれただけで作者{さくしゃ}以外{いがい}の誰{だれ}の目{め}にも触{ふ}れなければ、描{か}いた本人{ほんにん}以外{いがい}にとっては意味{いみ}を持{も}ちません。
+= Şiir ol-sun, roman ol-sun, resim ol-sun, yalnızca yaz-ıl-ıp çiz-il-ip yazar dışında hiç kimse-nin göz-ü-ne değ-me-z-se, çiz-en kişi-nin kendi-si dışında kimse için anlam taşı-maz.
++ 詩|し|şiir
++ 絵画|かいが|resim, tablo
++ 描く|かく|çizmek, resmetmek|描か
++ 誰|だれ|kim (誰の目にも: hiç kimsenin gözüne)
++ 本人|ほんにん|kişinin kendisi
+39 このように、現在{げんざい}の専門家{せんもんか}の間{あいだ}では「読者論{どくしゃろん}」や「受容{じゅよう}理論{りろん}」という文学{ぶんがく}理論{りろん}として一般的{いっぱんてき}になっていますが、漱石{そうせき}が示{しめ}したことはまさにそれに先駆{さきが}けるものであったわけです。
+= Böylece, bugün uzman-lar arası-nda "okur kuram-ı" ya da "alımlama kuram-ı" adı-yla edebiyat kuram-ı olarak yaygınlaş-mış-tır; Sōseki-nin göster-diğ-i şey de tam da bun-a öncülük ed-en bir şey-di.
++ 専門家|せんもんか|uzman
++ 読者論|どくしゃろん|okur kuramı
++ 受容|じゅよう|alımlama, kabul
++ 理論|りろん|kuram, teori
++ 示す|しめす|göstermek|示し
++ 先駆ける|さきがける|öncülük etmek, önce gelmek|先駆ける
+40 書{か}くことを選{えら}ぶ、選{えら}ぶ作業{さぎょう}が「文学{ぶんがく}(フィクション)のはじまりで、ここでいう「フィクション」は、想像{そうぞう}の産物{さんぶつ}とか現実{げんじつ}でないという意味{いみ}では無{な}く、「物語化{ものがたりか}される」ということです。
+= Ne yaz-ılacağ-ı-nı seç-mek, seç-me iş-i "edebiyat-ın (kurmaca-nın)" başlangıc-ı-dır; burada "kurmaca", hayal ürün-ü ya da gerçek değil anlam-ı-nda değil, "öyküleştir-il-mek" demek-tir.
++ 選ぶ|えらぶ|seçmek|選ぶ
++ 作業|さぎょう|iş, çalışma
++ 産物|さんぶつ|ürün
++ 現実|げんじつ|gerçeklik, gerçek
++ 無い|ない|yok, değil|無く
++ 物語化|ものがたりか|öyküleştirme
+41 何{なに}を書{か}くかを選{えら}ぶという行為{こうい}は、その出来事{できごと}や心{こころ}の動{うご}きがささやかであっても、体験{たいけん}している自分{じぶん}とは別{べつ}の目{め}で自分{じぶん}の身{み}に起{お}こったことを見{み}る、つまり相対化{そうたいか}することです。
+= Ne yaz-acağ-ı-nı seç-me eylem-i, o olay ya da gönül hareket-i küçücük ol-sa bile, kendi başı-na gel-en-i yaşa-yan ben-den farklı bir göz-le gör-mek, yani görece-leştir-mek-tir.
++ 行為|こうい|eylem, davranış
++ 心|こころ|gönül, kalp, zihin
++ 動き|うごき|hareket, kıpırtı
++ 別|べつ|ayrı, başka
++ 身|み|beden, kişinin kendisi (身に起こる: başına gelmek)
++ 起こる|おこる|olmak, meydana gelmek|起こった
++ 相対化|そうたいか|görecelileştirme
+42 紙{かみ}に書{か}く日記{にっき}でもインターネットのブログでも、書{か}きたくない事{こと}は書{か}かないと言{い}う選択{せんたく}がなされた時{とき}から物語{ものがたり}になるのであります。
+= Kâğıt-a yaz-ıl-an günlük ol-sun, internet-teki blog ol-sun, yaz-mak iste-me-diğ-in şey-i yaz-ma-ma seçim-i yap-ıl-dığ-ı an-dan itibaren öykü-ye dönüş-ür.
++ 紙|かみ|kâğıt
++ 日記|にっき|günlük
++ 選択|せんたく|seçim
++ 物語|ものがたり|öykü, hikâye, anlatı
+43 文学{ぶんがく}が読者{どくしゃ}の心理{しんり}に果{は}たす努力{どりょく}・役割{やくわり}その力{ちから}は何{なに}によってどのように作{つく}られるのか、読者{どくしゃ}の内部{ないぶ}では何{なに}が起{お}こるのか、漱石{そうせき}の話{はなし}を聞{き}きながら具体的{ぐたいてき}に見{み}ていく。
+= Edebiyat-ın okur-un ruh-u üzerinde-ki çaba-sı, rol-ü, o güc-ü ne-yle ve nasıl oluş-ur, okur-un iç-i-nde ne olu-r; Sōseki-nin anlat-tık-lar-ı-nı dinle-yerek somut olarak bak-acağ-ız.
++ 果たす|はたす|yerine getirmek (役割を果たす: rol oynamak)|果たす
++ 努力|どりょく|çaba
++ 内部|ないぶ|iç, iç kısım
++ 話|はなし|söz, anlatılan
+44 1900年{ねん}（明治{めいじ}33年{ねん}）、当時{とうじ}の文部省{もんぶしょう}から英国{えいこく}留学{りゅうがく}を命{めい}じられた漱石{そうせき}は、約{やく}3年間{ねんかん}ロンドンに滞在{たいざい}します。
+= 1900-de (Meiji 33) o zaman-ki Eğitim Bakanlığ-ı tarafından İngiltere-ye öğrenim-e gönder-il-en Sōseki, yaklaşık 3 yıl Londra-da kal-ır.
++ 文部省|もんぶしょう|(eski) Eğitim Bakanlığı
++ 英国|えいこく|İngiltere, Birleşik Krallık
++ 命じる|めいじる|emretmek, görevlendirmek|命じられた
++ 滞在|たいざい|kalma, ikamet
+45 文学{ぶんがく}とは、人間{にんげん}の「心理{しんり}に具体的{ぐたいてき}に働{はたら}きかける作用{さよう}する力{ちから}（ダイナミズム）である」と捉{とら}えた漱石{そうせき}が、その地{ち}で、文学{ぶんがく}作品{さくひん}が果{は}たす効果{こうか}はどのようにして生{う}まれるのか、を考{かんが}えたのは自然{しぜん}の成{な}り行{ゆ}きだった。
+= Edebiyat-ı insan-ın "ruh-u-na somut olarak etki ed-en, iş gör-en bir güç (dinamizm)" olarak kavra-yan Sōseki-nin, ora-da edebiyat eser-ler-i-nin etki-si-nin nasıl doğ-duğ-u-nu düşün-me-si doğal bir gidişat-tı.
++ 地|ち|yer, toprak
++ 自然|しぜん|doğal; doğa

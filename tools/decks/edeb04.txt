@@ -1,0 +1,88 @@
+// Edebiyat bilimine giriş: ders okumaları. Cümleler kaynaklarından olduğu gibi alındı (başlıklar, eser listeleri, kaynakça ve İngilizce alıntı hariç).
+// 1–88: 「漱石も考えた」; 89–: 小野正嗣「文学を学ぶことの意味」(2011/6/17, 資料1).
+@ edeb4 Edebiyat 4 | 46–60. cümle
+46 その中{なか}で彼{かれ}は、現実{げんじつ}（real）であるということと、文学{ぶんがく}（フィクション)における本当{ほんとう}らしさ(verismilitude)）を区別{くべつ}しました。
+= Bu süreç-te o, gerçek (real) ol-mak ile edebiyat-ta (kurmaca-da) gerçeğe benzerlik (verisimilitude) arası-nda ayrım yap-tı.
++ 彼|かれ|o (erkek)
++ 本当らしさ|ほんとうらしさ|gerçeğe benzerlik, inandırıcılık|本当らしさ
++ 区別|くべつ|ayırt etme, ayrım
+47 「本当{ほんとう}らしさ」とは、よく考{かんが}えたら現実{げんじつ}には決{けっ}して起{お}こらない事{こと}であるにもかかわらず、読者{どくしゃ}が作品{さくひん}を読{よ}み進{すす}める中{なか}で、あり得{え}るかもしれない、と考{かんが}えてしまうことです。
+= "Gerçeğe benzerlik", iyice düşün-ül-ünce gerçek-te asla ol-ma-yacak bir şey ol-ma-sı-na rağmen, okur-un eser-i oku-dukça "ol-abil-ir belki" diye düşün-üver-me-si-dir.
++ 決して|けっして|asla, kesinlikle (olumsuzla)|決して
++ 読み進める|よみすすめる|okumayı sürdürmek|読み進める
++ あり得る|ありえる|mümkün olmak, olabilmek|あり得る
+48 この効果{こうか}を漱石{そうせき}は「幻惑{げんわく}」と呼{よ}んでいます。作者{さくしゃ}の仕掛{しか}けたトリック（ワナ)に惑{まど}わされるというわけです。
+= Sōseki bu etki-ye "büyülenme" (gen'waku) di-yor. Yani yazar-ın kur-duğ-u hile-ye (tuzağ-a) kan-ıp aldat-ıl-mak.
++ 幻惑|げんわく|büyülenme, göz boyanması
++ 呼ぶ|よぶ|adlandırmak, çağırmak|呼んで
++ 仕掛ける|しかける|kurmak (tuzak vb.)|仕掛けた
++ 惑わす|まどわす|aldatmak, şaşırtmak (惑わされる: aldatılmak)|惑わさ
+49 「文学論{ぶんがくろん}」第四篇{だいよんぺん}では、その「本当{ほんとう}らしさ」を伝{つた}えるための手段{しゅだん}について考{かんが}えています。
+= "Bungakuron"-un 4. kitab-ı-nda bu "gerçeğe benzerlik"-i aktar-mak için-deki araç-lar üzerine düşün-ül-ür.
++ 篇|へん|bölüm, kitap (第四篇: dördüncü kitap)|篇
++ 伝える|つたえる|aktarmak, iletmek|伝える
++ 手段|しゅだん|araç, yöntem
+50 「本当{ほんとう}らしさ」と言{い}う仕掛{しか}けを作{つく}るために、どんな文章{ぶんしょう}、表現{ひょうげん}方法{ほうほう}やテクニック（修辞{しゅうじ}）を使{つか}うかと言{い}うことです。中心軸{ちゅうしんじく}は、あくまでも読者{どくしゃ}心理{しんり}への働{はたら}きかけです。
+= Yani "gerçeğe benzerlik" düzeneğ-i-ni kur-mak için nasıl bir metin, ifade yöntem-i ve teknik (retorik) kullan-ıl-acağ-ı mesele-si. Merkez eksen-i ise her şey-den önce okur ruh-u-na etki et-mek-tir.
++ 文章|ぶんしょう|metin, yazı
++ 表現|ひょうげん|ifade, anlatım
++ 修辞|しゅうじ|retorik, söz sanatı
++ 使う|つかう|kullanmak|使う
++ 中心軸|ちゅうしんじく|merkez eksen
++ 働きかけ|はたらきかけ|etki etme, yönelme|働きかけ
+51 伝統的{でんとうてき}な修辞法{しゅうじほう}の分類{ぶんるい}だと「ことば」、「表現{ひょうげん}方法{ほうほう}」、「文体{ぶんたい}」…などと分{わ}けて考{かんが}えるのですが、漱石{そうせき}はその独自{どくじ}のやり方{かた}で組{く}み替{か}えて、二{ふた}つの比喩{ひゆ}と二{ふた}つの技法{ぎほう}に分類{ぶんるい}しました。
+= Geleneksel retorik sınıflandırma-sı-na göre "sözcük", "ifade yöntem-i", "üslup"… diye ayır-ıp düşün-ül-ür, ama Sōseki kendi-ne özgü yol-uyla bun-u yeni-den düzenle-yip iki tür eğretileme ve iki teknik olarak sınıflandır-dı.
++ 伝統的|でんとうてき|geleneksel
++ 修辞法|しゅうじほう|retorik, söz sanatları
++ 文体|ぶんたい|üslup, yazı tarzı
++ 分ける|わける|ayırmak, bölmek|分けて
++ 独自|どくじ|kendine özgü, özgün
++ やり方|やりかた|yol, yöntem|やり方
++ 組み替える|くみかえる|yeniden düzenlemek, değiştirmek|組み替えて
++ 比喩|ひゆ|eğretileme, benzetme, mecaz
++ 技法|ぎほう|teknik
+52 ① あるものを別{べつ}の何{なに}かに置{お}き換{か}えることによる比喩{ひゆ}
+= ① Bir şey-i başka bir şey-le yer değiştir-me-ye dayan-an mecaz
++ 置き換える|おきかえる|yerine koymak, yer değiştirmek|置き換える
+53 ② 連想{れんそう}を利用{りよう}してあるものを別{べつ}のものにつなげることによる比喩{ひゆ}
+= ② Çağrışım-dan yararlan-arak bir şey-i başka bir şey-e bağla-ma-ya dayan-an mecaz
++ 連想|れんそう|çağrışım
++ 利用|りよう|yararlanma, kullanma
+54 ③ 事実的{じじつてき}な描写{びょうしゃ}の技法{ぎほう}
+= ③ Olgusal betimleme teknik-i
++ 事実的|じじつてき|olgusal
++ 描写|びょうしゃ|betimleme, tasvir
+55 ④ 「語{かた}り」の技法{ぎほう}
+= ④ "Anlatı" teknik-i
++ 語り|かたり|anlatı, anlatım
+56 ここで注目{ちゅうもく}したいのは、④「語{かた}り」の技法{ぎほう}です。
+= Burada dikkat çek-mek iste-diğ-im, ④ "anlatı" teknik-i-dir.
++ 注目|ちゅうもく|dikkat, ilgi
+57 ここでの「語{かた}り」（ナラティブ・パースペクティブ)とは、「物語{ものがたり}がどの立場{たちば}から語{かた}られるか（見地{けんち}）」に焦点{しょうてん}を当{あ}て、「どのような人称{にんしょう}と視点{してん}を使{つか}ってその物語{ものがたり}が語{かた}られているか」を問題{もんだい}とするものです。
+= Buradaki "anlatı" (narrative perspective), "öykü-nün hangi konum-dan anlat-ıl-dığ-ı" (bakış açı-sı) üzerine odaklan-an ve "o öykü-nün hangi şahıs ve bakış açı-sı kullan-ıl-arak anlat-ıl-dığ-ı"-nı mesele edin-en bir şey-dir.
++ 立場|たちば|konum, tutum
++ 語る|かたる|anlatmak|語られる
++ 見地|けんち|görüş açısı
++ 焦点|しょうてん|odak (焦点を当てる: odaklanmak)
++ 当てる|あてる|yöneltmek, tutmak|当て
++ 人称|にんしょう|(dilbilgisinde) şahıs
++ 視点|してん|bakış açısı
++ 問題|もんだい|sorun, mesele
+58 「人称{にんしょう}」は、語{かた}り手{て}を誰{だれ}にするかです。「私{わたし}は」「僕{ぼく}は」「吾輩{わがはい}は」「余{よ}は」などであれば一人称{いちにんしょう}、「花子{はなこ}は」「ジョーは」「三四郎{さんしろう}は」「那美{なみ}は」などであれば三人称{さんにんしょう}による語{かた}りです。
+= "Şahıs", anlatıcı-yı kim yap-acağ-ın-dır. "Ben (watashi)", "ben (boku)", "ben (wagahai)", "ben (yo)" gibi-yse birinci şahıs; "Hanako", "Joe", "Sanshirō", "Nami" gibi-yse üçüncü şahıs-la anlatım-dır.
++ 語り手|かたりて|anlatıcı|語り手
++ 僕|ぼく|ben (erkek, samimi)
++ 吾輩|わがはい|ben (kibirli, eski üslup)
++ 余|よ|ben (eski, resmî)
++ 一人称|いちにんしょう|birinci şahıs
++ 三人称|さんにんしょう|üçüncü şahıs
+59 漱石{そうせき}は、近代{きんだい}小説{しょうせつ}の技法{ぎほう}を通{とお}しての「語{かた}り」の問題{もんだい}をかなり意識{いしき}していたようで、自分{じぶん}が書{か}くようになってからも「語{かた}り」に関{かん}する様々{さまざま}な技法{ぎほう}を試{こころ}みています。
+= Sōseki, modern roman teknik-ler-i aracılığıyla "anlatı" sorun-u-nun epeyce bilinc-i-nde ol-sa gerek; kendi-si yaz-ma-ya başla-dık-tan sonra da "anlatı"-yla ilgili çeşitli teknik-ler dene-miş-tir.
++ 意識|いしき|bilinç, farkında olma
++ 試みる|こころみる|denemek|試みて
+60 この「語{かた}り」の技法{ぎほう}は、映画{えいが}など、映像{えいぞう}の理論{りろん}と多{おお}くの部分{ぶぶん}で重{かさ}なっていますし、「視点{してん}」はいわばカメラです。
+= Bu "anlatı" teknik-i, sinema gibi görüntü kuram-lar-ı-yla pek çok nokta-da örtüş-ür; "bakış açı-sı" da adeta kamera-dır.
++ 映画|えいが|sinema, film
++ 映像|えいぞう|görüntü
++ 部分|ぶぶん|kısım, bölüm
++ 重なる|かさなる|üst üste gelmek, örtüşmek|重なって

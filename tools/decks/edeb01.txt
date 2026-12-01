@@ -1,0 +1,143 @@
+// Edebiyat bilimine giriş: ders okumaları. Cümleler kaynaklarından olduğu gibi alındı (başlıklar, eser listeleri, kaynakça ve İngilizce alıntı hariç).
+// 1–88: 「漱石も考えた」; 89–: 小野正嗣「文学を学ぶことの意味」(2011/6/17, 資料1).
+@ edeb1 Edebiyat 1 | 1–15. cümle
+// ── 漱石も考えた ──
+1 文学{ぶんがく}とは何{なに}か、文学{ぶんがく}を学{まな}ぶことは役{やく}にたつのか。文学{ぶんがく}の研究{けんきゅう}を通{とお}して何{なに}を得{え}ることができるのか。そもそもなぜ文学{ぶんがく}を学{まな}ぶのか。
+= Edebiyat ne-dir, edebiyat öğren-mek işe yar-ar mı? Edebiyat araştırma-sı yoluyla ne elde ed-ebil-ir-iz? Hem zaten neden edebiyat öğren-ir-iz?
++ 文学|ぶんがく|edebiyat
++ 学ぶ|まなぶ|öğrenmek, tahsil etmek|学ぶ
++ 役にたつ|やくにたつ|işe yaramak, faydalı olmak|役にたつ
++ 研究|けんきゅう|araştırma, inceleme
++ 通す|とおす|geçirmek (…を通して: …yoluyla)|通して
++ 得る|える|elde etmek, kazanmak|得る
+2 これまで何度{なんど}か作品{さくひん}として登場{とうじょう}してきた漱石{そうせき}もまた、この問{と}いを考{かんが}え続{つづ}けた一人{ひとり}です。
+= Şimdiye kadar birkaç kez eser olarak karşı-mız-a çık-mış ol-an Sōseki de bu soru-yu düşün-meye devam et-miş biri-dir.
++ 何度|なんど|kaç kez (何度か: birkaç kez)
++ 作品|さくひん|eser, yapıt
++ 登場|とうじょう|sahneye çıkma, ortaya çıkma
++ 漱石|そうせき|(Natsume) Sōseki
++ 問い|とい|soru|問い
++ 考える|かんがえる|düşünmek|考え
++ 続ける|つづける|sürdürmek (fiil+続ける: …maya devam etmek)|続け
+3 夏目{なつめ}漱石{そうせき}は、若{わか}い頃{ころ}から漢文{かんぶん}に親{した}しみ、自分{じぶん}で漢詩{かんし}を作{つく}ることができました。
+= Natsume Sōseki genç yaş-ların-dan beri kanbun-a (klasik Çince metin) aşina-ydı ve kendi-si kanshi (Çince şiir) yaz-abil-iyor-du.
++ 若い|わかい|genç|若い
++ 頃|ころ|zaman, sıra (若い頃: gençken)
++ 漢文|かんぶん|kanbun, klasik Çince metin
++ 親しむ|したしむ|aşina olmak, yakınlık duymak|親しみ
++ 自分|じぶん|kendi, kendisi
++ 漢詩|かんし|kanshi, Çince yazılmış şiir
++ 作る|つくる|yapmak; (şiir) yazmak|作る
+4 友人{ゆうじん}の正岡{まさおか}子規{しき}から俳句{はいく}の手{て}ほどきを受{う}けていて、東洋{とうよう}の詩歌{しいか}や文学{ぶんがく}に造詣{ぞうけい}が深{ふか}い人{ひと}でした。
+= Arkadaş-ı Masaoka Shiki-den haiku-nun temel-ler-i-ni öğren-miş-ti ve Doğu şiir-i-ne ve edebiyat-ı-na derin vukufiyet-i ol-an biri-ydi.
++ 友人|ゆうじん|arkadaş, dost
++ 正岡子規|まさおかしき|Masaoka Shiki (haiku şairi)|正岡子規
++ 俳句|はいく|haiku
++ 手ほどき|てほどき|ilk eğitim, temel bilgileri öğretme
++ 受ける|うける|almak, görmek|受け
++ 東洋|とうよう|Doğu, Asya
++ 詩歌|しいか|şiir, şiirler
++ 造詣|ぞうけい|derin bilgi, vukufiyet (造詣が深い: …de derin bilgi sahibi)
++ 深い|ふかい|derin|深い
+5 加{くわ}えて、東京{とうきょう}帝国{ていこく}大学{だいがく}文科{ぶんか}大学{だいがく}では英文{えいぶん}学科{がっか}に所属{しょぞく}し、英語{えいご}と言{い}うことばと、そのことばを駆使{くし}しながら生{う}み出{だ}される英文学{えいぶんがく}に深{ふか}く触{ふ}れることになりました。
+= Buna ek olarak, Tokyo İmparatorluk Üniversite-si Edebiyat Fakülte-si-nde İngiliz Edebiyat-ı bölüm-ü-ne bağlı ol-du ve İngilizce de-n-en dil-e ve o dil-i ustalıkla kullan-arak ortaya kon-an İngiliz edebiyat-ı-na derinden temas et-ti.
++ 加える|くわえる|eklemek (加えて: ayrıca, buna ek olarak)|加えて
++ 帝国|ていこく|imparatorluk
++ 大学|だいがく|üniversite
++ 文科|ぶんか|edebiyat/beşeri bilimler bölümü
++ 学科|がっか|bölüm (üniversitede)
++ 所属|しょぞく|bağlı olma, mensubiyet
++ 英語|えいご|İngilizce
++ 駆使|くし|ustalıkla kullanma
++ 生み出す|うみだす|ortaya çıkarmak, üretmek|生み出さ
++ 英文学|えいぶんがく|İngiliz edebiyatı|英文学#2
++ 触れる|ふれる|dokunmak, temas etmek|触れる
+6 イギリス留学{りゅうがく}中{ちゅう}には英語{えいご}を学{まな}ぶ中{なか}で、当時{とうじ}のヨーロッパで流行{りゅうこう}していた心理学{しんりがく}や歴史{れきし}、精神{せいしん}分析学{ぶんせきがく}、社会学{しゃかいがく}、文化{ぶんか}人類学{じんるいがく}など、様々{さまざま}な学問{がくもん}に触{ふ}れ、多{おお}くの文献{ぶんけん}を読{よ}みあさっています。
+= İngiltere-de-ki öğrenim-i sırasında İngilizce öğren-ir-ken, o zaman-ki Avrupa-da moda ol-an psikoloji, tarih, psikanaliz, sosyoloji, kültürel antropoloji gibi çeşitli bilim dal-lar-ı-yla tanış-ıp pek çok kaynak-ı didik didik oku-muş-tur.
++ 留学|りゅうがく|yurt dışında öğrenim
++ 当時|とうじ|o zaman, o dönem
++ 流行|りゅうこう|moda, yaygınlık
++ 心理学|しんりがく|psikoloji
++ 歴史|れきし|tarih
++ 精神分析学|せいしんぶんせきがく|psikanaliz|精神分析学
++ 社会学|しゃかいがく|sosyoloji
++ 文化人類学|ぶんかじんるいがく|kültürel antropoloji|文化人類学
++ 様々|さまざま|çeşitli, türlü türlü
++ 学問|がくもん|bilim, ilim
++ 文献|ぶんけん|kaynak, literatür
++ 読みあさる|よみあさる|(kitap) didik didik okumak, okuyup durmak|読みあさって
+7 当然{とうぜん}の成{な}り行{ゆ}きとして、大学{だいがく}・大学院{だいがくいん}在学{ざいがく}中{ちゅう}に突{つ}き当{あ}たった「文学{ぶんがく}とは何{なに}か」「文学{ぶんがく}を学{まな}ぶ意味{いみ}とは何{なに}か」という問{と}いに真{ま}っ向{こう}から向{む}き会{あ}わざるを得{え}なかったのであろう。
+= Doğal bir gidişat olarak, üniversite ve lisansüstü öğrenim-i sırasında karşılaş-tığ-ı "Edebiyat ne-dir?" ve "Edebiyat öğren-me-nin anlam-ı ne-dir?" soru-lar-ı-yla doğrudan yüzleş-mek zorunda kal-mış ol-sa gerek.
++ 当然|とうぜん|doğal, elbette
++ 成り行き|なりゆき|gidişat, olayların seyri
++ 大学院|だいがくいん|lisansüstü (yüksek lisans/doktora)
++ 在学|ざいがく|öğrenci olarak okulda bulunma
++ 突き当たる|つきあたる|(soruna) çarpmak, karşılaşmak|突き当たった
++ 意味|いみ|anlam
++ 真っ向|まっこう|tam karşı (真っ向から: doğrudan, açıkça)
++ 向き合う|むきあう|yüz yüze gelmek, yüzleşmek|向き会わ
+8 漱石{そうせき}が切実{せつじつ}に文学{ぶんがく}の正体{しょうたい}を求{もと}め続{つづ}けた理由{りゆう}がもう一{ひと}つある。
+= Sōseki-nin edebiyat-ın gerçek mahiyet-i-ni içtenlikle ara-maya devam et-me-si-nin bir neden-i daha var.
++ 切実|せつじつ|içten, can yakıcı, ciddi
++ 正体|しょうたい|asıl kimlik, gerçek mahiyet
++ 求める|もとめる|aramak, istemek|求め
++ 理由|りゆう|neden, sebep
+9 先{さき}に触{ふ}れたように、「文学{ぶんがく}がことばによる芸術{げいじゅつ}全般{ぜんぱん}」を指{さ}すこととなり、最{もっと}も新{あたら}しい学問{がくもん}として認{みと}められはじめたのは20世紀{せいき}初頭{しょとう}、漱石{そうせき}がイギリスに留学{りゅうがく}したのは1900年{ねん}、19世紀{せいき}最後{さいご}の年{とし}でした。
+= Daha önce değin-diğ-imiz gibi "edebiyat"-ın "dil-le yapıl-an sanat-ın tümü"-nü ifade et-me-ye başla-yıp en yeni bilim dal-ı olarak kabul gör-me-ye başla-dığ-ı zaman 20. yüzyıl-ın başlar-ı-ydı; Sōseki-nin İngiltere-ye öğrenim için git-tiğ-i yıl ise 1900, yani 19. yüzyıl-ın son yıl-ı-ydı.
++ 先に|さきに|daha önce|先に
++ 芸術|げいじゅつ|sanat
++ 全般|ぜんぱん|tümü, genel
++ 指す|さす|işaret etmek, ifade etmek|指す
++ 最も|もっとも|en|最も
++ 新しい|あたらしい|yeni|新しい
++ 認める|みとめる|kabul etmek, tanımak|認められ
++ 世紀|せいき|yüzyıl
++ 初頭|しょとう|başı, başlangıcı
++ 最後|さいご|son
+10 漱石{そうせき}の生{い}きた時代{じだい}、「文学{ぶんがく}とは何{なに}か」という問{と}いは、新{あたら}しい概念{がいねん}が成立{せいりつ}した時代{じだい}にふさわしい、最新{さいしん}のテーマだったのです。
+= Sōseki-nin yaşa-dığ-ı dönem-de "Edebiyat ne-dir?" soru-su, yeni bir kavram-ın ortaya çık-tığ-ı bir dönem-e yakış-an, en güncel konu-ydu.
++ 生きる|いきる|yaşamak|生き
++ 時代|じだい|dönem, çağ
++ 概念|がいねん|kavram
++ 成立|せいりつ|oluşma, kurulma, ortaya çıkma
++ 最新|さいしん|en yeni, en güncel
+11 漱石{そうせき}は留学{りゅうがく}中{ちゅう}に膨大{ぼうだい}な数{かず}の文献{ぶんけん}を読{よ}み、ノートをとり、「文学{ぶんがく}とは何{なに}か」に向{む}き合{あ}い、考{かんが}え続{つづ}けます。
+= Sōseki yurt dışı öğrenim-i sırasında muazzam sayı-da kaynak oku-r, not al-ır, "Edebiyat ne-dir?" soru-su-yla yüzleş-ir ve düşün-me-yi sürdür-ür.
++ 膨大|ぼうだい|muazzam, devasa
++ 数|かず|sayı
+12 そして、その成果{せいか}は、帰国{きこく}後{ご}、東京{とうきょう}帝国{ていこく}大学{だいがく}文科{ぶんか}大学{だいがく}英文{えいぶん}学科{がっか}で、「英文学{えいぶんがく}講義{こうぎ}」として約{やく}2年間{ねんかん}講義{こうぎ}され、1907年{ねん}(明治{めいじ}40年{ねん})「文学論{ぶんがくろん}」として出版{しゅっぱん}されました。
+= Ve bu çalışma-nın sonuç-lar-ı, yurda dön-üş-ün-den sonra Tokyo İmparatorluk Üniversite-si Edebiyat Fakülte-si İngiliz Edebiyat-ı bölüm-ü-nde "İngiliz Edebiyat-ı Ders-ler-i" olarak yaklaşık 2 yıl ders olarak anlat-ıl-dı ve 1907-de (Meiji 40) "Bungakuron" (Edebiyat Kuram-ı) adı-yla yayımla-n-dı.
++ 成果|せいか|sonuç, ürün, kazanım
++ 帰国|きこく|yurda dönüş
++ 講義|こうぎ|ders, konferans
++ 約|やく|yaklaşık
++ 明治|めいじ|Meiji dönemi (1868–1912)
++ 文学論|ぶんがくろん|edebiyat kuramı; Sōseki'nin "Bungakuron" eseri
++ 出版|しゅっぱん|yayımlama
+13 「文学論{ぶんがくろん}」はまさに、「文学{ぶんがく}とは何{なに}か」（漱石{そうせき}のことばでは、文学{ぶんがく}とはいかなるものぞ）と言{い}う問{と}いから始{はじ}まります。
+= "Bungakuron" tam da "Edebiyat ne-dir?" (Sōseki-nin söz-ler-i-yle "edebiyat nasıl bir şey-dir?") soru-su-yla başla-r.
++ 始まる|はじまる|başlamak|始まり
+14 それを考{かんが}える際{さい}の一{ひと}つの方法{ほうほう}として、人類{じんるい}が古代{こだい}から蓄積{ちくせき}してきたLiterature＝文献{ぶんけん}を「神話{しんわ}」「叙事詩{じょじし}」「叙情詩{じょじょうし}」「小説{しょうせつ}」といったジャンル（種類{しゅるい}・様式{ようしき}）に振{ふ}り分{わ}け、研究{けんきゅう}するというものがあります。
+= Bunu düşün-ür-ken kullan-ıl-an yöntem-ler-den biri, insanlığ-ın eski çağ-lar-dan beri biriktir-diğ-i Literature = yazılı kaynak-lar-ı "mit", "destan", "lirik şiir", "roman" gibi tür-ler-e (çeşit, biçim) ayır-ıp incele-mek-tir.
++ 際|さい|…ırken, …dığı zaman
++ 方法|ほうほう|yöntem
++ 人類|じんるい|insanlık
++ 古代|こだい|eski çağ, antik dönem
++ 蓄積|ちくせき|biriktirme, birikim
++ 神話|しんわ|mit, mitoloji
++ 叙事詩|じょじし|destan, epik şiir
++ 叙情詩|じょじょうし|lirik şiir
++ 小説|しょうせつ|roman, öykü
++ 種類|しゅるい|tür, çeşit
++ 様式|ようしき|biçim, üslup
++ 振り分ける|ふりわける|ayırmak, dağıtmak, sınıflamak|振り分け
+15 けれども漱石{そうせき}はそうしませんでした。作品{さくひん}を読{よ}んだときに読者{どくしゃ}が感{かん}じるもの、つまり作品{さくひん}によって引{ひ}き起{お}こされる人間{にんげん}の情緒{じょうちょ}、読者{どくしゃ}の心理{しんり}状態{じょうたい}に着目{ちゃくもく}したのです。
+= Ama Sōseki öyle yap-ma-dı. Eser-i oku-duğ-u-muz-da okur-un hisset-tiğ-i şey-e, yani eser-in uyandır-dığ-ı insan duygu-lar-ı-na, okur-un ruh hal-i-ne dikkat-i-ni ver-di.
++ 読者|どくしゃ|okur
++ 感じる|かんじる|hissetmek|感じる
++ 引き起こす|ひきおこす|yol açmak, uyandırmak|引き起こさ
++ 人間|にんげん|insan
++ 情緒|じょうちょ|duygu, his
++ 心理|しんり|ruh hali, psikoloji
++ 状態|じょうたい|durum, hal
++ 着目|ちゃくもく|dikkat etme, odaklanma

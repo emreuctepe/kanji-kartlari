@@ -73,9 +73,15 @@
       FIRST[lo] = makeFolder('kai' + g, '第' + lo + (lo === hi ? '' : '–' + hi) + '回', kids);
     });
   })();
+  // Edebiyat bilimine giriş: 15 cümlelik mini desteler (edebNN) tek klasörde
+  var EDEB = makeFolder('edebf', 'Edebiyat bilimine giriş', DECKS.filter(function (d) { return /^edeb\d+$/.test(d.id); })
+    .sort(function (a, b) { return +a.id.slice(4) - +b.id.slice(4); }));
   var HOME = (JLPT ? [JLPT] : []).concat(WAKAKO ? [WAKAKO] : []);
   DECKS.forEach(function (d) {
-    if (PARENT[d.id]) { if (FIRST[d.id] && PARENT[d.id] === FIRST[d.id]) HOME.push(FIRST[d.id]); }
+    if (PARENT[d.id]) {
+      if (FIRST[d.id] && PARENT[d.id] === FIRST[d.id]) HOME.push(FIRST[d.id]);
+      if (d.id === 'edeb1') HOME.push(EDEB);
+    }
     else HOME.push(d);
   });
   // kilit sırası: ana listede yukarıdan aşağı, klasörün içindekiler kendi sırasıyla; JLPT kendi zinciri (ana listeyi kilitlemez)
