@@ -76,11 +76,15 @@
   // Edebiyat bilimine giriş: 15 cümlelik mini desteler (edebNN) tek klasörde
   var EDEB = makeFolder('edebf', 'Edebiyat bilimine giriş', DECKS.filter(function (d) { return /^edeb\d+$/.test(d.id); })
     .sort(function (a, b) { return +a.id.slice(4) - +b.id.slice(4); }));
+  // Japon edebiyatına giriş: 日本文学の流れ dönem desteleri (jedebN)
+  var JEDEB = makeFolder('jedebf', 'Japon edebiyatına giriş', DECKS.filter(function (d) { return /^jedeb\d+$/.test(d.id); })
+    .sort(function (a, b) { return +a.id.slice(5) - +b.id.slice(5); }));
   var HOME = (JLPT ? [JLPT] : []).concat(WAKAKO ? [WAKAKO] : []);
   DECKS.forEach(function (d) {
     if (PARENT[d.id]) {
       if (FIRST[d.id] && PARENT[d.id] === FIRST[d.id]) HOME.push(FIRST[d.id]);
       if (d.id === 'edeb1') HOME.push(EDEB);
+      if (d.id === 'jedeb1') HOME.push(JEDEB);
     }
     else HOME.push(d);
   });

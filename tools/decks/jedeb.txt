@@ -1,6 +1,6 @@
-// Edebiyat bilimine giriş: 「日本文学の流れ」 (付録 14–18, s. 35–40). Dönem dönem mini desteler (en fazla 15 cümle).
+// Japon edebiyatına giriş: 「日本文学の流れ」 (付録 14–18, s. 35–40). Dönem dönem mini desteler (en fazla 15 cümle).
 // Cümleler taranmış metinden olduğu gibi alındı (başlıklar ve "文学史年表を読む手がかりにしよう" hariç); kaynaktaki furigana korundu, eksikler eklendi.
-@ edeb14 奈良時代まで | 日本文学の流れ · 1–6. cümle
+@ jedeb1 奈良時代まで | 日本文学の流れ · 1–6. cümle
 1 わたしたちの祖先{そせん}が文明{ぶんめい}への歩{あゆ}みを始{はじ}めるとともに、文学{ぶんがく}の歴史{れきし}もその幕{まく}を開{あ}ける。
 = Ata-lar-ımız uygarlığ-a doğru yürüyüş-e başla-dık-ça, edebiyat-ın tarih-i de perde-sin-i aç-ar.
 + 祖先|そせん|ata, cet
@@ -65,7 +65,7 @@
 + 母体|ぼたい|ana gövde, temel
 + なす|なす|oluşturmak|なす
 
-@ edeb15 平安時代 1 | 日本文学の流れ · 7–14. cümle
+@ jedeb2 平安時代 1 | 日本文学の流れ · 7–14. cümle
 7 ほぼ四世紀{よんせいき}にわたって平安京{へいあんきょう}に栄{さか}えた貴族{きぞく}の文学{ぶんがく}である。
 = Aşağı yukarı dört yüzyıl boyunca Heian-kyō'da gelişip serpil-en aristokrasi-nin edebiyat-ı-dır.
 + にわたって|にわたって|boyunca
@@ -115,7 +115,7 @@
 + 栄花物語|えいがものがたり|Eiga Monogatari
 + 大鏡|おおかがみ|Ōkagami (Büyük Ayna)
 
-@ edeb16 平安時代 2 | 日本文学の流れ · 15–22. cümle
+@ jedeb3 平安時代 2 | 日本文学の流れ · 15–22. cümle
 15 これは、伝統的{でんとうてき}な物語{ものがたり}の世界{せかい}から抜{ぬ}け出{で}た、新{あたら}しいものの誕生{たんじょう}と言{い}える。
 = Bu, geleneksel monogatari dünya-sı-ndan sıyrıl-mış yeni bir şey-in doğuş-u de-n-ebil-ir.
 + 伝統的|でんとうてき|geleneksel
@@ -170,7 +170,7 @@
 + 各種|かくしゅ|çeşitli türler
 + 特色|とくしょく|özellik, ayırt edici nitelik
 
-@ edeb17 鎌倉・室町時代 | 日本文学の流れ · 23–36. cümle
+@ jedeb4 鎌倉・室町時代 | 日本文学の流れ · 23–36. cümle
 23 鎌倉{かまくら}幕府{ばくふ}の開始{かいし}から約{やく}四世紀{よんせいき}にわたる時代{じだい}の文学{ぶんがく}である。
 = Kamakura şogunluğu-nun başlangıc-ı-ndan itibaren yaklaşık dört yüzyıl-a yayıl-an dönem-in edebiyat-ı-dır.
 + 鎌倉|かまくら|Kamakura
@@ -269,7 +269,7 @@
 + 同時|どうじ|aynı zamanda
 + 成長|せいちょう|büyüme, gelişme
 
-@ edeb18 江戸時代 | 日本文学の流れ · 37–47. cümle
+@ jedeb5 江戸時代 | 日本文学の流れ · 37–47. cümle
 37 徳川{とくがわ}幕府{ばくふ}の統治下{とうちか}、約{やく}三世紀{さんせいき}にわたるこの時代{じだい}は、経済的{けいざいてき}に実力{じつりょく}を持{も}った町人{ちょうにん}階級{かいきゅう}の台頭{たいとう}で特色{とくしょく}づけられる。
 = Tokugawa şogunluğu yönetim-i altın-da yaklaşık üç yüzyıl süren bu dönem, ekonomik güç kazan-mış kent-li tüccar sınıf-ı-nın yükseliş-i-yle belirgin-leş-ir.
 + 徳川|とくがわ|Tokugawa
@@ -346,7 +346,7 @@
 + 現実性|げんじつせい|gerçekçilik
 + 人間性|にんげんせい|insanlık, insan doğası
 
-@ edeb19 明治時代 | 日本文学の流れ · 48–62. cümle
+@ jedeb6 明治時代 | 日本文学の流れ · 48–62. cümle
 48 明治{めいじ}維新{いしん}によって新{あたら}しい時代{じだい}が始{はじ}まると、西洋{せいよう}文化{ぶんか}に刺激{しげき}されて、明治{めいじ}時代{じだい}の文学{ぶんがく}が新{あたら}しい展開{てんかい}を見{み}せてくる。
 = Meiji Restorasyon-u ile yeni bir dönem başla-yınca, Batı kültür-ü-nden etkilen-en Meiji edebiyat-ı yeni bir açılım göster-me-ye başla-r.
 + 明治維新|めいじいしん|Meiji Restorasyonu (1868)
@@ -468,7 +468,7 @@
 + 本質|ほんしつ|öz
 + 探求|たんきゅう|araştırma, arayış
 
-@ edeb20 大正時代 | 日本文学の流れ · 63–71. cümle
+@ jedeb7 大正時代 | 日本文学の流れ · 63–71. cümle
 63 前代{ぜんだい}を受{う}け、いよいよ深{ふか}くヨーロッパ文化{ぶんか}を吸収{きゅうしゅう}し、二十世紀{にじゅっせいき}の文学{ぶんがく}として花{はな}を開{ひら}くのが、大正{たいしょう}時代{じだい}の文学{ぶんがく}である。
 = Önceki dönem-i devral-ıp Avrupa kültür-ü-nü iyice derin-den özümse-yerek 20. yüzyıl edebiyat-ı olarak çiçek aç-an, Taishō dönem-i edebiyat-ı-dır.
 + 吸収|きゅうしゅう|emme, özümseme
