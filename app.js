@@ -114,8 +114,54 @@
   function lsGet(k, def) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : def; } catch (e) { return def; } }
   function lsSet(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; } }
 
-  var prefs = Object.assign({ ctx: true, shuffle: true, lock: false, recent: false, sentSort: 'abc', goal: 20 }, lsGet('kk.prefs', {}));
+  var prefs = Object.assign({ ctx: true, shuffle: true, lock: false, recent: false, rfont: false, sentSort: 'abc', goal: 20 }, lsGet('kk.prefs', {}));
   function savePrefs() { lsSet('kk.prefs', prefs); }
+
+  // ---------- rastgele font ----------
+  // Japonya'da yaygın 10 yazı tipi (Google Fonts). Açıkken her oturumda kartların Japonca metni bunlardan biriyle
+  // gösterilir; amaç kanjiyi farklı biçimlerde de tanıyabilmek. Yalnızca seçilen fontun CSS'i yüklenir, tarayıcı da
+  // yalnızca gereken karakter parçalarını indirir (service worker saklar, sonra internetsiz de çalışır).
+  var FONTS = [
+    { f: 'Noto Sans JP', q: 'Noto+Sans+JP:wght@400;700', k: 'gotik' },
+    { f: 'Noto Serif JP', q: 'Noto+Serif+JP:wght@400;700', k: 'mincho' },
+    { f: 'BIZ UDPGothic', q: 'BIZ+UDPGothic:wght@400;700', k: 'UD gotik' },
+    { f: 'BIZ UDPMincho', q: 'BIZ+UDPMincho:wght@400;700', k: 'UD mincho' },
+    { f: 'Zen Kaku Gothic New', q: 'Zen+Kaku+Gothic+New:wght@400;700', k: 'gotik' },
+    { f: 'Shippori Mincho', q: 'Shippori+Mincho:wght@500;700', k: 'mincho' },
+    { f: 'M PLUS Rounded 1c', q: 'M+PLUS+Rounded+1c:wght@400;700', k: 'yuvarlak gotik' },
+    { f: 'Klee One', q: 'Klee+One:wght@400;600', k: 'ders kitabı / el yazısı' },
+    { f: 'Yuji Syuku', q: 'Yuji+Syuku', k: 'fırça' },
+    { f: 'Yomogi', q: 'Yomogi', k: 'kalem el yazısı' }
+  ];
+  var fontLoaded = {}, nextFont = null, lastFont = lsGet('kk.font', null);
+  function loadFont(ft) {
+    if (!ft || fontLoaded[ft.f]) return;
+    fontLoaded[ft.f] = true;
+    var l = document.createElement('link');
+    l.rel = 'stylesheet'; l.crossOrigin = 'anonymous';
+    l.href = 'https://fonts.googleapis.com/css2?family=' + ft.q + '&display=swap';
+    document.head.appendChild(l);
+  }
+  // bir sonraki oturumun fontu önceden seçilip CSS'i yüklenir; son kullanılan font art arda gelmez
+  function pickNextFont() {
+    var pool = FONTS.filter(function (x) { return x.f !== lastFont; });
+    nextFont = pool[Math.floor(Math.random() * pool.length)];
+    loadFont(nextFont);
+  }
+  function takeFont() {
+    if (!prefs.rfont) return null;
+    if (!nextFont) pickNextFont();
+    var ft = nextFont;
+    lastFont = ft.f; lsSet('kk.font', ft.f);
+    pickNextFont();
+    return ft;
+  }
+  function fontAttrs(v) {
+    return v.font ? ' rf" style="--font-study:\'' + v.font.f + '\', var(--font-kanji)' : '';
+  }
+  function fontTag(v) {
+    return v.font ? '<span class="fontname" title="Bu oturumun yazı tipi">' + esc(v.font.f) + ' · ' + v.font.k + '</span>' : '';
+  }
 
   // sessions: id -> {t0, k:[cardKey], e:[[dtMs, keyIndex, 1|0, responseMs, extraShown, redWeight?]]}
   var sessions = new Map();
@@ -337,6 +383,7 @@
     else if (view.name === 'review') renderReview();
   }
 
+  var settingsOpen = false;
   function renderHome() {
     var tot = { g: 0, y: 0, r: 0, n: 0 }, presses = { g: 0, r: 0 };
     WORDS.forEach(function (w, gk) { tot[status(gk)]++; var s = stats.get(gk); if (s) { presses.g += s.g; presses.r += s.r; } });
@@ -352,13 +399,19 @@
       '<div class="stat"><b>' + (loading ? '…' : (presses.g + presses.r)) + '</b><span>Toplam basış</span></div></div>';
     h += streakHTML();
     h += '<div class="toolbar">' +
+      '<button class="btn" id="settings-btn" aria-expanded="' + settingsOpen + '" aria-controls="settings">⚙ Ayarlar</button>' +
+      '<span class="spacer"></span>' +
+      '<button class="btn" id="dl">JSON indir</button>' +
+      '<input type="file" id="ul-file" class="vh"><label class="btn" for="ul-file">JSON yükle</label>' +
+      '<div class="settings" id="settings"' + (settingsOpen ? '' : ' hidden') + '>' +
       '<label class="toggle"><input type="checkbox" id="opt-shuffle"' + (prefs.shuffle ? ' checked' : '') + '> Karıştır</label>' +
       '<label class="toggle"><input type="checkbox" id="opt-ctx"' + (prefs.ctx ? ' checked' : '') + '> Ön yüzde cümle</label>' +
       '<label class="toggle" title="Desteler sırayla açılır: bir destenin tamamı yeşil olunca sıradaki açılır"><input type="checkbox" id="opt-lock"' + (prefs.lock ? ' checked' : '') + '> Kilit</label>' +
+      '<label class="toggle" title="Her oturumda kartlardaki Japonca metin 10 yaygın yazı tipinden biriyle gösterilir"><input type="checkbox" id="opt-rfont"' + (prefs.rfont ? ' checked' : '') + '> Rastgele font</label>' +
       '<label class="toggle" title="Desteleri ve klasörlerin içini en son çalışılandan eskiye sıralar"><input type="checkbox" id="opt-recent"' + (prefs.recent ? ' checked' : '') + '> Son çalışılan üstte</label>' +
-      '<span class="spacer"></span>' +
-      '<button class="btn" id="dl">JSON indir</button>' +
-      '<input type="file" id="ul-file" class="vh"><label class="btn" for="ul-file">JSON yükle</label></div>';
+      '<p class="fonts">Rastgele font açıkken her deste açılışında kartlar şu yazı tiplerinden biriyle gösterilir: ' +
+      FONTS.map(function (x) { return esc(x.f) + ' (' + x.k + ')'; }).join(', ') + '.</p>' +
+      '</div></div>';
     h += '<div class="legend"><span><i class="dot g"></i>Öğrendim (son ✓, ✓ &gt; ✗)</span><span><i class="dot y"></i>Kısmen (son ✓, ✓ ≤ ✗)</span><span><i class="dot r"></i>Öğrenemedim</span><span><i class="dot n"></i>Yeni</span></div>';
     var rk = loading ? [] : reviewKeys();
     h += '<ul class="decks"><li><button class="deck" id="rev" style="border-color:var(--bad)"' + (rk.length ? '' : ' disabled') + '>' +
@@ -377,6 +430,16 @@
     if (revBtn) revBtn.addEventListener('click', startReview);
     bindDecks();
     bindStreak();
+    document.getElementById('settings-btn').addEventListener('click', function (e) {
+      settingsOpen = !settingsOpen;
+      e.currentTarget.setAttribute('aria-expanded', settingsOpen);
+      document.getElementById('settings').hidden = !settingsOpen;
+    });
+    document.getElementById('opt-rfont').addEventListener('change', function (e) {
+      prefs.rfont = e.target.checked; savePrefs();
+      if (prefs.rfont) { pickNextFont(); toast('Rastgele font açık · her deste açılışında farklı bir yazı tipi'); }
+    });
+    if (prefs.rfont && !nextFont) pickNextFont();
     document.getElementById('opt-shuffle').addEventListener('change', function (e) { prefs.shuffle = e.target.checked; savePrefs(); });
     document.getElementById('opt-ctx').addEventListener('change', function (e) { prefs.ctx = e.target.checked; savePrefs(); });
     document.getElementById('opt-lock').addEventListener('change', function (e) {
@@ -632,7 +695,7 @@
     if (!cards.length) return;
     var q = cards.slice();
     if (prefs.shuffle) shuffle(q);
-    go({ name: 'study', deck: d, queue: q.slice(0, ROUND_MAX), pos: 0, flipped: false, shownAt: Date.now(), hist: [], g: 0, r: 0 });
+    go({ name: 'study', deck: d, queue: q.slice(0, ROUND_MAX), pos: 0, flipped: false, shownAt: Date.now(), hist: [], g: 0, r: 0, font: takeFont() });
   }
   function endRound(v, early, lastW) {
     flushNow();
@@ -662,12 +725,12 @@
   function renderStudy() {
     var v = view, d0 = v.deck, card = v.queue[v.pos], d = card.deck;
     var o = card.occ[0];
-    var h = '<div class="study">';
+    var h = '<div class="study' + fontAttrs(v) + '">';
     h += '<div class="studytop"><button class="iconbtn" id="quit" aria-label="Desteye dön">✕</button>' +
       '<span class="title">' + esc(d0.title) + '</span><span class="muted tnum">' + (v.pos + 1) + ' / ' + v.queue.length + '</span>' +
       '<span class="spacer"></span><span class="tally"><span class="g">✓ ' + v.g + '</span><span class="r">✗ ' + v.r + '</span></span>' +
       '<button class="iconbtn" id="undo"' + (v.hist.length ? '' : ' disabled') + ' title="Son cevabı geri al">↶ Geri al</button></div>';
-    h += '<div class="progress"><i style="width:' + (v.pos / v.queue.length * 100) + '%"></i></div>';
+    h += '<div class="progress"><i style="width:' + (v.pos / v.queue.length * 100) + '%"></i></div>' + fontTag(v);
     h += '<div class="card' + (v.flipped ? ' revealed' : '') + '" id="card"' + (v.flipped ? '' : ' role="button" tabindex="0" aria-label="Cevabı göster"') + '>';
     h += '<div class="front"><div class="bigword" lang="ja">' + esc(card.w) + '</div>';
     if (!v.flipped) {
@@ -717,16 +780,16 @@
   function startReview() {
     var ks = shuffle(reviewKeys()).slice(0, ROUND_MAX);
     if (!ks.length) return;
-    go({ name: 'review', queue: ks.map(function (gk) { return CARD.get(WORDS.get(gk).decks[0] + '/' + gk); }), pos: 0, flipped: false });
+    go({ name: 'review', queue: ks.map(function (gk) { return CARD.get(WORDS.get(gk).decks[0] + '/' + gk); }), pos: 0, flipped: false, font: takeFont() });
   }
   function renderReview() {
     var v = view, card = v.queue[v.pos], d = card.deck, o = card.occ[0], s = stats.get(card.gk);
     var homes = WORDS.get(card.gk).decks.map(function (id) { return deckById(id).title; }).join(', ');
-    var h = '<div class="study">';
+    var h = '<div class="study' + fontAttrs(v) + '">';
     h += '<div class="studytop"><button class="iconbtn" id="rquit" aria-label="Bölümlere dön">✕</button>' +
       '<span class="title">Ortak tekrar</span><span class="muted tnum">' + (v.pos + 1) + ' / ' + v.queue.length + '</span>' +
       '<span class="spacer"></span><span class="tally"><span class="r">✗ ' + (s ? s.r : 0) + '</span></span></div>';
-    h += '<div class="progress"><i style="width:' + (v.pos / v.queue.length * 100) + '%"></i></div>';
+    h += '<div class="progress"><i style="width:' + (v.pos / v.queue.length * 100) + '%"></i></div>' + fontTag(v);
     h += '<div class="card' + (v.flipped ? ' revealed' : '') + '" id="rcard"' + (v.flipped ? '' : ' role="button" tabindex="0" aria-label="Cevabı göster"') + '>';
     h += '<div class="front"><div class="bigword" lang="ja">' + esc(card.w) + '</div>';
     if (!v.flipped) {
