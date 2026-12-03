@@ -219,3 +219,18 @@ ruby { ruby-position: over; } rt { font-size: .55em; color: var(--ruby); letter-
   .summary { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* günlük çalışma / streak */
+.streak { background: var(--surface); border: 1px solid var(--rule); border-radius: 10px; padding: .7rem .8rem .75rem; margin: 0 0 .8rem; }
+.streak-top { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4rem 1rem; margin-bottom: .5rem; }
+.streak-n { font-size: 1.05rem; } .streak-n b { font-size: 1.3rem; font-weight: 600; }
+.streak-n.off { filter: grayscale(1); opacity: .6; }
+.streak-today { color: var(--muted); font-size: .9rem; } .streak-today b { color: var(--text); font-weight: 600; }
+.streak-goal { margin-left: auto; font-size: .82rem; color: var(--muted); display: inline-flex; align-items: center; gap: .35rem; }
+.streak-goal select { font: inherit; color: var(--text); background: var(--chip); border: 1px solid var(--rule); border-radius: 6px; padding: .1rem .3rem; }
+.streak-bar { margin-bottom: .6rem; }
+.days { display: grid; grid-template-columns: repeat(14, minmax(0, 1fr)); gap: 4px; }
+.day { aspect-ratio: 1; max-height: 28px; border-radius: 4px; border: 1px solid var(--rule); background: transparent; padding: 0; cursor: pointer; }
+.day.part { background: color-mix(in srgb, var(--good) 35%, transparent); border-color: transparent; }
+.day.full { background: var(--good); border-color: var(--good); }
+.day.today { outline: 2px solid var(--text); outline-offset: 1px; }

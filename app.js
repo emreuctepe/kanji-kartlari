@@ -110,7 +110,7 @@
   function lsGet(k, def) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : def; } catch (e) { return def; } }
   function lsSet(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; } }
 
-  var prefs = Object.assign({ ctx: true, shuffle: true, lock: false, recent: false, sentSort: 'abc' }, lsGet('kk.prefs', {}));
+  var prefs = Object.assign({ ctx: true, shuffle: true, lock: false, recent: false, sentSort: 'abc', goal: 20 }, lsGet('kk.prefs', {}));
   function savePrefs() { lsSet('kk.prefs', prefs); }
 
   // sessions: id -> {t0, k:[cardKey], e:[[dtMs, keyIndex, 1|0, responseMs, extraShown, redWeight?]]}
@@ -346,6 +346,7 @@
       '<div class="stat r"><b>' + (loading ? '…' : tot.r) + '</b><span>Öğrenemedim</span></div>' +
       '<div class="stat"><b>' + (loading ? '…' : tot.n) + '</b><span>Yeni</span></div>' +
       '<div class="stat"><b>' + (loading ? '…' : (presses.g + presses.r)) + '</b><span>Toplam basış</span></div></div>';
+    h += streakHTML();
     h += '<div class="toolbar">' +
       '<label class="toggle"><input type="checkbox" id="opt-shuffle"' + (prefs.shuffle ? ' checked' : '') + '> Karıştır</label>' +
       '<label class="toggle"><input type="checkbox" id="opt-ctx"' + (prefs.ctx ? ' checked' : '') + '> Ön yüzde cümle</label>' +
@@ -371,6 +372,7 @@
     var revBtn = document.getElementById('rev');
     if (revBtn) revBtn.addEventListener('click', startReview);
     bindDecks();
+    bindStreak();
     document.getElementById('opt-shuffle').addEventListener('change', function (e) { prefs.shuffle = e.target.checked; savePrefs(); });
     document.getElementById('opt-ctx').addEventListener('change', function (e) { prefs.ctx = e.target.checked; savePrefs(); });
     document.getElementById('opt-lock').addEventListener('change', function (e) {
@@ -387,6 +389,61 @@
     var ul = document.getElementById('ul-file');
     ul.addEventListener('change', function () { if (ul.files[0]) importFile(ul.files[0]); ul.value = ''; });
   }
+  // ---------- günlük çalışma (streak) ----------
+  // Aktif süre basışlardan ölçülür: ardışık iki basış arası en fazla GAP_CAP sayılır, daha uzun boşluk mola demektir
+  // (o zaman yalnızca kartın ekranda kaldığı süre, yine en fazla GAP_CAP). Gün 04:00'te başlar.
+  var GAP_CAP = 90000, DAY_SHIFT = 4 * 3600000, STRIP_DAYS = 14;
+  function dayKey(t) { var d = new Date(t - DAY_SHIFT); return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate(); }
+  function dayLabel(t) { var d = new Date(t - DAY_SHIFT); return d.toLocaleDateString('tr-TR', { day: 'numeric', month: 'short', weekday: 'short' }); }
+  // Ortak tekrar basışları kart istatistiğine yazılmaz; yalnızca süre için zaman damgası tutulur
+  function pingActivity() {
+    var p = lsGet('kk.ping', []), now = Date.now();
+    p.push(now);
+    lsSet('kk.ping', p.filter(function (t) { return now - t < 400 * 86400000; }));
+  }
+  function dailyActivity() {
+    var pts = allEvents().map(function (ev) { return { t: ev.t, ms: ev.ms }; });
+    lsGet('kk.ping', []).forEach(function (t) { pts.push({ t: t, ms: 15000 }); });
+    pts.sort(function (a, b) { return a.t - b.t; });
+    var days = {}, prev = 0;
+    pts.forEach(function (p) {
+      var gap = p.t - prev, k = dayKey(p.t);
+      var d = days[k] || (days[k] = { ms: 0, n: 0 });
+      d.ms += gap <= GAP_CAP ? gap : Math.min(p.ms || 0, GAP_CAP);
+      d.n++; prev = p.t;
+    });
+    return days;
+  }
+  function streakHTML() {
+    if (!store.ready) return '';
+    var goal = prefs.goal * 60000, days = dailyActivity(), now = Date.now();
+    function at(i) { return days[dayKey(now - i * 86400000)] || { ms: 0, n: 0 }; }
+    var today = at(0), streak = today.ms >= goal ? 1 : 0;
+    for (var i = 1; at(i).ms >= goal; i++) streak++;
+    var min = Math.floor(today.ms / 60000), pct = Math.min(100, today.ms / goal * 100);
+    var h = '<div class="streak"><div class="streak-top">' +
+      '<span class="streak-n' + (streak ? '' : ' off') + '">🔥 <b class="tnum">' + streak + '</b> gün</span>' +
+      '<span class="streak-today tnum">Bugün <b>' + min + '</b> / ' + prefs.goal + ' dk' + (today.ms >= goal ? ' ✓' : '') + '</span>' +
+      '<label class="streak-goal">Hedef <select id="opt-goal">' + [10, 15, 20, 30, 45, 60].map(function (g) {
+        return '<option value="' + g + '"' + (g === prefs.goal ? ' selected' : '') + '>' + g + ' dk</option>';
+      }).join('') + '</select></label></div>';
+    h += '<div class="bar streak-bar"><i class="bg" style="width:' + pct + '%"></i></div><div class="days">';
+    for (var j = STRIP_DAYS - 1; j >= 0; j--) {
+      var d = at(j), t = now - j * 86400000, cls = d.ms >= goal ? 'full' : d.ms >= 60000 ? 'part' : '';
+      var info = dayLabel(t) + ' · ' + Math.round(d.ms / 60000) + ' dk · ' + d.n + ' basış';
+      h += '<button class="day ' + cls + (j === 0 ? ' today' : '') + '" data-info="' + esc(info) + '" aria-label="' + esc(info) + '"></button>';
+    }
+    h += '</div></div>';
+    return h;
+  }
+  function bindStreak() {
+    var sel = document.getElementById('opt-goal');
+    if (sel) sel.addEventListener('change', function () { prefs.goal = +sel.value; savePrefs(); render(); });
+    Array.prototype.forEach.call(document.querySelectorAll('.day'), function (b) {
+      b.addEventListener('click', function () { toast(b.getAttribute('data-info')); });
+    });
+  }
+
   function storageNote() {
     if (!store.ready) return 'İlerleme yükleniyor…';
     return 'Her basış bu tarayıcıda saklanıyor. Başka cihaza taşımak için burada JSON indir, orada JSON yükle; aynı basışlar iki kez sayılmaz. Kart durumu kelimenin son cevabıdır, bir kelime birden çok bölümde geçiyorsa durumu hepsinde ortaktır. Öğrenilmiş (yeşil) bir kelimeye ✗ basarsan ' + FORGOT_W + ' kırmızı sayılır. Kilit açıkken Ortak tekrar, オノマトペ, ことわざ, 慣用句, Tatoeba, Tüm kelimeler ve Tüm cümleler hep açıktır; JLPT ve preply desteleri kendi içinde sırayla açılır, diğer destelerin kilidini etkilemez.';
@@ -703,6 +760,7 @@
   function revFlip() { if (view.name !== 'review' || view.flipped) return; view.flipped = true; renderReview(); }
   function revNext() {
     var v = view; if (v.name !== 'review') return;
+    pingActivity();
     if (v.pos + 1 >= v.queue.length) { go({ name: 'home' }); toast('Ortak tekrar bitti'); return; }
     v.pos++; v.flipped = false; renderReview(); window.scrollTo(0, 0);
   }
