@@ -110,7 +110,7 @@
   function lsGet(k, def) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : def; } catch (e) { return def; } }
   function lsSet(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; } }
 
-  var prefs = Object.assign({ ctx: true, shuffle: true, lock: false, sentSort: 'abc' }, lsGet('kk.prefs', {}));
+  var prefs = Object.assign({ ctx: true, shuffle: true, lock: false, recent: false, sentSort: 'abc' }, lsGet('kk.prefs', {}));
   function savePrefs() { lsSet('kk.prefs', prefs); }
 
   // sessions: id -> {t0, k:[cardKey], e:[[dtMs, keyIndex, 1|0, responseMs, extraShown, redWeight?]]}
@@ -125,6 +125,7 @@
 
   // ---------- stats ----------
   var stats = new Map(); // gk -> {g, r, last, lastAt, firstAt, byDeck:{}}
+  var deckLast = {};     // deckId -> son basışın zamanı
   function allEvents() {
     var out = [];
     function push(s) {
@@ -145,7 +146,7 @@
     return ds.length ? ds[0] : deckId;
   }
   function recompute() {
-    stats = new Map();
+    stats = new Map(); deckLast = {};
     allEvents().forEach(function (ev) {
       var slash = ev.ck.indexOf('/');
       var gk = ev.ck.slice(slash + 1), deckId = liveDeckId(ev.ck.slice(0, slash), gk);
@@ -154,7 +155,16 @@
       var bd = s.byDeck[deckId] || (s.byDeck[deckId] = { g: 0, r: 0 });
       if (ev.res) { s.g++; bd.g++; } else { s.r += ev.w; bd.r += ev.w; }
       s.last = ev.res ? 'g' : 'r'; s.lastAt = ev.t;
+      if (!(deckLast[deckId] >= ev.t)) deckLast[deckId] = ev.t;
     });
+  }
+  // "Son çalışılan" açıkken listeler son çalışılandan eskiye sıralanır (klasör: içindeki en son çalışılan deste);
+  // hiç çalışılmamışlar sona, kendi sıralarıyla. Kilit sırası bundan etkilenmez.
+  function lastStudied(x) { return leaves(x).reduce(function (m, d) { return Math.max(m, deckLast[d.id] || 0); }, 0); }
+  function byRecent(list) {
+    if (!prefs.recent) return list;
+    return list.map(function (x, i) { return { x: x, i: i, t: lastStudied(x) }; })
+      .sort(function (a, b) { return b.t - a.t || a.i - b.i; }).map(function (o) { return o.x; });
   }
   // green last answer only counts as learned once ✓ outnumber ✗; otherwise it is 'y' (kısmen)
   function status(gk) { var s = stats.get(gk); return !s ? 'n' : s.last === 'r' ? 'r' : (s.g > s.r ? 'g' : 'y'); }
@@ -340,6 +350,7 @@
       '<label class="toggle"><input type="checkbox" id="opt-shuffle"' + (prefs.shuffle ? ' checked' : '') + '> Karıştır</label>' +
       '<label class="toggle"><input type="checkbox" id="opt-ctx"' + (prefs.ctx ? ' checked' : '') + '> Ön yüzde cümle</label>' +
       '<label class="toggle" title="Desteler sırayla açılır: bir destenin tamamı yeşil olunca sıradaki açılır"><input type="checkbox" id="opt-lock"' + (prefs.lock ? ' checked' : '') + '> Kilit</label>' +
+      '<label class="toggle" title="Desteleri ve klasörlerin içini en son çalışılandan eskiye sıralar"><input type="checkbox" id="opt-recent"' + (prefs.recent ? ' checked' : '') + '> Son çalışılan üstte</label>' +
       '<span class="spacer"></span>' +
       '<button class="btn" id="dl">JSON indir</button>' +
       '<input type="file" id="ul-file" class="vh"><label class="btn" for="ul-file">JSON yükle</label></div>';
@@ -350,7 +361,7 @@
       '<span class="meta">' + (loading ? 'yükleniyor…' : 'Tüm destelerden en az ' + REV_MIN + ' kez kırmızı basılmış ve son cevabı kırmızı olan kelimeler · karışık · cevap kaydedilmez') + '</span></button></li></ul>';
     var lk = locks();
     h += '<ul class="decks">';
-    HOME.concat([ALL]).forEach(function (d) { h += deckItemHTML(d, lk, loading); });
+    byRecent(HOME).concat([ALL]).forEach(function (d) { h += deckItemHTML(d, lk, loading); });
     h += '<li><button class="deck" data-deck="sents"><span class="t">Tüm cümleler</span><span class="n tnum">' + SENTS.length + ' cümle</span>' +
       '<span class="meta">Ara · alfabetik ya da en çok yanlış yapılan kelimeye göre sırala · cümleye dokununca furigana ve çeviri</span></button></li>';
     h += '</ul>';
@@ -367,6 +378,10 @@
       document.getElementById('opt-lock').focus({ preventScroll: true });
       var b = locks().blocker;
       if (prefs.lock) toast(b ? 'Kilit açık · sıradaki deste ' + b.title + ' tamamen yeşil olunca açılır' : 'Kilit açık · bütün desteler yeşil');
+    });
+    document.getElementById('opt-recent').addEventListener('change', function (e) {
+      prefs.recent = e.target.checked; savePrefs(); render();
+      document.getElementById('opt-recent').focus({ preventScroll: true });
     });
     document.getElementById('dl').addEventListener('click', downloadJSON);
     var ul = document.getElementById('ul-file');
@@ -408,7 +423,7 @@
     h += '<div class="deckhead"><h1>' + esc(up ? up.title + ' › ' + f.title : f.title) + '</h1><span class="muted tnum">' + (f.decks[0] && f.decks[0].folder ? f.decks.length + ' klasör · ' + leaves(f).length + ' deste' : f.decks.length + ' deste') + ' · ' + f.cards.length + ' kart</span></div>';
     h += '<div style="margin-top:.8rem">' + barHTML(c, f.cards.length) + '</div>';
     h += '<p class="sub tnum" style="margin:.4rem 0 1.2rem">' + c.g + ' öğrendim · ' + c.y + ' kısmen · ' + c.r + ' öğrenemedim · ' + c.n + ' yeni</p>';
-    h += '<ul class="decks">' + f.decks.map(function (d) { return deckItemHTML(d, lk, false); }).join('') + '</ul></div>';
+    h += '<ul class="decks">' + byRecent(f.decks).map(function (d) { return deckItemHTML(d, lk, false); }).join('') + '</ul></div>';
     app.innerHTML = h;
     document.getElementById('back').addEventListener('click', function () { go(up ? { name: 'folder', f: up } : { name: 'home' }); });
     bindDecks();
