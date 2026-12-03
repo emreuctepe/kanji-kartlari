@@ -1,0 +1,554 @@
+// Edebiyat bilimine giriş: 「日本文学の流れ」 (付録 14–18, s. 35–40). Dönem dönem mini desteler (en fazla 15 cümle).
+// Cümleler taranmış metinden olduğu gibi alındı (başlıklar ve "文学史年表を読む手がかりにしよう" hariç); kaynaktaki furigana korundu, eksikler eklendi.
+@ edeb14 奈良時代まで | 日本文学の流れ · 1–6. cümle
+1 わたしたちの祖先{そせん}が文明{ぶんめい}への歩{あゆ}みを始{はじ}めるとともに、文学{ぶんがく}の歴史{れきし}もその幕{まく}を開{あ}ける。
+= Ata-lar-ımız uygarlığ-a doğru yürüyüş-e başla-dık-ça, edebiyat-ın tarih-i de perde-sin-i aç-ar.
++ 祖先|そせん|ata, cet
++ 文明|ぶんめい|uygarlık, medeniyet
++ 歩み|あゆみ|yürüyüş, ilerleyiş
++ とともに|とともに|-dıkça, ile birlikte
++ 幕を開ける|まくをあける|perdeyi açmak, başlamak|幕を開ける
+2 まだ文字{もじ}のなかったころから、人々{ひとびと}は、厳{きび}しい自然{しぜん}との戦{たたか}いや他{た}の部族{ぶぞく}との抗争{こうそう}を、神々{かみがみ}や英雄{えいゆう}の物語{ものがたり}として語{かた}り伝{つた}え、日々{ひび}の労働{ろうどう}や恋愛{れんあい}などさまざまな人間{にんげん}の営{いとな}みを集団{しゅうだん}の場{ば}で歌{うた}い継{つ}いできた。
+= Henüz yazı-nın ol-ma-dığ-ı çağ-lar-dan beri insan-lar, zorlu doğa-yla mücadele-yi ve başka kabile-ler-le çatışma-yı tanrı-lar-ın ve kahraman-lar-ın öykü-ler-i olarak anlat-a-gel-miş; gündelik emek ve aşk gibi türlü insan uğraş-lar-ın-ı topluluk ortam-ın-da şarkı-larla kuşak-tan kuşağ-a aktar-a-gel-miş-tir.
++ 文字|もじ|yazı, harf
++ 部族|ぶぞく|kabile, boy
++ 抗争|こうそう|çatışma, mücadele
++ 神々|かみがみ|tanrılar
++ 英雄|えいゆう|kahraman
++ 語り伝える|かたりつたえる|anlatarak aktarmak|語り伝え
++ 労働|ろうどう|emek, çalışma
++ 営み|いとなみ|uğraş, faaliyet
++ 集団|しゅうだん|topluluk, grup
++ 歌い継ぐ|うたいつぐ|şarkıyla kuşaktan kuşağa aktarmak|歌い継い
+3 やがて、伝来{でんらい}した漢字{かんじ}を用{もち}いて日本語{にほんご}を書{か}き表{あらわ}すことが工夫{くふう}され、口伝{くちづた}えの神話{しんわ}や伝説{でんせつ}・歌謡{かよう}などを取{と}り入{い}れて、『古事記{こじき}』『日本書紀{にほんしょき}』『風土記{ふどき}』が作{つく}られた。
+= Derken dışarı-dan gel-en kanji-ler kullan-ıl-arak Japonca-yı yaz-ma-nın yol-u bul-un-du; ağız-dan ağz-a aktar-ıl-an mit-ler, efsane-ler ve halk şarkı-lar-ı da al-ın-arak "Kojiki", "Nihon Shoki" ve "Fudoki" yaz-ıl-dı.
++ 伝来|でんらい|(yabancı ülkeden) gelme, aktarılma
++ 用いる|もちいる|kullanmak|用い
++ 書き表す|かきあらわす|yazıyla ifade etmek|書き表す
++ 工夫|くふう|çare bulma, buluş
++ 口伝え|くちづたえ|ağızdan ağıza aktarım, sözlü gelenek
++ 神話|しんわ|mit, mitoloji
++ 伝説|でんせつ|efsane
++ 歌謡|かよう|halk şarkısı, şarkı
++ 取り入れる|とりいれる|almak, benimsemek|取り入れ
++ 古事記|こじき|Kojiki (712, en eski tarih/mit kitabı)
++ 日本書紀|にほんしょき|Nihon Shoki (720, resmî tarih)
++ 風土記|ふどき|Fudoki (bölge kayıtları)
+4 『万葉集{まんようしゅう}』は、八世紀{はっせいき}中{なか}ごろまでの歌{うた}の集大成{しゅうたいせい}で、天皇{てんのう}から民衆{みんしゅう}に至{いた}る多{おお}くの階層{かいそう}の人々{ひとびと}の、生活{せいかつ}に根{ね}ざした素朴{そぼく}で雄大{ゆうだい}な作品{さくひん}が収{おさ}められ、叙情的{じょじょうてき}な和歌{わか}の源{みなもと}となるものである。
+= "Man'yōshū", 8. yüzyıl-ın orta-lar-ın-a kadar-ki şiir-ler-in derleme-si-dir; imparator-dan halk-a kadar pek çok katman-dan insan-ın, yaşam-a kök sal-mış yalın ve görkemli eser-ler-i-ni içer-ir ve lirik waka-nın kaynağ-ı-dır.
++ 万葉集|まんようしゅう|Man'yōshū (en eski şiir antolojisi)
++ 集大成|しゅうたいせい|derleme, bir araya getirilmiş bütün
++ 天皇|てんのう|imparator
++ 民衆|みんしゅう|halk
++ 至る|いたる|-e varmak, -e kadar uzanmak
++ 階層|かいそう|katman, toplumsal tabaka
++ 根ざす|ねざす|kök salmak, dayanmak|根ざし
++ 素朴|そぼく|yalın, sade
++ 雄大|ゆうだい|görkemli, ihtişamlı
++ 収める|おさめる|içermek, koymak|収め
++ 叙情的|じょじょうてき|lirik
++ 和歌|わか|waka (Japon şiiri)
++ 源|みなもと|kaynak
+5 このほか、中国{ちゅうごく}の文学{ぶんがく}の影響{えいきょう}を強{つよ}く受{う}けて漢詩文{かんしぶん}が流行{りゅうこう}し、『懐風藻{かいふうそう}』が編{へん}さんされた。
+= Bunun dışında Çin edebiyat-ı-nın güçlü etki-si-yle Çince şiir ve düzyazı moda ol-du ve "Kaifūsō" derlen-di.
++ 影響|えいきょう|etki
++ 漢詩文|かんしぶん|Çince şiir ve düzyazı (kanshi)
++ 流行|りゅうこう|moda, yaygınlaşma
++ 懐風藻|かいふうそう|Kaifūsō (en eski kanshi antolojisi)
++ 編さん|へんさん|derleme (編纂)
+6 この時代{じだい}の文学{ぶんがく}は、日本{にほん}民族{みんぞく}の心{こころ}をすなおに、明{あか}るく、たくましく表現{ひょうげん}していて、日本{にほん}文学{ぶんがく}の母体{ぼたい}をなすものと言{い}える。
+= Bu dönem-in edebiyat-ı Japon halk-ı-nın gönl-ün-ü içten, aydınlık ve güçlü bir biçim-de dile getir-ir; Japon edebiyat-ı-nın ana gövde-si-ni oluştur-an şey-dir de-n-ebil-ir.
++ 民族|みんぞく|ulus, halk (etnik)
++ すなお|すなお|içten, saf, dürüst
++ たくましい|たくましい|güçlü, gürbüz|たくましく
++ 表現|ひょうげん|ifade, anlatım
++ 母体|ぼたい|ana gövde, temel
++ なす|なす|oluşturmak|なす
+
+@ edeb15 平安時代 1 | 日本文学の流れ · 7–14. cümle
+7 ほぼ四世紀{よんせいき}にわたって平安京{へいあんきょう}に栄{さか}えた貴族{きぞく}の文学{ぶんがく}である。
+= Aşağı yukarı dört yüzyıl boyunca Heian-kyō'da gelişip serpil-en aristokrasi-nin edebiyat-ı-dır.
++ にわたって|にわたって|boyunca
++ 平安京|へいあんきょう|Heian-kyō (bugünkü Kyoto)
++ 栄える|さかえる|gelişmek, parlamak|栄え
++ 貴族|きぞく|aristokrat, soylu
+8 漢詩文{かんしぶん}は、初期{しょき}において最{もっと}も栄{さか}え、『凌雲集{りょううんしゅう}』などがある。
+= Çince şiir ve düzyazı ilk dönem-de en çok gelişti; "Ryōunshū" gibi eser-ler var-dır.
++ 初期|しょき|ilk dönem
++ 凌雲集|りょううんしゅう|Ryōunshū (ilk imparatorluk kanshi antolojisi)
+9 これは男性{だんせい}の手{て}になるもので、和歌{わか}・物語{ものがたり}に大{おお}きな影響{えいきょう}を与{あた}えた。
+= Bunlar erkek-ler-in el-in-den çık-ma-dır ve waka ile monogatari-ye büyük etki yap-tı.
++ 手になる|てになる|(birinin) elinden çıkmak
++ 与える|あたえる|vermek (影響を与える: etkilemek)|与え
+10 和歌{わか}は、貴族{きぞく}の生活{せいかつ}を反映{はんえい}して、繊細{せんさい}な歌風{かふう}へと変化{へんか}していったが、『古今和歌集{こきんわかしゅう}』を初{はじ}め、勅撰集{ちょくせんしゅう}・私家集{しかしゅう}が多{おお}く現{あらわ}れ、和歌{わか}の全盛期{ぜんせいき}となった。
+= Waka, aristokrat-lar-ın yaşam-ı-nı yansıt-arak ince bir şiir üslub-u-na doğru değiş-ti; "Kokin Wakashū" başta ol-mak üzere imparatorluk antoloji-ler-i ve kişisel şiir derleme-ler-i çoğal-dı, waka-nın altın çağ-ı ol-du.
++ 反映|はんえい|yansıtma
++ 繊細|せんさい|ince, narin
++ 歌風|かふう|şiir üslubu
++ 古今和歌集|こきんわかしゅう|Kokin Wakashū (905, ilk imparatorluk waka antolojisi)
++ を初め|をはじめ|başta olmak üzere
++ 勅撰集|ちょくせんしゅう|imparator emriyle derlenen antoloji
++ 私家集|しかしゅう|kişisel şiir derlemesi
++ 全盛期|ぜんせいき|altın çağ
+11 物語{ものがたり}は、この時代{じだい}から本格的{ほんかくてき}に書{か}き始{はじ}められ、かな文字{もじ}の発達{はったつ}がこれを促進{そくしん}した。
+= Monogatari bu dönem-den itibaren gerçek anlam-da yaz-ıl-ma-ya başla-n-dı; kana yazı-sı-nın gelişme-si de bun-u hızlandır-dı.
++ 物語|ものがたり|monogatari, anlatı, öykü
++ 本格的|ほんかくてき|gerçek anlamda, esaslı
++ 発達|はったつ|gelişme
++ 促進|そくしん|hızlandırma, teşvik
+12 歌{うた}とその詞書{ことばが}きが発展{はってん}した歌物語{うたものがたり}としての『伊勢物語{いせものがたり}』、伝奇物語{でんきものがたり}としての『竹取物語{たけとりものがたり}』が最{もっと}も古{ふる}く、それから数多{かずおお}くの物語{ものがたり}が現{あらわ}れた。
+= Şiir ve onun açıklama not-u-ndan gelişmiş şiirli anlatı olarak "Ise Monogatari" ile fantastik anlatı olarak "Taketori Monogatari" en eski-ler-dir; ardından pek çok monogatari ortaya çık-tı.
++ 詞書き|ことばがき|şiirin önündeki açıklama notu
++ 歌物語|うたものがたり|şiirli anlatı (uta-monogatari)
++ 伊勢物語|いせものがたり|Ise Monogatari
++ 伝奇物語|でんきものがたり|fantastik/olağanüstü anlatı
++ 竹取物語|たけとりものがたり|Taketori Monogatari (Bambu Kesicinin Öyküsü)
++ 数多く|かずおおく|pek çok
+13 その中{なか}で代表的{だいひょうてき}なものは、十一世紀{じゅういっせいき}初{はじ}めに書{か}かれた紫式部{むらさきしきぶ}の『源氏物語{げんじものがたり}』である。
+= Bunlar-ın arasın-da en temsil edici ol-an-ı, 11. yüzyıl-ın başı-nda yaz-ıl-an Murasaki Shikibu'nun "Genji Monogatari"-si-dir.
++ 代表的|だいひょうてき|temsil edici, başlıca
++ 紫式部|むらさきしきぶ|Murasaki Shikibu
++ 源氏物語|げんじものがたり|Genji Monogatari (Genji'nin Hikâyesi)
+14 『源氏物語{げんじものがたり}』のあとには歴史物語{れきしものがたり}と呼{よ}ばれる『栄花物語{えいがものがたり}』『大鏡{おおかがみ}』などが現{あらわ}れた。
+= "Genji Monogatari"-den sonra tarih-sel anlatı de-n-en "Eiga Monogatari" ve "Ōkagami" gibi eser-ler ortaya çık-tı.
++ 歴史物語|れきしものがたり|tarihsel anlatı
++ 栄花物語|えいがものがたり|Eiga Monogatari
++ 大鏡|おおかがみ|Ōkagami (Büyük Ayna)
+
+@ edeb16 平安時代 2 | 日本文学の流れ · 15–22. cümle
+15 これは、伝統的{でんとうてき}な物語{ものがたり}の世界{せかい}から抜{ぬ}け出{で}た、新{あたら}しいものの誕生{たんじょう}と言{い}える。
+= Bu, geleneksel monogatari dünya-sı-ndan sıyrıl-mış yeni bir şey-in doğuş-u de-n-ebil-ir.
++ 伝統的|でんとうてき|geleneksel
++ 抜け出る|ぬけでる|sıyrılıp çıkmak|抜け出
++ 誕生|たんじょう|doğuş, doğum
+16 日記{にっき}・随筆{ずいひつ}も、この時代{じだい}には、優{すぐ}れたものが多{おお}い。
+= Günlük ve deneme türü-nde de bu dönem-de seçkin eser-ler çok-tur.
++ 日記|にっき|günlük
++ 随筆|ずいひつ|deneme, zuihitsu
++ 優れる|すぐれる|üstün olmak, seçkin olmak|優れ
+17 日記{にっき}といっても、今日{こんにち}のそれとはやや異{こと}なって、事実{じじつ}を述{の}べてはいるものの、物語的{ものがたりてき}な要素{ようそ}も加{くわ}わっている。
+= Günlük de-n-se de bugün-kü-n-den biraz farklı-dır; olgu-lar-ı anlat-sa da içine anlatı-sal öğe-ler de kat-ıl-mış-tır.
++ 今日|こんにち|günümüz, bugün
++ 異なる|ことなる|farklı olmak|異なっ
++ 述べる|のべる|anlatmak, belirtmek|述べ
++ ものの|ものの|-se de, -diği halde
++ 要素|ようそ|öğe, unsur
++ 加わる|くわわる|katılmak, eklenmek|加わっ
+18 早{はや}いものでは紀貫之{きのつらゆき}の『土佐日記{とさにっき}』、続{つづ}いて女流{じょりゅう}文学者{ぶんがくしゃ}の手{て}になる『蜻蛉日記{かげろうにっき}』『紫式部日記{むらさきしきぶにっき}』『更級日記{さらしなにっき}』などがある。
+= Erken ol-an-lar-dan Ki no Tsurayuki'nin "Tosa Nikki"-si, ardından kadın yazar-lar-ın el-in-den çık-an "Kagerō Nikki", "Murasaki Shikibu Nikki" ve "Sarashina Nikki" gibi eser-ler var-dır.
++ 紀貫之|きのつらゆき|Ki no Tsurayuki
++ 土佐日記|とさにっき|Tosa Nikki (Tosa Günlüğü)
++ 女流|じょりゅう|kadın (yazar, sanatçı)
++ 蜻蛉日記|かげろうにっき|Kagerō Nikki
++ 紫式部日記|むらさきしきぶにっき|Murasaki Shikibu Nikki
++ 更級日記|さらしなにっき|Sarashina Nikki
+19 随筆{ずいひつ}には、鋭{するど}い感覚{かんかく}と着想{ちゃくそう}による清少納言{せいしょうなごん}の『枕草子{まくらのそうし}』がある。
+= Deneme-de keskin duyarlılık ve buluş-a dayan-an Sei Shōnagon'un "Makura no Sōshi"-si var-dır.
++ 鋭い|するどい|keskin
++ 感覚|かんかく|duyarlılık, his
++ 着想|ちゃくそう|buluş, fikir
++ 清少納言|せいしょうなごん|Sei Shōnagon
++ 枕草子|まくらのそうし|Makura no Sōshi (Yastık Kitabı)
+20 このほか、説話{せつわ}文学{ぶんがく}として、貴族{きぞく}ばかりでなく僧侶{そうりょ}・武士{ぶし}・盗賊{とうぞく}など民衆{みんしゅう}も広{ひろ}く登場{とうじょう}する『今昔物語集{こんじゃくものがたりしゅう}』が作{つく}られた。
+= Bunun dışında setsuwa edebiyat-ı olarak, yalnız aristokrat-lar değil keşiş, savaşçı, haydut gibi halk-tan insan-lar-ın da geniş-çe yer al-dığ-ı "Konjaku Monogatarishū" yaz-ıl-dı.
++ 説話|せつわ|setsuwa, halk/öğüt öyküsü
++ 僧侶|そうりょ|Budist keşiş
++ 武士|ぶし|samuray, savaşçı
++ 盗賊|とうぞく|haydut, eşkıya
++ 登場|とうじょう|(sahneye/öyküye) çıkma
++ 今昔物語集|こんじゃくものがたりしゅう|Konjaku Monogatarishū
+21 また、当時{とうじ}流行{りゅうこう}した歌謡{かよう}を集{あつ}めた『梁塵秘抄{りょうじんひしょう}』も出{で}て、民衆{みんしゅう}の世界{せかい}を背景{はいけい}とする、次{つぎ}の時代{じだい}の文学{ぶんがく}の一{ひと}つの基調{きちょう}を形成{けいせい}した。
+= Ayrıca o dönem yaygın ol-an şarkı-lar-ı topla-yan "Ryōjin Hishō" da çık-tı ve halk-ın dünya-sı-nı arka plan alan, sonraki dönem edebiyat-ı-nın temel çizgi-ler-in-den bir-i-ni oluştur-du.
++ 当時|とうじ|o zaman, o dönem
++ 梁塵秘抄|りょうじんひしょう|Ryōjin Hishō (imayō şarkı derlemesi)
++ 背景|はいけい|arka plan
++ 基調|きちょう|temel ton, ana çizgi
++ 形成|けいせい|oluşturma
+22 このように、平安{へいあん}時代{じだい}の文学{ぶんがく}は前代{ぜんだい}と違{ちが}って、各種{かくしゅ}の文学{ぶんがく}がはっきり分{わ}かれて発達{はったつ}し、特{とく}に女流{じょりゅう}文学{ぶんがく}の栄{さか}えたことが大{おお}きな特色{とくしょく}である。
+= Görüldüğ-ü gibi Heian dönem-i edebiyat-ı-nda, önceki dönem-den farklı olarak çeşitli tür-ler açık-ça ayrıl-arak gelişti; özellikle kadın edebiyat-ı-nın parla-ma-sı büyük bir özellik-tir.
++ 前代|ぜんだい|önceki dönem
++ 各種|かくしゅ|çeşitli türler
++ 特色|とくしょく|özellik, ayırt edici nitelik
+
+@ edeb17 鎌倉・室町時代 | 日本文学の流れ · 23–36. cümle
+23 鎌倉{かまくら}幕府{ばくふ}の開始{かいし}から約{やく}四世紀{よんせいき}にわたる時代{じだい}の文学{ぶんがく}である。
+= Kamakura şogunluğu-nun başlangıc-ı-ndan itibaren yaklaşık dört yüzyıl-a yayıl-an dönem-in edebiyat-ı-dır.
++ 鎌倉|かまくら|Kamakura
++ 幕府|ばくふ|şogunluk (bakufu)
++ 開始|かいし|başlangıç
+24 和歌{わか}には、前代{ぜんだい}の歌風{かふう}を完成{かんせい}させた『新古今和歌集{しんこきんわかしゅう}』のほか、同{おな}じ流{なが}れでありながら仏教的{ぶっきょうてき}な心情{しんじょう}を加{くわ}えた西行{さいぎょう}の『山家集{さんかしゅう}』、『万葉集{まんようしゅう}』の雄大{ゆうだい}な歌風{かふう}を継{つ}いだ源実朝{みなもとのさねとも}の『金槐和歌集{きんかいわかしゅう}』などがある。
+= Waka-da, önceki dönem-in üslub-u-nu tamamla-yan "Shin Kokin Wakashū" dışında, aynı akım-da ol-up Budist duyuş kat-an Saigyō'nun "Sankashū"-su ve "Man'yōshū"-nun görkemli üslub-u-nu sürdür-en Minamoto no Sanetomo'nun "Kinkai Wakashū"-su gibi eser-ler var-dır.
++ 新古今和歌集|しんこきんわかしゅう|Shin Kokin Wakashū (1205)
++ ながら|ながら|-mekle birlikte, -dığı halde
++ 仏教的|ぶっきょうてき|Budist
++ 心情|しんじょう|duygu, duyuş
++ 西行|さいぎょう|Saigyō (şair keşiş)
++ 山家集|さんかしゅう|Sankashū
++ 継ぐ|つぐ|sürdürmek, devralmak|継い
++ 源実朝|みなもとのさねとも|Minamoto no Sanetomo
++ 金槐和歌集|きんかいわかしゅう|Kinkai Wakashū
+25 その後{ご}、和歌{わか}から発達{はったつ}した連歌{れんが}が盛{さか}んになり、二条{にじょう}良基{よしもと}の『菟玖波集{つくばしゅう}』、宗祇{そうぎ}の『新撰菟玖波集{しんせんつくばしゅう}』などが作{つく}られた。
+= Sonra waka-dan gelişen renga yaygınlaş-tı; Nijō Yoshimoto'nun "Tsukubashū"-su, Sōgi'nin "Shinsen Tsukubashū"-su gibi eser-ler yap-ıl-dı.
++ 連歌|れんが|renga (zincirleme şiir)
++ 盛ん|さかん|canlı, yaygın, gözde
++ 二条良基|にじょうよしもと|Nijō Yoshimoto
++ 菟玖波集|つくばしゅう|Tsukubashū
++ 宗祇|そうぎ|Sōgi
++ 新撰菟玖波集|しんせんつくばしゅう|Shinsen Tsukubashū
+26 物語{ものがたり}には、武家{ぶけ}社会{しゃかい}の動乱{どうらん}を背景{はいけい}に、いわゆる軍記物{ぐんきもの}としての『平家物語{へいけものがたり}』『太平記{たいへいき}』がある。
+= Anlatı-da, savaşçı toplum-u-nun karışıklık-lar-ı-nı arka plan alan, savaş öykü-sü de-n-en tür-den "Heike Monogatari" ve "Taiheiki" var-dır.
++ 武家|ぶけ|savaşçı (samuray) sınıfı
++ 動乱|どうらん|karışıklık, kargaşa
++ いわゆる|いわゆる|sözde, … denilen
++ 軍記物|ぐんきもの|savaş öyküsü (gunki-mono)
++ 平家物語|へいけものがたり|Heike Monogatari
++ 太平記|たいへいき|Taiheiki
+27 『平家物語{へいけものがたり}』は、特{とく}に武士{ぶし}たちの姿{すがた}と仏教的{ぶっきょうてき}な無常観{むじょうかん}が和漢{わかん}混交文{こんこうぶん}という新{あたら}しい文体{ぶんたい}で描{えが}かれており、しかも、平曲{へいきょく}として琵琶{びわ}法師{ほうし}によって語{かた}られることで、民衆{みんしゅう}の間{あいだ}に溶{と}けこんでいった。
+= "Heike Monogatari"-de özellikle savaşçı-lar-ın hal-i ve Budist geçicilik anlayış-ı, Japonca-Çince karışık yeni bir üslup-la anlat-ıl-ır; üstelik heikyoku olarak biwa çal-an kör keşiş-ler-ce anlat-ıl-dığ-ı için halk-ın ara-sı-na karış-ıp yerleş-ti.
++ 姿|すがた|görünüş, hal
++ 無常観|むじょうかん|her şeyin geçiciliği anlayışı
++ 和漢混交文|わかんこんこうぶん|Japonca-Çince karışık üslup
++ 文体|ぶんたい|üslup
++ 描く|えがく|betimlemek, çizmek|描か
++ 平曲|へいきょく|heikyoku (Heike'nin biwa eşliğinde okunuşu)
++ 琵琶法師|びわほうし|biwa çalan kör keşiş ozan
++ 溶けこむ|とけこむ|kaynaşmak, karışıp yerleşmek|溶けこん
+28 また、説話{せつわ}物語{ものがたり}には、『宇治拾遺物語{うじしゅういものがたり}』『古今著聞集{ここんちょもんじゅう}』があり、今{いま}でも昔話{むかしばなし}として伝{つた}えられているものが多{おお}く含{ふく}まれている。
+= Ayrıca setsuwa anlatı-lar-ı-nda "Uji Shūi Monogatari" ve "Kokon Chomonjū" var-dır; içler-in-de bugün bile masal olarak anlat-ıl-a-gel-en pek çok öykü yer al-ır.
++ 宇治拾遺物語|うじしゅういものがたり|Uji Shūi Monogatari
++ 古今著聞集|ここんちょもんじゅう|Kokon Chomonjū
++ 昔話|むかしばなし|masal, eski hikâye
++ 含む|ふくむ|içermek|含まれ
+29 この説話{せつわ}物語{ものがたり}を母体{ぼたい}にして、幼稚{ようち}ではあるが、室町{むろまち}時代{じだい}にはお伽草子{とぎぞうし}と呼{よ}ばれる小説{しょうせつ}が生{う}まれた。
+= Bu setsuwa anlatı-lar-ı-nı temel al-arak, acemice ol-sa da Muromachi dönem-i-nde otogi-zōshi de-n-en öykü-ler doğ-du.
++ 幼稚|ようち|acemice, çocukça
++ 室町|むろまち|Muromachi
++ お伽草子|おとぎぞうし|otogi-zōshi (Muromachi dönemi kısa öyküleri)
++ 小説|しょうせつ|roman, öykü
+30 随筆{ずいひつ}には、仏教的{ぶっきょうてき}な心情{しんじょう}だけでなくて、その考{かんが}え方{かた}の影響{えいきょう}も強{つよ}く受{う}け、中世{ちゅうせい}の優{すぐ}れた知性{ちせい}を示{しめ}す、鴨長明{かものちょうめい}の『方丈記{ほうじょうき}』、吉田兼好{よしだけんこう}の『徒然草{つれづれぐさ}』がある。
+= Deneme-de, yalnız Budist duyuş değil Budist düşünce-nin de güçlü etki-si-ni taşı-yan, Orta Çağ-ın üstün zekâ-sı-nı göster-en Kamo no Chōmei'nin "Hōjōki"-si ile Yoshida Kenkō'nun "Tsurezuregusa"-sı var-dır.
++ 中世|ちゅうせい|Orta Çağ
++ 知性|ちせい|zekâ, entelekt
++ 示す|しめす|göstermek
++ 鴨長明|かものちょうめい|Kamo no Chōmei
++ 方丈記|ほうじょうき|Hōjōki
++ 吉田兼好|よしだけんこう|Yoshida Kenkō
++ 徒然草|つれづれぐさ|Tsurezuregusa (Aylaklık Denemeleri)
+31 この時代{じだい}には新{あたら}しく能{のう}と狂言{きょうげん}が生{う}まれた。
+= Bu dönem-de yeni olarak nō ve kyōgen doğ-du.
++ 能|のう|nō tiyatrosu
++ 狂言|きょうげん|kyōgen (komik oyun)
+32 能{のう}は悲劇的{ひげきてき}な要素{ようそ}を持{も}つ高度{こうど}な劇{げき}、狂言{きょうげん}は喜劇的{きげきてき}な要素{ようそ}を持{も}つ民衆劇{みんしゅうげき}という性質{せいしつ}を持{も}っている。
+= Nō trajik öğe-ler taşı-yan yüksek düzey-li bir tiyatro, kyōgen ise komik öğe-ler taşı-yan bir halk tiyatro-su nitelik-in-de-dir.
++ 悲劇的|ひげきてき|trajik
++ 高度|こうど|yüksek düzeyli
++ 劇|げき|tiyatro, oyun
++ 喜劇的|きげきてき|komik
++ 民衆劇|みんしゅうげき|halk tiyatrosu
++ 性質|せいしつ|nitelik, özellik
+33 能楽{のうがく}に関{かん}する芸術論{げいじゅつろん}としては世阿弥{ぜあみ}の『風姿花伝{ふうしかでん}』がある。
+= Nō-ya dair sanat kuram-ı olarak Zeami'nin "Fūshikaden"-i var-dır.
++ 能楽|のうがく|nō sanatı
++ 関する|かんする|ilgili, dair
++ 芸術論|げいじゅつろん|sanat kuramı
++ 世阿弥|ぜあみ|Zeami
++ 風姿花伝|ふうしかでん|Fūshikaden (Kadensho)
+34 このほか、民衆{みんしゅう}の生活{せいかつ}感情{かんじょう}に根{ね}ざしたものとして、歌謡{かよう}には『閑吟集{かんぎんしゅう}』がある。
+= Bunun dışında halk-ın gündelik duygu-lar-ı-na dayan-an bir şey olarak şarkı-lar-da "Kanginshū" var-dır.
++ 感情|かんじょう|duygu
++ 閑吟集|かんぎんしゅう|Kanginshū
+35 このように、鎌倉{かまくら}・室町{むろまち}時代{じだい}の文学{ぶんがく}はいよいよ各{かく}分野{ぶんや}に分{わ}かれて発達{はったつ}し、武家{ぶけ}社会{しゃかい}を背景{はいけい}にして、仏教的{ぶっきょうてき}な心情{しんじょう}や思想{しそう}を持{も}った独特{どくとく}の世界{せかい}を作{つく}り上{あ}げた。
+= Görüldüğ-ü gibi Kamakura-Muromachi edebiyat-ı iyice alan-lar-a ayrıl-arak gelişti; savaşçı toplum-u-nu arka plan al-arak Budist duyuş ve düşünce taşı-yan kendine özgü bir dünya kur-du.
++ いよいよ|いよいよ|iyice, gitgide
++ 分野|ぶんや|alan
++ 思想|しそう|düşünce
++ 独特|どくとく|kendine özgü
++ 作り上げる|つくりあげる|kurmak, oluşturmak|作り上げ
+36 と同時{どうじ}に、民衆{みんしゅう}の文学{ぶんがく}が成長{せいちょう}し始{はじ}めたのである。
+= Aynı zaman-da halk-ın edebiyat-ı da büyü-me-ye başla-mış-tı.
++ 同時|どうじ|aynı zamanda
++ 成長|せいちょう|büyüme, gelişme
+
+@ edeb18 江戸時代 | 日本文学の流れ · 37–47. cümle
+37 徳川{とくがわ}幕府{ばくふ}の統治下{とうちか}、約{やく}三世紀{さんせいき}にわたるこの時代{じだい}は、経済的{けいざいてき}に実力{じつりょく}を持{も}った町人{ちょうにん}階級{かいきゅう}の台頭{たいとう}で特色{とくしょく}づけられる。
+= Tokugawa şogunluğu yönetim-i altın-da yaklaşık üç yüzyıl süren bu dönem, ekonomik güç kazan-mış kent-li tüccar sınıf-ı-nın yükseliş-i-yle belirgin-leş-ir.
++ 徳川|とくがわ|Tokugawa
++ 統治下|とうちか|yönetimi altında
++ 経済的|けいざいてき|ekonomik
++ 実力|じつりょく|gerçek güç
++ 町人|ちょうにん|kentli tüccar ve zanaatkâr (chōnin)
++ 階級|かいきゅう|sınıf
++ 台頭|たいとう|yükseliş, öne çıkma
+38 小説{しょうせつ}は、新興{しんこう}勢力{せいりょく}としての町人{ちょうにん}の文化{ぶんか}の向上{こうじょう}とともに、最{もっと}も発展{はってん}を遂{と}げた。
+= Roman, yükselen güç olarak kentli-ler-in kültür-ü-nün gelişme-si-yle birlikte en büyük gelişme-yi göster-di.
++ 新興|しんこう|yükselen, yeni ortaya çıkan
++ 勢力|せいりょく|güç, nüfuz
++ 向上|こうじょう|yükselme, gelişme
++ 遂げる|とげる|gerçekleştirmek (発展を遂げる: gelişme kaydetmek)|遂げ
+39 まず、京{きょう}・大阪{おおさか}を中心{ちゅうしん}とする上方{かみがた}で井原西鶴{いはらさいかく}が、『日本永代蔵{にっぽんえいたいぐら}』『世間胸算用{せけんむねさんよう}』などの浮世草子{うきよぞうし}と呼{よ}ばれる小説{しょうせつ}を書{か}き、上田秋成{うえだあきなり}は『雨月物語{うげつものがたり}』などの読本{よみほん}と呼{よ}ばれる小説{しょうせつ}を書{か}いた。
+= İlk olarak Kyoto ve Osaka merkez-li Kamigata-da Ihara Saikaku "Nippon Eitaigura", "Seken Munezan'yō" gibi ukiyo-zōshi de-n-en roman-lar yaz-dı; Ueda Akinari de "Ugetsu Monogatari" gibi yomihon de-n-en roman-lar yaz-dı.
++ 上方|かみがた|Kamigata (Kyoto-Osaka bölgesi)
++ 井原西鶴|いはらさいかく|Ihara Saikaku
++ 日本永代蔵|にっぽんえいたいぐら|Nippon Eitaigura
++ 世間胸算用|せけんむねさんよう|Seken Munezan'yō
++ 浮世草子|うきよぞうし|ukiyo-zōshi (gündelik hayat romanı)
++ 上田秋成|うえだあきなり|Ueda Akinari
++ 雨月物語|うげつものがたり|Ugetsu Monogatari
++ 読本|よみほん|yomihon (okuma romanı)
+40 後期{こうき}には、文学{ぶんがく}の中心{ちゅうしん}は江戸{えど}に移{うつ}り、十返舎一九{じっぺんしゃいっく}は『東海道中膝栗毛{とうかいどうちゅうひざくりげ}』を、滝沢馬琴{たきざわばきん}は『南総里見八犬伝{なんそうさとみはっけんでん}』などを書{か}いた。
+= Son dönem-de edebiyat-ın merkez-i Edo-ya geç-ti; Jippensha Ikku "Tōkaidōchū Hizakurige"-yi, Takizawa Bakin de "Nansō Satomi Hakkenden" gibi eser-ler-i yaz-dı.
++ 後期|こうき|son dönem
++ 移る|うつる|geçmek, taşınmak|移り
++ 十返舎一九|じっぺんしゃいっく|Jippensha Ikku
++ 東海道中膝栗毛|とうかいどうちゅうひざくりげ|Tōkaidōchū Hizakurige
++ 滝沢馬琴|たきざわばきん|Takizawa Bakin
++ 南総里見八犬伝|なんそうさとみはっけんでん|Nansō Satomi Hakkenden
+41 演劇{えんげき}では、人形{にんぎょう}浄瑠璃{じょうるり}・歌舞伎{かぶき}が栄{さか}え、浄瑠璃{じょうるり}には近松{ちかまつ}門左衛門{もんざえもん}の『国性爺合戦{こくせんやかっせん}』などの作品{さくひん}がある。
+= Tiyatro-da kukla jōruri-si ve kabuki parla-dı; jōruri-de Chikamatsu Monzaemon'un "Kokusen'ya Kassen"-i gibi eser-ler var-dır.
++ 演劇|えんげき|tiyatro
++ 人形浄瑠璃|にんぎょうじょうるり|kukla jōruri (bunraku)
++ 歌舞伎|かぶき|kabuki
++ 近松門左衛門|ちかまつもんざえもん|Chikamatsu Monzaemon
++ 国性爺合戦|こくせんやかっせん|Kokusen'ya Kassen
+42 和歌{わか}は、主{しゅ}として国学者{こくがくしゃ}である賀茂{かもの}真淵{まぶち}・本居{もとおり}宣長{のりなが}たちの手{て}になり、歌人{かじん}としてはのちになって香川{かがわ}景樹{かげき}・良寛{りょうかん}たちが現{あらわ}れた。
+= Waka çoğunlukla kokugaku bilgin-ler-i ol-an Kamo no Mabuchi, Motoori Norinaga gibi-ler-in el-in-den çık-tı; şair olarak da sonra-dan Kagawa Kageki, Ryōkan gibi-ler-i ortaya çık-tı.
++ 主として|しゅとして|çoğunlukla, başlıca
++ 国学者|こくがくしゃ|kokugaku (yerli Japon çalışmaları) bilgini
++ 賀茂真淵|かものまぶち|Kamo no Mabuchi|賀茂真淵
++ 本居宣長|もとおりのりなが|Motoori Norinaga|本居宣長
++ 歌人|かじん|waka şairi
++ 良寛|りょうかん|Ryōkan
+43 一方{いっぽう}、俳諧{はいかい}は、松尾{まつお}芭蕉{ばしょう}・与謝{よさ}蕪村{ぶそん}が活躍{かつやく}して大{おお}いに栄{さか}えた。
+= Öte yandan haikai, Matsuo Bashō ve Yosa Buson'un etkin-liğ-i-yle çok parla-dı.
++ 俳諧|はいかい|haikai (haikunun kökeni olan şiir)
++ 松尾芭蕉|まつおばしょう|Matsuo Bashō|松尾芭蕉
++ 与謝蕪村|よさぶそん|Yosa Buson|与謝蕪村
++ 活躍|かつやく|etkin olma, başarıyla çalışma
+44 芭蕉{ばしょう}には『奥{おく}の細道{ほそみち}』などの紀行文{きこうぶん}もある。
+= Bashō-nun "Oku no Hosomichi" gibi yol-culuk yazı-lar-ı da var-dır.
++ 奥の細道|おくのほそみち|Oku no Hosomichi (Kuzeye Giden Dar Yol)
++ 紀行文|きこうぶん|gezi yazısı
+45 また、小林{こばやし}一茶{いっさ}のような庶民的{しょみんてき}な俳人{はいじん}も現{あらわ}れた。
+= Ayrıca Kobayashi Issa gibi halk-tan bir haiku şair-i de ortaya çık-tı.
++ 小林一茶|こばやしいっさ|Kobayashi Issa|小林一茶
++ 庶民的|しょみんてき|halktan, halka özgü
++ 俳人|はいじん|haiku şairi
+46 なお、このほかに、笑{わら}いと風刺{ふうし}の文学{ぶんがく}として狂歌{きょうか}や川柳{せんりゅう}も盛{さか}んで、庶民{しょみん}の間{あいだ}に流行{りゅうこう}した。
+= Ayrıca bunlar-ın dışında gülmece ve yergi edebiyat-ı olarak kyōka ve senryū da canlı-ydı ve halk ara-sı-nda yaygınlaş-tı.
++ 風刺|ふうし|hiciv, yergi
++ 狂歌|きょうか|kyōka (mizahi waka)
++ 川柳|せんりゅう|senryū (mizahi 5-7-5 şiir)
++ 庶民|しょみん|halk, sıradan insanlar
+47 このように、江戸{えど}時代{じだい}の文学{ぶんがく}は、前期{ぜんき}・後期{こうき}を通{つう}じて庶民的{しょみんてき}な現実性{げんじつせい}と人間性{にんげんせい}が表現{ひょうげん}されている。
+= Görüldüğ-ü gibi Edo dönem-i edebiyat-ı-nda, ilk ve son dönem boyunca halk-a özgü gerçekçilik ve insan-lık dile getir-il-ir.
++ 前期|ぜんき|ilk dönem
++ 通じる|つうじる|boyunca (を通じて)|通じ
++ 現実性|げんじつせい|gerçekçilik
++ 人間性|にんげんせい|insanlık, insan doğası
+
+@ edeb19 明治時代 | 日本文学の流れ · 48–62. cümle
+48 明治{めいじ}維新{いしん}によって新{あたら}しい時代{じだい}が始{はじ}まると、西洋{せいよう}文化{ぶんか}に刺激{しげき}されて、明治{めいじ}時代{じだい}の文学{ぶんがく}が新{あたら}しい展開{てんかい}を見{み}せてくる。
+= Meiji Restorasyon-u ile yeni bir dönem başla-yınca, Batı kültür-ü-nden etkilen-en Meiji edebiyat-ı yeni bir açılım göster-me-ye başla-r.
++ 明治維新|めいじいしん|Meiji Restorasyonu (1868)
++ 西洋|せいよう|Batı
++ 刺激|しげき|uyarı, etki (刺激される: etkilenmek)
++ 展開|てんかい|gelişme, açılım
+49 しかし、近代{きんだい}文学{ぶんがく}の名{な}にふさわしいものが現{あらわ}れたのは、明治{めいじ}二十年{にじゅうねん}前後{ぜんご}からであって、明治{めいじ}の文学{ぶんがく}は、小説{しょうせつ}では二葉亭四迷{ふたばていしめい}、詩{し}では島崎藤村{しまざきとうそん}、短歌{たんか}・俳句{はいく}では正岡子規{まさおかしき}たちから始{はじ}まると言{い}われる。
+= Ancak modern edebiyat ad-ı-na yakış-an eser-ler Meiji 20 (1887) civar-ı-nda ortaya çık-tı; Meiji edebiyat-ı-nın roman-da Futabatei Shimei, şiir-de Shimazaki Tōson, tanka ve haiku-da Masaoka Shiki gibi-ler-iyle başla-dığ-ı söylen-ir.
++ 近代|きんだい|modern çağ
++ ふさわしい|ふさわしい|yakışan, uygun
++ 前後|ぜんご|civarı, aşağı yukarı
++ 二葉亭四迷|ふたばていしめい|Futabatei Shimei
++ 詩|し|şiir (serbest/modern şiir)
++ 島崎藤村|しまざきとうそん|Shimazaki Tōson
++ 短歌|たんか|tanka
++ 俳句|はいく|haiku
++ 正岡子規|まさおかしき|Masaoka Shiki
+50 それまでは、前代{ぜんだい}の影響{えいきょう}を受{う}けた戯作{げさく}文学{ぶんがく}、ヨーロッパの名作{めいさく}を訳{やく}した翻訳{ほんやく}文学{ぶんがく}、自由{じゆう}民権{みんけん}運動{うんどう}に刺激{しげき}されて生{う}まれた政治{せいじ}小説{しょうせつ}などが次々{つぎつぎ}に現{あらわ}れたが、近代人{きんだいじん}の苦{くる}しみや喜{よろこ}びを深{ふか}くとらえて表現{ひょうげん}することはできなかった。
+= O zaman-a kadar önceki dönem-in etki-si-ndeki gesaku edebiyat-ı, Avrupa-nın başyapıt-lar-ı-nı çevir-en çeviri edebiyat-ı, Özgürlük ve Halk Hak-lar-ı Hareket-i-nden doğ-an siyasi roman-lar art arda çık-tı ama modern insan-ın acı ve sevinç-ler-i-ni derin-ce kavra-yıp anlat-a-ma-dı.
++ 戯作|げさく|gesaku (Edo dönemi popüler eğlence edebiyatı)
++ 名作|めいさく|başyapıt
++ 訳す|やくす|çevirmek|訳し
++ 翻訳|ほんやく|çeviri
++ 自由民権運動|じゆうみんけんうんどう|Özgürlük ve Halk Hakları Hareketi
++ 次々|つぎつぎ|art arda
++ 近代人|きんだいじん|modern insan
++ とらえる|とらえる|kavramak, yakalamak|とらえ
+51 それに対{たい}して、坪内{つぼうち}逍遥{しょうよう}は『小説神髄{しょうせつしんずい}』の中{なか}で、文学{ぶんがく}は、政治{せいじ}や道徳{どうとく}の手段{しゅだん}としてあるのでなく、文学{ぶんがく}には文学{ぶんがく}の独自性{どくじせい}があるから、人間{にんげん}心理{しんり}をありのままに表現{ひょうげん}すべきだと主張{しゅちょう}した。
+= Buna karşı Tsubouchi Shōyō "Shōsetsu Shinzui"-de, edebiyat-ın siyaset-in ya da ahlak-ın araç-ı ol-ma-dığ-ı-nı, edebiyat-ın kendine özgü-lüğ-ü ol-duğ-u için insan ruh-u-nu olduğu gibi anlat-ma-sı gerek-tiğ-i-ni savun-du.
++ 坪内逍遥|つぼうちしょうよう|Tsubouchi Shōyō|坪内逍遥
++ 小説神髄|しょうせつしんずい|Shōsetsu Shinzui (Romanın Özü)
++ 道徳|どうとく|ahlak
++ 手段|しゅだん|araç
++ 独自性|どくじせい|kendine özgülük
++ 心理|しんり|ruh, psikoloji
++ ありのまま|ありのまま|olduğu gibi
++ 主張|しゅちょう|savunma, iddia
+52 二葉亭四迷{ふたばていしめい}の小説{しょうせつ}『浮雲{うきぐも}』は、その考{かんが}え方{かた}の影響{えいきょう}を受{う}けて書{か}かれている。
+= Futabatei Shimei'nin roman-ı "Ukigumo" bu düşünce-nin etki-si-yle yaz-ıl-mış-tır.
++ 浮雲|うきぐも|Ukigumo (Yüzen Bulutlar)
+53 他方{たほう}、伝統的{でんとうてき}な考{かんが}え方{かた}に立{た}つ硯友社{けんゆうしゃ}の中心{ちゅうしん}人物{じんぶつ}である尾崎紅葉{おざきこうよう}、紅葉{こうよう}と並{なら}び称{しょう}せられた幸田露伴{こうだろはん}、女性{じょせい}らしい叙情{じょじょう}を盛{も}りこんだ樋口一葉{ひぐちいちよう}たちの活躍{かつやく}によって文壇{ぶんだん}はにぎわった。
+= Öte yandan geleneksel anlayış-ı benimse-yen Ken'yūsha-nın merkez isim-i Ozaki Kōyō, Kōyō-yla bir-likte an-ıl-an Kōda Rohan ve kadın-a özgü lirizm-i eser-ler-i-ne kat-an Higuchi Ichiyō gibi-ler-in etkinliğ-i-yle edebiyat çevre-si canlan-dı.
++ 他方|たほう|öte yandan
++ 硯友社|けんゆうしゃ|Ken'yūsha (edebiyat topluluğu)
++ 人物|じんぶつ|kişi, şahsiyet
++ 尾崎紅葉|おざきこうよう|Ozaki Kōyō
++ 並び称する|ならびしょうする|birlikte anmak|並び称せられ
++ 幸田露伴|こうだろはん|Kōda Rohan
++ 叙情|じょじょう|lirizm
++ 盛りこむ|もりこむ|katmak, içine koymak|盛りこん
++ 樋口一葉|ひぐちいちよう|Higuchi Ichiyō
++ 文壇|ぶんだん|edebiyat çevresi
++ にぎわう|にぎわう|canlanmak, kalabalıklaşmak|にぎわっ
+54 また、ヨーロッパ文化{ぶんか}をよく身{み}につけた森鷗外{もりおうがい}は、浪漫{ろうまん}主義的{しゅぎてき}な立場{たちば}を取{と}り、『舞姫{まいひめ}』、翻訳{ほんやく}『即興詩人{そっきょうしじん}』など数多{かずおお}くの作品{さくひん}を発表{はっぴょう}し、明治{めいじ}末期{まっき}から大正{たいしょう}にかけて活躍{かつやく}した夏目漱石{なつめそうせき}とともに、優{すぐ}れた業績{ぎょうせき}を残{のこ}した。
+= Ayrıca Avrupa kültür-ü-nü iyice özümse-miş Mori Ōgai romantik bir tutum takın-dı; "Maihime", çeviri "Sokkyō Shijin" gibi pek çok eser yayımla-dı ve Meiji son-u-ndan Taishō'ya kadar etkin ol-an Natsume Sōseki-yle bir-likte seçkin başarı-lar bırak-tı.
++ 身につける|みにつける|edinmek, özümsemek|身につけ
++ 森鷗外|もりおうがい|Mori Ōgai
++ 浪漫主義|ろうまんしゅぎ|romantizm|浪漫主義
++ 立場|たちば|tutum, konum
++ 舞姫|まいひめ|Maihime (Dansçı Kız)
++ 即興詩人|そっきょうしじん|Sokkyō Shijin (Andersen, Doğaçlamacı)
++ 発表|はっぴょう|yayımlama, açıklama
++ 末期|まっき|son dönem
++ 夏目漱石|なつめそうせき|Natsume Sōseki
++ 業績|ぎょうせき|başarı, eser
+55 明治{めいじ}三十年代{さんじゅうねんだい}の終{お}わりごろから自然{しぜん}主義{しゅぎ}の文学{ぶんがく}が現{あらわ}れ、島崎藤村{しまざきとうそん}の『破戒{はかい}』を初{はじ}めとして、国木田独歩{くにきだどっぽ}・田山花袋{たやまかたい}たちの作品{さくひん}が生{う}まれた。
+= Meiji 30-lu yıl-lar-ın son-u-na doğru natüralist edebiyat ortaya çık-tı; Shimazaki Tōson'un "Hakai"-ı başta ol-mak üzere Kunikida Doppo ve Tayama Katai gibi-ler-in eser-ler-i doğ-du.
++ 自然主義|しぜんしゅぎ|natüralizm|自然主義
++ 破戒|はかい|Hakai (Yıkılan Ahit)
++ 国木田独歩|くにきだどっぽ|Kunikida Doppo
++ 田山花袋|たやまかたい|Tayama Katai
+56 近代{きんだい}の演劇{えんげき}は、逍遥{しょうよう}の新劇{しんげき}運動{うんどう}が口火{くちび}となり、門下{もんか}の島村{しまむら}抱月{ほうげつ}によって発展{はってん}した。
+= Modern tiyatro-yu Shōyō-nun yeni tiyatro hareket-i başlat-tı ve öğrenci-si Shimamura Hōgetsu-yla gelişti.
++ 新劇|しんげき|shingeki (Batı tarzı yeni tiyatro)
++ 運動|うんどう|hareket, akım
++ 口火|くちび|fitil, başlatıcı (口火となる: başlatmak)
++ 門下|もんか|öğrenci, mürit
++ 島村抱月|しまむらほうげつ|Shimamura Hōgetsu|島村抱月
+57 初{はじ}めは乏{とぼ}しかった国内{こくない}の戯曲{ぎきょく}も岡本{おかもと}綺堂{きどう}・真山{まやま}青果{せいか}たちによって次第{しだい}に充実{じゅうじつ}されていくことになる。
+= Başlangıç-ta az ol-an yerli oyun metin-ler-i de Okamoto Kidō ve Mayama Seika gibi-ler-iyle giderek zenginleş-ecek-ti.
++ 乏しい|とぼしい|kıt, az|乏しかっ
++ 戯曲|ぎきょく|oyun metni, drama
++ 岡本綺堂|おかもときどう|Okamoto Kidō|岡本綺堂
++ 真山青果|まやませいか|Mayama Seika|真山青果
++ 次第に|しだいに|giderek
++ 充実|じゅうじつ|zenginleşme, dolgunluk
+58 詩{し}は、森鷗外{もりおうがい}たちの翻訳{ほんやく}『於母影{おもかげ}』や、北村{きたむら}透谷{とうこく}のあとを受{う}けた藤村{とうそん}の『若菜集{わかなしゅう}』を出発点{しゅっぱつてん}にして、土井{どい}晩翠{ばんすい}・河井{かわい}酔茗{すいめい}、口語詩{こうごし}を初{はじ}めて書{か}いた川路{かわじ}柳虹{りゅうこう}たちによって発展{はってん}した。
+= Şiir, Mori Ōgai ve arkadaş-lar-ı-nın çeviri-si "Omokage" ile Kitamura Tōkoku-nun ardı-ndan gel-en Tōson'un "Wakanashū"-sü-nü çıkış nokta-sı al-arak, Doi Bansui, Kawai Suimei ve konuşma dil-i-yle ilk şiir-i yaz-an Kawaji Ryūkō gibi-ler-iyle gelişti.
++ 於母影|おもかげ|Omokage (çeviri şiir derlemesi)
++ 北村透谷|きたむらとうこく|Kitamura Tōkoku|北村透谷
++ 若菜集|わかなしゅう|Wakanashū
++ 出発点|しゅっぱつてん|çıkış noktası
++ 土井晩翠|どいばんすい|Doi Bansui|土井晩翠
++ 河井酔茗|かわいすいめい|Kawai Suimei|河井酔茗
++ 口語詩|こうごし|konuşma diliyle yazılmış şiir
++ 川路柳虹|かわじりゅうこう|Kawaji Ryūkō|川路柳虹
+59 短歌{たんか}・俳句{はいく}は、まず、『万葉集{まんようしゅう}』の歌風{かふう}を尊重{そんちょう}して興{おこ}した、正岡子規{まさおかしき}たちの短歌{たんか}革新{かくしん}運動{うんどう}を出発点{しゅっぱつてん}に、写生{しゃせい}を尊{とうと}ぶことを考{かんが}えの中心{ちゅうしん}にして発展{はってん}した。
+= Tanka ve haiku, önce "Man'yōshū" üslub-u-na saygı duy-arak başlat-ıl-an Masaoka Shiki ve arkadaş-lar-ı-nın tanka yenile-me hareket-i-ni çıkış nokta-sı al-dı ve shasei-ye (doğa-dan betimleme-ye) değer ver-me-yi düşünce-ler-i-nin merkez-i-ne koy-arak gelişti.
++ 尊重|そんちょう|saygı gösterme, önem verme
++ 興す|おこす|başlatmak, kurmak|興し
++ 革新|かくしん|yenilik, yenileme
++ 写生|しゃせい|shasei, doğadan betimleme
++ 尊ぶ|とうとぶ|değer vermek, saygı duymak
+60 子規{しき}の門下{もんか}から、短歌{たんか}では伊藤{いとう}左千夫{さちお}、俳句{はいく}では高浜{たかはま}虚子{きょし}が現{あらわ}れた。
+= Shiki-nin öğrenci-ler-i ara-sı-ndan tanka-da Itō Sachio, haiku-da Takahama Kyoshi çık-tı.
++ 伊藤左千夫|いとうさちお|Itō Sachio|伊藤左千夫
++ 高浜虚子|たかはまきょし|Takahama Kyoshi|高浜虚子
+61 これに対{たい}し、浪漫{ろうまん}主義{しゅぎ}を唱{とな}える立場{たちば}からは、与謝野晶子{よさのあきこ}の短歌{たんか}があり、この流{なが}れからは北原白秋{きたはらはくしゅう}・石川啄木{いしかわたくぼく}たちが現{あらわ}れた。
+= Buna karşılık romantizm-i savun-an kanat-ta Yosano Akiko-nun tanka-lar-ı var-dı; bu akım-dan Kitahara Hakushū, Ishikawa Takuboku gibi-ler-i çık-tı.
++ 唱える|となえる|savunmak, öne sürmek|唱える
++ 与謝野晶子|よさのあきこ|Yosano Akiko
++ 北原白秋|きたはらはくしゅう|Kitahara Hakushū
++ 石川啄木|いしかわたくぼく|Ishikawa Takuboku
+62 このように、明治{めいじ}時代{じだい}の文学{ぶんがく}はいろいろの立場{たちば}から複雑{ふくざつ}に発展{はってん}したが、いずれも近代人{きんだいじん}の思想{しそう}や感情{かんじょう}を深{ふか}く追求{ついきゅう}し、人間性{にんげんせい}の本質{ほんしつ}を探求{たんきゅう}した文学{ぶんがく}と言{い}えよう。
+= Görüldüğ-ü gibi Meiji edebiyat-ı türlü tutum-lar-dan karmaşık bir biçim-de gelişti; ama hepsi-nin modern insan-ın düşünce ve duygu-lar-ı-nın peşin-e derin-ce düş-en, insan doğa-sı-nın öz-ü-nü araştır-an bir edebiyat ol-duğ-u söylen-ebil-ir.
++ 複雑|ふくざつ|karmaşık
++ いずれも|いずれも|hepsi, her biri
++ 追求|ついきゅう|peşine düşme
++ 本質|ほんしつ|öz
++ 探求|たんきゅう|araştırma, arayış
+
+@ edeb20 大正時代 | 日本文学の流れ · 63–71. cümle
+63 前代{ぜんだい}を受{う}け、いよいよ深{ふか}くヨーロッパ文化{ぶんか}を吸収{きゅうしゅう}し、二十世紀{にじゅっせいき}の文学{ぶんがく}として花{はな}を開{ひら}くのが、大正{たいしょう}時代{じだい}の文学{ぶんがく}である。
+= Önceki dönem-i devral-ıp Avrupa kültür-ü-nü iyice derin-den özümse-yerek 20. yüzyıl edebiyat-ı olarak çiçek aç-an, Taishō dönem-i edebiyat-ı-dır.
++ 吸収|きゅうしゅう|emme, özümseme
++ 花を開く|はなをひらく|çiçek açmak, serpilmek|花を開く
++ 大正|たいしょう|Taishō (1912–1926)
+64 小説{しょうせつ}は、近代{きんだい}文学{ぶんがく}の巨頭{きょとう}とされる、森鷗外{もりおうがい}・夏目漱石{なつめそうせき}のほか、前代{ぜんだい}の自然{しぜん}主義{しゅぎ}の島崎藤村{しまざきとうそん}・田山花袋{たやまかたい}・正宗{まさむね}白鳥{はくちょう}たちも活躍{かつやく}を続{つづ}けた。
+= Roman-da, modern edebiyat-ın dev-ler-i say-ıl-an Mori Ōgai ve Natsume Sōseki dışında, önceki dönem-in natüralist-ler-i Shimazaki Tōson, Tayama Katai, Masamune Hakuchō gibi-ler-i de etkinlik-ler-i-ni sürdür-dü.
++ 巨頭|きょとう|dev, önde gelen isim
++ 正宗白鳥|まさむねはくちょう|Masamune Hakuchō|正宗白鳥
+65 また、自然{しぜん}主義{しゅぎ}に反対{はんたい}し、強{つよ}く美{び}を追求{ついきゅう}する立場{たちば}から永井{ながい}荷風{かふう}・谷崎{たにざき}潤一郎{じゅんいちろう}たちが盛{さか}んに活動{かつどう}した。
+= Ayrıca natüralizm-e karşı çık-ıp güzellik-i güçlü bir biçim-de arayan tutum-dan Nagai Kafū, Tanizaki Jun'ichirō gibi-ler-i canlı biçim-de etkin ol-du.
++ 反対|はんたい|karşı çıkma
++ 美|び|güzellik
++ 永井荷風|ながいかふう|Nagai Kafū|永井荷風
++ 谷崎潤一郎|たにざきじゅんいちろう|Tanizaki Jun'ichirō|谷崎潤一郎
+66 このほか、“大正{たいしょう}”文学{ぶんがく}の名{な}にふさわしい一派{いっぱ}として、人道{じんどう}主義{しゅぎ}の立場{たちば}に立{た}つ有島{ありしま}武郎{たけお}・武者小路{むしゃのこうじ}実篤{さねあつ}・志賀{しが}直哉{なおや}・倉田{くらた}百三{ひゃくぞう}たちが個性{こせい}の尊重{そんちょう}を唱{とな}え、他方{たほう}、新{あたら}しい人間{にんげん}解釈{かいしゃく}を目{め}ざす芥川{あくたがわ}龍之介{りゅうのすけ}・菊池{きくち}寛{かん}・山本{やまもと}有三{ゆうぞう}・佐藤{さとう}春夫{はるお}たちも現{あらわ}れた。
+= Bunun dışında "Taishō" edebiyat-ı ad-ı-na yakış-an bir grup olarak, hümanizm tutum-u-ndaki Arishima Takeo, Mushanokōji Saneatsu, Shiga Naoya, Kurata Hyakuzō gibi-ler-i bireysellik-e saygı-yı savun-du; öte yandan yeni bir insan yorum-u-nu hedefle-yen Akutagawa Ryūnosuke, Kikuchi Kan, Yamamoto Yūzō, Satō Haruo gibi-ler-i de ortaya çık-tı.
++ 一派|いっぱ|grup, ekol
++ 人道主義|じんどうしゅぎ|hümanizm, insancılık|人道主義
++ 有島武郎|ありしまたけお|Arishima Takeo|有島武郎
++ 武者小路実篤|むしゃのこうじさねあつ|Mushanokōji Saneatsu|武者小路実篤
++ 志賀直哉|しがなおや|Shiga Naoya|志賀直哉
++ 倉田百三|くらたひゃくぞう|Kurata Hyakuzō|倉田百三
++ 個性|こせい|bireysellik, kişilik
++ 解釈|かいしゃく|yorum
++ 目ざす|めざす|hedeflemek
++ 芥川龍之介|あくたがわりゅうのすけ|Akutagawa Ryūnosuke|芥川龍之介
++ 菊池寛|きくちかん|Kikuchi Kan|菊池寛
++ 山本有三|やまもとゆうぞう|Yamamoto Yūzō|山本有三
++ 佐藤春夫|さとうはるお|Satō Haruo|佐藤春夫
+67 詩{し}は、あくまで芸術{げいじゅつ}として美{び}の創造{そうぞう}を目{め}ざす萩原{はぎわら}朔太郎{さくたろう}・北原白秋{きたはらはくしゅう}・室生{むろう}犀星{さいせい}・佐藤{さとう}春夫{はるお}たち、人道{じんどう}主義的{しゅぎてき}立場{たちば}の高村{たかむら}光太郎{こうたろう}・千家{せんげ}元麿{もとまろ}、民衆派{みんしゅうは}の百田{ももた}宗治{そうじ}が現{あらわ}れ、近代詩{きんだいし}を完成{かんせい}の域{いき}に高{たか}めた。
+= Şiir-de, ne olursa olsun sanat olarak güzellik yarat-ma-yı hedefle-yen Hagiwara Sakutarō, Kitahara Hakushū, Murō Saisei, Satō Haruo gibi-ler-i; hümanist tutum-daki Takamura Kōtarō, Senge Motomaro ve halk-çı akım-dan Momota Sōji ortaya çık-tı ve modern şiir-i olgunluk düzey-i-ne yükselt-ti.
++ あくまで|あくまで|sonuna kadar, ne olursa olsun
++ 芸術|げいじゅつ|sanat
++ 創造|そうぞう|yaratma
++ 萩原朔太郎|はぎわらさくたろう|Hagiwara Sakutarō|萩原朔太郎
++ 室生犀星|むろうさいせい|Murō Saisei|室生犀星
++ 高村光太郎|たかむらこうたろう|Takamura Kōtarō|高村光太郎
++ 千家元麿|せんげもとまろ|Senge Motomaro|千家元麿
++ 民衆派|みんしゅうは|halkçı akım
++ 百田宗治|ももたそうじ|Momota Sōji|百田宗治
++ 近代詩|きんだいし|modern şiir
++ 域|いき|düzey, aşama
+68 短歌{たんか}は、浪漫{ろうまん}主義的{しゅぎてき}な立場{たちば}の北原白秋{きたはらはくしゅう}・吉井{よしい}勇{いさむ}、写実的{しゃじつてき}な立場{たちば}で子規{しき}の流{なが}れをくむ斎藤{さいとう}茂吉{もきち}・島木{しまき}赤彦{あかひこ}・長塚{ながつか}節{たかし}のほか、新{あたら}しい自然{しぜん}主義{しゅぎ}傾向{けいこう}の歌人{かじん}としての若山{わかやま}牧水{ぼくすい}、感傷的{かんしょうてき}かつ描写的{びょうしゃてき}作風{さくふう}の木下{きのした}利玄{りげん}たちが活躍{かつやく}し、短歌{たんか}の全盛期{ぜんせいき}を築{きず}いた。
+= Tanka-da romantik tutum-daki Kitahara Hakushū ve Yoshii Isamu, gerçekçi tutum-la Shiki-nin çizgi-si-ni sürdür-en Saitō Mokichi, Shimaki Akahiko, Nagatsuka Takashi; bunlar-ın dışında yeni natüralist eğilim-li şair Wakayama Bokusui ve duygusal ve betimleyici üslup-lu Kinoshita Rigen gibi-ler-i etkin ol-up tanka-nın altın çağ-ı-nı kur-du.
++ 吉井勇|よしいいさむ|Yoshii Isamu|吉井勇
++ 写実的|しゃじつてき|gerçekçi
++ 流れをくむ|ながれをくむ|(bir çizgiyi) sürdürmek, ekolünden gelmek|流れをくむ
++ 斎藤茂吉|さいとうもきち|Saitō Mokichi|斎藤茂吉
++ 島木赤彦|しまきあかひこ|Shimaki Akahiko|島木赤彦
++ 長塚節|ながつかたかし|Nagatsuka Takashi|長塚節
++ 傾向|けいこう|eğilim
++ 若山牧水|わかやまぼくすい|Wakayama Bokusui|若山牧水
++ 感傷的|かんしょうてき|duygusal, hüzünlü
++ かつ|かつ|ve, hem de
++ 描写的|びょうしゃてき|betimleyici
++ 作風|さくふう|üslup (eserlerin)
++ 木下利玄|きのしたりげん|Kinoshita Rigen|木下利玄
++ 築く|きずく|kurmak, inşa etmek|築い
+69 俳句{はいく}は、高浜{たかはま}虚子{きょし}のほか、新{しん}傾向{けいこう}の俳句{はいく}を主張{しゅちょう}した河東{かわひがし}碧梧桐{へきごとう}が現{あらわ}れ、俳句{はいく}の近代化{きんだいか}を図{はか}り、大正{たいしょう}時代{じだい}末期{まっき}から昭和{しょうわ}時代{じだい}の初期{しょき}には、飯田{いいだ}蛇笏{だこつ}・水原{みずはら}秋桜子{しゅうおうし}・山口{やまぐち}誓子{せいし}たちが新鮮{しんせん}な句境{くきょう}を開{ひら}いた。
+= Haiku-da Takahama Kyoshi dışında yeni eğilim-li haiku-yu savun-an Kawahigashi Hekigotō çık-ıp haiku-nun modernleş-me-si-ni amaçla-dı; Taishō son-u-ndan Shōwa başı-na kadar Iida Dakotsu, Mizuhara Shūōshi, Yamaguchi Seishi gibi-ler-i taze bir haiku dünya-sı aç-tı.
++ 河東碧梧桐|かわひがしへきごとう|Kawahigashi Hekigotō|河東碧梧桐
++ 近代化|きんだいか|modernleşme
++ 図る|はかる|amaçlamak, girişmek|図り
++ 昭和|しょうわ|Shōwa (1926–1989)
++ 飯田蛇笏|いいだだこつ|Iida Dakotsu|飯田蛇笏
++ 水原秋桜子|みずはらしゅうおうし|Mizuhara Shūōshi|水原秋桜子
++ 山口誓子|やまぐちせいし|Yamaguchi Seishi|山口誓子
++ 新鮮|しんせん|taze, yeni
++ 句境|くきょう|haiku dünyası, şiirsel ufuk
+70 なお、小山内{おさない}薫{かおる}を中心{ちゅうしん}とする演劇{えんげき}運動{うんどう}も注目{ちゅうもく}すべきもので、築地{つきじ}小劇場{しょうげきじょう}が創設{そうせつ}され、いわゆる新劇{しんげき}が活発{かっぱつ}に上演{じょうえん}されるようになった。
+= Ayrıca Osanai Kaoru merkez-li tiyatro hareket-i de dikkat çek-me-ye değer-dir; Tsukiji Küçük Tiyatro-su kur-ul-du ve shingeki de-n-en yeni tiyatro canlı biçim-de sahnele-n-ir ol-du.
++ 小山内薫|おさないかおる|Osanai Kaoru|小山内薫
++ 注目|ちゅうもく|dikkat, ilgi
++ 築地小劇場|つきじしょうげきじょう|Tsukiji Küçük Tiyatrosu|築地小劇場
++ 創設|そうせつ|kurma
++ 活発|かっぱつ|canlı, hareketli
++ 上演|じょうえん|sahneleme
+71 このように、大正{たいしょう}時代{じだい}の文学{ぶんがく}は、人道{じんどう}主義的{しゅぎてき}傾向{けいこう}や民主{みんしゅ}主義的{しゅぎてき}傾向{けいこう}の生{う}まれたことが大{おお}きな特徴{とくちょう}であるが、人間{にんげん}や社会{しゃかい}に新{あたら}しい解釈{かいしゃく}を与{あた}えようとする考{かんが}えの生{しょう}じたことも忘{わす}れてはならない点{てん}である。
+= Görüldüğ-ü gibi Taishō edebiyat-ı-nın büyük özellik-i hümanist ve demokratik eğilim-ler-in doğ-ma-sı-dır; ama insan-a ve toplum-a yeni yorum-lar getir-me düşünce-si-nin ortaya çık-ma-sı da unut-ul-ma-ma-sı gereken bir nokta-dır.
++ 民主主義|みんしゅしゅぎ|demokrasi|民主主義
++ 特徴|とくちょう|özellik
++ 生じる|しょうじる|ortaya çıkmak, doğmak|生じ
