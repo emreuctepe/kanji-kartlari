@@ -566,37 +566,40 @@
     return count;
   }
   // ---------- Japonya geri sayımı ----------
-  // TRIP_FROM–TRIP_TO arasındaki iş günlerinin görev turlarının toplamı hedeftir (❗️ desteler sayılmaz, görev başına günde en fazla TASK_TURS).
-  // 🏃 = bugüne kadar yapılan turlar; 🐇 = her gün görevler eksiksiz yapılsaydı bugünün sonunda olunacak yer.
-  var TRIP = new Date(2027, 0, 15), TRIP_FROM = new Date(2026, 11, 7), TRIP_TO = new Date(2027, 0, 14);
+  // Ölçü: tüm destelerdeki kelimelerin ne kadarı öğrenildi (yeşil). 🏃 = şu anki oran.
+  // 🐇 = TRIP_FROM'daki orandan TRIP'e kadar %100'e eşit günlük adımlarla gidilseydi bugünün sonunda olunacak oran.
+  var TRIP = new Date(2027, 0, 15), TRIP_FROM = new Date(2026, 11, 6);
+  function greenAt(cut) {
+    var st = new Map(), n = 0;
+    allEvents().forEach(function (ev) {
+      if (ev.t >= cut) return;
+      var gk = ev.ck.slice(ev.ck.indexOf('/') + 1), s = st.get(gk) || { g: 0, r: 0, last: 1 };
+      if (ev.res) s.g++; else s.r += ev.w;
+      s.last = ev.res; st.set(gk, s);
+    });
+    st.forEach(function (s, gk) { if (WORDS.has(gk) && s.last && s.g > s.r) n++; });
+    return n;
+  }
   function tripHTML() {
     var now = Date.now(), today = new Date(now - DAY_SHIFT); today.setHours(0, 0, 0, 0);
     var left = Math.round((TRIP - today) / 86400000);
     if (left < 0) return '';
-    var byDay = {};
-    allEvents().forEach(function (ev) { var k = dayKey(ev.t); (byDay[k] = byDay[k] || []).push(ev); });
-    var total = 0, ideal = 0, mine = 0;
-    for (var d = new Date(TRIP_FROM); d <= TRIP_TO; d.setDate(d.getDate() + 1)) {
-      var keys = (WEEK[d.getDay()] || []).filter(function (k) { return TASKS[k].open; });
-      if (!keys.length) continue;
-      var need = keys.length * TASK_TURS, t = d.getTime() + DAY_SHIFT + 3600000;
-      total += need;
-      if (d <= today) {
-        ideal += need;
-        var c = taskTurs(keys, t, byDay[dayKey(t)] || []);
-        keys.forEach(function (k) { mine += Math.min(c[k], TASK_TURS); });
-      }
-    }
+    var total = WORDS.size, mine = 0;
+    WORDS.forEach(function (w, gk) { if (status(gk) === 'g') mine++; });
+    var span = Math.round((TRIP - TRIP_FROM) / 86400000), done = Math.min(span, Math.round((today - TRIP_FROM) / 86400000) + 1);
+    var base = greenAt(TRIP_FROM.getTime() + DAY_SHIFT);
+    var ideal = Math.round(base + (total - base) * done / span), perDay = Math.ceil((total - mine) / Math.max(1, left));
     function bar(emo, n, cls) {
-      var pct = total ? n / total * 100 : 0;
+      var pct = n / total * 100;
       return '<div class="trip-row"><div class="trip-bar ' + cls + '"><i style="width:' + pct + '%"></i>' +
-        '<span class="trip-emo" style="left:' + pct + '%">' + emo + '</span></div><span class="tnum">' + n + ' / ' + total + '</span></div>';
+        '<span class="trip-emo" style="left:' + pct + '%">' + emo + '</span></div><span class="tnum">%' + pct.toFixed(1) + ' · ' + n + '</span></div>';
     }
     var diff = mine - ideal;
     return '<div class="trip"><div class="tasks-head"><b>' + (left ? 'Japonya\'ya ' + left + ' gün kaldı!' : 'Bugün Japonya!') + '</b>' +
-      '<span class="muted tnum">' + (diff >= 0 ? 'tavşanla başa baş' + (diff ? ' · ' + diff + ' tur önde' : '') : diff * -1 + ' tur geride') + '</span></div>' +
+      '<span class="muted tnum">' + (diff >= 0 ? 'tavşanın ' + diff + ' kelime önünde' : 'tavşanın ' + (-diff) + ' kelime gerisinde') + '</span></div>' +
       bar('🏃', mine, 'me') + bar('🐇', ideal, 'rab') +
-      '<p class="tasks-note muted">🏃 yaptığın görev turları · 🐇 7 Aralık\'tan beri her gün görevlerini eksiksiz yapsaydın bugün sonunda olacağın yer · 14 Ocak\'a kadar toplam ' + total + ' tur.</p></div>';
+      '<p class="tasks-note muted">Tüm destelerdeki ' + total + ' kelimeden öğrendiklerin (yeşil). 🏃 şu an · 🐇 6 Aralık\'taki ' + base + ' kelimeden 15 Ocak\'ta hepsine eşit adımlarla gidilseydi bugün sonunda olacağın yer. ' +
+      (left ? 'Yetişmek için kalan günlerde günde ' + perDay + ' kelime.' : '') + '</p></div>';
   }
   function tasksHTML() {
     var t = Date.now(), wd = new Date(t - DAY_SHIFT).getDay(), keys = WEEK[wd] || [];
