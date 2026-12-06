@@ -1,7 +1,7 @@
-// Atasözleri (ことわざ): günlük Japoncada sık kullanılan, eğlenceli/ironik 20 ifade.
+// Atasözleri (ことわざ): günlük Japoncada sık kullanılan, eğlenceli/ironik 24 ifade (21–24: acele/sabırsızlık üzerine, örnek cümleleri bu deste için yazıldı).
 // Seçim: ことわざ・慣用句の百科事典 (proverb-encyclopedia.com) "日常でよく使うことわざランキング 2026" ve "面白いことわざ" listeleri.
 // Cümleler sitenin ilgili madde sayfasındaki 例文'den aynen alındı (her yorumun üstünde sayfanın adresi). İlk kart her zaman ifadenin kendisi.
-@ kotw ことわざ | よく使う・おもしろい 20
+@ kotw ことわざ | よく使う・おもしろい 24
 // /haragahetehaikusagadekinu/
 1 長{なが}い会議{かいぎ}が続{つづ}く前{まえ}に食事{しょくじ}を済{す}ませようと、部長{ぶちょう}は「腹{はら}が減{へ}っては戦{いくさ}ができぬからね」と休憩{きゅうけい}を提案{ていあん}した。
 = Uzun toplantı sür-me-den önce yemeğ-i hallet-elim diye müdür "Aç karın-la savaş-ıl-maz, değil mi" de-yip mola öner-di.
@@ -138,3 +138,30 @@
 + 灯台下暗し|とうだいもとくらし|mum dibine ışık vermez: en yakındaki şey en zor fark edilir
 + 上着|うわぎ|ceket, üst giysi
 + とはこのことだ|とはこのことだ|işte buna … denir
+// 21–24: kullanıcının eklediği acele/sabırsızlık atasözleri; örnek cümleler bu deste için yazıldı
+21 バーゲンで真{ま}っ先{さき}に飛{と}びついた服{ふく}はサイズが合{あ}わず、慌{あわ}てる乞食{こじき}は貰{もら}いが少{すく}ないと母{はは}に笑{わら}われた。
+= İndirim-de ilk atıl-dığ-ım giysi-nin beden-i uy-ma-dı; "acele eden dilenci-nin pay-ı az olur" diye anne-m ban-a gül-dü.
++ 慌てる乞食は貰いが少ない|あわてるこじきはもらいがすくない|aceleci dilencinin payı az olur: açgözlülükle acele eden sonunda kaybeder
++ 真っ先|まっさき|ilk önce, en başta
++ 飛びつく|とびつく|üstüne atlamak, hemen kapmak|飛びつい
+
+22 試験{しけん}で急{いそ}いで答案{とうあん}を出{だ}したら名前{なまえ}を書{か}き忘{わす}れていて、急{せ}いては事{こと}を仕損{しそん}じるとはよく言{い}ったものだと思{おも}った。
+= Sınav-da acele-yle kağıd-ı ver-ince ad-ım-ı yaz-ma-yı unut-muş-um; "acele işe şeytan karışır" ne doğru söz diye düşün-dü-m.
++ 急いては事を仕損じる|せいてはことをしそんじる|acele işe şeytan karışır (lit. acele edersen işi berbat edersin); 急く (せく) = acele etmek
++ 答案|とうあん|sınav kağıdı, cevap kağıdı
++ 書き忘れる|かきわすれる|yazmayı unutmak|書き忘れ
++ とはよく言ったものだ|とはよくいったものだ|ne doğru söylenmiş, ne güzel söz
+
+23 近道{ちかみち}の山道{やまみち}は険{けわ}しいので、急{いそ}がば回{まわ}れで、少{すこ}し遠{とお}くても広{ひろ}い道{みち}を通{とお}ることにした。
+= Kestirme dağ yol-u sarp ol-duğ-u için, "acele giden ecele gider" deyip biraz uzak ol-sa da geniş yol-dan git-me-ye karar ver-di-k.
++ 急がば回れ|いそがばまわれ|acele giden ecele gider (lit. acelen varsa dolambaçlı yoldan git): güvenli yol uzun da olsa daha çabuk götürür
++ 近道|ちかみち|kestirme yol
++ 険しい|けわしい|sarp, dik; sert
+
+24 渋滞{じゅうたい}にいらいらして無理{むり}な追{お}い越{こ}しをした兄{あに}は違反{いはん}切符{きっぷ}を切{き}られ、短気{たんき}は損気{そんき}だと反省{はんせい}していた。
+= Trafik sıkışıklığ-ı-na sinirlen-ip zorlama sollama yap-an ağabey-im-e ceza yaz-ıl-dı; "öfke-yle kalk-an zarar-la otur-ur" diye pişman ol-du.
++ 短気は損気|たんきはそんき|öfkeyle kalkan zararla oturur (lit. sabırsızlık zarardır)
++ 渋滞|じゅうたい|trafik sıkışıklığı
++ 追い越し|おいこし|sollama, öne geçme
++ 違反切符|いはんきっぷ|trafik cezası makbuzu (違反切符を切られる: ceza yemek)
++ 反省|はんせい|kendini sorgulama, pişmanlık (反省する)
