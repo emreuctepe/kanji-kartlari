@@ -528,7 +528,7 @@
       var info = dayLabel(t) + ' · ' + Math.round(d.ms / 60000) + ' dk · ' + d.n + ' basış';
       h += '<button class="day ' + cls + (j === 0 ? ' today' : '') + '" data-info="' + esc(info) + '" aria-label="' + esc(info) + '"></button>';
     }
-    h += '</div>' + tasksHTML() + '</div>';
+    h += '</div>' + tripHTML() + tasksHTML() + '</div>';
     return h;
   }
   // ---------- günlük görevler ----------
@@ -549,11 +549,11 @@
   // getDay(): 1 Pazartesi … 5 Cuma; hafta sonu görev yok
   var WEEK = { 1: ['gu', 'gram', 'k11'], 2: ['gram', 'k61', 'edeb'], 3: ['k11'], 4: ['jedeb'], 5: ['ya', 'tarih'] };
   var DAY_TR = ['Pazar', 'Pazartesi', 'Salı', 'Çarşamba', 'Perşembe', 'Cuma', 'Cumartesi'];
-  function taskTurs(keys, t) {
+  function taskTurs(keys, t, evs) {
     var dk = dayKey(t), count = {}, run = null;
     keys.forEach(function (k) { count[k] = 0; });
     function close() { if (run && run.n >= TUR_MIN) count[run.k]++; run = null; }
-    allEvents().forEach(function (ev) {
+    (evs || allEvents()).forEach(function (ev) {
       if (dayKey(ev.t) !== dk) return;
       var slash = ev.ck.indexOf('/'), deckId = liveDeckId(ev.ck.slice(0, slash), ev.ck.slice(slash + 1)), k = null;
       for (var i = 0; i < keys.length; i++) if (TASKS[keys[i]].re && TASKS[keys[i]].re.test(deckId)) { k = keys[i]; break; }
@@ -564,6 +564,39 @@
     });
     close();
     return count;
+  }
+  // ---------- Japonya geri sayımı ----------
+  // TRIP_FROM–TRIP_TO arasındaki iş günlerinin görev turlarının toplamı hedeftir (❗️ desteler sayılmaz, görev başına günde en fazla TASK_TURS).
+  // 🏃 = bugüne kadar yapılan turlar; 🐇 = her gün görevler eksiksiz yapılsaydı bugünün sonunda olunacak yer.
+  var TRIP = new Date(2027, 0, 15), TRIP_FROM = new Date(2026, 11, 7), TRIP_TO = new Date(2027, 0, 14);
+  function tripHTML() {
+    var now = Date.now(), today = new Date(now - DAY_SHIFT); today.setHours(0, 0, 0, 0);
+    var left = Math.round((TRIP - today) / 86400000);
+    if (left < 0) return '';
+    var byDay = {};
+    allEvents().forEach(function (ev) { var k = dayKey(ev.t); (byDay[k] = byDay[k] || []).push(ev); });
+    var total = 0, ideal = 0, mine = 0;
+    for (var d = new Date(TRIP_FROM); d <= TRIP_TO; d.setDate(d.getDate() + 1)) {
+      var keys = (WEEK[d.getDay()] || []).filter(function (k) { return TASKS[k].open; });
+      if (!keys.length) continue;
+      var need = keys.length * TASK_TURS, t = d.getTime() + DAY_SHIFT + 3600000;
+      total += need;
+      if (d <= today) {
+        ideal += need;
+        var c = taskTurs(keys, t, byDay[dayKey(t)] || []);
+        keys.forEach(function (k) { mine += Math.min(c[k], TASK_TURS); });
+      }
+    }
+    function bar(emo, n, cls) {
+      var pct = total ? n / total * 100 : 0;
+      return '<div class="trip-row"><div class="trip-bar ' + cls + '"><i style="width:' + pct + '%"></i>' +
+        '<span class="trip-emo" style="left:' + pct + '%">' + emo + '</span></div><span class="tnum">' + n + ' / ' + total + '</span></div>';
+    }
+    var diff = mine - ideal;
+    return '<div class="trip"><div class="tasks-head"><b>' + (left ? 'Japonya\'ya ' + left + ' gün kaldı!' : 'Bugün Japonya!') + '</b>' +
+      '<span class="muted tnum">' + (diff >= 0 ? 'tavşanla başa baş' + (diff ? ' · ' + diff + ' tur önde' : '') : diff * -1 + ' tur geride') + '</span></div>' +
+      bar('🏃', mine, 'me') + bar('🐇', ideal, 'rab') +
+      '<p class="tasks-note muted">🏃 yaptığın görev turları · 🐇 7 Aralık\'tan beri her gün görevlerini eksiksiz yapsaydın bugün sonunda olacağın yer · 14 Ocak\'a kadar toplam ' + total + ' tur.</p></div>';
   }
   function tasksHTML() {
     var t = Date.now(), wd = new Date(t - DAY_SHIFT).getDay(), keys = WEEK[wd] || [];

@@ -253,5 +253,12 @@ ruby { ruby-position: over; } rt { font-size: .55em; color: var(--ruby); letter-
   background: var(--chip); border: 1px solid var(--rule); border-radius: 6px; padding: .35rem .55rem; text-align: left; cursor: pointer; }
 .task.ok button { border-color: var(--good); }
 .task.missing { cursor: default; opacity: .75; }
+.trip { margin-top: .75rem; border-top: 1px solid var(--rule); padding-top: .6rem; }
+.trip-row { display: flex; align-items: center; gap: .7rem; margin: .55rem 0 .2rem; font-size: .82rem; color: var(--muted); }
+.trip-row .tnum { min-width: 4.5rem; text-align: right; }
+.trip-bar { position: relative; flex: 1; height: 8px; border-radius: 4px; background: var(--new); margin-left: .6rem; }
+.trip-bar i { display: block; height: 100%; border-radius: 4px; }
+.trip-bar.me i { background: var(--good); } .trip-bar.rab i { background: var(--mid); }
+.trip-emo { position: absolute; top: 50%; transform: translate(-50%, -58%) scaleX(-1); font-size: 1.15rem; line-height: 1; }
 .tasks-note { font-size: .75rem; margin: .4rem 0 0; }
 .day.today { outline: 2px solid var(--text); outline-offset: 1px; }
