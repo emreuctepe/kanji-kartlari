@@ -566,9 +566,12 @@
     return count;
   }
   // ---------- Japonya geri sayımı ----------
-  // Ölçü: tüm destelerdeki kelimelerin ne kadarı öğrenildi (yeşil). 🏃 = şu anki oran.
+  // Ölçü: Arşiv dışındaki destelerdeki kelimelerin ne kadarı öğrenildi (yeşil); yalnızca Arşiv'de geçen kelimeler sayılmaz. 🏃 = şu anki oran.
   // 🐇 = TRIP_FROM'daki orandan TRIP'e kadar %100'e eşit günlük adımlarla gidilseydi bugünün sonunda olunacak oran.
-  var TRIP = new Date(2027, 0, 15), TRIP_FROM = new Date(2026, 11, 6);
+  var TRIP = new Date(2027, 0, 15), TRIP_FROM = new Date(2026, 11, 1);
+  var ARCH_IDS = leaves(ARCHIVE).map(function (d) { return d.id; });
+  var TRIP_WORDS = new Set();
+  WORDS.forEach(function (w, gk) { if (w.decks.some(function (id) { return ARCH_IDS.indexOf(id) < 0; })) TRIP_WORDS.add(gk); });
   function greenAt(cut) {
     var st = new Map(), n = 0;
     allEvents().forEach(function (ev) {
@@ -577,15 +580,15 @@
       if (ev.res) s.g++; else s.r += ev.w;
       s.last = ev.res; st.set(gk, s);
     });
-    st.forEach(function (s, gk) { if (WORDS.has(gk) && s.last && s.g > s.r) n++; });
+    st.forEach(function (s, gk) { if (TRIP_WORDS.has(gk) && s.last && s.g > s.r) n++; });
     return n;
   }
   function tripHTML() {
     var now = Date.now(), today = new Date(now - DAY_SHIFT); today.setHours(0, 0, 0, 0);
     var left = Math.round((TRIP - today) / 86400000);
     if (left < 0) return '';
-    var total = WORDS.size, mine = 0;
-    WORDS.forEach(function (w, gk) { if (status(gk) === 'g') mine++; });
+    var total = TRIP_WORDS.size, mine = 0;
+    TRIP_WORDS.forEach(function (gk) { if (status(gk) === 'g') mine++; });
     var span = Math.round((TRIP - TRIP_FROM) / 86400000), done = Math.min(span, Math.round((today - TRIP_FROM) / 86400000) + 1);
     var base = greenAt(TRIP_FROM.getTime() + DAY_SHIFT);
     var ideal = Math.round(base + (total - base) * done / span), perDay = Math.ceil((total - mine) / Math.max(1, left));
@@ -598,7 +601,7 @@
     return '<div class="trip"><div class="tasks-head"><b>' + (left ? 'Japonya\'ya ' + left + ' gün kaldı!' : 'Bugün Japonya!') + '</b>' +
       '<span class="muted tnum">' + (diff >= 0 ? 'tavşanın ' + diff + ' kelime önünde' : 'tavşanın ' + (-diff) + ' kelime gerisinde') + '</span></div>' +
       bar('🏃', mine, 'me') + bar('🐇', ideal, 'rab') +
-      '<p class="tasks-note muted">Tüm destelerdeki ' + total + ' kelimeden öğrendiklerin (yeşil). 🏃 şu an · 🐇 6 Aralık\'taki ' + base + ' kelimeden 15 Ocak\'ta hepsine eşit adımlarla gidilseydi bugün sonunda olacağın yer. ' +
+      '<p class="tasks-note muted">Arşiv dışındaki destelerdeki ' + total + ' kelimeden öğrendiklerin (yeşil). 🏃 şu an · 🐇 1 Aralık\'taki ' + base + ' kelimeden 15 Ocak\'ta hepsine eşit adımlarla gidilseydi bugün sonunda olacağın yer. ' +
       (left ? 'Yetişmek için kalan günlerde günde ' + perDay + ' kelime.' : '') + '</p></div>';
   }
   function tasksHTML() {
