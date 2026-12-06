@@ -114,8 +114,15 @@
   function lsGet(k, def) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : def; } catch (e) { return def; } }
   function lsSet(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; } }
 
-  var prefs = Object.assign({ ctx: true, shuffle: true, lock: false, recent: false, rfont: false, sentSort: 'abc', goal: 20 }, lsGet('kk.prefs', {}));
+  var prefs = Object.assign({ ctx: true, shuffle: true, lock: false, recent: false, rfont: false, tr: true, fs: 1, sentSort: 'abc', goal: 20 }, lsGet('kk.prefs', {}));
   function savePrefs() { lsSet('kk.prefs', prefs); }
+  // cümle puntosu (ön yüzdeki cümle, arka yüzdeki furiganalı cümleler, Tüm cümleler) ve Türkçe çevirileri gizleme
+  var FS_MIN = 0.7, FS_MAX = 1.8, FS_STEP = 0.1;
+  function applyDisplay() {
+    document.documentElement.style.setProperty('--sent-scale', prefs.fs);
+    document.documentElement.classList.toggle('no-tr', !prefs.tr);
+  }
+  applyDisplay();
 
   // ---------- rastgele font ----------
   // Japonya'da yaygın 10 yazı tipi (Google Fonts). Açıkken her oturumda kartların Japonca metni bunlardan biriyle
@@ -409,6 +416,13 @@
       '<label class="toggle" title="Desteler sırayla açılır: bir destenin tamamı yeşil olunca sıradaki açılır"><input type="checkbox" id="opt-lock"' + (prefs.lock ? ' checked' : '') + '> Kilit</label>' +
       '<label class="toggle" title="Her oturumda kartlardaki Japonca metin 10 yaygın yazı tipinden biriyle gösterilir"><input type="checkbox" id="opt-rfont"' + (prefs.rfont ? ' checked' : '') + '> Rastgele font</label>' +
       '<label class="toggle" title="Desteleri ve klasörlerin içini en son çalışılandan eskiye sıralar"><input type="checkbox" id="opt-recent"' + (prefs.recent ? ' checked' : '') + '> Son çalışılan üstte</label>' +
+      '<label class="toggle" title="Kelime anlamları ve cümle çevirileri"><input type="checkbox" id="opt-tr"' + (prefs.tr ? ' checked' : '') + '> Türkçe çeviriler</label>' +
+      '<span class="fsctl" role="group" aria-label="Cümle puntosu"><span>Cümle puntosu</span>' +
+      '<button class="iconbtn" id="fs-dn" aria-label="Küçült"' + (prefs.fs <= FS_MIN + 1e-9 ? ' disabled' : '') + '>A−</button>' +
+      '<b class="tnum" id="fs-val">' + Math.round(prefs.fs * 100) + '%</b>' +
+      '<button class="iconbtn" id="fs-up" aria-label="Büyüt"' + (prefs.fs >= FS_MAX - 1e-9 ? ' disabled' : '') + '>A+</button>' +
+      '<button class="iconbtn" id="fs-reset"' + (prefs.fs === 1 ? ' hidden' : '') + '>Sıfırla</button></span>' +
+      '<p class="fsdemo" lang="ja">' + sentenceHTML([['漢字', 'かんじ'], 'を', ['勉強', 'べんきょう'], 'する。'], 0, 0, true) + '</p>' +
       '<p class="fonts">Rastgele font açıkken her deste açılışında kartlar şu yazı tiplerinden biriyle gösterilir: ' +
       FONTS.map(function (x) { return esc(x.f) + ' (' + x.k + ')'; }).join(', ') + '.</p>' +
       '</div></div>';
@@ -442,6 +456,17 @@
     if (prefs.rfont && !nextFont) pickNextFont();
     document.getElementById('opt-shuffle').addEventListener('change', function (e) { prefs.shuffle = e.target.checked; savePrefs(); });
     document.getElementById('opt-ctx').addEventListener('change', function (e) { prefs.ctx = e.target.checked; savePrefs(); });
+    document.getElementById('opt-tr').addEventListener('change', function (e) { prefs.tr = e.target.checked; savePrefs(); applyDisplay(); });
+    var setFs = function (x) {
+      prefs.fs = Math.round(Math.min(FS_MAX, Math.max(FS_MIN, x)) * 10) / 10; savePrefs(); applyDisplay();
+      document.getElementById('fs-val').textContent = Math.round(prefs.fs * 100) + '%';
+      document.getElementById('fs-dn').disabled = prefs.fs <= FS_MIN + 1e-9;
+      document.getElementById('fs-up').disabled = prefs.fs >= FS_MAX - 1e-9;
+      document.getElementById('fs-reset').hidden = prefs.fs === 1;
+    };
+    document.getElementById('fs-dn').addEventListener('click', function () { setFs(prefs.fs - FS_STEP); });
+    document.getElementById('fs-up').addEventListener('click', function () { setFs(prefs.fs + FS_STEP); });
+    document.getElementById('fs-reset').addEventListener('click', function () { setFs(1); });
     document.getElementById('opt-lock').addEventListener('change', function (e) {
       prefs.lock = e.target.checked; savePrefs(); render();
       document.getElementById('opt-lock').focus({ preventScroll: true });
