@@ -528,12 +528,66 @@
       var info = dayLabel(t) + ' · ' + Math.round(d.ms / 60000) + ' dk · ' + d.n + ' basış';
       h += '<button class="day ' + cls + (j === 0 ? ' today' : '') + '" data-info="' + esc(info) + '" aria-label="' + esc(info) + '"></button>';
     }
-    h += '</div></div>';
+    h += '</div>' + tasksHTML() + '</div>';
+    return h;
+  }
+  // ---------- günlük görevler ----------
+  // Haftanın gününe göre çalışılacak desteler; her biri günde en az TASK_TURS tur. Tur: o görevin destelerinde
+  // aralıksız (iki basış arası en fazla TUR_GAP) en az TUR_MIN basış; başka bir göreve geçmek ya da uzun mola turu bitirir.
+  // open: dokununca açılacak klasör/deste; deste henüz yoksa (open: null) ❗️ ile gösterilir.
+  var TASK_TURS = 3, TUR_MIN = 10, TUR_GAP = 10 * 60000;
+  var TASKS = {
+    'gu': { t: 'Gramer uygulaması', open: null },
+    'gram': { t: '2年文法 (Japonca grameri)', open: 'gram', re: /^gp\d+$/ },
+    'k11': { t: '第11–20回', open: 'kai1', re: /^(1[1-9]|20)$/ },
+    'k61': { t: '第61–69回', open: 'kai6', re: /^6\d$/ },
+    'edeb': { t: 'Edebiyat bilimine giriş', open: 'edebf', re: /^edeb\d+$/ },
+    'jedeb': { t: 'Japon edebiyatına giriş', open: 'jedebf', re: /^jedeb\d+$/ },
+    'ya': { t: '文章表現 (Yazılı anlatım)', open: 'y67', re: /^y67$/ },
+    'tarih': { t: 'Tarih', open: null }
+  };
+  // getDay(): 1 Pazartesi … 5 Cuma; hafta sonu görev yok
+  var WEEK = { 1: ['gu', 'gram', 'k11'], 2: ['gram', 'k61', 'edeb'], 3: ['k11'], 4: ['jedeb'], 5: ['ya', 'tarih'] };
+  var DAY_TR = ['Pazar', 'Pazartesi', 'Salı', 'Çarşamba', 'Perşembe', 'Cuma', 'Cumartesi'];
+  function taskTurs(keys, t) {
+    var dk = dayKey(t), count = {}, run = null;
+    keys.forEach(function (k) { count[k] = 0; });
+    function close() { if (run && run.n >= TUR_MIN) count[run.k]++; run = null; }
+    allEvents().forEach(function (ev) {
+      if (dayKey(ev.t) !== dk) return;
+      var slash = ev.ck.indexOf('/'), deckId = liveDeckId(ev.ck.slice(0, slash), ev.ck.slice(slash + 1)), k = null;
+      for (var i = 0; i < keys.length; i++) if (TASKS[keys[i]].re && TASKS[keys[i]].re.test(deckId)) { k = keys[i]; break; }
+      if (run && (k !== run.k || ev.t - run.last > TUR_GAP)) close();
+      if (!k) return;
+      if (!run) run = { k: k, n: 0 };
+      run.n++; run.last = ev.t;
+    });
+    close();
+    return count;
+  }
+  function tasksHTML() {
+    var t = Date.now(), wd = new Date(t - DAY_SHIFT).getDay(), keys = WEEK[wd] || [];
+    var h = '<div class="tasks"><div class="tasks-head"><b>' + DAY_TR[wd] + ' görevleri</b>';
+    if (!keys.length) return h + '<span class="muted">Bugün görev yok</span></div></div>';
+    var c = taskTurs(keys, t), live = keys.filter(function (k) { return TASKS[k].open; });
+    var done = live.filter(function (k) { return c[k] >= TASK_TURS; }).length;
+    h += '<span class="muted tnum">' + done + ' / ' + live.length + (done === live.length ? ' ✓' : '') + '</span></div><ul>';
+    keys.forEach(function (k) {
+      var x = TASKS[k];
+      if (!x.open) { h += '<li class="task missing"><span>❗️ ' + esc(x.t) + '</span><span class="muted">deste henüz yok</span></li>'; return; }
+      var n = Math.min(c[k], TASK_TURS), ok = n >= TASK_TURS;
+      h += '<li class="task' + (ok ? ' ok' : '') + '"><button data-task="' + x.open + '"><span>' + (ok ? '✅ ' : '◻️ ') + esc(x.t) + '</span>' +
+        '<span class="tnum">' + n + ' / ' + TASK_TURS + ' tur</span></button></li>';
+    });
+    h += '</ul><p class="tasks-note muted">Tur: görevin destelerinde aralıksız en az ' + TUR_MIN + ' kart (10 dk\'dan uzun mola ya da başka göreve geçiş turu bitirir).</p></div>';
     return h;
   }
   function bindStreak() {
     var sel = document.getElementById('opt-goal');
     if (sel) sel.addEventListener('change', function () { prefs.goal = +sel.value; savePrefs(); render(); });
+    Array.prototype.forEach.call(document.querySelectorAll('[data-task]'), function (b) {
+      b.addEventListener('click', function () { openEntry(b.getAttribute('data-task')); });
+    });
     Array.prototype.forEach.call(document.querySelectorAll('.day'), function (b) {
       b.addEventListener('click', function () { toast(b.getAttribute('data-info')); });
     });
