@@ -79,6 +79,9 @@
   // Japon edebiyatına giriş: 日本文学の流れ dönem desteleri (jedebN)
   var JEDEB = makeFolder('jedebf', 'Japon edebiyatına giriş', DECKS.filter(function (d) { return /^jedeb\d+$/.test(d.id); })
     .sort(function (a, b) { return +a.id.slice(5) - +b.id.slice(5); }));
+  // Arşiv: bitmiş/ara sıra bakılan desteler tek klasörde, ana listenin sonunda; kilit zincirine girmez (hep açık)
+  var ARCHIVE = makeFolder('arsiv', 'Arşiv', ['keigo', 'wiki', 'y67', 'g2d', 'tato']
+    .map(function (id) { return DECKS.filter(function (d) { return d.id === id; })[0]; }).filter(Boolean));
   var HOME = (JLPT ? [JLPT] : []).concat(WAKAKO ? [WAKAKO] : []);
   DECKS.forEach(function (d) {
     if (PARENT[d.id]) {
@@ -88,9 +91,10 @@
     }
     else HOME.push(d);
   });
+  if (ARCHIVE.decks.length) HOME.push(ARCHIVE);
   // kilit sırası: ana listede yukarıdan aşağı, klasörün içindekiler kendi sırasıyla; JLPT kendi zinciri (ana listeyi kilitlemez)
   var ORDER = [];
-  HOME.forEach(function (x) { if (FREE.indexOf(x.id) < 0 && x !== JLPT && x !== WAKAKO) ORDER = ORDER.concat(leaves(x)); });
+  HOME.forEach(function (x) { if (FREE.indexOf(x.id) < 0 && x !== JLPT && x !== WAKAKO && x !== ARCHIVE) ORDER = ORDER.concat(leaves(x)); });
   var CHAINS = [ORDER].concat(JLPT ? [leaves(JLPT)] : [], WAKAKO ? [leaves(WAKAKO)] : []);
 
   // tüm cümleler: aynı metin birden çok destede geçiyorsa tek satır; gks = cümlede geçen kartların kelimeleri
