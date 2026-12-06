@@ -83,6 +83,8 @@ h1 .jp { font-family: var(--font-kanji); font-weight: 700; letter-spacing: .02em
 .fsctl b { min-width: 3.2em; text-align: center; color: var(--text); font-weight: 600; }
 .fsdemo { flex-basis: 100%; margin: 0; font-size: calc(1.1rem * var(--sent-scale, 1)); line-height: 2.2; }
 .no-tr .tr, .no-tr .meaning { display: none; }
+.setio { flex-basis: 100%; display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; padding-top: .7rem; border-top: 1px solid var(--rule); font-size: .9rem; color: var(--muted); }
+.setio span { margin-right: .3rem; }
 .settings .fonts { flex-basis: 100%; margin: 0; font-size: .78rem; color: var(--muted); line-height: 1.5; }
 #settings-btn[aria-expanded="true"] { border-color: var(--muted); }
 /* rastgele font: oturumun Japonca metni (kelime, okunuş, cümleler) seçilen yazı tipiyle */

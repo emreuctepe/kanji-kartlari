@@ -407,9 +407,6 @@
     h += streakHTML();
     h += '<div class="toolbar">' +
       '<button class="btn" id="settings-btn" aria-expanded="' + settingsOpen + '" aria-controls="settings">⚙ Ayarlar</button>' +
-      '<span class="spacer"></span>' +
-      '<button class="btn" id="dl">JSON indir</button>' +
-      '<input type="file" id="ul-file" class="vh"><label class="btn" for="ul-file">JSON yükle</label>' +
       '<div class="settings" id="settings"' + (settingsOpen ? '' : ' hidden') + '>' +
       '<label class="toggle"><input type="checkbox" id="opt-shuffle"' + (prefs.shuffle ? ' checked' : '') + '> Karıştır</label>' +
       '<label class="toggle"><input type="checkbox" id="opt-ctx"' + (prefs.ctx ? ' checked' : '') + '> Ön yüzde cümle</label>' +
@@ -425,6 +422,8 @@
       '<p class="fsdemo" lang="ja">' + sentenceHTML([['漢字', 'かんじ'], 'を', ['勉強', 'べんきょう'], 'する。'], 0, 0, true) + '</p>' +
       '<p class="fonts">Rastgele font açıkken her deste açılışında kartlar şu yazı tiplerinden biriyle gösterilir: ' +
       FONTS.map(function (x) { return esc(x.f) + ' (' + x.k + ')'; }).join(', ') + '.</p>' +
+      '<div class="setio"><span>İlerleme</span><button class="btn" id="dl">JSON indir</button>' +
+      '<input type="file" id="ul-file" class="vh"><label class="btn" for="ul-file">JSON yükle</label></div>' +
       '</div></div>';
     h += '<div class="legend"><span><i class="dot g"></i>Öğrendim (son ✓, ✓ &gt; ✗)</span><span><i class="dot y"></i>Kısmen (son ✓, ✓ ≤ ✗)</span><span><i class="dot r"></i>Öğrenemedim</span><span><i class="dot n"></i>Yeni</span></div>';
     var rk = loading ? [] : reviewKeys();
