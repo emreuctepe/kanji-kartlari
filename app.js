@@ -294,6 +294,7 @@
       c[status(card.gk)]++;
       var s = stats.get(card.gk);
       if (s && d.id === 'all') { c.pg += s.g; c.pr += s.r; }
+      else if (s && d.ids) d.ids.forEach(function (id) { if (s.byDeck[id]) { c.pg += s.byDeck[id].g; c.pr += s.byDeck[id].r; } });
       else if (s && s.byDeck[d.id]) { c.pg += s.byDeck[d.id].g; c.pr += s.byDeck[d.id].r; }
     });
     return c;
@@ -719,30 +720,38 @@
     go(d.folder ? { name: 'folder', f: d } : { name: 'deck', deck: d });
   }
 
+  // klasör başlığı = klasördeki (kilidi açık) bütün destelerin birleşimi; aynı kelime tek kart, kartlar kendi destelerinde kalır
+  function unionDeck(f) {
+    var lk = locks(), ds = leaves(f).filter(function (d) { return !isLocked(lk, d); }), seen = new Set(), cards = [];
+    ds.forEach(function (d) { d.cards.forEach(function (c) { if (!seen.has(c.gk)) { seen.add(c.gk); cards.push(c); } }); });
+    return { id: 'u-' + f.id, title: f.title, union: f, ids: ds.map(function (d) { return d.id; }), cards: cards, sents: [] };
+  }
   function renderFolder() {
-    var f = view.f || FOLDER, c = deckCounts(f), lk = locks(), up = PARENT[f.id];
+    var f = view.f || FOLDER, u = unionDeck(f), c = deckCounts(u), lk = locks(), up = PARENT[f.id];
     var h = '<div class="wrap">';
     h += '<button class="back" id="back">← ' + (up ? esc(up.title) : 'Bölümler') + '</button>';
-    h += '<div class="deckhead"><h1>' + esc(up ? up.title + ' › ' + f.title : f.title) + '</h1><span class="muted tnum">' + (f.decks[0] && f.decks[0].folder ? f.decks.length + ' klasör · ' + leaves(f).length + ' deste' : f.decks.length + ' deste') + ' · ' + f.cards.length + ' kart</span></div>';
-    h += '<div style="margin-top:.8rem">' + barHTML(c, f.cards.length) + '</div>';
-    h += '<p class="sub tnum" style="margin:.4rem 0 1.2rem">' + c.g + ' öğrendim · ' + c.y + ' kısmen · ' + c.r + ' öğrenemedim · ' + c.n + ' yeni</p>';
+    h += '<button class="folderhead" id="union" title="Klasördeki bütün desteleri birlikte çalış">';
+    h += '<span class="deckhead"><h1>' + esc(up ? up.title + ' › ' + f.title : f.title) + ' <span class="go">›</span></h1><span class="muted tnum">' + (f.decks[0] && f.decks[0].folder ? f.decks.length + ' klasör · ' + leaves(f).length + ' deste' : f.decks.length + ' deste') + ' · ' + u.cards.length + ' kart</span></span>';
+    h += '<span style="display:block;margin-top:.8rem">' + barHTML(c, u.cards.length) + '</span>';
+    h += '<span class="sub tnum" style="display:block;margin:.4rem 0 0">' + c.g + ' öğrendim · ' + c.y + ' kısmen · ' + c.r + ' öğrenemedim · ' + c.n + ' yeni</span></button>';
     h += '<ul class="decks">' + byRecent(f.decks).map(function (d) { return deckItemHTML(d, lk, false); }).join('') + '</ul></div>';
     app.innerHTML = h;
     document.getElementById('back').addEventListener('click', function () { go(up ? { name: 'folder', f: up } : { name: 'home' }); });
+    document.getElementById('union').addEventListener('click', function () { go({ name: 'deck', deck: u }); });
     bindDecks();
   }
 
   function renderDeck() {
     var d = view.deck, c = deckCounts(d);
-    var inFolder = PARENT[d.id];
+    var inFolder = d.union || PARENT[d.id];
     var due = d.cards.filter(function (card) { return status(card.gk) !== 'g'; });
     // fukushū: daha önce en az bir kez basılmış (yeşil, sarı, kırmızı) bütün kelimeler
     var seen = d.cards.filter(function (card) { return status(card.gk) !== 'n'; });
     var h = '<div class="wrap">';
     h += '<button class="back" id="back">← ' + (inFolder ? esc(inFolder.title) : 'Bölümler') + '</button>';
-    h += '<div class="deckhead"><h1>' + esc(d.title) + '</h1><span class="muted tnum">' + d.cards.length + ' kart · ' + (d.id === 'all' ? DECKS.length + ' desteden' : d.sents.length + ' cümle') + '</span>' + (d.p ? '<span class="pat">' + esc(d.p) + '</span>' : '') + '</div>';
+    h += '<div class="deckhead"><h1>' + esc(d.title) + '</h1><span class="muted tnum">' + d.cards.length + ' kart · ' + (d.id === 'all' ? DECKS.length + ' desteden' : d.union ? d.ids.length + ' desteden' : d.sents.length + ' cümle') + '</span>' + (d.p ? '<span class="pat">' + esc(d.p) + '</span>' : '') + '</div>';
     h += '<div style="margin-top:.8rem">' + barHTML(c, d.cards.length) + '</div>';
-    h += '<p class="sub tnum" style="margin-top:.4rem">' + c.g + ' öğrendim · ' + c.y + ' kısmen · ' + c.r + ' öğrenemedim · ' + c.n + ' yeni · bu destede ' + c.pg + ' yeşil, ' + c.pr + ' kırmızı basış</p>';
+    h += '<p class="sub tnum" style="margin-top:.4rem">' + c.g + ' öğrendim · ' + c.y + ' kısmen · ' + c.r + ' öğrenemedim · ' + c.n + ' yeni · ' + (d.union ? 'bu klasörde ' : 'bu destede ') + c.pg + ' yeşil, ' + c.pr + ' kırmızı basış</p>';
     h += '<div class="actions">' +
       '<button class="btn primary" id="study-due"' + (due.length ? '' : ' disabled') + '>Çalış · ' + due.length + ' kart</button>' +
       '<button class="btn" id="study-all">Hepsini çalış · ' + d.cards.length + '</button>' +

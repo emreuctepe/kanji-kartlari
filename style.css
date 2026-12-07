@@ -121,6 +121,10 @@ h1 .jp { font-family: var(--font-kanji); font-weight: 700; letter-spacing: .02em
 /* deck view */
 .back { background: none; border: 0; color: var(--muted); cursor: pointer; padding: .3rem 0; font-size: .92rem; }
 .back:hover { color: var(--text); }
+.folderhead { display: block; width: 100%; text-align: left; font: inherit; color: inherit; background: transparent; border: 1px solid transparent; border-radius: 10px; padding: .4rem .5rem; margin: 0 -.5rem 1.2rem; width: calc(100% + 1rem); cursor: pointer; }
+.folderhead:hover, .folderhead:focus-visible { border-color: var(--rule); background: var(--surface); }
+.folderhead .go { color: var(--muted); font-weight: 400; }
+.folderhead .deckhead { margin-top: 0; }
 .deckhead { display: flex; align-items: baseline; gap: .7rem; flex-wrap: wrap; margin-top: .3rem; }
 .deckhead h1 { font-family: var(--font-kanji); font-weight: 700; font-size: 1.8rem; margin: 0; }
 .actions { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin: 1rem 0 1.4rem; }
