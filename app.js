@@ -176,7 +176,7 @@
   function lsGet(k, def) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : def; } catch (e) { return def; } }
   function lsSet(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; } }
 
-  var prefs = Object.assign({ ctx: true, shuffle: true, lock: false, recent: false, rfont: false, tr: true, fs: 1, sentSort: 'abc', goal: 20 }, lsGet('kk.prefs', {}));
+  var prefs = Object.assign({ ctx: true, shuffle: true, lock: false, recent: false, rfont: false, tr: true, fs: 1, sentSort: 'abc', goal: 20, wait: true }, lsGet('kk.prefs', {}));
   function savePrefs() { lsSet('kk.prefs', prefs); }
   // cümle puntosu (ön yüzdeki cümle, arka yüzdeki furiganalı cümleler, Tüm cümleler) ve Türkçe çevirileri gizleme
   var FS_MIN = 0.7, FS_MAX = 1.8, FS_STEP = 0.1;
@@ -477,6 +477,7 @@
       '<label class="toggle" title="Her oturumda kartlardaki Japonca metin 10 yaygın yazı tipinden biriyle gösterilir"><input type="checkbox" id="opt-rfont"' + (prefs.rfont ? ' checked' : '') + '> Rastgele font</label>' +
       '<label class="toggle" title="Desteleri ve klasörlerin içini en son çalışılandan eskiye sıralar"><input type="checkbox" id="opt-recent"' + (prefs.recent ? ' checked' : '') + '> Son çalışılan üstte</label>' +
       '<label class="toggle" title="Kelime anlamları ve cümle çevirileri"><input type="checkbox" id="opt-tr"' + (prefs.tr ? ' checked' : '') + '> Türkçe çeviriler</label>' +
+      '<label class="toggle" title="Kart açıldıktan sonra Cevabı göster 3 saniye kapalı kalır"><input type="checkbox" id="opt-wait"' + (prefs.wait ? ' checked' : '') + '> Cevabı 3 sn beklet</label>' +
       '<span class="fsctl" role="group" aria-label="Cümle puntosu"><span>Cümle puntosu</span>' +
       '<button class="iconbtn" id="fs-dn" aria-label="Küçült"' + (prefs.fs <= FS_MIN + 1e-9 ? ' disabled' : '') + '>A−</button>' +
       '<b class="tnum" id="fs-val">' + Math.round(prefs.fs * 100) + '%</b>' +
@@ -518,6 +519,7 @@
     if (prefs.rfont && !nextFont) pickNextFont();
     document.getElementById('opt-shuffle').addEventListener('change', function (e) { prefs.shuffle = e.target.checked; savePrefs(); });
     document.getElementById('opt-ctx').addEventListener('change', function (e) { prefs.ctx = e.target.checked; savePrefs(); });
+    document.getElementById('opt-wait').addEventListener('change', function (e) { prefs.wait = e.target.checked; savePrefs(); });
     document.getElementById('opt-tr').addEventListener('change', function (e) { prefs.tr = e.target.checked; savePrefs(); applyDisplay(); });
     var setFs = function (x) {
       prefs.fs = Math.round(Math.min(FS_MAX, Math.max(FS_MIN, x)) * 10) / 10; savePrefs(); applyDisplay();
@@ -957,6 +959,7 @@
     if (!v.flipped) {
       document.getElementById('card').addEventListener('click', flip);
       document.getElementById('reveal').addEventListener('click', flip);
+      armReveal(v.queue[v.pos].ck + '#' + v.pos + '@' + v.shownAt);
     } else {
       document.getElementById('no').addEventListener('click', function () { answer(false); });
       document.getElementById('yes').addEventListener('click', function () { answer(true); });
@@ -1012,11 +1015,12 @@
     if (!v.flipped) {
       document.getElementById('rcard').addEventListener('click', revFlip);
       document.getElementById('rreveal').addEventListener('click', revFlip);
+      view.rid = view.rid || Math.random(); armReveal('rev#' + view.rid + '#' + view.pos);
     } else {
       document.getElementById('rnext').addEventListener('click', revNext);
     }
   }
-  function revFlip() { if (view.name !== 'review' || view.flipped) return; view.flipped = true; renderReview(); }
+  function revFlip() { if (view.name !== 'review' || view.flipped || waiting()) return; view.flipped = true; renderReview(); }
   function revNext() {
     var v = view; if (v.name !== 'review') return;
     pingActivity();
@@ -1024,8 +1028,21 @@
     v.pos++; v.flipped = false; renderReview(); window.scrollTo(0, 0);
   }
 
+  // Cevap bekletme: kart her ilk gösterildiğinde "Cevabı göster" REVEAL_WAIT boyunca kapalı (buton, karta dokunma, Boşluk/Enter)
+  var REVEAL_WAIT = 3000, revealAt = 0, revealKey = null, revealTimer = 0;
+  function armReveal(key) {
+    if (!prefs.wait) { revealAt = 0; return; }
+    if (key !== revealKey) { revealKey = key; revealAt = Date.now() + REVEAL_WAIT; }
+    var b = document.querySelector('.big.reveal'), left = revealAt - Date.now();
+    clearTimeout(revealTimer);
+    if (!b || left <= 0) return;
+    b.classList.add('wait'); b.setAttribute('aria-disabled', 'true');
+    b.style.setProperty('--wait', left + 'ms');
+    revealTimer = setTimeout(function () { b.classList.remove('wait'); b.removeAttribute('aria-disabled'); }, left);
+  }
+  function waiting() { return prefs.wait && Date.now() < revealAt; }
   function flip() {
-    if (view.name !== 'study' || view.flipped) return;
+    if (view.name !== 'study' || view.flipped || waiting()) return;
     view.flipped = true; view.flippedAt = Date.now(); renderStudy();
     var yes = document.getElementById('yes'); if (yes) yes.focus({ preventScroll: true });
   }

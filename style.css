@@ -221,6 +221,13 @@ ruby { ruby-position: over; } rt { font-size: .55em; color: var(--ruby); letter-
 .big small { font-weight: 400; font-size: .72rem; color: var(--muted); }
 .big.reveal { background: var(--text); color: var(--bg); border-color: var(--text); }
 .big.reveal small { color: inherit; opacity: .7; }
+/* cevap bekletme: buton sönük, altında ince bir çizgi sessizce dolar; süre bitince yumuşakça açılır */
+.big.reveal { position: relative; overflow: hidden; transition: opacity .5s ease; }
+.big.reveal.wait { opacity: .38; cursor: default; }
+.big.reveal.wait::after { content: ''; position: absolute; left: 0; bottom: 0; height: 2px; width: 100%; background: currentColor; opacity: .5;
+  transform-origin: left; transform: scaleX(0); animation: kk-wait var(--wait, 3s) linear forwards; }
+@keyframes kk-wait { to { transform: scaleX(1); } }
+@media (prefers-reduced-motion: reduce) { .big.reveal.wait::after { animation: none; display: none; } .big.reveal { transition: none; } }
 .big.bad { background: var(--bad-soft); color: var(--bad); border-color: var(--bad); }
 .big.good { background: var(--good-soft); color: var(--good); border-color: var(--good); }
 .big:active { transform: translateY(1px); }
