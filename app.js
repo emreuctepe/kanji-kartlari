@@ -377,6 +377,11 @@
       var data = JSON.parse(txt);
       if (!data || !Array.isArray(data.events)) throw new Error('events yok');
       var n = importEvents(data.events);
+      if (Array.isArray(data.rounds)) {
+        var rs = lsGet('kk.rounds', []), have = new Set(rs.map(function (r) { return r.t + ' ' + r.d.join(','); }));
+        data.rounds.forEach(function (r) { if (r && r.t && Array.isArray(r.d) && !have.has(r.t + ' ' + r.d.join(','))) { rs.push(r); have.add(r.t + ' ' + r.d.join(',')); } });
+        lsSet('kk.rounds', rs);
+      }
       render();
       toast(n ? n + ' yeni basış eklendi' : 'Yeni basış yok; hepsi zaten bu cihazda');
     }).catch(function () { toast('Dosya okunamadı. Bu uygulamadan indirilen JSON dosyasını seç.'); });
@@ -593,10 +598,11 @@
     return h;
   }
   // ---------- günlük görevler ----------
-  // Haftanın gününe göre çalışılacak desteler; her biri günde en az TASK_TURS tur. Tur: o görevin destelerinde
-  // aralıksız (iki basış arası en fazla TUR_GAP) en az TUR_MIN basış; başka bir göreve geçmek ya da uzun mola turu bitirir.
+  // Haftanın gününe göre çalışılacak desteler; her biri günde en az TASK_TURS tur. Tur: görevin destelerinden birinde
+  // (ya da klasörün birleşik destesinde) başlayıp yarıda bırakılmadan sonuna kadar bitirilen bir oturum. Biten
+  // oturumlar kk.rounds'ta tutulur ({t: bitiş anı, d: [deste id]}), JSON indir/yükle ile birlikte taşınır.
   // open: dokununca açılacak klasör/deste; deste henüz yoksa (open: null) ❗️ ile gösterilir.
-  var TASK_TURS = 3, TUR_MIN = 10, TUR_GAP = 10 * 60000;
+  var TASK_TURS = 3;
   var TASKS = {
     'gu': { t: 'Gramer uygulaması', open: 'guf', re: /^gu\d/ },
     'gram': { t: '2年文法 (Japonca grameri)', open: 'gram', re: /^gp\d+$/ },
@@ -610,20 +616,16 @@
   // getDay(): 1 Pazartesi … 5 Cuma; hafta sonu görev yok
   var WEEK = { 1: ['gu', 'gram', 'k11'], 2: ['gram', 'k61', 'edeb'], 3: ['k11'], 4: ['jedeb'], 5: ['ya', 'tarih'] };
   var DAY_TR = ['Pazar', 'Pazartesi', 'Salı', 'Çarşamba', 'Perşembe', 'Cuma', 'Cumartesi'];
-  function taskTurs(keys, t, evs) {
-    var dk = dayKey(t), count = {}, run = null;
+  function taskTurs(keys, t) {
+    var dk = dayKey(t), count = {};
     keys.forEach(function (k) { count[k] = 0; });
-    function close() { if (run && run.n >= TUR_MIN) count[run.k]++; run = null; }
-    (evs || allEvents()).forEach(function (ev) {
-      if (dayKey(ev.t) !== dk) return;
-      var slash = ev.ck.indexOf('/'), deckId = liveDeckId(ev.ck.slice(0, slash), ev.ck.slice(slash + 1)), k = null;
-      for (var i = 0; i < keys.length; i++) if (TASKS[keys[i]].re && TASKS[keys[i]].re.test(deckId)) { k = keys[i]; break; }
-      if (run && (k !== run.k || ev.t - run.last > TUR_GAP)) close();
-      if (!k) return;
-      if (!run) run = { k: k, n: 0 };
-      run.n++; run.last = ev.t;
+    lsGet('kk.rounds', []).forEach(function (r) {
+      if (dayKey(r.t) !== dk) return;
+      for (var i = 0; i < keys.length; i++) {
+        var re = TASKS[keys[i]].re;
+        if (re && r.d.some(function (id) { return re.test(id); })) { count[keys[i]]++; break; }
+      }
     });
-    close();
     return count;
   }
   // ---------- Japonya geri sayımı ----------
@@ -679,7 +681,7 @@
       h += '<li class="task' + (ok ? ' ok' : '') + '"><button data-task="' + x.open + '"><span>' + (ok ? '✅ ' : '◻️ ') + esc(x.t) + '</span>' +
         '<span class="tnum">' + n + ' / ' + TASK_TURS + ' tur</span></button></li>';
     });
-    h += '</ul><p class="tasks-note muted">Tur: görevin destelerinde aralıksız en az ' + TUR_MIN + ' kart (10 dk\'dan uzun mola ya da başka göreve geçiş turu bitirir).</p></div>';
+    h += '</ul><p class="tasks-note muted">Tur: görevin bir destesinde ya da klasör birleşiğinde yarıda bırakılmadan sonuna kadar bitirilen oturum.</p></div>';
     return h;
   }
   function bindStreak() {
@@ -888,6 +890,11 @@
     go({ name: 'study', deck: d, queue: q.slice(0, ROUND_MAX), pos: 0, flipped: false, shownAt: Date.now(), hist: [], g: 0, r: 0, font: takeFont() });
   }
   function endRound(v, early, lastW) {
+    if (!early) {
+      var rs = lsGet('kk.rounds', []);
+      rs.push({ t: Date.now(), d: v.deck.ids || [v.deck.id] });
+      lsSet('kk.rounds', rs.filter(function (r) { return Date.now() - r.t < 400 * 86400000; }));
+    }
     flushNow();
     go({ name: 'home' });
     toast((early ? 'Oturum yarıda bitti' : 'Oturum bitti') + ' · ✓ ' + v.g + ' · ✗ ' + v.r + (lastW > 1 ? ' · son kelimeye ' + lastW + ' kırmızı eklendi' : ''));
@@ -1115,6 +1122,7 @@
       exportedAt: new Date().toISOString(),
       timezone: (function () { try { return Intl.DateTimeFormat().resolvedOptions().timeZone; } catch (e) { return null; } })(),
       storage: 'tarayıcı',
+      rounds: lsGet('kk.rounds', []),
       notes: 'status = kelimenin son cevabı (kırmızı=öğrenemedim; yeşil ise toplam yeşil > toplam kırmızı → öğrendim, değilse kısmen). Aynı kelime birden çok bölümde geçiyorsa sayaçlar kelime başına toplanır, byDeck bölüm kırılımını verir. events[].ms = kart gösterildikten cevaba kadar geçen süre. events[].extraShown = cevap verilirken kartta Tatoeba ek cümlesi görünüyordu (yalnızca daha önce kırmızı basılmış kelimelerde gösterilir). events[].weight = 3: öğrenilmiş (yeşil) kelime unutulup kırmızıya basıldı, kırmızı sayaçlarına 3 olarak eklendi; summary.redPresses basış sayısıdır, words[].red ve decks[].redPresses ağırlıklı toplamdır.',
       summary: {
         words: WORDS.size, cards: CARD.size, learned: tot.g, partial: tot.y, notLearned: tot.r, new: tot.n,
