@@ -605,8 +605,8 @@
     h += '<div class="bar streak-bar"><i class="bg" style="width:' + pct + '%"></i></div><div class="days">';
     for (var j = STRIP_DAYS - 1; j >= 0; j--) {
       var d = at(j), t = now - j * 86400000, cls = d.ms >= goal ? 'full' : d.ms >= 60000 ? 'part' : '';
-      var info = dayLabel(t) + ' · ' + Math.round(d.ms / 60000) + ' dk · ' + d.n + ' basış';
-      h += '<button class="day ' + cls + (j === 0 ? ' today' : '') + '" data-info="' + esc(info) + '" aria-label="' + esc(info) + '"></button>';
+      var epic = allTasksDone(t), info = dayLabel(t) + ' · ' + Math.round(d.ms / 60000) + ' dk · ' + d.n + ' basış' + (epic ? ' · 👑 bütün görevler tamam' : '');
+      h += '<button class="day ' + cls + (epic ? ' epic' : '') + (j === 0 ? ' today' : '') + '" data-info="' + esc(info) + '" aria-label="' + esc(info) + '">' + (epic ? '<span>👑</span>' : '') + '</button>';
     }
     h += '</div>' + tripHTML() + tasksHTML() + '</div>';
     return h;
@@ -625,19 +625,29 @@
     'edeb': { t: 'Edebiyat bilimine giriş', open: 'edebf', re: /^edeb\d+$/ },
     'jedeb': { t: 'Japon edebiyatına giriş', open: 'jedebf', re: /^jedeb\d+$/ },
     'ya': { t: '文章表現 (Yazılı anlatım)', open: 'y67', re: /^y67$/ },
-    'tarih': { t: 'Tarih', open: null }
+    'tarih': { t: 'Tarih', open: null },
+    'fk': { t: '復習 Fukushū', open: 'all', fk: true }
   };
-  // getDay(): 1 Pazartesi … 5 Cuma; hafta sonu görev yok
+  // getDay(): 1 Pazartesi … 5 Cuma; görev olmayan günlerde (hafta sonu) Fukushū (Tüm kelimeler → 復習) görevi
+  var WEEK_FK = ['fk'];
   var WEEK = { 1: ['gu', 'gram', 'k11'], 2: ['gram', 'k61', 'edeb'], 3: ['k11'], 4: ['jedeb'], 5: ['ya', 'tarih'] };
   var DAY_TR = ['Pazar', 'Pazartesi', 'Salı', 'Çarşamba', 'Perşembe', 'Cuma', 'Cumartesi'];
+  function dayTasks(t) { return WEEK[new Date(t - DAY_SHIFT).getDay()] || WEEK_FK; }
+  // o günün (deste hazır olan) bütün görevleri TASK_TURS tura ulaştı mı
+  function allTasksDone(t) {
+    var keys = dayTasks(t), live = keys.filter(function (k) { return TASKS[k].open; });
+    if (!live.length) return false;
+    var c = taskTurs(keys, t);
+    return live.every(function (k) { return c[k] >= TASK_TURS; });
+  }
   function taskTurs(keys, t) {
     var dk = dayKey(t), count = {};
     keys.forEach(function (k) { count[k] = 0; });
     lsGet('kk.rounds', []).forEach(function (r) {
       if (dayKey(r.t) !== dk) return;
       for (var i = 0; i < keys.length; i++) {
-        var re = TASKS[keys[i]].re;
-        if (re && r.d.some(function (id) { return re.test(id); })) { count[keys[i]]++; break; }
+        var x = TASKS[keys[i]], re = x.re;
+        if (x.fk ? r.fk : re && !r.fk && r.d.some(function (id) { return re.test(id); })) { count[keys[i]]++; break; }
       }
     });
     return count;
@@ -682,9 +692,8 @@
       (left ? 'Yetişmek için kalan günlerde günde ' + perDay + ' kelime.' : '') + '</p></div>';
   }
   function tasksHTML() {
-    var t = Date.now(), wd = new Date(t - DAY_SHIFT).getDay(), keys = WEEK[wd] || [];
+    var t = Date.now(), wd = new Date(t - DAY_SHIFT).getDay(), keys = dayTasks(t);
     var h = '<div class="tasks"><div class="tasks-head"><b>' + DAY_TR[wd] + ' görevleri</b>';
-    if (!keys.length) return h + '<span class="muted">Bugün görev yok</span></div></div>';
     var c = taskTurs(keys, t), live = keys.filter(function (k) { return TASKS[k].open; });
     var done = live.filter(function (k) { return c[k] >= TASK_TURS; }).length;
     h += '<span class="muted tnum">' + done + ' / ' + live.length + (done === live.length ? ' ✓' : '') + '</span></div><ul>';
@@ -695,7 +704,7 @@
       h += '<li class="task' + (ok ? ' ok' : '') + '"><button data-task="' + x.open + '"><span>' + (ok ? '✅ ' : '◻️ ') + esc(x.t) + '</span>' +
         '<span class="tnum">' + n + ' / ' + TASK_TURS + ' tur</span></button></li>';
     });
-    h += '</ul><p class="tasks-note muted">Tur: görevin bir destesinde ya da klasör birleşiğinde yarıda bırakılmadan sonuna kadar bitirilen oturum.</p></div>';
+    h += '</ul><p class="tasks-note muted">' + (keys.indexOf('fk') >= 0 ? 'Tur: Tüm kelimeler → 復習 Fukushū ile başlayıp yarıda bırakılmadan sonuna kadar bitirilen oturum.' : 'Tur: görevin bir destesinde ya da klasör birleşiğinde yarıda bırakılmadan sonuna kadar bitirilen oturum.') + '</p></div>';
     return h;
   }
   function bindStreak() {
@@ -795,7 +804,7 @@
     var red = document.getElementById('study-red');
     if (red) red.addEventListener('click', function () { startRound(d, d.cards.filter(function (x) { return status(x.gk) === 'r'; })); });
     var rev = document.getElementById('study-rev');
-    if (rev) rev.addEventListener('click', function () { startRound(d, shuffle(seen.slice())); });
+    if (rev) rev.addEventListener('click', function () { startRound(d, shuffle(seen.slice()), true); });
   }
 
   // ---------- tüm cümleler ----------
@@ -897,16 +906,18 @@
   function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
   // bir oturumda en fazla ROUND_MAX kart; oturum bitince ana ekrana dönülür
   var ROUND_MAX = 20;
-  function startRound(d, cards) {
+  function startRound(d, cards, fk) {
     if (!cards.length) return;
     var q = cards.slice();
     if (prefs.shuffle) shuffle(q);
-    go({ name: 'study', deck: d, queue: q.slice(0, ROUND_MAX), pos: 0, flipped: false, shownAt: Date.now(), hist: [], g: 0, r: 0, font: takeFont() });
+    go({ name: 'study', deck: d, queue: q.slice(0, ROUND_MAX), pos: 0, flipped: false, shownAt: Date.now(), hist: [], g: 0, r: 0, font: takeFont(), fk: !!fk });
   }
   function endRound(v, early, lastW) {
     if (!early) {
       var rs = lsGet('kk.rounds', []);
-      rs.push({ t: Date.now(), d: v.deck.ids || [v.deck.id] });
+      var rec = { t: Date.now(), d: v.deck.ids || [v.deck.id] };
+      if (v.fk) rec.fk = 1;
+      rs.push(rec);
       lsSet('kk.rounds', rs.filter(function (r) { return Date.now() - r.t < 400 * 86400000; }));
     }
     flushNow();
