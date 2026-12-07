@@ -176,7 +176,10 @@
   function lsGet(k, def) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : def; } catch (e) { return def; } }
   function lsSet(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; } }
 
-  var prefs = Object.assign({ ctx: true, shuffle: true, lock: false, recent: false, rfont: false, tr: true, fs: 1, sentSort: 'abc', goal: 20, wait: true }, lsGet('kk.prefs', {}));
+  var prefs = Object.assign({ ctx: true, shuffle: true, lock: false, recent: false, rfont: false, tr: true, fs: 1, sentSort: 'abc', goal: 60, wait: true, waitSec: 3 }, lsGet('kk.prefs', {}));
+  if (!(prefs.goal >= 60)) prefs.goal = 60;
+  var WAIT_MIN = 1, WAIT_MAX = 30;
+  prefs.waitSec = Math.min(WAIT_MAX, Math.max(WAIT_MIN, Math.round(+prefs.waitSec) || 3));
   function savePrefs() { lsSet('kk.prefs', prefs); }
   // cümle puntosu (ön yüzdeki cümle, arka yüzdeki furiganalı cümleler, Tüm cümleler) ve Türkçe çevirileri gizleme
   var FS_MIN = 0.7, FS_MAX = 1.8, FS_STEP = 0.1;
@@ -482,7 +485,10 @@
       '<label class="toggle" title="Her oturumda kartlardaki Japonca metin 10 yaygın yazı tipinden biriyle gösterilir"><input type="checkbox" id="opt-rfont"' + (prefs.rfont ? ' checked' : '') + '> Rastgele font</label>' +
       '<label class="toggle" title="Desteleri ve klasörlerin içini en son çalışılandan eskiye sıralar"><input type="checkbox" id="opt-recent"' + (prefs.recent ? ' checked' : '') + '> Son çalışılan üstte</label>' +
       '<label class="toggle" title="Kelime anlamları ve cümle çevirileri"><input type="checkbox" id="opt-tr"' + (prefs.tr ? ' checked' : '') + '> Türkçe çeviriler</label>' +
-      '<label class="toggle" title="Kart açıldıktan sonra Cevabı göster 3 saniye kapalı kalır"><input type="checkbox" id="opt-wait"' + (prefs.wait ? ' checked' : '') + '> Cevabı 3 sn beklet</label>' +
+      '<span class="fsctl" role="group" aria-label="Cevap bekletme"><label class="toggle" title="Kart açıldıktan sonra Cevabı göster seçilen süre boyunca kapalı kalır"><input type="checkbox" id="opt-wait"' + (prefs.wait ? ' checked' : '') + '> Cevabı beklet</label>' +
+      '<button class="iconbtn" id="wait-dn" aria-label="Süreyi azalt"' + (prefs.waitSec <= WAIT_MIN ? ' disabled' : '') + '>−</button>' +
+      '<b class="tnum" id="wait-val">' + prefs.waitSec + ' sn</b>' +
+      '<button class="iconbtn" id="wait-up" aria-label="Süreyi arttır"' + (prefs.waitSec >= WAIT_MAX ? ' disabled' : '') + '>+</button></span>' +
       '<span class="fsctl" role="group" aria-label="Cümle puntosu"><span>Cümle puntosu</span>' +
       '<button class="iconbtn" id="fs-dn" aria-label="Küçült"' + (prefs.fs <= FS_MIN + 1e-9 ? ' disabled' : '') + '>A−</button>' +
       '<b class="tnum" id="fs-val">' + Math.round(prefs.fs * 100) + '%</b>' +
@@ -525,6 +531,14 @@
     document.getElementById('opt-shuffle').addEventListener('change', function (e) { prefs.shuffle = e.target.checked; savePrefs(); });
     document.getElementById('opt-ctx').addEventListener('change', function (e) { prefs.ctx = e.target.checked; savePrefs(); });
     document.getElementById('opt-wait').addEventListener('change', function (e) { prefs.wait = e.target.checked; savePrefs(); });
+    function setWait(x) {
+      prefs.waitSec = Math.min(WAIT_MAX, Math.max(WAIT_MIN, x)); savePrefs();
+      document.getElementById('wait-val').textContent = prefs.waitSec + ' sn';
+      document.getElementById('wait-dn').disabled = prefs.waitSec <= WAIT_MIN;
+      document.getElementById('wait-up').disabled = prefs.waitSec >= WAIT_MAX;
+    }
+    document.getElementById('wait-dn').addEventListener('click', function () { setWait(prefs.waitSec - 1); });
+    document.getElementById('wait-up').addEventListener('click', function () { setWait(prefs.waitSec + 1); });
     document.getElementById('opt-tr').addEventListener('change', function (e) { prefs.tr = e.target.checked; savePrefs(); applyDisplay(); });
     var setFs = function (x) {
       prefs.fs = Math.round(Math.min(FS_MAX, Math.max(FS_MIN, x)) * 10) / 10; savePrefs(); applyDisplay();
@@ -585,7 +599,7 @@
     var h = '<div class="streak"><div class="streak-top">' +
       '<span class="streak-n' + (streak ? '' : ' off') + '">🔥 <b class="tnum">' + streak + '</b> gün</span>' +
       '<span class="streak-today tnum">Bugün <b>' + min + '</b> / ' + prefs.goal + ' dk' + (today.ms >= goal ? ' ✓' : '') + '</span>' +
-      '<label class="streak-goal">Hedef <select id="opt-goal">' + [10, 15, 20, 30, 45, 60].map(function (g) {
+      '<label class="streak-goal">Hedef <select id="opt-goal">' + [60, 75, 90, 120, 150, 180, 240].map(function (g) {
         return '<option value="' + g + '"' + (g === prefs.goal ? ' selected' : '') + '>' + g + ' dk</option>';
       }).join('') + '</select></label></div>';
     h += '<div class="bar streak-bar"><i class="bg" style="width:' + pct + '%"></i></div><div class="days">';
@@ -1035,11 +1049,11 @@
     v.pos++; v.flipped = false; renderReview(); window.scrollTo(0, 0);
   }
 
-  // Cevap bekletme: kart her ilk gösterildiğinde "Cevabı göster" REVEAL_WAIT boyunca kapalı (buton, karta dokunma, Boşluk/Enter)
-  var REVEAL_WAIT = 3000, revealAt = 0, revealKey = null, revealTimer = 0;
+  // Cevap bekletme: kart her ilk gösterildiğinde "Cevabı göster" prefs.waitSec saniye boyunca kapalı (buton, karta dokunma, Boşluk/Enter)
+  var revealAt = 0, revealKey = null, revealTimer = 0;
   function armReveal(key) {
     if (!prefs.wait) { revealAt = 0; return; }
-    if (key !== revealKey) { revealKey = key; revealAt = Date.now() + REVEAL_WAIT; }
+    if (key !== revealKey) { revealKey = key; revealAt = Date.now() + prefs.waitSec * 1000; }
     var b = document.querySelector('.big.reveal'), left = revealAt - Date.now();
     clearTimeout(revealTimer);
     if (!b || left <= 0) return;
