@@ -605,8 +605,8 @@
     h += '<div class="bar streak-bar"><i class="bg" style="width:' + pct + '%"></i></div><div class="days">';
     for (var j = STRIP_DAYS - 1; j >= 0; j--) {
       var d = at(j), t = now - j * 86400000, cls = d.ms >= goal ? 'full' : d.ms >= 60000 ? 'part' : '';
-      var epic = allTasksDone(t), info = dayLabel(t) + ' · ' + Math.round(d.ms / 60000) + ' dk · ' + d.n + ' basış' + (epic ? ' · 👑 bütün görevler tamam' : '');
-      h += '<button class="day ' + cls + (epic ? ' epic' : '') + (j === 0 ? ' today' : '') + '" data-info="' + esc(info) + '" aria-label="' + esc(info) + '">' + (epic ? '<span>👑</span>' : '') + '</button>';
+      var epic = allTasksDone(t), info = dayLabel(t) + ' · ' + Math.round(d.ms / 60000) + ' dk · ' + d.n + ' basış' + (epic ? ' · 🇯🇵 bütün görevler tamam' : '');
+      h += '<button class="day ' + cls + (epic ? ' epic' : '') + (j === 0 ? ' today' : '') + '" data-info="' + esc(info) + '" aria-label="' + esc(info) + '">' + (epic ? '<span>🇯🇵</span>' : '') + '</button>';
     }
     h += '</div>' + tripHTML() + tasksHTML() + '</div>';
     return h;
