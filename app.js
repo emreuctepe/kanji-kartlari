@@ -39,6 +39,63 @@
   var ALL = { id: 'all', title: 'Tüm kelimeler', sents: [], cards: [] };
   WORDS.forEach(function (w, gk) { ALL.cards.push(CARD.get(w.decks[0] + '/' + gk)); });
 
+  // ---------- Gramer uygulaması (3. sınıf): yönlendirme desteleri ----------
+  // Veride yeni cümle yok: her kalıp destesi, mevcut destelerde o kalıbı içeren cümlelere yönlendirmedir. Cümlenin
+  // furiganalı metni (g) aynı dizi nesnesi olarak paylaşılır, kopyalanmaz; kartlar o cümlelerdeki kelimelerdir.
+  // Kelime durumu zaten kelimeye bağlı olduğu için buradaki basışlar asıl destelerdeki kartlarla ortaktır.
+  // Bu desteler WORDS/Tüm kelimeler/Tüm cümleler'e ayrıca girmez (tekrar sayılmasın diye).
+  var GU_WEEKS = [
+    { w: 5, t: 'わけ・はず', pats: [
+      ['わけだ', /わけ(だ|です|である|なのだ)/],
+      ['わけではない', /わけ(では|じゃ)(ない|なく|あり)|わけでもない/],
+      ['わけがない', /わけ(が|は)ない/],
+      ['わけにはいかない', /わけにはいか/],
+      ['はずだ', /はず(だ|です|では|なのに|の)/],
+      ['はずがない', /はず(が|は)ない/]] },
+    { w: 6, t: 'Tahmin, görünüş ve kesinlik', pats: [
+      ['そうだ（様態）', /(?<=[^\sるたいだ「『、。！？])そう(だ|です|な|に)/],
+      ['そうだ（伝聞）', /(る|た|い|だ|ない)そう(だ|です)/],
+      ['ようだ', /よう(だ|です|である)|ような気が/],
+      ['らしい', /(?<!素晴|晴|珍|憎|愛|汚|可愛|め|ず|わざと|いや|嫌|男|女|子供|学生|自然|春|人間)らし(い|く|かっ)/],
+      ['に違いない', /に違い(ない|あり)|にちがい(ない|あり)/],
+      ['に決まっている', /に決まって/]] }
+  ];
+  var VDECKS = [];
+  function plainG(g) { return g.map(function (x) { return typeof x === 'string' ? x : x[0]; }).join(''); }
+  var GU_WEEK_FOLDERS = GU_WEEKS.map(function (wk) {
+    var kids = wk.pats.map(function (pt, pi) {
+      var d = { id: 'gu' + wk.w + String.fromCharCode(97 + pi), title: pt[0], p: wk.w + '. hafta · ' + wk.t, sents: [], words: [], virtual: true };
+      var seen = new Set(), at = new Map();
+      DECKS.forEach(function (src) {
+        if (src.id === TATO.id) return;
+        var hit = {};
+        src.sents.forEach(function (s, i) {
+          var p = plainG(s.g);
+          if (!pt[1].test(p) || seen.has(p)) return;
+          seen.add(p); hit[i] = d.sents.length;
+          d.sents.push({ n: d.sents.length + 1, g: s.g, t: s.t, from: src.title + ' · ' + s.n + '. cümle' });
+        });
+        src.words.forEach(function (x) {
+          x[3].forEach(function (o) {
+            if (!(o[0] in hit)) return;
+            var gk = x[0] + '|' + x[1], w = at.get(gk);
+            if (!w) { w = [x[0], x[1], x[2], []]; at.set(gk, w); d.words.push(w); }
+            w[3].push([hit[o[0]], o[1], o[2]]);
+          });
+        });
+      });
+      d.cards = d.words.map(function (x, i) {
+        var gk = x[0] + '|' + x[1];
+        var c = { deck: d, i: i, w: x[0], r: x[1], m: x[2], occ: x[3], gk: gk, ck: d.id + '/' + gk };
+        CARD.set(c.ck, c);
+        return c;
+      });
+      VDECKS.push(d);
+      return d;
+    });
+    return { w: wk.w, t: wk.t, kids: kids };
+  });
+
   // 2年文法 kalıp desteleri ana listede tek bir klasör olarak görünür; desteler aynı kalır
   // klasörler iç içe olabilir (JLPT › N5–N4 › desteler); decks = alt desteler ya da alt klasörler
   var FOLDERS = {}, PARENT = {};
@@ -82,7 +139,8 @@
   // Arşiv: bitmiş/ara sıra bakılan desteler tek klasörde, ana listenin sonunda; kilit zincirine girmez (hep açık)
   var ARCHIVE = makeFolder('arsiv', 'Arşiv', ['keigo', 'wiki', 'y67', 'g2d', 'tato']
     .map(function (id) { return DECKS.filter(function (d) { return d.id === id; })[0]; }).filter(Boolean));
-  var HOME = (JLPT ? [JLPT] : []).concat(WAKAKO ? [WAKAKO] : []);
+  var GU = makeFolder('guf', 'Gramer uygulaması', GU_WEEK_FOLDERS.map(function (x) { return makeFolder('guw' + x.w, x.w + '. hafta · ' + x.t, x.kids); }));
+  var HOME = [GU].concat(JLPT ? [JLPT] : [], WAKAKO ? [WAKAKO] : []);
   DECKS.forEach(function (d) {
     if (PARENT[d.id]) {
       if (FIRST[d.id] && PARENT[d.id] === FIRST[d.id]) HOME.push(FIRST[d.id]);
@@ -94,7 +152,7 @@
   if (ARCHIVE.decks.length) HOME.push(ARCHIVE);
   // kilit sırası: ana listede yukarıdan aşağı, klasörün içindekiler kendi sırasıyla; JLPT kendi zinciri (ana listeyi kilitlemez)
   var ORDER = [];
-  HOME.forEach(function (x) { if (FREE.indexOf(x.id) < 0 && x !== JLPT && x !== WAKAKO && x !== ARCHIVE) ORDER = ORDER.concat(leaves(x)); });
+  HOME.forEach(function (x) { if (FREE.indexOf(x.id) < 0 && x !== JLPT && x !== WAKAKO && x !== ARCHIVE && x !== GU) ORDER = ORDER.concat(leaves(x)); });
   var CHAINS = [ORDER].concat(JLPT ? [leaves(JLPT)] : [], WAKAKO ? [leaves(WAKAKO)] : []);
 
   // tüm cümleler: aynı metin birden çok destede geçiyorsa tek satır; gks = cümlede geçen kartların kelimeleri
@@ -288,7 +346,7 @@
   function importEvents(evs) {
     var have = new Set(allEvents().map(function (ev) { return ev.t + ' ' + ev.ck.slice(ev.ck.indexOf('/') + 1); }));
     var byTitle = {};
-    DECKS.forEach(function (d) { byTitle[d.title] = d.id; });
+    DECKS.concat(VDECKS).forEach(function (d) { byTitle[d.title] = d.id; });
     var add = [];
     evs.forEach(function (x) {
       var t = Date.parse(x && x.at), gk = x && x.word + '|' + x.reading;
@@ -537,7 +595,7 @@
   // open: dokununca açılacak klasör/deste; deste henüz yoksa (open: null) ❗️ ile gösterilir.
   var TASK_TURS = 3, TUR_MIN = 10, TUR_GAP = 10 * 60000;
   var TASKS = {
-    'gu': { t: 'Gramer uygulaması', open: null },
+    'gu': { t: 'Gramer uygulaması', open: 'guf', re: /^gu\d/ },
     'gram': { t: '2年文法 (Japonca grameri)', open: 'gram', re: /^gp\d+$/ },
     'k11': { t: '第11–20回', open: 'kai1', re: /^(1[1-9]|20)$/ },
     'k61': { t: '第61–69回', open: 'kai6', re: /^6\d$/ },
@@ -636,7 +694,7 @@
     if (!store.ready) return 'İlerleme yükleniyor…';
     return 'Her basış bu tarayıcıda saklanıyor. Başka cihaza taşımak için burada JSON indir, orada JSON yükle; aynı basışlar iki kez sayılmaz. Kart durumu kelimenin son cevabıdır, bir kelime birden çok bölümde geçiyorsa durumu hepsinde ortaktır. Öğrenilmiş (yeşil) bir kelimeye ✗ basarsan ' + FORGOT_W + ' kırmızı sayılır. Kilit açıkken Ortak tekrar, オノマトペ, ことわざ, 慣用句, Tatoeba, Tüm kelimeler ve Tüm cümleler hep açıktır; JLPT ve preply desteleri kendi içinde sırayla açılır, diğer destelerin kilidini etkilemez.';
   }
-  function deckById(id) { if (id === 'all') return ALL; for (var i = 0; i < DECKS.length; i++) if (DECKS[i].id === id) return DECKS[i]; return null; }
+  function deckById(id) { if (id === 'all') return ALL; for (var i = 0; i < DECKS.length; i++) if (DECKS[i].id === id) return DECKS[i]; for (i = 0; i < VDECKS.length; i++) if (VDECKS[i].id === id) return VDECKS[i]; return null; }
 
   // ana listedeki ve klasördeki deste satırı; klasör satırı içindeki destelerin toplamını gösterir
   function deckItemHTML(d, lk, loading) {
@@ -827,15 +885,19 @@
   // kelimenin geçtiği tüm cümleler: önce kartın kendi destesi, sonra diğer desteler; ilk EX_OPEN açık, kalanı katlanır
   var EX_OPEN = 5;
   function exsHTML(card) {
-    var list = [];
+    var list = [], seenG = new Set();
     // Tatoeba cümlesi başka destelerde ayrı "Ek örnek" kutusunda (yalnızca kırmızı basılmışsa) çıkar, burada tekrar edilmez
     [card.deck.id].concat(WORDS.get(card.gk).decks.filter(function (id) { return id !== card.deck.id && id !== TATO.id; })).forEach(function (id) {
       var c = CARD.get(id + '/' + card.gk);
-      c.occ.forEach(function (oc) { list.push({ d: c.deck, oc: oc }); });
+      c.occ.forEach(function (oc) {
+        var g = c.deck.sents[oc[0]].g;
+        if (seenG.has(g)) return;
+        seenG.add(g); list.push({ d: c.deck, oc: oc });
+      });
     });
     var one = function (x) {
       var s = x.d.sents[x.oc[0]];
-      return '<div class="ex"><div class="no">' + esc(x.d.title) + ' · ' + s.n + '. cümle' + (x.d === card.deck ? '' : ' · diğer deste') +
+      return '<div class="ex"><div class="no">' + (s.from ? esc(s.from) : esc(x.d.title) + ' · ' + s.n + '. cümle' + (x.d === card.deck ? '' : ' · diğer deste')) +
         (s.tid ? ' · <a href="https://tatoeba.org/tr/sentences/show/' + encodeURIComponent(s.tid) + '" target="_blank" rel="noopener">#' + esc(s.tid) + '</a>' : '') + '</div><p class="ja" lang="ja">' + sentenceHTML(s.g, x.oc[1], x.oc[2], true) + '</p><p class="tr">' + esc(s.t) + '</p></div>';
     };
     var h = '<div class="exs">' + (list.length > 1 ? '<div class="exn">' + list.length + ' cümlede geçiyor</div>' : '');
