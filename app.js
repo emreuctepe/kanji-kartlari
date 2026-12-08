@@ -4,6 +4,14 @@
   var DECKS = window.DECK_DATA;
   var FIXES = ["1.8 九: きゅう→く", "2.11 人: にん→じん", "7.16 人: にん→じん", "9.8 人: にん→じん", "60.7 人: にん→じん", "60.10 人: にん→じん", "6.4 来: く→きた", "51.11 日: ひ→び", "51.15 日: ひ→び", "57.6 日: ひ→び", "60.19 日: ひ→び", "55.4 訳: わけ→やく", "5.5 一: いち→ひと", "5.12 間: あいだ→ま", "8.11 入: はい→い", "10.12 止: と→ど", "51.8 頃: ころ→ごろ", "57.6 頃: ころ→ごろ", "4.2 何も: なん→なに", "4.12 何も: なん→なに", "6.2 何か: なん→なに", "54.6 何も: なん→なに", "54.9 何が: なん→なに", "60.19 何も: なん→なに"];
   var EXTRA = window.EXTRA_DATA;
+  // Kişisel desteler (şarkı sözleri vb.): depoda değil, yalnızca bu tarayıcıda (kk.userdecks); JSON yükle ile gelir,
+  // JSON indir ile birlikte taşınır. Ana listede Şarkılar klasöründe durur, kilide girmez.
+  var USER_DECKS = (function () {
+    var have = new Set(DECKS.map(function (d) { return d.id; }));
+    return lsGet('kk.userdecks', []).filter(function (d) { return d && d.id && !have.has(d.id) && Array.isArray(d.sents) && Array.isArray(d.words); });
+  })();
+  USER_DECKS.forEach(function (d) { d.user = true; });
+  DECKS = DECKS.concat(USER_DECKS);
 
   // Tatoeba destesi: data/extra.js'teki ek cümleler; her cümlede o cümlenin eklendiği kelime kart olur (durumu kelimeyle ortak)
   var TATO = { id: 'tato', title: 'Tatoeba', sents: [], words: [] };
@@ -139,6 +147,7 @@
   // Arşiv: bitmiş/ara sıra bakılan desteler tek klasörde, ana listenin sonunda; kilit zincirine girmez (hep açık)
   var ARCHIVE = makeFolder('arsiv', 'Arşiv', ['keigo', 'wiki', 'y67', 'g2d', 'tato']
     .map(function (id) { return DECKS.filter(function (d) { return d.id === id; })[0]; }).filter(Boolean));
+  var SONGS = USER_DECKS.length ? makeFolder('songs', 'Şarkılar', USER_DECKS) : null;
   var GU = makeFolder('guf', 'Gramer uygulaması', GU_WEEK_FOLDERS.map(function (x) { return makeFolder('guw' + x.w, x.w + '. hafta · ' + x.t, x.kids); }));
   var HOME = [GU].concat(JLPT ? [JLPT] : [], WAKAKO ? [WAKAKO] : []);
   DECKS.forEach(function (d) {
@@ -149,10 +158,11 @@
     }
     else HOME.push(d);
   });
+  if (SONGS) HOME.push(SONGS);
   if (ARCHIVE.decks.length) HOME.push(ARCHIVE);
   // kilit sırası: ana listede yukarıdan aşağı, klasörün içindekiler kendi sırasıyla; JLPT kendi zinciri (ana listeyi kilitlemez)
   var ORDER = [];
-  HOME.forEach(function (x) { if (FREE.indexOf(x.id) < 0 && x !== JLPT && x !== WAKAKO && x !== ARCHIVE && x !== GU) ORDER = ORDER.concat(leaves(x)); });
+  HOME.forEach(function (x) { if (FREE.indexOf(x.id) < 0 && x !== JLPT && x !== WAKAKO && x !== ARCHIVE && x !== GU && x !== SONGS) ORDER = ORDER.concat(leaves(x)); });
   var CHAINS = [ORDER].concat(JLPT ? [leaves(JLPT)] : [], WAKAKO ? [leaves(WAKAKO)] : []);
 
   // tüm cümleler: aynı metin birden çok destede geçiyorsa tek satır; gks = cümlede geçen kartların kelimeleri
@@ -375,16 +385,32 @@
     recompute();
     return add.length;
   }
+  // kişisel desteler: aynı id varsa yenisiyle değişir; eklenen ya da değişen deste sayısı döner (sonra sayfa yenilenir)
+  function importDecks(list) {
+    if (!Array.isArray(list)) return 0;
+    var cur = lsGet('kk.userdecks', []), n = 0;
+    list.forEach(function (d) {
+      if (!d || !d.id || !d.title || !Array.isArray(d.sents) || !Array.isArray(d.words)) return;
+      var at = cur.findIndex(function (x) { return x.id === d.id; });
+      if (at >= 0 && JSON.stringify(cur[at]) === JSON.stringify(d)) return;
+      if (at >= 0) cur[at] = d; else cur.push(d);
+      n++;
+    });
+    if (n && !lsSet('kk.userdecks', cur)) { toast('Kayıt alanı doldu.'); return 0; }
+    return n;
+  }
   function importFile(f) {
     f.text().then(function (txt) {
       var data = JSON.parse(txt);
-      if (!data || !Array.isArray(data.events)) throw new Error('events yok');
-      var n = importEvents(data.events);
+      var nd = importDecks(data && data.userDecks);
+      if (!data || (!Array.isArray(data.events) && !nd)) throw new Error('events yok');
+      var n = Array.isArray(data.events) ? importEvents(data.events) : 0;
       if (Array.isArray(data.rounds)) {
         var rs = lsGet('kk.rounds', []), have = new Set(rs.map(function (r) { return r.t + ' ' + r.d.join(','); }));
         data.rounds.forEach(function (r) { if (r && r.t && Array.isArray(r.d) && !have.has(r.t + ' ' + r.d.join(','))) { rs.push(r); have.add(r.t + ' ' + r.d.join(',')); } });
         lsSet('kk.rounds', rs);
       }
+      if (nd) { flushNow(); toast(nd + ' deste eklendi' + (n ? ', ' + n + ' yeni basış' : '')); setTimeout(function () { location.reload(); }, 900); return; }
       render();
       toast(n ? n + ' yeni basış eklendi' : 'Yeni basış yok; hepsi zaten bu cihazda');
     }).catch(function () { toast('Dosya okunamadı. Bu uygulamadan indirilen JSON dosyasını seç.'); });
@@ -1148,6 +1174,7 @@
       timezone: (function () { try { return Intl.DateTimeFormat().resolvedOptions().timeZone; } catch (e) { return null; } })(),
       storage: 'tarayıcı',
       rounds: lsGet('kk.rounds', []),
+      userDecks: lsGet('kk.userdecks', []),
       notes: 'status = kelimenin son cevabı (kırmızı=öğrenemedim; yeşil ise toplam yeşil > toplam kırmızı → öğrendim, değilse kısmen). Aynı kelime birden çok bölümde geçiyorsa sayaçlar kelime başına toplanır, byDeck bölüm kırılımını verir. events[].ms = kart gösterildikten cevaba kadar geçen süre. events[].extraShown = cevap verilirken kartta Tatoeba ek cümlesi görünüyordu (yalnızca daha önce kırmızı basılmış kelimelerde gösterilir). events[].weight = 3: öğrenilmiş (yeşil) kelime unutulup kırmızıya basıldı, kırmızı sayaçlarına 3 olarak eklendi; summary.redPresses basış sayısıdır, words[].red ve decks[].redPresses ağırlıklı toplamdır.',
       summary: {
         words: WORDS.size, cards: CARD.size, learned: tot.g, partial: tot.y, notLearned: tot.r, new: tot.n,
