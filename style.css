@@ -280,3 +280,4 @@ ruby { ruby-position: over; } rt { font-size: .55em; color: var(--ruby); letter-
   animation: kk-shine 2.8s ease-in-out infinite; }
 @keyframes kk-shine { 0% { transform: translateX(-60%); } 60%, 100% { transform: translateX(60%); } }
 @media (prefers-reduced-motion: reduce) { .day.epic::after { animation: none; display: none; } }
+.sheet textarea.ja-plain { font-family: var(--font-kanji); font-size: 1.05rem; line-height: 1.9; min-height: 22rem; }

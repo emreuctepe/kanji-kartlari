@@ -866,7 +866,8 @@
     h += '<div class="sfind"><input type="search" id="sq" value="' + esc(v.q) + '" placeholder="Ara: 漢字, かな ya da Türkçe" aria-label="Cümlelerde ara" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">' +
       '<div class="seg" role="group" aria-label="Sıralama">' +
       '<button class="btn' + (red ? '' : ' on') + '" data-sort="abc" aria-pressed="' + !red + '">Alfabetik</button>' +
-      '<button class="btn' + (red ? ' on' : '') + '" data-sort="red" aria-pressed="' + red + '">En çok yanlış</button></div></div>';
+      '<button class="btn' + (red ? ' on' : '') + '" data-sort="red" aria-pressed="' + red + '">En çok yanlış</button></div>' +
+      '<button class="btn" id="rand10" title="Arama varsa bulunan cümlelerden">Rastgele 10</button></div>';
     h += '<p class="sub tnum" id="scount" aria-live="polite"></p>';
     h += '<ul class="sents" id="slist"></ul></div>';
     app.innerHTML = h;
@@ -884,6 +885,7 @@
         fillSents();
       });
     });
+    document.getElementById('rand10').addEventListener('click', showRandomSents);
     var list = document.getElementById('slist');
     list.addEventListener('click', function (e) {
       var el = e.target.closest('.sent'); if (!el) return;
@@ -909,6 +911,26 @@
       var open = v.open.has(e.i);
       return '<li><div class="sent' + (open ? ' open' : '') + '" role="button" tabindex="0" aria-expanded="' + open + '" data-i="' + e.i + '">' + sentInner(e, open) + '</div></li>';
     }).join('') : '<li class="empty">Bu aramayla cümle yok.</li>';
+  }
+  // rastgele 10 cümle, furiganasız düz metin, alt alta (arama varsa bulunanlardan); Yenile yeni 10 cümle çeker
+  function showRandomSents() {
+    var terms = norm(view.q || '').split(/\s+/).filter(Boolean);
+    var pool = terms.length ? SENTS.filter(function (e) { return terms.every(function (t) { return e.hay.indexOf(t) >= 0; }); }) : SENTS;
+    if (!pool.length) { toast('Bu aramayla cümle yok'); return; }
+    var el = document.createElement('div');
+    el.className = 'sheet';
+    el.innerHTML = '<div class="panel" role="dialog" aria-label="Rastgele 10 cümle"><strong>Rastgele 10 cümle</strong><textarea id="rand-text" class="ja-plain" lang="ja" readonly></textarea><div class="actions" style="margin:0"><button class="btn primary" id="rand-copy">Kopyala</button><button class="btn" id="rand-new">Yenile</button><button class="btn" id="rand-close">Kapat</button></div></div>';
+    document.body.appendChild(el);
+    var ta = el.querySelector('#rand-text');
+    function fill() { ta.value = shuffle(pool.slice()).slice(0, 10).map(function (e) { return e.p; }).join('\n'); ta.scrollTop = 0; }
+    fill();
+    el.querySelector('#rand-new').addEventListener('click', fill);
+    el.querySelector('#rand-close').addEventListener('click', function () { el.remove(); });
+    el.addEventListener('click', function (e) { if (e.target === el) el.remove(); });
+    el.querySelector('#rand-copy').addEventListener('click', function () {
+      var p = navigator.clipboard && navigator.clipboard.writeText ? navigator.clipboard.writeText(ta.value) : Promise.reject();
+      p.then(function () { toast('Kopyalandı'); }, function () { ta.focus(); ta.select(); toast('Metin seçildi, kopyalayabilirsin'); });
+    });
   }
   function sentInner(e, open) {
     var h = '<span class="ja" lang="ja">' + (open ? sentenceHTML(e.g, 0, 0, true) : esc(e.p)) + '</span>';
