@@ -1,0 +1,81 @@
+@ j3d24 N3 · 24
+// 3S1
+1 全員{ぜんいん}に聞{き}いたら、店{みせ}に電話{でんわ}して、人数{にんずう}を連絡{れんらく}しておいてくれる？
+= Herkes-e sor-duk-tan sonra mekân-ı ara-yıp kişi sayı-sı-nı bildir-ir mi-sin?
++ 全員|ぜんいん|herkes
++ 聞く|きく|sormak|聞い
++ 店|みせ|mekân, dükkân
++ 電話|でんわ|telefon
++ 人数|にんずう|kişi sayısı
++ 連絡|れんらく|haber verme
+// 3S1
+2 忙{いそが}しいところ悪{わる}いんだけど、こっちも急{いそ}ぎなんだ。
+= Meşgul-ken kusura bakma ama bu da acil.
++ 忙しい|いそがしい|meşgul
++ 悪い|わるい|kötü; mahcup
++ 急ぎ|いそぎ|acele, acil
+// 3S1
+3 皆{みな}さん、突然{とつぜん}ですが、私{わたし}、左利{ひだりき}きなんです。
+= Herkes-e merhaba; birden söyle-yeceğ-im ama ben solak-ım.
++ 皆さん|みなさん|herkes
++ 突然|とつぜん|ani, birden
++ 左利き|ひだりきき|solak
+// 3R1
+4 なお、クラブ活動{かつどう}やサークル活動{かつどう}なども、午前中{ごぜんちゅう}は中止{ちゅうし}してください。
+= Ayrıca kulüp ve topluluk etkinlik-ler-i de öğleden önce iptal ed-il-sin.
++ 活動|かつどう|etkinlik, faaliyet
++ 午前中|ごぜんちゅう|öğleden önce
++ 中止|ちゅうし|iptal, durdurma
+// 3V
+5 わたしは妻{つま}と一緒{いっしょ}に通勤{つうきん}しています。
+= Ben eş-im-le birlikte iş-e gid-ip gel-iyor-um.
++ 妻|つま|(kendi) eş
++ 一緒に|いっしょに|birlikte
++ 通勤|つうきん|işe gidip gelme
+// 3R1
+6 普段{ふだん}知{し}ることのできない、動物{どうぶつ}たちの生活{せいかつ}について話{はなし}を聞{き}くことができます。
+= Normalde öğren-e-me-yeceğ-iniz hayvan-lar-ın yaşam-ı hakkında anlatı-lar dinle-yebil-ir-siniz.
++ 普段|ふだん|normalde
++ 知る|しる|öğrenmek, bilmek
++ 動物|どうぶつ|hayvan
++ 生活|せいかつ|yaşam
++ 話|はなし|anlatı, söz
+// 3S1
+7 「吉田{よしだ}さんはどちらのご出身{しゅっしん}ですか。」「生{う}まれたのは東京{とうきょう}ですが、京都{きょうと}で育{そだ}ちました。」
+= "Yoshida-san, nereli-siniz?" "Tokyo'da doğ-du-m ama Kyoto'da büyü-dü-m."
++ 吉田|よしだ|Yoshida (soyadı)
++ 出身|しゅっしん|memleket, -li
++ 生まれる|うまれる|doğmak|生まれ
++ 東京|とうきょう|Tokyo
++ 京都|きょうと|Kyoto
++ 育つ|そだつ|büyümek|育ち
+// 3S
+8 コピー用紙{ようし}はね、毎月{まいつき}届{とど}けてもらってるから、注文{ちゅうもん}しなくていいのよ。
+= Fotokopi kâğıd-ı her ay getir-il-iyor, sipariş et-me-n-e gerek yok.
++ 用紙|ようし|kâğıt, form
++ 毎月|まいつき|her ay
++ 届ける|とどける|teslim etmek, getirmek|届け
++ 注文|ちゅうもん|sipariş
+// 3S1
+9 申{もう}し込{こ}み期間{きかん}が短{みじか}いので、気{き}をつけてください。
+= Başvuru süre-si kısa, dikkat ed-in.
++ 申し込み|もうしこみ|başvuru
++ 期間|きかん|süre, dönem
++ 短い|みじかい|kısa
++ 気をつける|きをつける|dikkat etmek|気をつけ
+// 3S
+10 料金{りょうきん}はちょっと高{たか}いんですが、人気{にんき}があるんですよ。
+= Ücret-i biraz yüksek ama çok rağbet gör-üyor.
++ 料金|りょうきん|ücret
++ 高い|たかい|yüksek, pahalı
++ 人気|にんき|popülerlik
+// 3R
+11 家{いえ}に帰{かえ}ってから、昔{むかし}の写真{しゃしん}や祖父{そふ}、祖母{そぼ}の写真{しゃしん}を見{み}ながら、しばらく考{かんが}えました。
+= Ev-e dön-dük-ten sonra eski fotoğraf-lar-a, dede ve nine-m-in fotoğraf-lar-ı-na bak-arak bir süre düşün-dü-m.
++ 家|いえ|ev
++ 帰る|かえる|dönmek|帰っ
++ 昔|むかし|eski zaman
++ 写真|しゃしん|fotoğraf
++ 祖父|そふ|dede
++ 祖母|そぼ|nine
++ 考える|かんがえる|düşünmek|考え

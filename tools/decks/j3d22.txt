@@ -1,0 +1,142 @@
+@ j3d22 N3 · 22
+// 3S1
+1 確{たし}か長{なが}い休{やす}みを取{と}って海外{かいがい}旅行{りょこう}したいって言{い}ってたね。
+= Yanılmıyorsam uzun bir izin al-ıp yurt dışı-na gezi-ye git-mek iste-diğ-in-i söylü-yor-du-n.
++ 確か|たしか|yanılmıyorsam, galiba
++ 長い|ながい|uzun
++ 休み|やすみ|izin, tatil
++ 取る|とる|almak|取っ
++ 海外旅行|かいがいりょこう|yurt dışı gezisi
++ 言う|いう|söylemek|言っ
+// 3V1
+2 このレストランの料理{りょうり}はおいしくないので、店内{てんない}はいつもがらがらだ。
+= Bu restoran-ın yemek-ler-i lezzetsiz ol-duğ-u için iç-i hep bomboş.
++ 料理|りょうり|yemek
++ 店内|てんない|dükkân içi
+// 3S1
+3 流{なが}れを変{か}えたら、調査{ちょうさ}結果{けっか}の見{み}せ方{かた}も変{か}わってくるだろうから、グラフのことは後{あと}にしよう。
+= Akış-ı değiştir-ir-sek araştırma sonuç-lar-ı-nı göster-me biçim-i de değiş-ir; grafik işi-ni sonra-ya bırak-alım.
++ 流れ|ながれ|akış
++ 変える|かえる|değiştirmek|変え
++ 調査|ちょうさ|araştırma
++ 結果|けっか|sonuç
++ 見せ方|みせかた|gösterme biçimi
++ 変わる|かわる|değişmek|変わっ
++ 後|あと|sonra
+// 3S
+4 10か月{げつ}を過{す}ぎたところです。あと、1か月{げつ}で帰国{きこく}する予定{よてい}です。
+= 10 ay-ı yeni geç-ti. Bir ay sonra da ülke-me dön-eceğ-im.
++ 月|げつ|ay (süre)|月
++ 過ぎる|すぎる|geçmek|過ぎ
++ 帰国|きこく|ülkeye dönüş
++ 予定|よてい|plan
+// 3S1
+5 先生{せんせい}は以前{いぜん}病院{びょういん}で患者{かんじゃ}さんに体操{たいそう}を教{おし}えてたりして、人気{にんき}があるんだ。
+= Hoca önce-den hastane-de hasta-lar-a egzersiz öğret-miş, çok seviliyor.
++ 先生|せんせい|öğretmen, hoca
++ 以前|いぜん|önceden
++ 病院|びょういん|hastane
++ 患者|かんじゃ|hasta
++ 体操|たいそう|egzersiz
++ 教える|おしえる|öğretmek|教え
++ 人気|にんき|popülerlik
+// 3S1
+6 ごめん。これからは気{き}をつけるから。
+= Özür dile-r-im. Bundan sonra dikkat ed-eceğ-im.
++ 気をつける|きをつける|dikkat etmek
+// 3S1
+7 再来週{さらいしゅう}の新入{しんにゅう}社員{しゃいん}の歓迎会{かんげいかい}、僕{ぼく}が準備{じゅんび}することになってたでしょう。ちょっと手伝{てつだ}ってほしいんだけど。
+= İki hafta sonra-ki yeni çalışan-lar-ın karşılama parti-si-ni benim hazırla-ma-m kararlaştır-ıl-mış-tı ya. Biraz yardım et-me-n-i isti-yor-um.
++ 再来週|さらいしゅう|iki hafta sonra
++ 新入社員|しんにゅうしゃいん|yeni çalışan
++ 歓迎会|かんげいかい|karşılama partisi
++ 僕|ぼく|ben (erkek)
++ 準備|じゅんび|hazırlık
++ 手伝う|てつだう|yardım etmek|手伝っ
+// 3S1
+8 けがで思{おも}うような成績{せいせき}が出{だ}せず、テニス選手{せんしゅ}としての活動{かつどう}を休{やす}むことにしたあと、選手{せんしゅ}をやめて、指導者{しどうしゃ}になることも考{かんが}えました。
+= Sakatlık yüzünden isteğ-im gibi sonuç ala-ma-dı-m; tenisçi olarak faaliyet-ler-ime ara ver-me-ye karar ver-dik-ten sonra sporcu-luğ-u bırak-ıp antrenör ol-ma-yı da düşün-dü-m.
++ 成績|せいせき|sonuç, başarı
++ 出す|だす|çıkarmak, ortaya koymak|出せ
++ 選手|せんしゅ|sporcu
++ 活動|かつどう|faaliyet
++ 休む|やすむ|ara vermek
++ 指導者|しどうしゃ|antrenör, eğitmen
++ 考える|かんがえる|düşünmek|考え
+// 3S1
+9 あ、体操{たいそう}教室{きょうしつ}の先生{せんせい}が作{つく}ったDVDがあるんだ。それ見{み}ながら自分{じぶん}でやるのはどう？
+= Ah, jimnastik kurs-u-nun hoca-sı-nın hazırla-dığ-ı bir DVD var. Onu izle-yerek kendi-n yap-sa-n nasıl olur?
++ 教室|きょうしつ|kurs
++ 作る|つくる|yapmak|作っ
++ 見る|みる|izlemek|見
++ 自分|じぶん|kendi
+// 3S1
+10 せっかく来{き}てくださったお客様{きゃくさま}が席{せき}がなくて入{はい}れないっていうことが何回{なんかい}かあったそうです。
+= Zahmet edip gel-en müşteri-ler-in yer ol-ma-dığ-ı için gir-e-me-diğ-i birkaç kez ol-muş.
++ 客様|きゃくさま|müşteri (saygılı)
++ 席|せき|yer, koltuk
++ 入る|はいる|girmek|入れ
++ 何回|なんかい|kaç kez
+// 3S
+11 プリンターはお使{つか}いになれますが、有料{ゆうりょう}です。
+= Yazıcı-yı kullan-abil-ir-siniz ama ücretli.
++ 使う|つかう|kullanmak|使い
++ 有料|ゆうりょう|ücretli
+// 3S1
+12 そういうときは、お客様{きゃくさま}の気分{きぶん}を悪{わる}くさせずに席{せき}を空{あ}けていただくように頼{たの}まなきゃいけないんだけど。
+= Öyle durum-lar-da müşteri-nin keyf-i-ni kaçır-ma-dan yer-i boşalt-ma-sı-nı rica et-mek gerek-ir ama.
++ 気分|きぶん|keyif, ruh hâli
++ 悪い|わるい|kötü|悪く
++ 空ける|あける|boşaltmak|空け
++ 頼む|たのむ|rica etmek|頼ま
+// 3V1
+13 山下{やました}さんが説明{せつめい}を加{くわ}えました。
+= Yamashita-san açıklama ekle-di.
++ 山下|やました|Yamashita (soyadı)
++ 説明|せつめい|açıklama
++ 加える|くわえる|eklemek|加え
+// 3S
+14 必要{ひつよう}な文房具{ぶんぼうぐ}、書{か}き出{だ}してみたんですけど、見{み}てもらえますか。
+= Gerekli kırtasiye malzeme-ler-i-ni liste-le-di-m; bak-ar mı-sınız?
++ 必要|ひつよう|gerekli
++ 文房具|ぶんぼうぐ|kırtasiye
++ 書き出す|かきだす|yazıp çıkarmak, listelemek|書き出し
+// 3S1
+15 食事{しょくじ}がすんでいるのに、ずっとお帰{かえ}りにならない方{かた}がけっこういらっしゃるのが気{き}になります。
+= Yemek-ler-i bit-tiğ-i halde hiç kalk-ıp git-me-yen epey müşteri ol-ma-sı aklı-ma takıl-ıyor.
++ 食事|しょくじ|yemek
++ 帰る|かえる|dönmek, gitmek|帰り
++ 方|かた|kişi (saygılı)
++ 気になる|きになる|aklına takılmak|気になり
+// 3S1
+16 今{いま}まで使{つか}ってたあの掃除機{そうじき}、壊{こわ}れたと思{おも}ってたんだけど、また動{うご}くようになったの。
+= Şimdi-ye kadar kullan-dığ-ım o süpürge bozul-du sanı-yor-du-m ama yine çalış-ma-ya başla-dı.
++ 掃除機|そうじき|elektrik süpürgesi
++ 壊れる|こわれる|bozulmak|壊れ
++ 思う|おもう|sanmak|思っ
++ 動く|うごく|çalışmak|動く
+// 3G1
+17 この写真{しゃしん}の鳥{とり}はとても珍{めずら}しくて、この鳥{とり}の研究{けんきゅう}をしている専門家{せんもんか}でもなかなか見{み}る機会{きかい}がないそうだ。
+= Bu fotoğraf-taki kuş çok nadir; bu kuş-u araştır-an uzman-lar bile kolay kolay gör-me fırsat-ı bul-a-mı-yor-muş.
++ 写真|しゃしん|fotoğraf
++ 鳥|とり|kuş
++ 珍しい|めずらしい|nadir|珍しく
++ 研究|けんきゅう|araştırma
++ 専門家|せんもんか|uzman
++ 機会|きかい|fırsat
+// 3S1
+18 「友達{ともだち}に赤{あか}ちゃんが生{う}まれたんだけど、どんなものをあげたらいいと思{おも}う？」「何{なん}でも喜{よろこ}んでくれるんじゃない？」
+= "Arkadaş-ım-ın bebeğ-i doğ-du; sence ne ver-se-m iyi olur?" "Ne ver-se-n sevin-ir bence."
++ 友達|ともだち|arkadaş
++ 赤ちゃん|あかちゃん|bebek
++ 生まれる|うまれる|doğmak|生まれ
++ 喜ぶ|よろこぶ|sevinmek|喜ん
+// 3R1
+19 そう考{かんが}えると、これは素晴{すば}らしいアイディアなのではないだろうか。
+= Böyle düşün-ünce bu harika bir fikir değil mi?
++ 素晴らしい|すばらしい|harika
+// 3V1
+20 パーティーの料理{りょうり}が多{おお}すぎて残{のこ}りました。
+= Parti-nin yemeğ-i çok fazla ol-duğ-u için art-tı.
++ 多い|おおい|çok|多
++ 残る|のこる|artmak, kalmak|残り

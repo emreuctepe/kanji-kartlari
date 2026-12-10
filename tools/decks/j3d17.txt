@@ -1,0 +1,140 @@
+@ j3d17 N3 · 17
+// 3R1
+1 いいと思{おも}った本{ほん}のことを忘{わす}れてしまった自分{じぶん}が情{なさ}けないのです。
+= İyi bul-duğ-um bir kitab-ı unut-muş ol-an kendi-m-e acı-yor-um.
++ 思う|おもう|düşünmek|思っ
++ 本|ほん|kitap
++ 忘れる|わすれる|unutmak|忘れ
++ 自分|じぶん|kendi
++ 情けない|なさけない|acınası, utanç verici
+// 3V1
+2 けがは良{よ}くなったが、腕{うで}を伸{の}ばしたりまげたりすると、まだ少{すこ}し痛{いた}む。
+= Yara-m iyileş-ti ama kol-um-u uzat-ıp bük-ünce hâlâ biraz ağrı-yor.
++ 良い|よい|iyi|良く
++ 腕|うで|kol
++ 伸ばす|のばす|uzatmak|伸ばし
++ 少し|すこし|biraz
++ 痛む|いたむ|ağrımak
+// 3S1
+3 このホテルから事務所{じむしょ}まで、タクシーでどのぐらいかかりますか。
+= Bu otel-den büro-ya taksi-yle ne kadar sür-er?
++ 事務所|じむしょ|büro
+// 3S1
+4 昨日{きのう}掃除機{そうじき}の調子{ちょうし}が悪{わる}いから新{あたら}しいの買{か}いに行{い}くって言{い}ってたけど、どうした？
+= Dün süpürge-nin ayar-ı bozuk, yeni-si-ni al-ma-ya gid-eceğ-im di-yor-du-n; ne ol-du?
++ 昨日|きのう|dün
++ 掃除機|そうじき|elektrik süpürgesi
++ 調子|ちょうし|durum, işleyiş
++ 悪い|わるい|kötü
++ 新しい|あたらしい|yeni
++ 買う|かう|satın almak|買い
+// 3S1
+5 前{まえ}にもやってもらったことがあるから、佐藤{さとう}さんに頼{たの}みたいんだよね。
+= Daha önce de sana yap-tır-mış-tık, o yüzden Satō-san'a rica et-mek isti-yor-um.
++ 前|まえ|önce
++ 佐藤|さとう|Satō (soyadı)
++ 頼む|たのむ|rica etmek|頼み
+// 3S1
+6 はじめは、朝{あさ}6時{じ}っていう開店{かいてん}の時間{じかん}はちょっと早{はや}いと思{おも}って、お客様{きゃくさま}がいらっしゃるかどうか心配{しんぱい}だったんです。
+= Başta sabah 6'da-ki açılış saati-ni biraz erken bul-up müşteri gel-ip gel-me-yeceğ-i-nden endişe-len-miş-ti-m.
++ 朝|あさ|sabah
++ 開店|かいてん|(dükkân) açılış
++ 時間|じかん|saat, zaman
++ 早い|はやい|erken
++ 客様|きゃくさま|müşteri (saygılı)
++ 心配|しんぱい|endişe
+// 3S1
+7 もう店{みせ}は決{き}まってて、大体{だいたい}の人数{にんずう}は伝{つた}えてあるんだけど、そろそろ最終的{さいしゅうてき}な人数{にんずう}をお店{みせ}に連絡{れんらく}しなきゃならないんだ。
+= Mekân belli, aşağı yukarı kişi sayı-sı-nı bildir-di-m ama artık kesin sayı-yı mekân-a bildir-mem lazım.
++ 店|みせ|dükkân, mekân
++ 決まる|きまる|belli olmak|決まっ
++ 大体|だいたい|aşağı yukarı
++ 人数|にんずう|kişi sayısı
++ 伝える|つたえる|bildirmek|伝え
++ 最終的|さいしゅうてき|nihai, kesin
++ 連絡|れんらく|haber verme, iletişim
+// 3S
+8 急{いそ}ぎだから、映画{えいが}の前{まえ}に行{い}ってね。はい、お金{かね}。
+= Acele, o yüzden film-den önce git, olur mu? Al, para.
++ 急ぎ|いそぎ|acele
++ 映画|えいが|film
++ お金|おかね|para
+// 3S
+9 今度{こんど}の日曜日{にちようび}、みんなで海{うみ}に行{い}こうって話{はなし}があるんだけど。
+= Bu pazar hep birlikte deniz-e gid-elim diye bir konuşma var.
++ 今度|こんど|bu (gelecek)
++ 日曜日|にちようび|pazar
++ 海|うみ|deniz
++ 話|はなし|konuşma, söz
+// 3G
+10 「ねえ、田中{たなか}さんってどんな人{ひと}？」「とても親切{しんせつ}でいい人{ひと}だよ。」
+= "Baksana, Tanaka-san nasıl biri?" "Çok nazik, iyi biri."
++ 田中|たなか|Tanaka (soyadı)
++ 親切|しんせつ|nazik, yardımsever
+// 3S1
+11 そうじゃなくて、大学院{だいがくいん}に入{はい}って学{まな}びたいと思{おも}ってるんだ。海外{かいがい}でね。
+= Hayır, öyle değil; yüksek lisans-a gir-ip öğren-mek isti-yor-um. Yurt dışı-nda.
++ 大学院|だいがくいん|yüksek lisans (enstitü)
++ 入る|はいる|girmek|入っ
++ 学ぶ|まなぶ|öğrenmek|学び
++ 海外|かいがい|yurt dışı
+// 3V1
+12 仕事{しごと}で失敗{しっぱい}してしまったが、友人{ゆうじん}が慰{なぐさ}めてくれたので元気{げんき}が出{で}た。
+= İş-te bir hata yap-tı-m ama arkadaş-ım teselli et-tiğ-i için moral-im düzel-di.
++ 仕事|しごと|iş
++ 失敗|しっぱい|hata
++ 友人|ゆうじん|arkadaş
++ 慰める|なぐさめる|teselli etmek|慰め
++ 元気|げんき|moral, enerji
+// 3R
+13 中村{なかむら}さんの机{つくえ}の上{うえ}に、先生{せんせい}からのメモが置{お}いてある。
+= Nakamura-san-ın masa-sı-nın üst-ü-nde öğretmen-in bırak-tığ-ı bir not var.
++ 中村|なかむら|Nakamura (soyadı)
++ 机|つくえ|masa
++ 上|うえ|üst
++ 先生|せんせい|öğretmen
++ 置く|おく|koymak|置い
+// 3R
+14 先週{せんしゅう}、うれしいことがあった。
+= Geçen hafta sevindirici bir şey ol-du.
++ 先週|せんしゅう|geçen hafta
+// 3S
+15 「あの映画{えいが}、もうやってないんだって。」「えっ、終{お}わっちゃったんだ。」
+= "O film artık gösteril-mi-yor-muş." "Ne? Bit-i-ver-miş demek."
++ 終わる|おわる|bitmek|終わっ
+// 3R
+16 このような会社{かいしゃ}の一{ひと}つに「あおぞら」がある。
+= Bu tür şirket-ler-den biri "Aozora".
++ 会社|かいしゃ|şirket
++ 一つ|ひとつ|bir (tane)
+// 3V1
+17 水{みず}に浮{う}いていた木{こ}の葉{は}が、しばらくすると水{みず}の中{なか}にしずんでしまった。
+= Su-da yüz-en ağaç yaprağ-ı bir süre sonra su-yun dibi-ne bat-tı.
++ 水|みず|su
++ 浮く|うく|yüzmek (su üstünde)|浮い
++ 木の葉|このは|ağaç yaprağı|木の葉
++ 中|なか|iç
+// 3R
+18 社員{しゃいん}が大勢{おおぜい}いるので、それぞれが順番{じゅんばん}に休{やす}みを取{と}るようにすれば、それほど多{おお}くはないが、みんながきちんと休{やす}めるのだ。
+= Çalışan sayı-sı çok ol-duğ-u için her biri sıra-yla izin al-ır-sa, çok fazla değil ama herkes düzgünce dinlen-ebil-ir.
++ 社員|しゃいん|çalışan
++ 大勢|おおぜい|çok kişi
++ 順番|じゅんばん|sıra
++ 休み|やすみ|izin
++ 取る|とる|almak
++ 多い|おおい|çok|多く
++ 休む|やすむ|dinlenmek|休め
+// 3G
+19 しかし、東京{とうきょう}に来{き}て3か月{げつ}たって、その理由{りゆう}がわかってきました。
+= Ama Tokyo'ya gel-ip üç ay geç-ince bu-nun neden-i-ni anla-ma-ya başla-dı-m.
++ 東京|とうきょう|Tokyo
++ 月|げつ|ay (süre)|月
++ 理由|りゆう|neden
+// 3S
+20 お母{かあ}さん、友達{ともだち}に赤{あか}ちゃんが生{う}まれたんだけど、お祝{いわ}い何{なに}がいいと思{おも}う？
+= Anne, arkadaş-ım-ın bebeğ-i doğ-du; hediye olarak ne iyi olur sence?
++ お母さん|おかあさん|anne
++ 友達|ともだち|arkadaş
++ 赤ちゃん|あかちゃん|bebek
++ 生まれる|うまれる|doğmak|生まれ
++ お祝い|おいわい|kutlama, tebrik hediyesi

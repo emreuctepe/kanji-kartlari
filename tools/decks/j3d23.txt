@@ -1,0 +1,139 @@
+@ j3d23 N3 · 23
+// 3V
+1 単語{たんご}のリストはとなりのページにあります。
+= Kelime liste-si yan sayfa-da.
++ 単語|たんご|kelime
+// 3R
+2 わたしは授業{じゅぎょう}があるので、修理{しゅうり}の人{ひと}が来{き}たら、プリンターの場所{ばしょ}に案内{あんない}をお願{ねが}いします。
+= Ben-im ders-im var; tamirci gel-ince yazıcı-nın yer-i-ne götür-ür mü-sün.
++ 授業|じゅぎょう|ders
++ 修理|しゅうり|tamir
++ 場所|ばしょ|yer
++ 案内|あんない|yol gösterme
++ 願う|ねがう|rica etmek|願い
+// 3S
+3 実{じつ}は、今日{きょう}からコンビニでアルバイトすることにしたんだ。
+= Aslında bugün-den itibaren market-te yarı zamanlı çalış-ma-ya karar ver-di-m.
++ 実は|じつは|aslında
+// 3S
+4 駅前{えきまえ}の映画館{えいがかん}で友達{ともだち}と映画{えいが}見{み}てくる。
+= İstasyon önü-ndeki sinema-da arkadaş-lar-la film izle-yip gel-eceğ-im.
++ 駅前|えきまえ|istasyon önü
++ 映画館|えいがかん|sinema salonu
++ 友達|ともだち|arkadaş
++ 映画|えいが|film|映画#2
+// 3V1
+5 留学{りゅうがく}生活{せいかつ}に不安{ふあん}は当然{とうぜん}ありました。
+= Yurt dışı öğrenim hayat-ı-na dair kaygı-lar-ım elbette var-dı.
++ 留学|りゅうがく|yurt dışında öğrenim
++ 生活|せいかつ|hayat
++ 不安|ふあん|kaygı
++ 当然|とうぜん|elbette, doğal olarak
+// 3S
+6 いえ、2回目{かいめ}です。2回目{かいめ}でも大丈夫{だいじょうぶ}ですか。
+= Hayır, ikinci kez. İkinci kez ol-sa da olur mu?
++ 回目|かいめ|… -nci kez
++ 大丈夫|だいじょうぶ|sorun yok
+// 3G
+7 ところが、駅{えき}の中{なか}や階段{かいだん}、ホームを、とても急{いそ}いで歩{ある}いている人{ひと}が多{おお}いです。
+= Ancak istasyon-un iç-i-nde, merdiven-ler-de, peron-da çok aceleyle yürü-yen insan çok.
++ 駅|えき|istasyon
++ 階段|かいだん|merdiven
++ 急ぐ|いそぐ|acele etmek|急い
++ 歩く|あるく|yürümek|歩い
+// 3S
+8 ええ。いろんな国{くに}の料理{りょうり}を作{つく}るんですよ。
+= Evet. Çeşitli ülke-ler-in yemek-ler-i-ni yap-ıyor-uz.
++ 国|くに|ülke
++ 料理|りょうり|yemek
++ 作る|つくる|yapmak
+// 3S1
+9 観光{かんこう}の案内{あんない}をしています。「こちらをご覧{らん}ください。」
+= Turist-ler-e rehberlik ed-iyor-sun. "Lütfen bura-ya bak-ın."
++ 観光|かんこう|turizm, gezi
++ ご覧|ごらん|bakma (saygılı)
+// 3R1
+10 缶{かん}コーヒーやペットボトルのお茶{ちゃ}などは、一台{いちだい}の販売機{はんばいき}で温{あたた}かい物{もの}か冷{つめ}たい物{もの}かを選{えら}べるので、便利{べんり}だ。
+= Kutu kahve ya da pet şişe çay gibi şey-ler-de tek bir makine-de sıcak mı soğuk mu seç-ebil-diğ-in için kullanışlı.
++ 缶|かん|teneke kutu
++ 茶|ちゃ|çay
++ 台|だい|(makine sayacı)
++ 販売機|はんばいき|satış makinesi
++ 温かい|あたたかい|sıcak
++ 物|もの|şey
++ 冷たい|つめたい|soğuk
++ 選ぶ|えらぶ|seçmek|選べ
++ 便利|べんり|kullanışlı
+// 3V
+11 最近{さいきん}、この川{かわ}は水{みず}がへった気{き}がする。
+= Son zaman-lar-da bu nehr-in su-yu azal-mış gibi geli-yor.
++ 最近|さいきん|son zamanlarda
++ 川|かわ|nehir
++ 水|みず|su
+// 3R
+12 第一{だいいち}の工夫{くふう}は「決{き}まった給料{きゅうりょう}を払{はら}うこと」。
+= Birinci yenilik "sabit maaş öde-mek".
++ 第一|だいいち|birinci
++ 工夫|くふう|yenilik
++ 決まる|きまる|belli olmak, sabit|決まっ
++ 給料|きゅうりょう|maaş
++ 払う|はらう|ödemek
+// 3V
+13 今年{ことし}の夏{なつ}は気温{きおん}が高{たか}かった。
+= Bu yaz hava sıcaklığ-ı yüksek-ti.
++ 今年|ことし|bu yıl
++ 夏|なつ|yaz
++ 気温|きおん|hava sıcaklığı
++ 高い|たかい|yüksek|高かっ
+// 3S
+14 「お客様{きゃくさま}、こちらで召{め}し上{あ}がりますか、お持{も}ち帰{かえ}りになりますか。」「ここで食{た}べます。」
+= "Efendim, bura-da mı yi-yeceksiniz, yoksa paket mi al-acak-sınız?" "Bura-da yi-yeceğ-im."
++ 客様|きゃくさま|müşteri (saygılı)
++ 召し上がる|めしあがる|yemek (saygılı)|召し上がり
++ 持ち帰る|もちかえる|eve götürmek|持ち帰り
+// 3G1
+15 天気{てんき}の話{はなし}が天気{てんき}に関係{かんけい}した話{はなし}に広{ひろ}がって、おもしろいと思{おも}いました。
+= Hava sohbet-i hava-yla ilgili başka konu-lar-a yayıl-dı; ilginç bul-du-m.
++ 天気|てんき|hava
++ 話|はなし|sohbet, konuşma
++ 関係|かんけい|ilgi, ilişki
++ 広がる|ひろがる|yayılmak|広がっ
+// 3G
+16 今{いま}のわたしの安{やす}い給料{きゅうりょう}では、何年{なんねん}働{はたら}いても自分{じぶん}の家{いえ}は買{か}えそうもない。
+= Şimdi-ki düşük maaş-ım-la kaç yıl çalış-sa-m da kendi ev-im-i al-a-ma-yacak gibi-yim.
++ 安い|やすい|düşük, ucuz
++ 何年|なんねん|kaç yıl
++ 働く|はたらく|çalışmak|働い
++ 自分|じぶん|kendi
++ 家|いえ|ev
++ 買う|かう|satın almak|買え
+// 3S
+17 佐藤{さとう}さん、料理{りょうり}教室{きょうしつ}に行{い}ってるそうですね。楽{たの}しいですか。
+= Satō-san, yemek kurs-u-na gid-iyor-muş-sunuz. Eğlenceli mi?
++ 佐藤|さとう|Satō (soyadı)
++ 教室|きょうしつ|kurs
++ 楽しい|たのしい|eğlenceli
+// 3S1
+18 今度{こんど}サラさんの国{くに}に2か月{げつ}出張{しゅっちょう}することになったんだ。
+= Bu sefer Sara-san'ın ülke-si-ne iki ay-lığ-ı-na iş seyahati-ne gid-iyor-um.
++ 今度|こんど|bu sefer
++ 月|げつ|ay (süre)|月
++ 出張|しゅっちょう|iş seyahati
+// 3R
+19 客{きゃく}のことをよく考{かんが}えたサービスだと感心{かんしん}し、本当{ほんとう}にうれしかった。
+= Müşteri-yi iyi düşün-en bir hizmet diye takdir et-ti-m; gerçekten sevin-di-m.
++ 客|きゃく|müşteri
++ 考える|かんがえる|düşünmek|考え
++ 感心|かんしん|takdir, hayranlık
++ 本当に|ほんとうに|gerçekten
+// 3G1
+20 春{はる}から大学生{だいがくせい}になる娘{むすめ}には、勉強{べんきょう}以外{いがい}にも大学{だいがく}時代{じだい}にしかできない経験{けいけん}をいろいろしてほしい。
+= Bahar-da üniversite-li ol-acak kız-ım-ın ders dışında da yalnızca üniversite yıl-lar-ı-nda yaşa-n-abil-ecek çeşitli deneyim-ler edin-me-si-ni isti-yor-um.
++ 春|はる|ilkbahar
++ 大学生|だいがくせい|üniversite öğrencisi
++ 娘|むすめ|(kendi) kız
++ 勉強|べんきょう|ders çalışma
++ 以外|いがい|… dışında
++ 大学|だいがく|üniversite|大学#2
++ 時代|じだい|dönem, çağ
++ 経験|けいけん|deneyim

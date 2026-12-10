@@ -1,0 +1,144 @@
+@ j3d20 N3 · 20
+// 3R1
+1 傘{かさ}がなくてもみんなが困{こま}らないように、最近{さいきん}、この町{まち}のあるグループが「貸{か}し傘{がさ}」活動{かつどう}を始{はじ}めた。
+= Şemsiye-si ol-ma-yan-lar da zor-da kal-ma-sın diye son zaman-lar-da bu kasaba-daki bir grup "ödünç şemsiye" etkinliğ-i başlat-tı.
++ 傘|かさ|şemsiye
++ 困る|こまる|zor durumda kalmak|困ら
++ 最近|さいきん|son zamanlarda
++ 町|まち|kasaba
++ 貸し傘|かしがさ|ödünç şemsiye
++ 活動|かつどう|etkinlik, faaliyet
++ 始める|はじめる|başlatmak|始め
+// 3V
+2 子{こ}どもの疑問{ぎもん}に答{こた}えた。
+= Çocuğ-un soru-su-nu cevapla-dı-m.
++ 子供|こども|çocuk|子ども
++ 疑問|ぎもん|soru, şüphe
++ 答える|こたえる|cevap vermek|答え
+// 3S
+3 「リンさん、明日{あした}のアルバイト、3時{じ}に来{き}てほしいんですが。」「はい、大丈夫{だいじょうぶ}です。」
+= "Lin-san, yarın-ki iş-e saat 3'te gel-me-n-i isti-yor-um." "Tamam, olur."
++ 明日|あした|yarın
++ 大丈夫|だいじょうぶ|sorun yok
+// 3G1
+4 「すみません。この靴{くつ}のもう一{ひと}つ大{おお}きいサイズはありますか。」「あ、はい、確認{かくにん}しますので、少々{しょうしょう}お待{ま}ちください。」
+= "Affedersiniz. Bu ayakkabı-nın bir büyük numara-sı var mı?" "Ah, evet, kontrol ed-eyim, biraz bekle-yin lütfen."
++ 靴|くつ|ayakkabı
++ 大きい|おおきい|büyük
++ 確認|かくにん|kontrol
++ 少々|しょうしょう|biraz
++ 待つ|まつ|beklemek|待ち
+// 3S
+5 それなら、駅前{えきまえ}の郵便局{ゆうびんきょく}に寄{よ}って、この荷物{にもつ}、出{だ}してってくれない？
+= Öyleyse istasyon önü-ndeki postane-ye uğra-yıp bu paket-i gönder-ir mi-sin?
++ 駅前|えきまえ|istasyon önü
++ 郵便局|ゆうびんきょく|postane
++ 寄る|よる|uğramak|寄っ
++ 荷物|にもつ|paket
++ 出す|だす|göndermek|出し
+// 3V1
+6 その知{し}らせを聞{き}いたとき、わたしはとても残念{ざんねん}だと思{おも}った。
+= O haber-i duy-duğ-um-da çok yazık diye düşün-dü-m.
++ 知らせ|しらせ|haber
++ 聞く|きく|duymak|聞い
++ 残念|ざんねん|yazık, üzücü
+// 3R
+7 参加{さんか}できない人{ひと}は、記念品{きねんひん}代{だい}だけを7月中{がつちゅう}に払{はら}ってください。
+= Katıl-a-ma-yan-lar sadece hatıra hediye-si para-sı-nı temmuz içinde öde-sin.
++ 参加|さんか|katılım
++ 記念品|きねんひん|hatıra hediyesi
++ 代|だい|ücret
++ 払う|はらう|ödemek|払っ
+// 3V1
+8 水{みず}の表面{ひょうめん}が光{ひか}っています。
+= Su-yun yüzey-i parlı-yor.
++ 水|みず|su
++ 表面|ひょうめん|yüzey
++ 光る|ひかる|parlamak|光っ
+// 3S1
+9 そこでも簡単{かんたん}な体操{たいそう}を教{おし}えてくれるから、仕事{しごと}、落{お}ち着{つ}いたら行{い}ってみて。
+= Ora-da da basit egzersiz-ler öğret-iyor-lar; iş-ler-in yatış-ınca gid-ip bir bak.
++ 簡単|かんたん|basit, kolay
++ 体操|たいそう|egzersiz
++ 教える|おしえる|öğretmek|教え
++ 仕事|しごと|iş
++ 落ち着く|おちつく|yatışmak, sakinleşmek|落ち着い
+// 3G1
+10 歴史{れきし}を勉強{べんきょう}すればするほどもっと学{まな}びたいと思{おも}うようになって、歴史{れきし}学科{がっか}への進学{しんがく}を決{き}めた。
+= Tarih çalış-tık-ça daha fazla öğren-mek iste-me-ye başla-dı-m ve tarih bölüm-ü-ne git-me-ye karar ver-di-m.
++ 歴史|れきし|tarih
++ 勉強|べんきょう|çalışma, ders çalışma
++ 学ぶ|まなぶ|öğrenmek|学び
++ 学科|がっか|bölüm
++ 進学|しんがく|üst okula geçme
++ 決める|きめる|karar vermek|決め
+// 3S
+11 そのお店{みせ}、けっこう混{こ}むから予約{よやく}したいし。来{こ}られるかどうか、なるべく早{はや}く教{おし}えてくれる？
+= O mekân epey kalabalık ol-ur, rezervasyon yap-mak isti-yor-um. Gel-ip gel-e-me-yeceğ-in-i mümkün olduğunca çabuk söyl-er mi-sin?
++ 店|みせ|mekân
++ 混む|こむ|kalabalık olmak
++ 予約|よやく|rezervasyon
++ 来る|くる|gelmek|来
++ 早い|はやい|erken, çabuk|早く
+// 3G1
+12 「ねえ、ちょっと買{か}い物{もの}に行{い}ってくるから、今夜{こんや}行{い}くレストランの予約{よやく}をお願{ねが}いできる？」「うん、わかった。予約{よやく}しておくよ。19時{じ}からで大丈夫{だいじょうぶ}？」
+= "Baksana, biraz alışveriş-e gid-ip gel-eceğ-im; bu akşam gid-eceğ-imiz restoran-ın rezervasyon-u-nu yap-ar mı-sın?" "Tamam, anla-dı-m. Rezervasyon yap-ar-ım. Saat 19 olur mu?"
++ 買い物|かいもの|alışveriş
++ 今夜|こんや|bu akşam
++ 願う|ねがう|rica etmek|願い
+// 3S1
+13 ああ、それさっき届{とど}いたよ。晩{ばん}ご飯{はん}どうする？作{つく}っておこうか。
+= Ha, o az önce gel-di. Akşam yemeğ-i ne olacak? Ben yap-ayım mı?
++ 届く|とどく|gelmek, ulaşmak|届い
++ 晩ご飯|ばんごはん|akşam yemeği
++ 作る|つくる|yapmak|作っ
+// 3S
+14 だから、たくさん入{はい}るバッグなんかどう？あなたが生{う}まれたとき、もらってうれしかったわ。
+= O yüzden çok şey sığ-an bir çanta-ya ne dersin? Sen doğ-duğ-un-da ban-a ver-il-miş-ti, çok sevin-miş-ti-m.
++ 入る|はいる|sığmak, girmek
++ 生まれる|うまれる|doğmak|生まれ
+// 3R1
+15 午後{ごご}の授業{じゅぎょう}は、10時{じ}までに公共{こうきょう}交通{こうつう}機関{きかん}が動{うご}き始{はじ}めれば、いつもの通{とお}り行{おこな}います。
+= Öğleden sonra-ki ders-ler, saat 10'a kadar toplu taşıma çalış-ma-ya başla-r-sa her zaman-ki gibi yap-ıl-acak.
++ 午後|ごご|öğleden sonra
++ 授業|じゅぎょう|ders
++ 公共交通機関|こうきょうこうつうきかん|toplu taşıma
++ 動き始める|うごきはじめる|çalışmaya başlamak|動き始めれ
++ 通り|とおり|… gibi, … şekilde
++ 行う|おこなう|yapmak|行い
+// 3G
+16 「今日{きょう}は友{とも}だちと晩{ばん}ご飯{はん}を食{た}べてくるね。」「わかった。9時{じ}過{す}ぎるようなら、迎{むか}えに行{い}くから、電話{でんわ}しろよ。」
+= "Bugün arkadaş-lar-la akşam yemeğ-i yi-yip gel-eceğ-im." "Tamam. Saat 9'u geç-er-se al-ma-ya gel-ir-im, ara beni."
++ 友だち|ともだち|arkadaş
++ 過ぎる|すぎる|geçmek|過ぎる
++ 迎える|むかえる|karşılamak (almaya gitmek)|迎え
++ 電話|でんわ|telefon
+// 3G1
+17 友達{ともだち}は「本当{ほんとう}だね。」と答{こた}え、その後{ご}、寒{さむ}い冬{ふゆ}に食{た}べるとおいしい食{た}べ物{もの}や冬{ふゆ}の服{ふく}の話{はなし}になりました。
+= Arkadaş-ım "Gerçekten öyle." de-di; o-ndan sonra soğuk kış-ta yi-yince lezzetli ol-an yiyecek-ler-den ve kış kıyafet-ler-i-nden konuş-ma-ya başla-dı-k.
++ 本当|ほんとう|gerçek
++ その後|そのご|ondan sonra
++ 寒い|さむい|soğuk
++ 冬|ふゆ|kış
++ 食べ物|たべもの|yiyecek
++ 服|ふく|giysi
++ 話|はなし|konuşma
+// 3V1
+18 もう少{すこ}し速{はや}く歩{ある}きましょう。
+= Biraz daha hızlı yürü-yelim.
++ 少し|すこし|biraz
++ 速い|はやい|hızlı|速く
++ 歩く|あるく|yürümek|歩き
+// 3R1
+19 家{いえ}で買{か}ったばかりの本{ほん}を読{よ}んでいたら、前{まえ}に読{よ}んだことがあるような気{き}がしてきたのです。
+= Ev-de yeni al-dığ-ım kitab-ı oku-r-ken, bu-nu önce-den oku-muş-um gibi gel-me-ye başla-dı.
++ 家|いえ|ev
++ 本|ほん|kitap
++ 読む|よむ|okumak|読ん
++ 前|まえ|önce
++ 気がする|きがする|… gibi gelmek|気がし
+// 3R1
+20 でも、本{ほん}を読{よ}むのは楽{たの}しいので、本屋{ほんや}通{がよ}いはやめられそうもありません。
+= Ama kitap oku-mak keyifli ol-duğ-u için kitapçı-ya gid-ip gel-me-yi bırak-a-ma-yacak gibi-yim.
++ 楽しい|たのしい|keyifli
++ 本屋通い|ほんやがよい|kitapçıya sık gitme

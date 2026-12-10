@@ -1,0 +1,148 @@
+@ j3d2 N3 · 2
+// 3G1
+1 「元気{げんき}」や「健康{けんこう}」のイメージがあるからだ。
+= Çünkü "enerji" ve "sağlık" imaj-ı var.
++ 元気|げんき|enerji, dinçlik
++ 健康|けんこう|sağlık
+// 3G
+2 「最近{さいきん}、山田{やまだ}さん元気{げんき}ないね。」「うん。将来{しょうらい}のことで悩{なや}んでるらしいよ。」
+= "Son zaman-lar-da Yamada-san keyifsiz, değil mi?" "Evet. Gelecek-i hakkında kafa-sı-nı yor-uyor-muş."
++ 最近|さいきん|son zamanlarda
++ 山田|やまだ|Yamada (soyadı)
++ 将来|しょうらい|gelecek
++ 悩む|なやむ|dert etmek, kafa yormak|悩ん
+// 3S
+3 今日{きょう}は天気{てんき}がよくなるって言{い}ってたから、大丈夫{だいじょうぶ}よ。
+= Bugün hava-nın güzel-leş-eceğ-i-ni söylü-yor-lar-dı, sorun yok.
++ 今日|きょう|bugün
++ 天気|てんき|hava (durumu)
++ 言う|いう|söylemek|言っ
++ 大丈夫|だいじょうぶ|sorun yok, iyi
+// 3G1
+4 これも天気{てんき}の話{はなし}をする人{ひと}が多{おお}い理由{りゆう}の一{ひと}つだと思{おも}います。
+= Bence bu da hava-dan söz ed-en insan-lar-ın çok ol-ma-sı-nın neden-ler-i-nden biri.
++ 話|はなし|konuşma, söz
++ 人|ひと|insan, kişi
++ 多い|おおい|çok
++ 理由|りゆう|sebep, neden
++ 一つ|ひとつ|bir (tane)
++ 思う|おもう|düşünmek|思い
+// 3R1
+5 必要{ひつよう}な時{とき}だけ傘{かさ}が借{か}りられたら、どんなに便利{べんり}だろうか。
+= Yalnızca gerek-tiğ-i zaman şemsiye ödünç al-ın-abil-se, ne kadar kullanışlı olur-du.
++ 必要|ひつよう|gerekli
++ 時|とき|zaman, an
++ 傘|かさ|şemsiye
++ 借りる|かりる|ödünç almak|借り
++ 便利|べんり|kullanışlı, pratik
+// 3V1
+6 会場{かいじょう}には大勢{おおぜい}の観客{かんきゃく}がいた。
+= Salon-da çok sayı-da seyirci var-dı.
++ 会場|かいじょう|salon, etkinlik yeri
++ 大勢|おおぜい|kalabalık, çok kişi
++ 観客|かんきゃく|seyirci
+// 3V
+7 わたしは健康{けんこう}のために毎日{まいにち}走{はし}っています。
+= Ben sağlık-ım için her gün koş-uyor-um.
++ 毎日|まいにち|her gün
++ 走る|はしる|koşmak|走っ
+// 3R
+8 どうしてあの時{とき}、昔{むかし}住{す}んでいた家{いえ}のことを思{おも}い出{だ}したのか、わたしは不思議{ふしぎ}でした。
+= O an neden eskiden otur-duğ-um ev-i hatırla-dı-ğ-ım-a şaş-ıyor-du-m.
++ 昔|むかし|eskiden, eski zaman
++ 住む|すむ|oturmak, yaşamak|住ん
++ 家|いえ|ev
++ 思い出す|おもいだす|hatırlamak|思い出し
++ 不思議|ふしぎ|tuhaf, akıl almaz
+// 3V
+9 とてもおそろしい経験{けいけん}をした。
+= Çok korkunç bir deneyim yaşa-dı-m.
++ 経験|けいけん|deneyim, tecrübe
+// 3R1
+10 そして、その本{ほん}を読{よ}んだことも思{おも}い出{だ}したのです。
+= Ve o kitab-ı oku-muş ol-duğ-um-u da hatırla-dı-m.
++ 本|ほん|kitap
++ 読む|よむ|okumak|読ん
+// 3S1
+11 昨日{きのう}友達{ともだち}が泊{と}まりに来{き}てたんで、片付{かたづ}いてないけど、入{はい}って。
+= Dün arkadaş-ım kal-ma-ya gel-miş-ti, ortalık toplu değil ama gir.
++ 昨日|きのう|dün
++ 友達|ともだち|arkadaş
++ 泊まる|とまる|kalmak (gece)|泊まり
++ 来る|くる|gelmek|来
++ 片付く|かたづく|toparlanmak, düzenli olmak|片付い
++ 入る|はいる|girmek|入っ
+// 3R
+12 現在{げんざい}、日本{にほん}で農業{のうぎょう}をしている人{ひと}は、約{やく}200万{まん}人{にん}。
+= Şu an Japonya'da tarım yap-an insan sayı-sı yaklaşık 2 milyon.
++ 現在|げんざい|şu an, günümüz
++ 日本|にほん|Japonya
++ 農業|のうぎょう|tarım
++ 約|やく|yaklaşık
++ 万|まん|on bin
+// 3S1
+13 「ねえ、ちょっと木村{きむら}さんに用{よう}があるんだけど、見{み}なかった？」「さあ。ほかの人{ひと}に聞{き}いてみて。」
+= "Baksana, Kimura-san-la biraz işim var, gör-me-di-n mi?" "Bilmem. Başka biri-ne sor-up bak."
++ 木村|きむら|Kimura (soyadı)
++ 用|よう|iş, mesele
++ 見る|みる|görmek|見
++ 聞く|きく|sormak; duymak|聞い
+// 3R
+14 しかし、一年中{いちねんじゅう}いろいろな種類{しゅるい}の野菜{やさい}を作{つく}ることで、一{ひと}つがだめでも他{ほか}の野菜{やさい}でカバーできるようにし、毎月{まいつき}同{おな}じ給料{きゅうりょう}が払{はら}えるようにする。
+= Ama yıl boyunca çeşit çeşit sebze yetiştir-erek biri olma-sa da başka sebze-ler-le telafi ed-il-ebil-me-si-ni ve her ay aynı maaş-ın öde-n-ebil-me-si-ni sağlı-yor-lar.
++ 一年中|いちねんじゅう|yıl boyunca
++ 種類|しゅるい|tür, çeşit
++ 野菜|やさい|sebze
++ 作る|つくる|yapmak; yetiştirmek|作る
++ 他|ほか|başka, diğer
++ 毎月|まいつき|her ay
++ 同じ|おなじ|aynı
++ 給料|きゅうりょう|maaş
++ 払う|はらう|ödemek|払え
+// 3S1
+15 歓迎会{かんげいかい}で何{なに}をするか、内容{ないよう}を決{き}めなくちゃいけないんだけど。それは自分{じぶん}でやっておくよ。
+= Karşılama parti-si-nde ne yap-acağ-ımız-ı, içeriğ-i-ni belirle-mem gerek. Onu ben hallede-r-im.
++ 歓迎会|かんげいかい|karşılama partisi
++ 何|なに|ne
++ 内容|ないよう|içerik
++ 決める|きめる|karar vermek, belirlemek|決め
++ 自分|じぶん|kendi, kendisi
+// 3S1
+16 明日{あした}は、9時半{じはん}に事務所{じむしょ}にいらしてください。
+= Yarın saat 9.30'da büro-ya buyur-un.
++ 明日|あした|yarın
++ 時|じ|saat|時
++ 半|はん|buçuk, yarım
++ 事務所|じむしょ|büro, ofis
+// 3R
+17 また、ぜひ温泉{おんせん}旅館{りょかん}に泊{と}まりたいと思{おも}っている。
+= Ayrıca mutlaka kaplıca-lı bir han-da kal-mak isti-yor.
++ 温泉|おんせん|kaplıca
++ 旅館|りょかん|geleneksel Japon oteli, han
+// 3S1
+18 まだ動{うご}くんだったら、買{か}わなくてもいいと思{おも}って、やめたんだ。
+= Hâlâ çalış-ıyor-sa al-ma-ma gerek yok diye düşün-üp vazgeç-ti-m.
++ 動く|うごく|çalışmak, hareket etmek|動く
++ 買う|かう|satın almak|買わ
+// 3S
+19 できたら、ご飯{はん}食{た}べながら今度{こんど}一緒{いっしょ}に行{い}く旅行{りょこう}の計画{けいかく}立{た}てない？飛行機{ひこうき}の予約{よやく}は早{はや}いほうがいいしね。
+= Olursa yemek yer-ken bir dahaki birlikte gid-eceğ-imiz gezi-nin plan-ı-nı yap-ma-sa-k mı? Uçak rezervasyon-u-nu erken yap-mak iyi olur.
++ ご飯|ごはん|yemek
++ 食べる|たべる|yemek|食べ
++ 今度|こんど|bir dahaki, bu sefer
++ 一緒に|いっしょに|birlikte
++ 行く|いく|gitmek
++ 旅行|りょこう|seyahat, gezi
++ 計画|けいかく|plan
++ 立てる|たてる|(plan) kurmak|立て
++ 飛行機|ひこうき|uçak
++ 予約|よやく|rezervasyon
++ 早い|はやい|erken
+// 3R
+20 わたしは、家{いえ}の近{ちか}くを毎日{まいにち}散歩{さんぽ}していますが、今日{きょう}はいつもと違{ちが}う道{みち}を歩{ある}いてみました。
+= Ben her gün ev-im-in yakın-ı-nda yürüyüş yap-ar-ım ama bugün her zaman-ki-nden farklı bir yol-da yürü-yüp bak-tı-m.
++ 近く|ちかく|yakın, civar
++ 散歩|さんぽ|yürüyüş
++ 違う|ちがう|farklı olmak
++ 道|みち|yol
++ 歩く|あるく|yürümek|歩い

@@ -5,6 +5,7 @@ Kaynak biçimi:
   @ 14 第14回                      deste: id ve başlık (@ gp10 2年文法 10 | とたん・しかない・がち → konu satırı p)
   1 先週{せんしゅう}ある会社{かいしゃ}…   cümle; 漢字{よみ} = furigana (okunuş, hemen önündeki kanji dizisine ait)
   = Türkçe çeviri
+  (İngilizce çeviri ayrı dosyada: tools/en/<id>.txt, satır başına "cümle_no çeviri")
   + 受ける|うける|almak; girmek|受け   kelime: sözlük biçimi|okunuş|anlam|cümledeki yazılışı (yoksa sözlük biçimi)
                                      aynı yazılış cümlede birden çok geçiyorsa sonuna #2, #3 …
 """
@@ -120,6 +121,25 @@ def main():
             decks.insert(at, nd)
         else:
             decks.append(nd)
+    # İngilizce çeviriler: tools/en/<deste id>.txt, satır "N çeviri" → o destenin N. cümlesine "e"
+    en_dir = os.path.join(ROOT, 'tools', 'en')
+    if os.path.isdir(en_dir):
+        byid = {d['id']: d for d in decks}
+        for f in sorted(os.listdir(en_dir)):
+            if not f.endswith('.txt'):
+                continue
+            d = byid.get(f[:-4])
+            if not d:
+                sys.exit('tools/en/%s: böyle bir deste yok' % f)
+            sn = {s['n']: s for s in d['sents']}
+            for ln, line in enumerate(open(os.path.join(en_dir, f), encoding='utf-8'), 1):
+                line = line.strip()
+                if not line or line.startswith('//'):
+                    continue
+                n, e = line.split(' ', 1)
+                if int(n) not in sn:
+                    sys.exit('tools/en/%s:%d: %s. cümle yok' % (f, ln, n))
+                sn[int(n)]['e'] = e.strip()
     open(out, 'w', encoding='utf-8').write(pre + json.dumps(decks, ensure_ascii=False, separators=(',', ':')) + ';\n')
     for d in new:
         print('%s: %d cümle, %d kelime' % (d['title'], len(d['sents']), len(d['words'])))

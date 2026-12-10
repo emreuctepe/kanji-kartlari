@@ -1,0 +1,15 @@
+// 第61回 — İngilizce çeviriler (cümle no + çeviri); build_decks.py data/decks.js'teki cümlelere "e" olarak ekler.
+1 The survey showed that one in two salaried workers is dissatisfied with their current job.
+2 I worked hard on this project myself, but I also got a lot of help from the people around me. I also received good advice from my boss. I think it was precisely because of this support from those around me that the project succeeded.
+3 Helping each other is a good thing, but if you overdo it, it becomes meddling.
+4 I will spare no help for the success of your business.
+5 Daily effort, built up over time, leads to success.
+6 He is a very hard worker, and great things are expected of him in the future.
+7 Japan's trade surplus has exceeded 100 billion dollars. But the Japanese economy is by no means in good shape. If things stay as they are, some companies will probably go bankrupt.
+8 In 1603, Tokugawa Ieyasu became shogun and established the Edo shogunate.
+9 Even when work is hard, being encouraged by your boss or colleagues is a great motivation.
+10 In the course of evolution, animals that lived in the sea came up onto land. And little by little, they adapted to life on land.
+11 In April 1945, the US military landed on Okinawa. Japan's defeat was becoming ever more certain.
+12 When there is one cheerful person around, the whole workplace brightens up at once.
+13 The car was so badly wrecked, yet you somehow got out without a scratch.
+14 A police officer caused an assault case, and the police lost much of their authority.

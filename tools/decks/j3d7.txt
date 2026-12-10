@@ -1,0 +1,139 @@
+@ j3d7 N3 · 7
+// 3R
+1 故障{こしょう}の内容{ないよう}ですが、印刷{いんさつ}するときに紙{かみ}にインクの汚{よご}れがついてしまいます。
+= Arıza-nın ne olduğu-na gelince: yazdır-ır-ken kâğıt-a mürekkep leke-si bulaş-ıyor.
++ 故障|こしょう|arıza
++ 内容|ないよう|içerik
++ 印刷|いんさつ|baskı, yazdırma
++ 紙|かみ|kâğıt
++ 汚れ|よごれ|kir, leke
+// 3R1
+2 しかし、急{いそ}いでくれている運転手{うんてんしゅ}に「急{いそ}がなくてもいいから、丁寧{ていねい}に運転{うんてん}してください。」とは言{い}いにくい人{ひと}が多{おお}いのだろうと考{かんが}えた。
+= Ama kendi-si için acele ed-en şoför-e "Acele etme-ye gerek yok, dikkatli sür-ün" de-mek-te zorlan-an insan-lar-ın çok ol-duğ-u-nu düşün-dü-ler.
++ 急ぐ|いそぐ|acele etmek|急い
++ 運転手|うんてんしゅ|şoför
++ 丁寧|ていねい|özenli, dikkatli; kibar
++ 運転|うんてん|araba kullanma
++ 考える|かんがえる|düşünmek|考え
+// 3S1
+3 「すみません、今{いま}、時間{じかん}、ありますか。」「ええ。何{なん}ですか。」
+= "Affedersiniz, şu an vakt-iniz var mı?" "Evet. Ne var?"
++ 時間|じかん|vakit
+// 3G
+4 こういう電車{でんしゃ}なら、みんなが使{つか}いたくなる気持{きも}ちもわかります。
+= Böyle tren-ler-se herkes-in kullan-mak iste-me-si-ni de anlı-yor-um.
++ 電車|でんしゃ|tren
++ 使う|つかう|kullanmak|使い
++ 気持ち|きもち|duygu, his
+// 3V
+5 階段{かいだん}でころんでけがをした。
+= Merdiven-de düş-üp yaralan-dı-m.
++ 階段|かいだん|merdiven
+// 3R1
+6 この町{まち}は、「弁当{べんとう}を忘{わす}れても傘{かさ}を忘{わす}れるな」という言葉{ことば}があるように、とても雨{あめ}が多{おお}い。
+= Bu kasaba-da "Yemeğ-in-i unut-sa-n da şemsiye-n-i unut-ma" diye bir söz ol-duğ-u gibi çok yağmur yağ-ar.
++ 町|まち|kasaba
++ 弁当|べんとう|yemek kutusu, bento
++ 忘れる|わすれる|unutmak|忘れ
++ 傘|かさ|şemsiye
++ 言葉|ことば|söz
++ 雨|あめ|yağmur
+// 3S1
+7 実{じつ}は僕{ぼく}も今年{ことし}から貯金{ちょきん}を始{はじ}めたんだ。
+= Aslında ben de bu yıl-dan beri para biriktir-me-ye başla-dı-m.
++ 実は|じつは|aslında
++ 僕|ぼく|ben (erkek)
++ 今年|ことし|bu yıl
++ 貯金|ちょきん|para biriktirme, birikim
++ 始める|はじめる|başlamak|始め
+// 3R
+8 お申{もう}し込{こ}みのキャンセルには、キャンセル料{りょう}がかかります。
+= Başvuru iptal-i-nde iptal ücret-i alın-ır.
++ 申し込み|もうしこみ|başvuru
++ 料|りょう|ücret
+// 3G1
+9 土曜日{どようび}は買{か}い物{もの}をしたり友人{ゆうじん}と食事{しょくじ}をしたりし、日曜日{にちようび}はどこにも出{で}かけずに家{いえ}で過{す}ごすというのが私{わたし}の好{す}きな週末{しゅうまつ}の過{す}ごし方{かた}だ。
+= Cumartesi alışveriş yap-ıp arkadaş-la yemek yi-mek, pazar hiçbir yer-e çık-ma-dan ev-de vakit geçir-mek: sevdiğ-im hafta sonu geçir-me biçim-i bu.
++ 土曜日|どようび|cumartesi
++ 買い物|かいもの|alışveriş
++ 友人|ゆうじん|arkadaş
++ 食事|しょくじ|yemek (yeme)
++ 日曜日|にちようび|pazar
++ 出かける|でかける|dışarı çıkmak|出かけ
++ 過ごす|すごす|(zaman) geçirmek
++ 好き|すき|sevilen
++ 週末|しゅうまつ|hafta sonu
++ 過ごし方|すごしかた|geçirme biçimi
+// 3S
+10 で、そこで何{なに}をするかだな。食事{しょくじ}しただけで終{お}わるのは、ちょっとな。
+= Peki, ora-da ne yap-acağ-ız? Sadece yemek yiy-ip bit-ir-se pek hoş olmaz.
++ 終わる|おわる|bitmek|終わる
+// 3S
+11 苦手{にがて}な科目{かもく}だから一日{いちにち}じゃきついかも。また今度{こんど}誘{さそ}って。
+= Zayıf ol-duğ-um bir ders, bir gün-de yetiş-tir-mek zor ola-bilir. Bir dahaki sefer-e çağır.
++ 苦手|にがて|zayıf olunan, iyi olmayan
++ 科目|かもく|ders (konu)
++ 一日|いちにち|bir gün
++ 今度|こんど|bir dahaki sefer
++ 誘う|さそう|davet etmek, çağırmak|誘っ
+// 3R
+12 修理{しゅうり}の人{ひと}は、10時{じ}に来{き}てくれるそうです。
+= Tamirci saat 10'da gel-ecek-miş.
++ 修理|しゅうり|tamir
+// 3S
+13 でも、向{む}こうはもう暖{あたた}かくて、桜{さくら}はほとんど終{お}わってたし、休日{きゅうじつ}だから渋滞{じゅうたい}してて。
+= Ama ora-da hava artık ılık-tı, kiraz çiçek-ler-i neredeyse bit-miş-ti; tatil gün-ü ol-duğ-u için de trafik sıkışık-tı.
++ 向こう|むこう|öte, oraları
++ 暖かい|あたたかい|ılık, sıcak|暖かく
++ 桜|さくら|kiraz çiçeği
++ 休日|きゅうじつ|tatil günü
++ 渋滞|じゅうたい|trafik sıkışıklığı
+// 3G1
+14 けれども、私{わたし}の国{くに}では天気{てんき}の話{はなし}をあまりしないので、なぜ天気{てんき}の話{はなし}をするのかわかりませんでした。
+= Ama benim ülke-m-de hava-dan pek söz edil-me-diğ-i için neden hava-dan söz ed-il-diğ-i-ni anla-ya-mı-yor-du-m.
++ 国|くに|ülke
++ 天気|てんき|hava (durumu)
++ 話|はなし|söz, konuşma
+// 3R1
+15 それでも、私{わたし}は今{いま}のままでいいと思{おも}っている。
+= Yine de ben şimdi-ki gibi kal-ma-nın iyi ol-duğ-u-nu düşün-üyor-um.
++ 思う|おもう|düşünmek|思っ
+// 3S1
+16 ねえ、入{はい}ってコーヒーでも飲{の}んでいかない？
+= Hadi, gir-ip bir kahve iç-ip git-mez mi-sin?
++ 入る|はいる|girmek|入っ
++ 飲む|のむ|içmek|飲ん
+// 3S1
+17 私{わたし}、うちの近{ちか}くの体操{たいそう}教室{きょうしつ}に通{かよ}ってるけど、肩{かた}の痛{いた}みが取{と}れたよ。
+= Ben ev-im-in yakın-ı-ndaki jimnastik kurs-u-na gid-iyor-um, omuz ağrı-m geç-ti.
++ 近く|ちかく|yakın, civar
++ 体操|たいそう|jimnastik, egzersiz
++ 教室|きょうしつ|kurs, sınıf
++ 通う|かよう|devam etmek, gidip gelmek|通っ
++ 肩|かた|omuz
++ 痛み|いたみ|ağrı
+// 3S
+18 余{あま}った分{ぶん}は、ご飯{はん}代{だい}にでも使{つか}いなさい。
+= Art-an kısm-ı-nı yemek para-sı falan olarak kullan.
++ 余る|あまる|artmak, fazla kalmak|余っ
++ 分|ぶん|pay, kısım
++ ご飯|ごはん|yemek
++ 代|だい|ücret, para
+// 3V1
+19 この話{はなし}は誰{だれ}にも言{い}わずに、ずっと内緒{ないしょ}にしていた。
+= Bu konu-yu kimse-ye söyle-me-den hep sır olarak sakla-dı-m.
++ 誰|だれ|kim
++ 言う|いう|söylemek|言わ
++ 内緒|ないしょ|gizli, sır
+// 3S1
+20 今{いま}来{き}ているこちらのお店{みせ}、文房具{ぶんぼうぐ}など、ちょっと見{み}たところよくある普通{ふつう}のものが売{う}られていますが、大変{たいへん}人気{にんき}があって、全国{ぜんこく}からお客{きゃく}さんが集{あつ}まってくるそうです。
+= Şu an bulun-duğ-umuz bu dükkân-da, ilk bakış-ta kırtasiye gibi sıradan şey-ler satıl-ıyor gibi ama çok rağbet görüyor-muş; ülke-nin her yer-i-nden müşteri-ler gel-iyor-muş.
++ 店|みせ|dükkân
++ 文房具|ぶんぼうぐ|kırtasiye
++ 普通|ふつう|sıradan, normal
++ 売る|うる|satmak|売ら
++ 大変|たいへん|çok, son derece
++ 人気|にんき|popülerlik, rağbet
++ 全国|ぜんこく|bütün ülke
++ 客|きゃく|müşteri
++ 集まる|あつまる|toplanmak|集まっ

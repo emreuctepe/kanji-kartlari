@@ -1,0 +1,140 @@
+@ j3d10 N3 · 10
+// 3R
+1 そのホテルでは、客{きゃく}がチェックアウトしたあとも部屋{へや}のゴミはもう一泊{いっぱく}させるのだそうだ。
+= O otel-de müşteri çıkış yap-tık-tan sonra da oda-daki çöp bir gece daha bekletil-iyor-muş.
++ 客|きゃく|müşteri
++ 部屋|へや|oda
++ 一泊|いっぱく|bir gece konaklama
+// 3S
+2 先輩{せんぱい}が忙{いそが}しそうなので、手伝{てつだ}いたいです。「あの、手伝{てつだ}いましょうか。」
+= Kıdemli-n meşgul görün-üyor, yardım et-mek isti-yor-sun. "Şey, yardım ed-eyim mi?"
++ 先輩|せんぱい|kıdemli, üst dönem
++ 忙しい|いそがしい|meşgul|忙し
++ 手伝う|てつだう|yardım etmek|手伝い
+// 3V
+3 国{くに}に帰{かえ}る友人{ゆうじん}を空港{くうこう}まで見送{みおく}った。
+= Ülke-si-ne dön-en arkadaş-ım-ı havaalanı-na kadar uğurla-dı-m.
++ 国|くに|ülke
++ 帰る|かえる|dönmek
++ 友人|ゆうじん|arkadaş
++ 空港|くうこう|havaalanı
++ 見送る|みおくる|uğurlamak|見送っ
+// 3R
+4 リンさんは、スキーをしたいと思{おも}っている。
+= Lin-san kayak yap-mak isti-yor.
++ 思う|おもう|düşünmek|思っ
+// 3S
+5 それで、悪{わる}いんだけど、来週{らいしゅう}にしてもらってもいいかな。僕{ぼく}から誘{さそ}ったのにごめん。
+= Bu yüzden, kusura bakma ama gelecek hafta-ya erte-sek olur mu? Ben davet et-miş-ken özür dile-r-im.
++ 悪い|わるい|kötü; mahcup|悪い
++ 来週|らいしゅう|gelecek hafta
++ 僕|ぼく|ben (erkek)
++ 誘う|さそう|davet etmek|誘っ
+// 3R1
+6 昼{ひる}とは違{ちが}う、夜{よる}の動物{どうぶつ}たちの様子{ようす}を見{み}てください。
+= Gündüz-den farklı, gece-ki hayvan-lar-ın hâl-i-ni gör-ün.
++ 昼|ひる|gündüz, öğle
++ 違う|ちがう|farklı olmak
++ 夜|よる|gece
++ 動物|どうぶつ|hayvan
++ 様子|ようす|hâl, görünüş
+// 3G1
+7 そのため、多{おお}くの日本人{にほんじん}が天気{てんき}に関心{かんしん}を持{も}つのかもしれません。
+= Bu yüzden belki de çoğu Japon hava-ya ilgi duy-uyor-dur.
++ 多く|おおく|çok, birçoğu
++ 日本人|にほんじん|Japon
++ 天気|てんき|hava (durumu)
++ 関心|かんしん|ilgi
++ 持つ|もつ|sahip olmak
+// 3V
+8 この携帯{けいたい}電話{でんわ}はボタンが押{お}しにくいという不満{ふまん}を持{も}つ利用者{りようしゃ}もいる。
+= Bu cep telefon-u-nun tuş-lar-ı-na bas-ma-nın zor ol-duğ-u-ndan şikâyet ed-en kullanıcı-lar da var.
++ 携帯電話|けいたいでんわ|cep telefonu
++ 押す|おす|basmak|押し
++ 不満|ふまん|hoşnutsuzluk, şikâyet
++ 利用者|りようしゃ|kullanıcı
+// 3R
+9 この状態{じょうたい}を変{か}えようと、最近{さいきん}いろいろな農業{のうぎょう}のやり方{かた}が考{かんが}えられているそうだ。
+= Bu durum-u değiştir-mek için son zaman-lar-da çeşitli tarım yöntem-ler-i düşün-ül-üyor-muş.
++ 状態|じょうたい|durum
++ 変える|かえる|değiştirmek|変えよ
++ 最近|さいきん|son zamanlarda
++ 農業|のうぎょう|tarım
++ やり方|やりかた|yöntem, yapış biçimi
++ 考える|かんがえる|düşünmek|考え
+// 3S
+10 お客{きゃく}さんは、多{おお}い日{ひ}も少{すく}ない日{ひ}もありますが、私{わたし}の車{くるま}が来{く}るのを楽{たの}しみに待{ま}っていてくださいます。
+= Müşteri-ler-in çok ol-duğ-u gün-ler de az ol-duğ-u gün-ler de var ama araba-m-ın gel-me-si-ni sabırsızlıkla bekl-iyor-lar.
++ 多い|おおい|çok
++ 少ない|すくない|az
++ 車|くるま|araba
++ 来る|くる|gelmek|来る
++ 楽しみ|たのしみ|dört gözle bekleme, keyif
++ 待つ|まつ|beklemek|待っ
+// 3S
+11 今日{きょう}はもうあまり時間{じかん}がないから、じゃあ、来週{らいしゅう}の月曜日{げつようび}はどうですか。
+= Bugün artık pek vakit yok; o zaman gelecek hafta pazartesi nasıl?
++ 時間|じかん|vakit
++ 月曜日|げつようび|pazartesi
+// 3R1
+12 これなら、希望{きぼう}を言{い}い出{だ}しにくい人{ひと}でも、遠慮{えんりょ}なく希望{きぼう}を運転手{うんてんしゅ}に伝{つた}えることができる。
+= Böyle-ce isteğ-i-ni dile getir-mek-te zorlan-an biri de çekinme-den isteğ-i-ni şoför-e ilet-ebil-ir.
++ 希望|きぼう|istek, dilek
++ 言い出す|いいだす|dile getirmek|言い出し
++ 遠慮|えんりょ|çekinme
++ 運転手|うんてんしゅ|şoför
++ 伝える|つたえる|iletmek
+// 3S
+13 「バス、なかなか来{こ}ないですね。」「道{みち}が混{こ}んでるんでしょうか。」
+= "Otobüs bir türlü gel-mi-yor." "Yol-lar kalabalık mı acaba?"
++ 道|みち|yol
++ 混む|こむ|kalabalık olmak|混ん
+// 3S
+14 ええ、利用{りよう}できます。でも、メールはご遠慮{えんりょ}ください。
+= Evet, kullan-abil-ir-siniz. Ama e-posta-dan kaçın-ın lütfen.
++ 利用|りよう|kullanma
+// 3S1
+15 資料{しりょう}の印刷{いんさつ}と部屋{へや}の準備{じゅんび}とお弁当{べんとう}の注文{ちゅうもん}です。
+= Belge-ler-in baskı-sı, oda-nın hazırlığ-ı ve yemek kutu-lar-ı-nın sipariş-i.
++ 資料|しりょう|belge, materyal
++ 印刷|いんさつ|baskı
++ 準備|じゅんび|hazırlık
++ 弁当|べんとう|yemek kutusu
++ 注文|ちゅうもん|sipariş
+// 3G1
+16 すみません。15分{ふん}ぐらい前{まえ}に案内{あんない}をお願{ねが}いして、しばらくここで待{ま}てって言{い}われたから待{ま}っているんですけど。まだですか。
+= Affedersiniz. 15 dakika kadar önce yer göster-il-me-si-ni rica et-ti-m, bir süre bura-da bekle de-n-di-ği için bekl-iyor-um. Daha olmadı mı?
++ 分|ふん|dakika|分
++ 前|まえ|önce
++ 案内|あんない|rehberlik, yer gösterme
++ 願う|ねがう|rica etmek|願い
++ 言う|いう|söylemek|言わ
+// 3S
+17 じゃ、それが一番{いちばん}じゃない。
+= O zaman en önemlisi o değil mi?
++ 一番|いちばん|en, birinci
+// 3R
+18 一{ひと}つ目{め}は「体力{たいりょく}」への影響{えいきょう}である。
+= Birinci-si "fiziksel güç" üzerine-ki etki-dir.
++ 一つ目|ひとつめ|birinci
++ 体力|たいりょく|fiziksel güç, dayanıklılık
++ 影響|えいきょう|etki
+// 3R
+19 「子{こ}どもの心{こころ}」を持{も}ち続{つづ}け、それによって感{かん}じたものを音楽{おんがく}や絵{え}で表{あらわ}すことのできる人{ひと}が、芸術家{げいじゅつか}なのではないでしょうか。
+= "Çocuk kalb-i"-ni koru-ma-ya devam ed-ip onunla hisset-tik-ler-i-ni müzik ya da resim-le ifade ed-ebil-en kişi-ler sanatçı değil mi-dir?
++ 子供|こども|çocuk|子ども
++ 心|こころ|kalp, gönül
++ 持ち続ける|もちつづける|korumaya devam etmek|持ち続け
++ 感じる|かんじる|hissetmek|感じ
++ 音楽|おんがく|müzik
++ 絵|え|resim
++ 表す|あらわす|ifade etmek|表す
++ 芸術家|げいじゅつか|sanatçı
+// 3R1
+20 「驚{おどろ}きました。多{おお}くのお客様{きゃくさま}が希望{きぼう}しているサービスは、私{わたし}たちが考{かんが}えていたのとは反対{はんたい}のものだったんです。」と会社{かいしゃ}の人{ひと}は話{はな}していた。
+= Şirket-ten bir kişi "Şaşır-dı-k. Müşteri-ler-in çoğu-nun iste-diğ-i hizmet bizim düşün-düğ-ümüz-ün tam tersi-ymiş." di-yor-du.
++ 驚く|おどろく|şaşırmak|驚き
++ 客様|きゃくさま|müşteri (saygılı)
++ 反対|はんたい|ters, karşıt
++ 会社|かいしゃ|şirket
++ 話す|はなす|konuşmak, anlatmak|話し

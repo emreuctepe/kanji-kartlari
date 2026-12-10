@@ -1,0 +1,146 @@
+@ j3d14 N3 · 14
+// 3V1
+1 留学{りゅうがく}生活{せいかつ}に不安{ふあん}はもちろんありました。
+= Yurt dışı öğrenim hayat-ı-na dair kaygı-lar-ım tabii ki var-dı.
++ 留学|りゅうがく|yurt dışında öğrenim
++ 生活|せいかつ|hayat
++ 不安|ふあん|kaygı, endişe
+// 3G
+2 最初{さいしょ}は、人{ひと}が多{おお}くて大変{たいへん}なのに、なぜみんなが電車{でんしゃ}を使{つか}おうとするのか不思議{ふしぎ}でした。
+= Başta, insan çok ve zahmetli ol-ma-sı-na rağmen neden herkes-in tren-i kullan-mak iste-diğ-i-ne şaşır-ıyor-du-m.
++ 最初|さいしょ|başlangıç, ilk
++ 大変|たいへん|zahmetli
++ 電車|でんしゃ|tren
++ 使う|つかう|kullanmak|使お
++ 不思議|ふしぎ|tuhaf, anlaşılmaz
+// 3S1
+3 朝{あさ}は道{みち}が込{こ}むかもしれません。15分{ふん}ぐらい早{はや}めに出{で}られたほうがいいですね。
+= Sabah yol-lar kalabalık ola-bilir. 15 dakika kadar erken çık-ma-nız iyi olur.
++ 朝|あさ|sabah
++ 道|みち|yol
++ 込む|こむ|kalabalık olmak
++ 分|ふん|dakika|分
++ 早め|はやめ|biraz erken
++ 出る|でる|çıkmak|出
+// 3R1
+4 私{わたし}は本{ほん}が好{す}きで、よく本{ほん}を買{か}うのですが、先日{せんじつ}失敗{しっぱい}をしてしまいました。
+= Kitap-ları sev-er-im, sık sık kitap al-ır-ım; geçen-ler-de bir hata yap-tı-m.
++ 本|ほん|kitap
++ 好き|すき|sevilen
++ 買う|かう|satın almak
++ 先日|せんじつ|geçenlerde
++ 失敗|しっぱい|hata, başarısızlık
+// 3R
+5 その一{ひと}つは、これまでのように家族{かぞく}で農業{のうぎょう}をするのではなく、多{おお}くの人{ひと}が働{はたら}く「会社{かいしゃ}」の形{かたち}で農業{のうぎょう}をするというものだ。
+= Bunlar-dan biri, şimdi-ye kadar-ki gibi aile olarak değil, birçok insan-ın çalış-tığ-ı "şirket" biçimi-nde tarım yap-mak.
++ 家族|かぞく|aile
++ 農業|のうぎょう|tarım
++ 働く|はたらく|çalışmak
++ 会社|かいしゃ|şirket
++ 形|かたち|biçim, şekil
+// 3S1
+6 言葉{ことば}で詳{くわ}しく説明{せつめい}するよりも実際{じっさい}に経験{けいけん}させることが大切{たいせつ}なんです。
+= Söz-le ayrıntılı açıkla-mak-tan çok gerçekten deneyimle-t-mek önemli.
++ 言葉|ことば|söz
++ 詳しい|くわしい|ayrıntılı|詳しく
++ 説明|せつめい|açıklama
++ 実際|じっさい|gerçekte
++ 経験|けいけん|deneyim
++ 大切|たいせつ|önemli
+// 3S
+7 来週{らいしゅう}の月曜日{げつようび}と火曜日{かようび}は出張{しゅっちょう}なんです。木曜日{もくようび}なら、時間{じかん}、とれますけど。
+= Gelecek hafta pazartesi ve salı iş seyahati-nde-yim. Perşembe olur-sa vakit ayır-abil-ir-im.
++ 来週|らいしゅう|gelecek hafta
++ 月曜日|げつようび|pazartesi
++ 火曜日|かようび|salı
++ 出張|しゅっちょう|iş seyahati
++ 木曜日|もくようび|perşembe
+// 3R
+8 子{こ}どものころのことを思{おも}い出{だ}してみてください。
+= Çocukluk zaman-lar-ı-nızı hatırla-yın.
++ 思い出す|おもいだす|hatırlamak|思い出し
+// 3R
+9 昔{むかし}は、近所{きんじょ}の子{こ}どもが一緒{いっしょ}に外{そと}で遊{あそ}び、年齢{ねんれい}や個人{こじん}による違{ちが}いを受{う}け入{い}れて、付{つ}き合{あ}い方{かた}を学習{がくしゅう}した。
+= Eskiden komşu çocuk-lar-ı dışarı-da birlikte oyna-r, yaş ve kişi farkı-nı kabul ed-ip ilişki kur-ma-yı öğren-ir-di.
++ 昔|むかし|eskiden
++ 近所|きんじょ|komşuluk
++ 外|そと|dışarı
++ 遊ぶ|あそぶ|oynamak|遊び
++ 年齢|ねんれい|yaş
++ 個人|こじん|birey
++ 違い|ちがい|fark
++ 受け入れる|うけいれる|kabul etmek|受け入れ
++ 付き合い方|つきあいかた|ilişki kurma biçimi
++ 学習|がくしゅう|öğrenme
+// 3G
+10 それから、電車{でんしゃ}が遅{おく}れることも少{すく}ないし、あまり待{ま}たなくてもすぐに次{つぎ}の電車{でんしゃ}が来{き}ます。
+= Ayrıca tren-ler-in gecik-me-si de nadir; pek bekle-me-den hemen bir sonraki tren gel-ir.
++ 遅れる|おくれる|gecikmek|遅れる
++ 少ない|すくない|az
++ 待つ|まつ|beklemek|待た
++ 次|つぎ|sonraki
+// 3R
+11 土{つち}に触{さわ}ったことが全然{ぜんぜん}ないような人{ひと}には、経験者{けいけんしゃ}が農業{のうぎょう}を一{いち}からきちんと教{おし}える。
+= Toprağ-a hiç dokun-ma-mış gibi ol-an kişi-ler-e, deneyimli-ler tarım-ı sıfır-dan düzgünce öğret-ir.
++ 土|つち|toprak
++ 触る|さわる|dokunmak|触っ
++ 全然|ぜんぜん|hiç
++ 経験者|けいけんしゃ|deneyimli kişi
++ 一から|いちから|sıfırdan
++ 教える|おしえる|öğretmek
+// 3S1
+12 やっぱり個人{こじん}レッスンがいいから、その人{ひと}に頼{たの}んでもらえる？
+= Sonuçta özel ders iyi; o kişi-ye rica ed-er mi-sin?
++ 頼む|たのむ|rica etmek|頼ん
+// 3S
+13 えー。ちょっと本屋{ほんや}に寄{よ}ろうと思{おも}ってたのにな。まあ、映画{えいが}のあとにするか。
+= Ya. Kitapçı-ya bir uğra-yayım diyor-du-m. Neyse, film-den sonra-ya bırak-ayım.
++ 本屋|ほんや|kitapçı
++ 寄る|よる|uğramak|寄ろ
++ 映画|えいが|film
+// 3G
+14 まず、東京{とうきょう}には、10種類{しゅるい}以上{いじょう}の電車{でんしゃ}が走{はし}っていて、電車{でんしゃ}の駅{えき}は600以上{いじょう}あります。
+= Önce, Tokyo'da 10'dan fazla tren hatt-ı işle-r ve 600'den fazla tren istasyon-u var.
++ 東京|とうきょう|Tokyo
++ 種類|しゅるい|tür
++ 以上|いじょう|… -den fazla
++ 走る|はしる|işlemek (araç)|走っ
++ 駅|えき|istasyon
+// 3G
+15 最近{さいきん}、子{こ}どもがピアノを習{なら}いたいと言{い}いだした。わたしは、子{こ}どもがしたいと思{おも}うことはやらせてやりたいと思{おも}っている。
+= Son zaman-lar-da çocuğ-um piyano öğren-mek iste-diğ-i-ni söyle-me-ye başla-dı. Ben çocuğ-um-un yap-mak iste-diğ-i şey-ler-i yap-tır-mak isti-yor-um.
++ 最近|さいきん|son zamanlarda
++ 習う|ならう|öğrenmek|習い
++ 言いだす|いいだす|söylemeye başlamak|言いだし
+// 3S1
+16 すみません、このワンピースお願{ねが}いします。いつできますか。
+= Affedersiniz, bu elbise-yi bırak-mak isti-yor-um. Ne zaman hazır olur?
++ 願う|ねがう|rica etmek|願い
+// 3R1
+17 実{じつ}は、私{わたし}も以前{いぜん}、携帯{けいたい}電話{でんわ}を持{も}っていた。
+= Aslında ben-im de önce-den cep telefon-um var-dı.
++ 実は|じつは|aslında
++ 以前|いぜん|önceden
++ 携帯電話|けいたいでんわ|cep telefonu
++ 持つ|もつ|sahip olmak|持っ
+// 3V1
+18 申込書{もうしこみしょ}に間違{まちが}いがないか、よくたしかめてから受付{うけつけ}に出{だ}した。
+= Başvuru form-u-nda hata ol-up olma-dığ-ı-nı iyice kontrol ed-ip resepsiyon-a ver-di-m.
++ 申込書|もうしこみしょ|başvuru formu
++ 間違い|まちがい|hata
++ 受付|うけつけ|resepsiyon, danışma
++ 出す|だす|teslim etmek, vermek|出し
+// 3V1
+19 ここは渡{わた}ってはいけません。
+= Bura-dan karşı-ya geç-mek yasak.
++ 渡る|わたる|karşıya geçmek|渡っ
+// 3V1
+20 鍋{なべ}のお湯{ゆ}が沸騰{ふっとう}したら、とうふを入{い}れて火{ひ}を少{すこ}し弱{よわ}くしてください。
+= Tencere-deki su kayna-yınca tofu-yu koy-up ateş-i biraz kıs-ın.
++ 鍋|なべ|tencere
++ 湯|ゆ|sıcak su
++ 沸騰|ふっとう|kaynama
++ 入れる|いれる|koymak|入れ
++ 火|ひ|ateş
++ 少し|すこし|biraz
++ 弱い|よわい|zayıf, hafif|弱く

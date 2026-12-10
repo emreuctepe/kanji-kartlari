@@ -1,0 +1,154 @@
+@ j3d9 N3 · 9
+// 3G
+1 「昨日{きのう}からずっと頭{あたま}が痛{いた}いんですが、どこかいい病院{びょういん}を知{し}りませんか。」「そうですねえ、ABC病院{びょういん}に行{い}ってみたらどうでしょう。」
+= "Dün-den beri baş-ım hiç durmadan ağrı-yor; iyi bir hastane bil-iyor mu-sunuz?" "Hmm, ABC Hastane-si-ne git-ip bak-sa-nız nasıl olur?"
++ 昨日|きのう|dün
++ 頭|あたま|baş
++ 痛い|いたい|ağrıyan
++ 病院|びょういん|hastane
++ 知る|しる|bilmek|知り
+// 3R1
+2 ある冬{ふゆ}の日{ひ}、高速{こうそく}道路{どうろ}の駐車場{ちゅうしゃじょう}で、トラックの運転手{うんてんしゅ}たちが自動{じどう}販売機{はんばいき}で買{か}ったジュースを飲{の}んでいた。
+= Bir kış gün-ü otoyol otopark-ı-nda kamyon şoför-ler-i otomat-tan al-dık-ları meyve suyu-nu içi-yor-du.
++ 冬|ふゆ|kış
++ 高速道路|こうそくどうろ|otoyol
++ 駐車場|ちゅうしゃじょう|otopark
++ 運転手|うんてんしゅ|şoför
++ 自動販売機|じどうはんばいき|otomat, satış makinesi
++ 買う|かう|satın almak|買っ
+// 3V1
+3 パーティーの料理{りょうり}があまりました。
+= Parti-nin yemek-ler-i art-tı.
++ 料理|りょうり|yemek
+// 3R1
+4 しかし、最初{さいしょ}のころの自動{じどう}販売機{はんばいき}は、冷{つめ}たい物{もの}しか売{う}ることができなかった。
+= Ama ilk zaman-lar-daki otomat-lar yalnızca soğuk şey-ler sat-abil-iyor-du.
++ 最初|さいしょ|ilk, başlangıç
++ 冷たい|つめたい|soğuk
++ 物|もの|şey, eşya
++ 売る|うる|satmak
+// 3S1
+5 じゃ、グラフを加{くわ}えようか。
+= O zaman grafik ekle-yelim mi?
++ 加える|くわえる|eklemek|加えよ
+// 3R
+6 昔{むかし}は子{こ}どもは外{そと}で遊{あそ}ぶことが多{おお}かったが、今{いま}は一人{ひとり}で、室内{しつない}でテレビを見{み}たり、ゲームをしたりすることが多{おお}い。
+= Eskiden çocuk-lar çoğunlukla dışarı-da oyna-r-dı; şimdi ise genellikle tek başına iç-eri-de televizyon izle-yip oyun oyna-yor-lar.
++ 昔|むかし|eskiden
++ 子供|こども|çocuk|子ども
++ 外|そと|dışarı
++ 遊ぶ|あそぶ|oynamak
++ 多い|おおい|çok|多かっ
++ 一人|ひとり|tek başına
++ 室内|しつない|iç mekân
+// 3S1
+7 今朝{けさ}新聞{しんぶん}で見{み}たんだけど、ある調査{ちょうさ}によると日本{にほん}では70パーセント近{ちか}くの人{ひと}が毎月{まいつき}貯金{ちょきん}をしてるんだって。
+= Bu sabah gazete-de gör-dü-m; bir araştırma-ya göre Japonya'da insan-lar-ın %70'e yakın-ı her ay para biriktir-iyor-muş.
++ 今朝|けさ|bu sabah
++ 新聞|しんぶん|gazete
++ 調査|ちょうさ|araştırma
++ 近く|ちかく|-e yakın
++ 毎月|まいつき|her ay
++ 貯金|ちょきん|para biriktirme
+// 3R
+8 日本{にほん}では、1960年{ねん}ごろから町{まち}に道路{どうろ}やビルが次々{つぎつぎ}につくられ、公園{こうえん}や空{あ}き地{ち}が少{すこ}しずつ削{けず}られてきた。
+= Japonya'da 1960 civarı-ndan itibaren şehir-ler-de birbiri ardına yol-lar ve bina-lar yap-ıl-dı; park-lar ve boş arsa-lar azar azar kırp-ıl-dı.
++ 町|まち|şehir, kasaba
++ 道路|どうろ|yol
++ 次々|つぎつぎ|birbiri ardına
++ 公園|こうえん|park
++ 空き地|あきち|boş arsa
++ 少し|すこし|biraz
++ 削る|けずる|kırpmak, azaltmak|削ら
+// 3R
+9 祖父{そふ}と祖母{そぼ}も一緒{いっしょ}に住{す}んでいて、にぎやかな毎日{まいにち}でした。
+= Dede-m ve nine-m de birlikte otur-uyor-du; her gün-ümüz şen şakrak geç-er-di.
++ 祖父|そふ|(kendi) dede
++ 祖母|そぼ|(kendi) nine
++ 一緒に|いっしょに|birlikte
++ 住む|すむ|oturmak|住ん
++ 毎日|まいにち|her gün
+// 3S1
+10 「リーさん、あのう、リーさんの研究{けんきゅう}でお聞{き}きしたいことがあるんですが。」「あ、はい、どんなことでしょうか。」
+= "Li-san, şey, araştırma-nız-la ilgili sor-mak iste-diğ-im bir şey var." "Ah, tabii, ne-ydi acaba?"
++ 研究|けんきゅう|araştırma
++ 聞く|きく|sormak|聞き
+// 3S
+11 「暑{あつ}いので、ちょっと窓{まど}を開{あ}けてもよろしいでしょうか。」「ええ、かまいませんよ。」
+= "Sıcak ol-duğ-u için pencere-yi biraz aç-sa-m olur mu?" "Tabii, sorun değil."
++ 暑い|あつい|sıcak
++ 窓|まど|pencere
++ 開ける|あける|açmak|開け
+// 3S
+12 海{うみ}で花火{はなび}もするよ。どう？来{こ}られそう？
+= Deniz-de havai fişek de patlat-acağ-ız. Ne dersin? Gel-ebil-ecek misin?
++ 海|うみ|deniz
++ 花火|はなび|havai fişek
++ 来る|くる|gelmek|来
+// 3S
+13 毎日{まいにち}、車{くるま}で、新鮮{しんせん}な肉{にく}や魚{さかな}など、店{みせ}の商品{しょうひん}を、遠{とお}くの村{むら}まで売{う}りに行{い}っています。
+= Her gün araba-yla taze et ve balık gibi dükkân ürün-ler-i-ni uzak köy-ler-e kadar sat-ma-ya gid-iyor-um.
++ 車|くるま|araba
++ 新鮮|しんせん|taze
++ 肉|にく|et
++ 魚|さかな|balık
++ 店|みせ|dükkân
++ 商品|しょうひん|ürün
++ 遠く|とおく|uzak
++ 村|むら|köy
+// 3R1
+14 返{かえ}すのは借{か}りたのと同{おな}じ傘立{かさた}てでなくてもいい。
+= İade, ödünç al-ın-an şemsiyelik-le aynı yer-e ol-mak zorunda değil.
++ 返す|かえす|geri vermek|返す
++ 借りる|かりる|ödünç almak|借り
++ 同じ|おなじ|aynı
++ 傘立て|かさたて|şemsiyelik
+// 3V1
+15 赤{あか}ちゃんが母親{ははおや}に抱{だ}かれて眠{ねむ}っています。
+= Bebek anne-si-nin kucağ-ı-nda uyu-yor.
++ 赤ちゃん|あかちゃん|bebek
++ 母親|ははおや|anne
++ 抱く|だく|kucaklamak|抱か
++ 眠る|ねむる|uyumak|眠っ
+// 3V
+16 近所{きんじょ}の公園{こうえん}にはいろいろな花{はな}が植{う}えてある。
+= Yakın-daki park-a çeşit çeşit çiçek dik-il-miş.
++ 近所|きんじょ|civar, komşuluk
++ 花|はな|çiçek
++ 植える|うえる|dikmek|植え
+// 3G
+17 「今{いま}、お菓子{かし}を買{か}った子{こ}がタケルくん？」「ちがうよ。あそこで泣{な}いて、お菓子{かし}を欲{ほ}しがっている子{こ}だよ。」
+= "Şimdi şeker al-an çocuk mu Takeru?" "Hayır. Şu-rada ağla-yıp şeker iste-yen çocuk."
++ 菓子|かし|şekerleme, atıştırmalık
++ 子|こ|çocuk
++ 泣く|なく|ağlamak|泣い
++ 欲しがる|ほしがる|istemek (3. kişi)|欲しがっ
+// 3G1
+18 息子{むすこ}が通{かよ}う高校{こうこう}では、お昼{ひる}にパンや飲{の}み物{もの}が買{か}える場所{ばしょ}もあるが、基本的{きほんてき}には全員{ぜんいん}がお弁当{べんとう}を持{も}っていくことになっている。
+= Oğl-um-un gid-tiğ-i lise-de öğle-n ekmek ve içecek al-ın-abil-en bir yer de var ama temel olarak herkes-in yemek kutu-su getir-me-si kural.
++ 息子|むすこ|(kendi) oğul
++ 通う|かよう|devam etmek (okula)
++ 高校|こうこう|lise
++ 昼|ひる|öğle
++ 飲み物|のみもの|içecek
++ 場所|ばしょ|yer
++ 基本的|きほんてき|temel
++ 全員|ぜんいん|herkes, tüm üyeler
++ 弁当|べんとう|yemek kutusu
++ 持つ|もつ|tutmak, taşımak|持っ
+// 3S1
+19 でも、目標{もくひょう}を持{も}って頑張{がんば}る若{わか}い選手{せんしゅ}たちの試合{しあい}を見{み}て、まだあきらめられない気持{きも}ちが出{で}てきました。
+= Ama hedef koy-up çaba-la-yan genç sporcu-lar-ın maç-lar-ı-nı izle-yince, henüz vazgeç-e-me-yeceğ-im duygu-su ortaya çık-tı.
++ 目標|もくひょう|hedef
++ 頑張る|がんばる|çabalamak
++ 若い|わかい|genç
++ 選手|せんしゅ|sporcu, oyuncu
++ 試合|しあい|maç
++ 気持ち|きもち|duygu
++ 出る|でる|çıkmak|出
+// 3S
+20 あっ、いけない。台所{だいどころ}の電気{でんき}、つけたままだった。ごめんね、ちょっと消{け}してきてくれる？
+= Ah, olmaz. Mutfak-ta ışık açık kal-mış. Kusura bakma, gid-ip söndür-ür mü-sün?
++ 台所|だいどころ|mutfak
++ 電気|でんき|elektrik; ışık
++ 消す|けす|söndürmek, kapatmak|消し

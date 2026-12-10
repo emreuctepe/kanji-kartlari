@@ -116,9 +116,15 @@
   function leaves(x) { return x.folder ? x.decks.reduce(function (a, k) { return a.concat(leaves(k)); }, []) : [x]; }
   var GRAMMAR = DECKS.filter(function (d) { return /^gp\d+$/.test(d.id); });
   var FOLDER = makeFolder('gram', '2年文法', GRAMMAR);
-  var JL45 = DECKS.filter(function (d) { return /^jl\d+$/.test(d.id); })
-    .sort(function (a, b) { return +a.id.slice(2) - +b.id.slice(2); });
-  var JLPT = JL45.length ? makeFolder('jlpt', 'JLPT', [makeFolder('jl45', 'N5–N4', JL45)]) : null;
+  // JLPT › N5–N4 (jlN) / N3 (j3dN) / N2 (j2dN) / N1 (j1dN); her seviye kendi kilit zinciri
+  function jlLevel(fid, title, re) {
+    var ds = DECKS.filter(function (d) { return re.test(d.id); })
+      .sort(function (a, b) { return +a.id.match(/\d+$/)[0] - +b.id.match(/\d+$/)[0]; });
+    return ds.length ? makeFolder(fid, title, ds) : null;
+  }
+  var JL_LEVELS = [jlLevel('jl45', 'N5–N4', /^jl\d+$/), jlLevel('jl3', 'N3', /^j3d\d+$/),
+    jlLevel('jl2', 'N2', /^j2d\d+$/), jlLevel('jl1', 'N1', /^j1d\d+$/)].filter(Boolean);
+  var JLPT = JL_LEVELS.length ? makeFolder('jlpt', 'JLPT', JL_LEVELS) : null;
   // preply (eski adı Wakako): 1:1 özel ders desteleri (wkN = ders N), JLPT gibi kendi kilit zinciri
   var WK = DECKS.filter(function (d) { return /^wk\d+$/.test(d.id); })
     .sort(function (a, b) { return +a.id.slice(2) - +b.id.slice(2); });
@@ -163,7 +169,7 @@
   // kilit sırası: ana listede yukarıdan aşağı, klasörün içindekiler kendi sırasıyla; JLPT kendi zinciri (ana listeyi kilitlemez)
   var ORDER = [];
   HOME.forEach(function (x) { if (FREE.indexOf(x.id) < 0 && x !== JLPT && x !== WAKAKO && x !== ARCHIVE && x !== GU && x !== SONGS) ORDER = ORDER.concat(leaves(x)); });
-  var CHAINS = [ORDER].concat(JLPT ? [leaves(JLPT)] : [], WAKAKO ? [leaves(WAKAKO)] : []);
+  var CHAINS = [ORDER].concat(JL_LEVELS.map(leaves), WAKAKO ? [leaves(WAKAKO)] : []);
 
   // tüm cümleler: aynı metin birden çok destede geçiyorsa tek satır; gks = cümlede geçen kartların kelimeleri
   function plainOf(g) { return g.map(function (x) { return typeof x === 'string' ? x : x[0]; }).join(''); }
@@ -176,7 +182,8 @@
       d.cards.forEach(function (c) { c.occ.forEach(function (o) { if (gks[o[0]].indexOf(c.gk) < 0) gks[o[0]].push(c.gk); }); });
       d.sents.forEach(function (s, i) {
         var p = plainOf(s.g), e = byText.get(p);
-        if (!e) { e = { i: SENTS.length, g: s.g, t: s.t, p: p, src: [], gks: [] }; byText.set(p, e); SENTS.push(e); }
+        if (!e) { e = { i: SENTS.length, g: s.g, t: s.t, e: s.e, p: p, src: [], gks: [] }; byText.set(p, e); SENTS.push(e); }
+        else if (s.e && !e.e) e.e = s.e;
         e.src.push(d.title + ' · ' + s.n + '. cümle');
         gks[i].forEach(function (gk) { if (e.gks.indexOf(gk) < 0) e.gks.push(gk); });
       });
@@ -186,7 +193,7 @@
   function lsGet(k, def) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : def; } catch (e) { return def; } }
   function lsSet(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; } }
 
-  var prefs = Object.assign({ ctx: true, shuffle: true, lock: false, recent: false, rfont: false, tr: true, fs: 1, sentSort: 'abc', goal: 60, wait: true, waitSec: 3 }, lsGet('kk.prefs', {}));
+  var prefs = Object.assign({ ctx: true, shuffle: true, lock: false, recent: false, rfont: false, tr: true, en: false, fs: 1, sentSort: 'abc', goal: 60, wait: true, waitSec: 3 }, lsGet('kk.prefs', {}));
   if (!(prefs.goal >= 60)) prefs.goal = 60;
   var WAIT_MIN = 1, WAIT_MAX = 30;
   prefs.waitSec = Math.min(WAIT_MAX, Math.max(WAIT_MIN, Math.round(+prefs.waitSec) || 3));
@@ -196,7 +203,10 @@
   function applyDisplay() {
     document.documentElement.style.setProperty('--sent-scale', prefs.fs);
     document.documentElement.classList.toggle('no-tr', !prefs.tr);
+    document.documentElement.classList.toggle('no-en', !prefs.en);
   }
+  // İngilizce çeviri (cümlede "e" varsa; şimdilik 第61–69回), Türkçe gibi ayardan aç/kapa
+  function enHTML(x, tag) { return x.e ? '<' + tag + ' class="en" lang="en">' + esc(x.e) + '</' + tag + '>' : ''; }
   applyDisplay();
 
   // ---------- rastgele font ----------
@@ -511,6 +521,7 @@
       '<label class="toggle" title="Her oturumda kartlardaki Japonca metin 10 yaygın yazı tipinden biriyle gösterilir"><input type="checkbox" id="opt-rfont"' + (prefs.rfont ? ' checked' : '') + '> Rastgele font</label>' +
       '<label class="toggle" title="Desteleri ve klasörlerin içini en son çalışılandan eskiye sıralar"><input type="checkbox" id="opt-recent"' + (prefs.recent ? ' checked' : '') + '> Son çalışılan üstte</label>' +
       '<label class="toggle" title="Kelime anlamları ve cümle çevirileri"><input type="checkbox" id="opt-tr"' + (prefs.tr ? ' checked' : '') + '> Türkçe çeviriler</label>' +
+      '<label class="toggle" title="Cümlelerin İngilizce çevirileri (şimdilik 第61–69回 desteleri)"><input type="checkbox" id="opt-en"' + (prefs.en ? ' checked' : '') + '> İngilizce çeviriler</label>' +
       '<span class="fsctl" role="group" aria-label="Cevap bekletme"><label class="toggle" title="Kart açıldıktan sonra Cevabı göster seçilen süre boyunca kapalı kalır"><input type="checkbox" id="opt-wait"' + (prefs.wait ? ' checked' : '') + '> Cevabı beklet</label>' +
       '<button class="iconbtn" id="wait-dn" aria-label="Süreyi azalt"' + (prefs.waitSec <= WAIT_MIN ? ' disabled' : '') + '>−</button>' +
       '<b class="tnum" id="wait-val">' + prefs.waitSec + ' sn</b>' +
@@ -566,6 +577,7 @@
     document.getElementById('wait-dn').addEventListener('click', function () { setWait(prefs.waitSec - 1); });
     document.getElementById('wait-up').addEventListener('click', function () { setWait(prefs.waitSec + 1); });
     document.getElementById('opt-tr').addEventListener('change', function (e) { prefs.tr = e.target.checked; savePrefs(); applyDisplay(); });
+    document.getElementById('opt-en').addEventListener('change', function (e) { prefs.en = e.target.checked; savePrefs(); applyDisplay(); });
     var setFs = function (x) {
       prefs.fs = Math.round(Math.min(FS_MAX, Math.max(FS_MIN, x)) * 10) / 10; savePrefs(); applyDisplay();
       document.getElementById('fs-val').textContent = Math.round(prefs.fs * 100) + '%';
@@ -844,7 +856,7 @@
     SENTS.forEach(function (e) {
       var kana = kanaOf(e.g);
       e.key = kana.replace(/^[^\p{L}\p{N}]+/u, '');
-      e.hay = norm([e.p, kana, e.t, e.src.join(' ')].join('\n'));
+      e.hay = norm([e.p, kana, e.t, e.e || '', e.src.join(' ')].join('\n'));
     });
     // alfabetik = okunuşa göre gojūon sırası
     SENTS.slice().sort(function (a, b) { return col ? col.compare(a.key, b.key) : (a.key < b.key ? -1 : a.key > b.key ? 1 : 0); })
@@ -936,7 +948,7 @@
     var h = '<span class="ja" lang="ja">' + (open ? sentenceHTML(e.g, 0, 0, true) : esc(e.p)) + '</span>';
     h += e.sc && e.sc[0] ? '<span class="sx tnum" title="Cümledeki kelimelerin en yüksek ✗ sayısı">✗' + e.sc[0] + '</span>' : '<span></span>';
     if (!open) return h;
-    h += '<span class="tr">' + esc(e.t) + '</span>';
+    h += '<span class="tr">' + esc(e.t) + '</span>' + enHTML(e, 'span');
     var ws = e.gks.map(function (gk) { return { gk: gk, s: stats.get(gk) }; })
       .filter(function (x) { return x.s && x.s.r; }).sort(function (a, b) { return b.s.r - a.s.r; });
     if (ws.length) h += '<span class="sw">' + ws.map(function (x) {
@@ -989,7 +1001,7 @@
     var one = function (x) {
       var s = x.d.sents[x.oc[0]];
       return '<div class="ex"><div class="no">' + (s.from ? esc(s.from) : esc(x.d.title) + ' · ' + s.n + '. cümle' + (x.d === card.deck ? '' : ' · diğer deste')) +
-        (s.tid ? ' · <a href="https://tatoeba.org/tr/sentences/show/' + encodeURIComponent(s.tid) + '" target="_blank" rel="noopener">#' + esc(s.tid) + '</a>' : '') + '</div><p class="ja" lang="ja">' + sentenceHTML(s.g, x.oc[1], x.oc[2], true) + '</p><p class="tr">' + esc(s.t) + '</p></div>';
+        (s.tid ? ' · <a href="https://tatoeba.org/tr/sentences/show/' + encodeURIComponent(s.tid) + '" target="_blank" rel="noopener">#' + esc(s.tid) + '</a>' : '') + '</div><p class="ja" lang="ja">' + sentenceHTML(s.g, x.oc[1], x.oc[2], true) + '</p><p class="tr">' + esc(s.t) + '</p>' + enHTML(s, 'p') + '</div>';
     };
     var h = '<div class="exs">' + (list.length > 1 ? '<div class="exn">' + list.length + ' cümlede geçiyor</div>' : '');
     h += list.slice(0, EX_OPEN).map(one).join('');

@@ -3,13 +3,16 @@
 import re, sys, os
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 K = re.compile(r'[㐀-鿿豈-﫿々〆ヶ]')
+args = sys.argv[1:]
+src = 'karisik.txt'
+if args and args[0].endswith('.txt'): src = args.pop(0)
 want = {}; cur = None
-for l in open(os.path.join(ROOT, 'tools/jlpt/karisik.txt'), encoding='utf-8'):
+for l in open(os.path.join(ROOT, 'tools/jlpt', src), encoding='utf-8'):
     l = l.rstrip('\n')
     if l.startswith('@ '): cur = l[2:]; want[cur] = []
     elif l.startswith('['): want[cur].append(l.split('] ', 1)[1])
 ok = True
-for n in sys.argv[1:] or sorted(want, key=lambda x: int(x[2:])):
+for n in args or sorted(want, key=lambda x: int(re.sub(r'^\D+\d?\D+', '', x))):
     p = os.path.join(ROOT, 'tools/decks/%s.txt' % n)
     if not os.path.exists(p): continue
     got = []

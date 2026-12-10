@@ -1,0 +1,136 @@
+@ j3d12 N3 · 12
+// 3S1
+1 子供{こども}に科学{かがく}を好{す}きになってもらいたいご両親{りょうしん}、多{おお}いと思{おも}います。
+= Çocuğ-u-nun bilim-i sev-me-si-ni iste-yen anne baba-lar çok-tur sanırım.
++ 子供|こども|çocuk
++ 科学|かがく|bilim
++ 好き|すき|sevilen
++ 両親|りょうしん|anne baba
++ 多い|おおい|çok
+// 3S1
+2 テストの点数{てんすう}によって、参加{さんか}できるかどうか決{き}まりますから、必{かなら}ず今週中{こんしゅうちゅう}に受{う}けておくようにしてください。
+= Sınav puan-ı-na göre katıl-ıp katıl-a-ma-yacağ-ınız belirlen-ecek; mutlaka bu hafta içinde sınav-a gir-miş olun.
++ 点数|てんすう|puan, not
++ 参加|さんか|katılım
++ 決まる|きまる|belirlenmek|決まり
++ 必ず|かならず|mutlaka
++ 今週中|こんしゅうちゅう|bu hafta içinde
++ 受ける|うける|(sınava) girmek|受け
+// 3S
+3 よく贈{おく}るのは、着{き}るものとか、おもちゃだけどね。
+= Genelde hediye ed-il-en şey-ler giyecek ya da oyuncak olur ama.
++ 贈る|おくる|hediye etmek
++ 着る|きる|giymek
+// 3S
+4 日帰{ひがえ}り旅行{りょこう}ですか。いいかもしれませんね。
+= Günübirlik gezi mi? İyi ola-bilir.
++ 日帰り|ひがえり|günübirlik
++ 旅行|りょこう|gezi
+// 3R
+5 そして、子{こ}どもの遊{あそ}び方{かた}も変化{へんか}してきた。
+= Ve çocuk-lar-ın oyna-ma biçim-i de değiş-ti.
++ 遊び方|あそびかた|oynama biçimi
++ 変化|へんか|değişim
+// 3G
+6 自分{じぶん}で野菜{やさい}を作{つく}ってみて、おいしい野菜{やさい}を育{そだ}てることがどんなに大変{たいへん}なことかわかりました。
+= Kendi-m sebze yetiştir-me-yi dene-yince, lezzetli sebze yetiştir-me-nin ne kadar zor ol-duğ-u-nu anla-dı-m.
++ 自分|じぶん|kendi
++ 野菜|やさい|sebze
++ 作る|つくる|yetiştirmek|作っ
++ 育てる|そだてる|yetiştirmek, büyütmek|育てる
++ 大変|たいへん|zor, zahmetli
+// 3S1
+7 今日{きょう}はあまりおなかがすいていません。「ご飯{はん}、少{すく}な目{め}でお願{ねが}いします。」
+= Bugün pek aç değil-sin. "Pilav-ı az koy-ar mı-sınız?"
++ ご飯|ごはん|pilav, yemek
++ 少な目|すくなめ|azca, biraz az
++ 願う|ねがう|rica etmek|願い
+// 3S1
+8 あ、新製品{しんせいひん}のサンプルを支店{してん}に送{おく}る準備{じゅんび}をしています。
+= Ah, yeni ürün-ün numune-ler-i-ni şube-ye gönder-me hazırlığ-ı-nı yap-ıyor-um.
++ 新製品|しんせいひん|yeni ürün
++ 支店|してん|şube
++ 送る|おくる|göndermek
++ 準備|じゅんび|hazırlık
+// 3G1
+9 私{わたし}の国{くに}は一年中{いちねんじゅう}暑{あつ}いですが、日本{にほん}は四季{しき}があって気温{きおん}の変化{へんか}が大{おお}きいし、天気{てんき}もよく変{か}わります。
+= Benim ülke-m yıl boyunca sıcak ama Japonya-da dört mevsim var, sıcaklık farkı büyük ve hava da sık sık değiş-ir.
++ 国|くに|ülke
++ 一年中|いちねんじゅう|yıl boyunca
++ 暑い|あつい|sıcak
++ 四季|しき|dört mevsim
++ 気温|きおん|hava sıcaklığı
++ 大きい|おおきい|büyük
++ 天気|てんき|hava
++ 変わる|かわる|değişmek|変わり
+// 3G
+10 東京{とうきょう}では電車{でんしゃ}が次々{つぎつぎ}来{く}るから、電車{でんしゃ}の時間{じかん}を気{き}にして急{いそ}ぐ必要{ひつよう}はないはずです。
+= Tokyo'da tren-ler birbiri ardına gel-diği için tren saat-i-ni düşün-üp acele et-me-ye gerek ol-ma-ma-lı.
++ 東京|とうきょう|Tokyo
++ 電車|でんしゃ|tren
++ 次々|つぎつぎ|birbiri ardına
++ 気にする|きにする|kafaya takmak|気にし
++ 急ぐ|いそぐ|acele etmek
++ 必要|ひつよう|gerek
+// 3S1
+11 会社{かいしゃ}の近{ちか}くのスポーツクラブの無料{むりょう}チケットがあるからあげるよ。
+= Şirket-in yakın-ı-ndaki spor kulübü-nün ücretsiz bilet-i var, sana vereyim.
++ 近く|ちかく|yakın
++ 無料|むりょう|ücretsiz
+// 3S
+12 皆{みな}さんに喜{よろこ}んでもらえるのが、やっぱり、私{わたし}には一番{いちばん}うれしいです。
+= Herkes-i sevindir-ebil-mek, yine de beni en çok mutlu ed-en şey.
++ 皆さん|みなさん|herkes, hepiniz
++ 喜ぶ|よろこぶ|sevinmek|喜ん
++ 一番|いちばん|en
+// 3V1
+13 その知{し}らせを聞{き}いたとき、わたしはとてもがっかりした。
+= O haber-i duy-duğ-um-da çok hayal kırıklığı-na uğra-dı-m.
++ 知らせ|しらせ|haber
++ 聞く|きく|duymak|聞い
+// 3S
+14 偉{えら}いね。ご両親{りょうしん}も喜{よろこ}んだでしょう。
+= Aferin. Anne baba-n da sevin-miş-tir.
++ 偉い|えらい|takdire değer
+// 3V
+15 とてもこわい経験{けいけん}をした。
+= Çok korkunç bir deneyim yaşa-dı-m.
++ 経験|けいけん|deneyim
+// 3V1
+16 今{いま}から訓練{くんれん}を行{おこな}います。
+= Şimdi eğitim yap-acağ-ız.
++ 訓練|くんれん|eğitim, talim
++ 行う|おこなう|yapmak|行い
+// 3G
+17 留学{りゅうがく}生活{せいかつ}が終{お}わるころには、答{こた}えがわかるのかもしれません。
+= Yurt dışı öğrenim hayat-ım bit-ecek-ken belki cevab-ı bil-ir-im.
++ 留学|りゅうがく|yurt dışında öğrenim
++ 生活|せいかつ|hayat, yaşam
++ 終わる|おわる|bitmek
++ 答え|こたえ|cevap
+// 3S
+18 試験{しけん}に合格{ごうかく}したので、先生{せんせい}に伝{つた}えたいです。「おかげさまで、試験{しけん}に受{う}かりました。」
+= Sınav-ı geç-tiğ-in için öğretmen-in-e söyle-mek isti-yor-sun. "Sayenizde sınav-ı kazan-dı-m."
++ 試験|しけん|sınav
++ 合格|ごうかく|başarma, geçme
++ 先生|せんせい|öğretmen
++ 伝える|つたえる|iletmek, söylemek|伝え
++ 受かる|うかる|(sınavı) kazanmak|受かり
+// 3S1
+19 「寒{さむ}いね。今夜{こんや}は雪{ゆき}が降{ふ}ってもおかしくないね。」「これは降{ふ}るだろうね。」
+= "Soğuk, değil mi? Bu gece kar yağ-sa şaşırtıcı olmaz." "Bu gidişle yağ-ar herhalde."
++ 寒い|さむい|soğuk
++ 今夜|こんや|bu gece
++ 雪|ゆき|kar
++ 降る|ふる|yağmak|降っ
+// 3R1
+20 12月{がつ}2日{ふつか}の朝{あさ}、パクさんが出勤{しゅっきん}すると、机{つくえ}の上{うえ}に黒田{くろだ}課長{かちょう}からのメモが置{お}いてあった。
+= 2 aralık sabahı Park-san işe gel-diğ-in-de masa-sı-nın üst-ü-nde şef Kuroda-dan bir not bırak-ıl-mış-tı.
++ 月|がつ|ay (… ayı)|月
++ 朝|あさ|sabah
++ 出勤|しゅっきん|işe gitme
++ 机|つくえ|masa
++ 上|うえ|üst
++ 黒田|くろだ|Kuroda (soyadı)
++ 課長|かちょう|bölüm şefi
++ 置く|おく|koymak|置い

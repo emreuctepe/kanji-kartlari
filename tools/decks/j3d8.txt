@@ -1,0 +1,158 @@
+@ j3d8 N3 · 8
+// 3G1
+1 「はい、Ｘ建設{けんせつ}営業部{えいぎょうぶ}です。」「あ、私{わたし}、ABC銀行{ぎんこう}の中田{なかた}と申{もう}しますが、山石{やまいし}さんをお願{ねが}いします。」
+= "Evet, X İnşaat satış bölüm-ü." "Ah, ben ABC Banka-sı-ndan Nakata; Yamaishi-san-la görüş-ebil-ir miyim?"
++ 建設|けんせつ|inşaat
++ 営業部|えいぎょうぶ|satış bölümü
++ 銀行|ぎんこう|banka
++ 中田|なかた|Nakata (soyadı)
++ 申す|もうす|(alçakgönüllü) demek, adı … olmak|申し
++ 山石|やまいし|Yamaishi (soyadı)
++ 願う|ねがう|rica etmek|願い
+// 3R1
+2 そこで、この会社{かいしゃ}では、利用者{りようしゃ}が座{すわ}る席{せき}の前{まえ}にボタンをつけ、利用者{りようしゃ}がそのボタンを押{お}せば、いつもよりゆっくり丁寧{ていねい}に運転{うんてん}するというサービスを開始{かいし}した。
+= Bunun üzerine bu şirket müşteri-nin otur-duğ-u koltuğ-un ön-ü-ne bir düğme koy-du; müşteri düğme-ye bas-ar-sa her zaman-ki-nden daha yavaş ve özenli sür-me hizmet-i-ni başlat-tı.
++ 会社|かいしゃ|şirket
++ 利用者|りようしゃ|kullanıcı, müşteri
++ 座る|すわる|oturmak
++ 席|せき|koltuk, yer
++ 押す|おす|basmak, itmek|押せ
++ 丁寧|ていねい|özenli
++ 運転|うんてん|araba kullanma
++ 開始|かいし|başlatma
+// 3R
+3 その花{はな}は、今日{きょう}道{みち}を歩{ある}いていたときの、あの花{はな}と同{おな}じ香{かお}りだったのです。
+= O çiçek, bugün yol-da yürü-rken-ki o çiçek-le aynı koku-ya sahip-ti.
++ 花|はな|çiçek
++ 道|みち|yol
++ 歩く|あるく|yürümek|歩い
++ 同じ|おなじ|aynı
++ 香り|かおり|güzel koku
+// 3V
+4 このオレンジはアメリカ産{さん}です。
+= Bu portakal Amerika mal-ı.
++ 産|さん|… malı, … üretimi
+// 3R
+5 このような工夫{くふう}は若者{わかもの}にも伝{つた}わり、「あおぞら」には毎年{まいとし}農業{のうぎょう}にチャレンジしたいという若者{わかもの}が大勢{おおぜい}入{はい}ってきて、経営{けいえい}もうまくいっているそうだ。
+= Bu tür yenilik-ler genç-ler-e de ulaş-mış; "Aozora"-ya her yıl tarım-ı dene-mek iste-yen pek çok genç gir-iyor ve işletme de iyi gid-iyor-muş.
++ 工夫|くふう|yaratıcı çözüm, yenilik
++ 若者|わかもの|genç
++ 伝わる|つたわる|yayılmak, ulaşmak|伝わり
++ 毎年|まいとし|her yıl
++ 農業|のうぎょう|tarım
++ 大勢|おおぜい|çok kişi
++ 入る|はいる|girmek|入っ
++ 経営|けいえい|işletme, yönetim
+// 3R
+6 第二{だいに}の工夫{くふう}は「休{やす}めるようにすること」。社員{しゃいん}はみんな違{ちが}う日{ひ}に休{やす}みを取{と}る。
+= İkinci yenilik "dinlen-ebil-me-yi sağla-mak". Çalışan-lar-ın hepsi farklı gün-ler-de izin yap-ar.
++ 第二|だいに|ikinci
++ 休む|やすむ|dinlenmek, izin yapmak|休め
++ 社員|しゃいん|şirket çalışanı
++ 違う|ちがう|farklı olmak
++ 休み|やすみ|izin, tatil
++ 取る|とる|almak
+// 3G1
+7 私{わたし}の町{まち}では毎年{まいとし}8月{がつ}最後{さいご}の日曜日{にちようび}に夏祭{なつまつ}りが行{おこな}われます。
+= Benim kasaba-m-da her yıl ağustos-un son pazar-ı yaz festival-i düzenlen-ir.
++ 町|まち|kasaba
++ 最後|さいご|son
++ 日曜日|にちようび|pazar
++ 夏祭り|なつまつり|yaz festivali
++ 行う|おこなう|yapmak, düzenlemek|行わ
+// 3R
+8 料金{りょうきん}のお支払{しはら}いは、銀行{ぎんこう}またはコンビニの場合{ばあい}、出発{しゅっぱつ}の5日{か}前{まえ}までにお願{ねが}いします。
+= Ücret ödeme-si banka ya da market-te yap-ıl-acak-sa kalkış-tan 5 gün önce-si-ne kadar yap-ıl-ma-lı.
++ 料金|りょうきん|ücret
++ 支払い|しはらい|ödeme
++ 場合|ばあい|durum, hâl
++ 出発|しゅっぱつ|kalkış
+// 3V
+9 大学{だいがく}の奨学金{しょうがくきん}に応募{おうぼ}した。
+= Üniversite-nin burs-u-na başvur-du-m.
++ 大学|だいがく|üniversite
++ 奨学金|しょうがくきん|burs
++ 応募|おうぼ|başvuru
+// 3V
+10 実験{じっけん}がうまくいかなかったので、やりなおした。
+= Deney iyi git-me-diğ-i için baştan yap-tı-m.
++ 実験|じっけん|deney
+// 3V
+11 朝{あさ}から何{なに}も飲{の}んでいないので、のどがからからです。
+= Sabah-tan beri hiçbir şey iç-me-diğ-im için boğaz-ım kup kuru.
++ 朝|あさ|sabah
++ 飲む|のむ|içmek|飲ん
+// 3R
+12 翌朝{よくあさ}気{き}がついて、あわててホテルに電話{でんわ}をしたら、すぐに書類{しょるい}を見{み}つけてくれた。
+= Ertesi sabah fark ed-ip telaş-la otel-i ara-dı-m, hemen belge-ler-i bul-du-lar.
++ 翌朝|よくあさ|ertesi sabah
++ 気がつく|きがつく|fark etmek|気がつい
++ 電話|でんわ|telefon
++ 書類|しょるい|belge, evrak
++ 見つける|みつける|bulmak|見つけ
+// 3S
+13 まずは、どこへ行{い}きたいか、みんなに聞{き}いてみて。
+= Önce herkes-e nere-ye git-mek iste-dik-ler-i-ni sor.
++ 聞く|きく|sormak|聞い
+// 3R1
+14 現在{げんざい}、4500本{ほん}以上{いじょう}がバス停{てい}やスーパー、公共{こうきょう}の建物{たてもの}などの「貸{か}し傘{がさ}」用{よう}の傘立{かさた}てに置{お}いてあって、必要{ひつよう}な時{とき}はそれを借{か}りることができる。
+= Şu an 4500'den fazla şemsiye otobüs durak-lar-ı, süpermarket-ler, kamu bina-lar-ı gibi yer-ler-deki "ödünç şemsiye" stand-lar-ı-nda dur-uyor; gerek-tiğ-i zaman bunlar ödünç al-ın-abil-ir.
++ 現在|げんざい|şu an
++ 以上|いじょう|… ve üstü
++ バス停|バスてい|otobüs durağı
++ 公共|こうきょう|kamu
++ 建物|たてもの|bina
++ 貸し傘|かしがさ|ödünç şemsiye
++ 用|よう|… için, … amaçlı
++ 傘立て|かさたて|şemsiyelik
++ 置く|おく|koymak|置い
++ 必要|ひつよう|gerekli
++ 借りる|かりる|ödünç almak|借りる
+// 3R
+15 修理{しゅうり}がすんだら、午後{ごご}のゼミの資料{しりょう}を人数{にんずう}分{ぶん}用意{ようい}しておいてください。
+= Tamir bit-ince öğleden sonra-ki seminer-in belge-ler-i-ni kişi sayı-sı kadar hazırla-yıp koy-un.
++ 修理|しゅうり|tamir
++ 午後|ごご|öğleden sonra
++ 資料|しりょう|belge, materyal
++ 人数|にんずう|kişi sayısı
++ 分|ぶん|… kadarlık pay
++ 用意|ようい|hazırlık
+// 3S
+16 みんな赤{あか}ちゃんの服{ふく}やおもちゃをあげるでしょう。だから、友達{ともだち}に使{つか}ってもらえるものをあげるのもいいんじゃない？
+= Herkes bebek elbise-si ve oyuncak verir ya. O yüzden arkadaş-ın-ın kendi-si-nin kullan-abil-eceğ-i bir şey ver-mek de iyi olmaz mı?
++ 赤ちゃん|あかちゃん|bebek
++ 服|ふく|giysi
++ 友達|ともだち|arkadaş
++ 使う|つかう|kullanmak|使っ
+// 3V1
+17 営業{えいぎょう}のため、来週{らいしゅう}一週間{いっしゅうかん}、課長{かちょう}とアメリカに出張{しゅっちょう}します。
+= Satış için gelecek hafta bir hafta boyunca şef-im-le Amerika-ya iş seyahati-ne gid-iyor-um.
++ 営業|えいぎょう|satış, ticari faaliyet
++ 来週|らいしゅう|gelecek hafta
++ 一週間|いっしゅうかん|bir hafta
++ 課長|かちょう|bölüm şefi
++ 出張|しゅっちょう|iş seyahati
+// 3R
+18 40年{ねん}前{まえ}に比{くら}べると、その数{かず}は3分{ぶん}の1以下{いか}に減{へ}っている。
+= 40 yıl önce-si-yle karşılaştır-ıl-ınca bu sayı üçte bir-in altı-na düş-müş.
++ 比べる|くらべる|karşılaştırmak|比べる
++ 数|かず|sayı
++ 分の|ぶんの|… -de (kesir)|分の
++ 以下|いか|… ve altı
++ 減る|へる|azalmak|減っ
+// 3S
+19 私{わたし}、日本{にほん}料理{りょうり}は習{なら}ったことがあるので、他{ほか}の国{くに}の料理{りょうり}を作{つく}ってみたいと思{おも}っていたんです。
+= Ben Japon yemek-ler-i-ni öğren-miş-ti-m, o yüzden başka ülke-ler-in yemek-ler-i-ni yap-ma-yı dene-mek isti-yor-du-m.
++ 料理|りょうり|yemek
++ 習う|ならう|öğrenmek|習っ
++ 他|ほか|başka
++ 国|くに|ülke
++ 作る|つくる|yapmak|作っ
+// 3G
+20 あの美術館{びじゅつかん}は曜日{ようび}によって閉{し}まる時間{じかん}が違{ちが}うから窓口{まどぐち}で確認{かくにん}したほうがいいよ。
+= O sanat müze-si-nin kapan-ış saat-i gün-e göre değiş-iyor, o yüzden gişe-de teyit et-sen iyi olur.
++ 美術館|びじゅつかん|sanat müzesi
++ 曜日|ようび|haftanın günü
++ 閉まる|しまる|kapanmak
++ 窓口|まどぐち|gişe
++ 確認|かくにん|teyit, kontrol

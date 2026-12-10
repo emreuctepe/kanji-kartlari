@@ -1,0 +1,143 @@
+@ j3d19 N3 · 19
+// 3R1
+1 会社{かいしゃ}は、この結果{けっか}から、必{かなら}ずしも急{いそ}ぐ必要{ひつよう}がある人{ひと}ばかりではないと気{き}がついた。
+= Şirket bu sonuç-tan, herkes-in mutlaka acele etme-si gerek-me-diğ-i-ni fark et-ti.
++ 会社|かいしゃ|şirket
++ 結果|けっか|sonuç
++ 必ずしも|かならずしも|(olumsuzla) her zaman … değil
++ 急ぐ|いそぐ|acele etmek
++ 必要|ひつよう|gerek
++ 気がつく|きがつく|fark etmek|気がつい
+// 3V1
+2 ホテルには3時{じ}ごろ到着{とうちゃく}します。
+= Otel-e saat 3 civarı var-ıyor-um.
++ 時|じ|saat|時
++ 到着|とうちゃく|varış
+// 3R
+3 川島{かわしま}先生{せんせい}のお別{わか}れ会{かい}について、詳{くわ}しいことが決{き}まりましたので、お知{し}らせします。
+= Kawashima hoca-nın veda toplantı-sı-yla ilgili ayrıntı-lar belli ol-du, bildir-iyor-uz.
++ 川島|かわしま|Kawashima (soyadı)
++ 先生|せんせい|öğretmen, hoca
++ お別れ会|おわかれかい|veda toplantısı
++ 詳しい|くわしい|ayrıntılı
++ 決まる|きまる|belli olmak|決まり
++ 知らせる|しらせる|bildirmek|知らせ
+// 3V
+4 優勝{ゆうしょう}した選手{せんしゅ}にインタビューをして記事{きじ}を書{か}いた。
+= Şampiyon ol-an sporcu-yla röportaj yap-ıp makale yaz-dı-m.
++ 優勝|ゆうしょう|şampiyonluk
++ 選手|せんしゅ|sporcu
++ 記事|きじ|makale, haber yazısı
++ 書く|かく|yazmak|書い
+// 3S1
+5 「山田{やまだ}さん、作{つく}り直{なお}してくれた資料{しりょう}、見{み}やすくなってましたよ。」「ありがとうございます。よかったです。」
+= "Yamada-san, yeniden hazırla-dığ-ın belge-ler okunaklı ol-muş." "Teşekkür ed-er-im. Sevin-di-m."
++ 山田|やまだ|Yamada (soyadı)
++ 作り直す|つくりなおす|yeniden yapmak|作り直し
++ 資料|しりょう|belge
++ 見る|みる|bakmak|見
+// 3S
+6 会社{かいしゃ}でお客{きゃく}さんを部屋{へや}に案内{あんない}しました。「どうぞおかけください。」
+= Şirket-te misafir-i oda-ya götür-dü-n. "Buyurun, otur-un."
++ 客|きゃく|misafir, müşteri
++ 部屋|へや|oda
++ 案内|あんない|yol gösterme
+// 3S
+7 台所{だいどころ}の小{ちい}さい窓{まど}は開{あ}いてるけど、閉{し}めなくていいわよ。
+= Mutfak-taki küçük pencere açık ama kapat-ma-sa-n da olur.
++ 台所|だいどころ|mutfak
++ 小さい|ちいさい|küçük
++ 窓|まど|pencere
++ 開く|あく|açık olmak|開い
++ 閉める|しめる|kapatmak|閉め
+// 3R1
+8 そのため、午前{ごぜん}の授業{じゅぎょう}は行{おこな}われません。
+= Bu yüzden öğleden önce-ki ders-ler yap-ıl-ma-yacak.
++ 午前|ごぜん|öğleden önce
++ 授業|じゅぎょう|ders
++ 行う|おこなう|yapmak|行わ
+// 3G
+9 たくさん駅{えき}があるから、どこへでも行{い}くことができます。
+= Çok istasyon ol-duğ-u için her yer-e gid-ebil-ir-siniz.
++ 駅|えき|istasyon
+// 3S
+10 駅{えき}の近{ちか}くにおいしいお店{みせ}を見{み}つけたから、そこで。
+= İstasyon-un yakın-ı-nda lezzetli bir mekân bul-du-m, ora-da (yi-yelim).
++ 近く|ちかく|yakın
++ 店|みせ|mekân, dükkân
++ 見つける|みつける|bulmak|見つけ
+// 3R1
+11 現在{げんざい}、大雪{おおゆき}のため、多{おお}くの公共{こうきょう}交通{こうつう}機関{きかん}が止{と}まっています。
+= Şu an yoğun kar yüzünden birçok toplu taşıma ara-cı durmuş durumda.
++ 現在|げんざい|şu an
++ 大雪|おおゆき|yoğun kar
++ 多く|おおく|birçoğu
++ 公共交通機関|こうきょうこうつうきかん|toplu taşıma
++ 止まる|とまる|durmak|止まっ
+// 3V
+12 先生{せんせい}にわけを話{はな}した。
+= Öğretmen-e sebeb-i anlat-tı-m.
++ 話す|はなす|anlatmak|話し
+// 3R1
+13 急{いそ}ごうとすると、どうしても車{くるま}が大{おお}きく揺{ゆ}れてしまうことがある。
+= Acele et-mek iste-yince ister istemez araç çok sallan-abil-iyor.
++ 車|くるま|araç, araba
++ 大きい|おおきい|büyük|大きく
++ 揺れる|ゆれる|sallanmak|揺れ
+// 3R
+14 そして、それは新{あたら}しい農業{のうぎょう}の形{かたち}として期待{きたい}されている。
+= Ve bu, yeni bir tarım biçim-i olarak umut vaat ed-iyor.
++ 新しい|あたらしい|yeni
++ 農業|のうぎょう|tarım
++ 形|かたち|biçim
++ 期待|きたい|beklenti, umut
+// 3R1
+15 それに、丁寧{ていねい}に運転{うんてん}するとガソリンの消費量{しょうひりょう}も減{へ}り、環境{かんきょう}にも優{やさ}しい。
+= Üstelik özenli sür-ünce benzin tüketim-i de azal-ır ve çevre-ye de dost olur.
++ 丁寧|ていねい|özenli
++ 運転|うんてん|araba kullanma
++ 消費量|しょうひりょう|tüketim miktarı
++ 減る|へる|azalmak|減り
++ 環境|かんきょう|çevre
++ 優しい|やさしい|nazik, dost
+// 3G
+16 日本{にほん}に長{なが}く住{す}んでいたら、わたしも同{おな}じようになるのでしょうか。
+= Japonya'da uzun süre yaşa-r-sa-m ben de aynı-sı mı ol-ur-um acaba?
++ 長い|ながい|uzun|長く
++ 住む|すむ|yaşamak, oturmak|住ん
++ 同じ|おなじ|aynı
+// 3S1
+17 約束{やくそく}の時間{じかん}に少{すこ}し遅{おく}れました。「待{ま}たせてごめん。」
+= Buluşma saati-ne biraz geç kal-dı-n. "Bekle-t-ti-ğ-im için kusura bakma."
++ 約束|やくそく|buluşma sözü
++ 時間|じかん|saat, zaman
++ 少し|すこし|biraz
++ 遅れる|おくれる|geç kalmak|遅れ
++ 待つ|まつ|beklemek|待た
+// 3G1
+18 最近{さいきん}は管理人{かんりにん}さんともよく天気{てんき}の話{はなし}をするようになって、天気{てんき}の話{はなし}は誰{だれ}とでもしやすいことに気{き}づきました。
+= Son zaman-lar-da apartman yönetici-si-yle de sık sık hava-dan konuş-ur ol-du-m ve hava-dan konuş-ma-nın herkes-le kolay ol-duğ-u-nu fark et-ti-m.
++ 最近|さいきん|son zamanlarda
++ 管理人|かんりにん|yönetici, kapıcı
++ 天気|てんき|hava
++ 話|はなし|söz, konuşma
++ 誰|だれ|kim
++ 気づく|きづく|fark etmek|気づき
+// 3R
+19 子{こ}どもの体力{たいりょく}と運動{うんどう}に関{かん}する調査{ちょうさ}では、走{はし}る、跳{と}ぶ、投{な}げるなどの基礎的{きそてき}な体力{たいりょく}は昔{むかし}より落{お}ちている。
+= Çocuk-lar-ın fiziksel güç ve hareket-ler-i-yle ilgili bir araştırma-ya göre koş-mak, zıpla-mak, at-mak gibi temel fiziksel güç eskiye göre düş-müş.
++ 体力|たいりょく|fiziksel güç
++ 運動|うんどう|hareket, spor
++ 関する|かんする|ile ilgili olmak
++ 調査|ちょうさ|araştırma
++ 走る|はしる|koşmak
++ 跳ぶ|とぶ|zıplamak
++ 投げる|なげる|atmak, fırlatmak
++ 基礎的|きそてき|temel
++ 昔|むかし|eski zaman
++ 落ちる|おちる|düşmek|落ち
+// 3S1
+20 壊{こわ}れたら、そのときは、一緒{いっしょ}に新{あたら}しいの見{み}に行{い}こ。
+= Bozul-ur-sa o zaman birlikte yeni-si-ne bak-ma-ya gid-elim.
++ 壊れる|こわれる|bozulmak|壊れ
++ 一緒に|いっしょに|birlikte
