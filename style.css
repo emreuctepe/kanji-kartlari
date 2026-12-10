@@ -209,9 +209,15 @@ h1 .jp { font-family: var(--font-kanji); font-weight: 700; letter-spacing: .02em
 .extra .no { display: flex; justify-content: space-between; gap: .6rem; flex-wrap: wrap; padding-top: .6rem; }
 .extra a { color: var(--muted); text-decoration: underline; text-underline-offset: 2px; }
 .extra a:hover { color: var(--text); }
-/* 縦書き: 蜘蛛の糸 cümleleri (ayar); satır boyu ekrana sığar, uzun cümle yana kayar */
-.tate { writing-mode: vertical-rl; text-orientation: mixed; max-height: min(24em, 60vh); max-width: 100%; overflow-x: auto; margin-left: auto; margin-right: auto; line-height: 2; text-align: start; }
-.ex .ja.tate, .ctx.tate { line-height: 2.1; }
+/* 縦書き (蜘蛛の糸, ayar): ön yüzde kelime + cümle (arkada okunuş) sağdan sola sütunlar; uzun metin yana kayar */
+.tatebox, .tate { writing-mode: vertical-rl; text-orientation: mixed; text-align: start; max-width: 100%; overflow-x: auto; margin-left: auto; margin-right: auto; }
+.tatebox { max-height: min(26rem, 62vh); }
+.tatebox .bigword { font-size: clamp(2.4rem, 11vw, 3.8rem); letter-spacing: .08em; line-height: 1.2; margin-left: 1.4rem; }
+.revealed .tatebox .bigword { font-size: clamp(2.1rem, 9vw, 3rem); margin-left: .8rem; }
+.tatebox .ctx { max-width: none; line-height: 2.1; padding-top: .4em; }
+.tatebox .reading { font-size: 1.3rem; letter-spacing: .12em; padding-top: .3em; }
+.tate { max-height: min(24em, 60vh); line-height: 2.1; }
+.ex .ja.tate { margin: .4rem auto .2rem; }
 ruby { ruby-position: over; } rt { font-size: .55em; color: var(--ruby); letter-spacing: 0; }
 
 .answerbar {

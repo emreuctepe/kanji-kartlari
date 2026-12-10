@@ -1032,12 +1032,14 @@
       '<button class="iconbtn" id="undo"' + (v.hist.length ? '' : ' disabled') + ' title="Son cevabı geri al">↶ Geri al</button></div>';
     h += '<div class="progress"><i style="width:' + (v.pos / v.queue.length * 100) + '%"></i></div>' + fontTag(v);
     h += '<div class="card' + (v.flipped ? ' revealed' : '') + '" id="card"' + (v.flipped ? '' : ' role="button" tabindex="0" aria-label="Cevabı göster"') + '>';
-    h += '<div class="front"><div class="bigword" lang="ja">' + esc(card.w) + '</div>';
+    var tf = !!tateC(d); // 縦書き: kelime, cümle ve okunuş sağdan sola dikey sütunlarda
+    h += '<div class="front">' + (tf ? '<div class="tatebox">' : '') + '<div class="bigword" lang="ja">' + esc(card.w) + '</div>';
     if (!v.flipped) {
-      if (prefs.ctx) h += '<div class="ctx' + tateC(d) + '" lang="ja">' + sentenceHTML(d.sents[o[0]].g, o[1], o[2], false) + '</div>';
+      if (prefs.ctx) h += '<div class="ctx" lang="ja">' + sentenceHTML(d.sents[o[0]].g, o[1], o[2], false) + '</div>';
+      if (tf) h += '</div>';
       h += '<div class="hint">Okunuşu ve anlamı düşün, sonra kartı çevir</div>';
     } else {
-      h += '<div class="answer"><div class="reading" lang="ja">' + esc(card.r) + '</div><div class="meaning">' + esc(card.m) + '</div>' +
+      h += (tf ? '<div class="reading" lang="ja">' + esc(card.r) + '</div></div><div class="answer">' : '<div class="answer"><div class="reading" lang="ja">' + esc(card.r) + '</div>') + '<div class="meaning">' + esc(card.m) + '</div>' +
         '<div class="counts">' + countsHTML(card.gk) + '</div></div>';
     }
     h += '</div>';
@@ -1092,12 +1094,14 @@
       '<span class="spacer"></span><span class="tally"><span class="r">✗ ' + (s ? s.r : 0) + '</span></span></div>';
     h += '<div class="progress"><i style="width:' + (v.pos / v.queue.length * 100) + '%"></i></div>' + fontTag(v);
     h += '<div class="card' + (v.flipped ? ' revealed' : '') + '" id="rcard"' + (v.flipped ? '' : ' role="button" tabindex="0" aria-label="Cevabı göster"') + '>';
-    h += '<div class="front"><div class="bigword" lang="ja">' + esc(card.w) + '</div>';
+    var tf = !!tateC(d); // 縦書き: kelime, cümle ve okunuş sağdan sola dikey sütunlarda
+    h += '<div class="front">' + (tf ? '<div class="tatebox">' : '') + '<div class="bigword" lang="ja">' + esc(card.w) + '</div>';
     if (!v.flipped) {
-      if (prefs.ctx) h += '<div class="ctx' + tateC(d) + '" lang="ja">' + sentenceHTML(d.sents[o[0]].g, o[1], o[2], false) + '</div>';
+      if (prefs.ctx) h += '<div class="ctx" lang="ja">' + sentenceHTML(d.sents[o[0]].g, o[1], o[2], false) + '</div>';
+      if (tf) h += '</div>';
       h += '<div class="hint">Okunuşu ve anlamı düşün, sonra kartı çevir</div>';
     } else {
-      h += '<div class="answer"><div class="reading" lang="ja">' + esc(card.r) + '</div><div class="meaning">' + esc(card.m) + '</div>' +
+      h += (tf ? '<div class="reading" lang="ja">' + esc(card.r) + '</div></div><div class="answer">' : '<div class="answer"><div class="reading" lang="ja">' + esc(card.r) + '</div>') + '<div class="meaning">' + esc(card.m) + '</div>' +
         '<div class="counts">' + countsHTML(card.gk) + '<br><span>Deste: ' + esc(homes) + ' · çıkarmak için orada çalış</span></div></div>';
     }
     h += '</div>';
