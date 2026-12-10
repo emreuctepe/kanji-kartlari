@@ -1,0 +1,134 @@
+@ j3d13 N3 · 13
+// 3S1
+1 マイクを持{も}つのも左手{ひだりて}、はしを持{も}つのも左手{ひだりて}です。
+= Mikrofon-u da sol el-im-le, yemek çubuk-lar-ı-nı da sol el-im-le tut-ar-ım.
++ 持つ|もつ|tutmak
++ 左手|ひだりて|sol el
+// 3V
+2 わたしは妻{つま}と一緒{いっしょ}に仕事{しごと}に行{い}っています。
+= Ben eş-im-le birlikte iş-e gid-iyor-um.
++ 妻|つま|(kendi) eş, karı
++ 一緒に|いっしょに|birlikte
++ 仕事|しごと|iş
+// 3V1
+3 田村{たむら}さんが払{はら}ってくれました。
+= Tamura-san (benim için) öde-di.
++ 田村|たむら|Tamura (soyadı)
++ 払う|はらう|ödemek|払っ
+// 3R1
+4 小{ちい}さい子供{こども}を連{つ}れた人{ひと}や車{くるま}に酔{よ}いやすい人{ひと}など、ゆっくり丁寧{ていねい}に運転{うんてん}してほしいと思{おも}う利用者{りようしゃ}もいるのだ。
+= Küçük çocuk-lu-lar, araba tutan-lar gibi, yavaş ve özenli sür-ül-me-si-ni iste-yen müşteri-ler de var.
++ 子供|こども|çocuk
++ 連れる|つれる|yanında götürmek|連れ
++ 車|くるま|araba
++ 酔う|よう|(araç) tutmak; sarhoş olmak|酔い
++ 丁寧|ていねい|özenli
++ 運転|うんてん|araba kullanma
++ 利用者|りようしゃ|kullanıcı, müşteri
+// 3S1
+5 去年{きょねん}家{いえ}買{か}うのに貯金{ちょきん}全部{ぜんぶ}使{つか}っちゃったからな。
+= Geçen yıl ev al-ır-ken birikim-im-in hepsi-ni harca-yı-ver-di-m çünkü.
++ 去年|きょねん|geçen yıl
++ 貯金|ちょきん|birikim
++ 全部|ぜんぶ|hepsi
++ 使う|つかう|harcamak, kullanmak|使っ
+// 3S1
+6 今日{きょう}のランチの約束{やくそく}なんだけど、ごめん。
+= Bugün-kü öğle yemeğ-i sözleşme-miz var ya, özür dile-r-im.
++ 約束|やくそく|söz, randevu
+// 3S
+7 両親{りょうしん}を温泉{おんせん}に連{つ}れて行{い}ったんだ。桜{さくら}のきれいな季節{きせつ}だしね。
+= Anne baba-m-ı kaplıca-ya götür-dü-m. Kiraz çiçek-ler-i-nin güzel ol-duğ-u mevsim de-ydi.
++ 両親|りょうしん|anne baba
++ 温泉|おんせん|kaplıca
++ 桜|さくら|kiraz çiçeği
++ 季節|きせつ|mevsim
+// 3S1
+8 インターネットで探{さが}したけど、うちから通{かよ}えるところにはなかったんだ。
+= İnternet-te ara-dı-m ama ev-den gid-ip gel-ebil-eceğ-im bir yer-de yok-tu.
++ 探す|さがす|aramak|探し
++ 通う|かよう|gidip gelmek|通え
+// 3G1
+9 このケーキは材料{ざいりょう}を混{ま}ぜて焼{や}くだけだから、誰{だれ}でも失敗{しっぱい}せずにおいしく作{つく}れる。
+= Bu kek-te sadece malzeme-ler-i karıştır-ıp pişir-mek yeterli; kim olsa başarısız ol-ma-dan lezzetli yap-abil-ir.
++ 材料|ざいりょう|malzeme
++ 混ぜる|まぜる|karıştırmak|混ぜ
++ 焼く|やく|pişirmek (fırında)
++ 誰|だれ|kim
++ 失敗|しっぱい|başarısızlık
++ 作る|つくる|yapmak|作れ
+// 3R1
+10 「あったら便利{べんり}ですよ。」と言{い}われるが、それは私{わたし}もよくわかっている。
+= "Ol-sa kullanışlı olur." de-n-iyor ama bu-nu ben de çok iyi bil-iyor-um.
++ 便利|べんり|kullanışlı
++ 言う|いう|söylemek|言わ
+// 3R1
+11 ところが、その会社{かいしゃ}が利用者{りようしゃ}にアンケート調査{ちょうさ}を行{おこな}ってみると、70%以上{いじょう}の人{ひと}が「ゆっくり走{はし}ってほしいと思{おも}ったことがある」と答{こた}えたそうだ。
+= Ancak o şirket müşteri-ler-e anket yap-ınca, %70'ten fazla-sı "yavaş sür-me-si-ni iste-diğ-im ol-du" diye cevap ver-miş.
++ 会社|かいしゃ|şirket
++ 調査|ちょうさ|araştırma
++ 行う|おこなう|yapmak|行っ
++ 以上|いじょう|… -den fazla
++ 走る|はしる|koşmak; (araç) gitmek|走っ
++ 答える|こたえる|cevap vermek|答え
+// 3S1
+12 すべての商品{しょうひん}が左利{ひだりき}きの人{ひと}のためのものなんです。
+= Bütün ürün-ler solak-lar için.
++ 商品|しょうひん|ürün
++ 左利き|ひだりきき|solak
+// 3S1
+13 入力{にゅうりょく}には時間{じかん}がかかるでしょうか。明日{あした}の会議{かいぎ}の準備{じゅんび}もあって。
+= Veri giriş-i uzun sür-er mi? Yarın-ki toplantı-nın hazırlığ-ı da var da.
++ 入力|にゅうりょく|veri girişi
++ 時間|じかん|zaman
++ 会議|かいぎ|toplantı
++ 準備|じゅんび|hazırlık
+// 3G1
+14 あちこちで、多{おお}くの人{ひと}があいさつに続{つづ}けて天気{てんき}の話{はなし}をしているのを聞{き}きました。
+= Her yer-de birçok insan-ın selam-ın ardından hava-dan söz et-tiğ-i-ni duy-du-m.
++ 多く|おおく|birçoğu
++ 続ける|つづける|devam ettirmek|続け
++ 天気|てんき|hava
++ 話|はなし|söz
++ 聞く|きく|duymak|聞き
+// 3R1
+15 すると、とても気持{きも}ちが楽{らく}になった。
+= Bunun üzerine çok rahatla-dı-m.
++ 気持ち|きもち|duygu, ruh hâli
++ 楽|らく|rahat
+// 3S
+16 私{わたし}は新{あたら}しく町{まち}にできたスーパーの社員{しゃいん}です。でも、店{みせ}の中{なか}では働{はたら}いていません。
+= Ben şehr-e yeni açıl-an süpermarket-in çalışan-ı-yım. Ama dükkân-ın iç-i-nde çalış-mı-yor-um.
++ 新しい|あたらしい|yeni|新しく
++ 町|まち|şehir, kasaba
++ 社員|しゃいん|çalışan
++ 店|みせ|dükkân
++ 中|なか|iç
++ 働く|はたらく|çalışmak|働い
+// 3S1
+17 今{いま}、用事{ようじ}が終{お}わったから帰{かえ}ろうと思{おも}って駅{えき}に来{き}たんだけど、電車{でんしゃ}が動{うご}いてなくって。
+= Şimdi iş-im bit-ti, dön-eyim diye istasyon-a gel-di-m ama tren-ler çalış-mı-yor.
++ 用事|ようじ|iş, yapılacak şey
++ 終わる|おわる|bitmek|終わっ
++ 帰る|かえる|dönmek|帰ろ
++ 駅|えき|istasyon
++ 電車|でんしゃ|tren
++ 動く|うごく|çalışmak, hareket etmek|動い
+// 3G
+18 先生{せんせい}、ご相談{そうだん}したいことがあるのですが、授業{じゅぎょう}の後{あと}、先生{せんせい}の研究室{けんきゅうしつ}にうかがってもよろしいでしょうか。
+= Hocam, danış-mak iste-diğ-im bir şey var; ders-ten sonra oda-nız-a uğra-ya-bil-ir miyim?
++ 先生|せんせい|öğretmen, hoca
++ 相談|そうだん|danışma
++ 授業|じゅぎょう|ders
++ 研究室|けんきゅうしつ|araştırma odası (öğretim üyesi odası)
+// 3S
+19 週末{しゅうまつ}、旅行{りょこう}に行{い}ってきたんだって？
+= Hafta sonu gezi-ye git-ti-n-miş, öyle mi?
++ 週末|しゅうまつ|hafta sonu
++ 旅行|りょこう|gezi
+// 3G
+20 「来週{らいしゅう}、試合{しあい}なのにちっとも練習{れんしゅう}に来{こ}ないで何{なに}をやっていたんですか。」「すみません。」
+= "Gelecek hafta maç var-ken antrenman-a hiç gel-me-yip ne yap-ıyor-du-n?" "Özür dile-r-im."
++ 来週|らいしゅう|gelecek hafta
++ 試合|しあい|maç
++ 練習|れんしゅう|antrenman, alıştırma

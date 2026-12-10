@@ -1,0 +1,143 @@
+@ j3d4 N3 · 4
+// 3S
+1 あのう、新{あたら}しい商品{しょうひん}について相談{そうだん}したいんですが、いつにしましょうか。
+= Şey, yeni ürün hakkında görüş-mek isti-yor-um, ne zaman yap-alım?
++ 新しい|あたらしい|yeni
++ 商品|しょうひん|ürün, mal
++ 相談|そうだん|danışma, görüşme
+// 3S1
+2 夏休{なつやす}みの上級{じょうきゅう}英語{えいご}セミナーについて説明{せつめい}します。
+= Yaz tatil-i-ndeki ileri düzey İngilizce seminer-i hakkında açıklama yap-acağ-ım.
++ 夏休み|なつやすみ|yaz tatili
++ 上級|じょうきゅう|ileri düzey
++ 英語|えいご|İngilizce
++ 説明|せつめい|açıklama
+// 3G
+3 ラッシュアワーは、駅{えき}も電車{でんしゃ}も本当{ほんとう}に混雑{こんざつ}しています。
+= İş saati-nde istasyon da tren de gerçekten kalabalık.
++ 駅|えき|istasyon
++ 電車|でんしゃ|tren
++ 本当に|ほんとうに|gerçekten
++ 混雑|こんざつ|kalabalık, izdiham
+// 3R1
+4 この傘{かさ}は、観光客{かんこうきゃく}でも市民{しみん}でも無料{むりょう}で自由{じゆう}に利用{りよう}できる。
+= Bu şemsiye-ler-i turist de şehir halkı da ücretsiz ve serbestçe kullan-abil-ir.
++ 傘|かさ|şemsiye
++ 観光客|かんこうきゃく|turist
++ 市民|しみん|şehir halkı, vatandaş
++ 無料|むりょう|ücretsiz
++ 自由|じゆう|serbest, özgür
++ 利用|りよう|kullanma, yararlanma
+// 3S1
+5 パソコンをずっと使{つか}ってるせいで、最近{さいきん}、肩{かた}が痛{いた}いんだけど、何{なに}かいい方法{ほうほう}ない？
+= Hep bilgisayar kullan-dığ-ım yüzünden son zaman-lar-da omuz-um ağrı-yor; iyi bir yol-u yok mu?
++ 使う|つかう|kullanmak|使っ
++ 最近|さいきん|son zamanlarda
++ 肩|かた|omuz
++ 痛い|いたい|ağrıyan, acıyan
++ 何か|なにか|bir şey
++ 方法|ほうほう|yöntem, yol
+// 3R
+6 知{し}っている香{かお}りなのに、それがどんな花{はな}なのか思{おも}い出{だ}せませんでした。
+= Bil-diğ-im bir koku ol-ma-sı-na rağmen, ne çiçeğ-i ol-duğ-u-nu hatırla-ya-ma-dı-m.
++ 知る|しる|bilmek|知っ
++ 香り|かおり|güzel koku
++ 花|はな|çiçek
++ 思い出す|おもいだす|hatırlamak|思い出せ
+// 3S1
+7 荷物{にもつ}を受{う}け取{と}ります。「どこにサインをすればいいですか。」
+= Paket teslim al-ıyor-sun. "Nere-ye imza at-ma-m gerek?"
++ 荷物|にもつ|paket, bagaj, eşya
++ 受け取る|うけとる|teslim almak|受け取り
+// 3G1
+8 昨日{きのう}の夜{よる}、寝{ね}る前{まえ}にどうしてもヨーグルトが食{た}べたくなって、夜中{よなか}なのにコンビニに買{か}いに行{い}ってしまった。
+= Dün gece yat-ma-dan önce ne olursa olsun yoğurt ye-mek iste-di-m; gece yarısı ol-ma-sı-na rağmen market-e al-ma-ya git-ti-m.
++ 昨日|きのう|dün
++ 夜|よる|gece
++ 寝る|ねる|uyumak, yatmak
++ 前|まえ|önce
++ 食べる|たべる|yemek|食べ
++ 夜中|よなか|gece yarısı
++ 買う|かう|satın almak|買い
++ 行く|いく|gitmek|行っ
+// 3V1
+9 佐藤{さとう}さんには、おとなしいイメージがあるが、本当{ほんとう}は活動的{かつどうてき}な人{ひと}らしい。
+= Satō-san-ın sakin bir imaj-ı var ama aslında aktif biri-ymiş.
++ 佐藤|さとう|Satō (soyadı)
++ 本当|ほんとう|gerçek, aslı
++ 活動的|かつどうてき|aktif, hareketli
++ 人|ひと|insan, kişi
+// 3R1
+10 読{よ}んだことがある本{ほん}なのに、買{か}ったことも内容{ないよう}も忘{わす}れているのです。
+= Oku-muş ol-duğ-um bir kitap ol-ma-sı-na rağmen, al-dığ-ım-ı da içeriğ-i-ni de unut-muş-um.
++ 読む|よむ|okumak|読ん
++ 本|ほん|kitap
++ 内容|ないよう|içerik
++ 忘れる|わすれる|unutmak|忘れ
+// 3S
+11 まだあるんですが、今日{きょう}の午後{ごご}大量{たいりょう}に使{つか}うので、注文{ちゅうもん}しといたほうがいいと思{おも}ったんですけど。
+= Hâlâ var ama bugün öğleden sonra çok miktar-da kullan-acağ-ız, o yüzden sipariş ed-ip koy-mak iyi olur diye düşün-dü-m.
++ 今日|きょう|bugün
++ 午後|ごご|öğleden sonra
++ 大量|たいりょう|büyük miktar
++ 注文|ちゅうもん|sipariş
++ 思う|おもう|düşünmek|思っ
+// 3R1
+12 実{じつ}は、それが可能{かのう}な町{まち}がある。
+= Aslında bu-nun mümkün ol-duğ-u bir kasaba var.
++ 実は|じつは|aslında
++ 可能|かのう|mümkün
++ 町|まち|kasaba, şehir
+// 3R1
+13 先日{せんじつ}、テレビであるタクシー会社{がいしゃ}の話{はなし}が紹介{しょうかい}されていた。
+= Geçen-ler-de televizyon-da bir taksi şirket-i-nin hikâye-si tanıt-ıl-ıyor-du.
++ 先日|せんじつ|geçenlerde
++ 会社|かいしゃ|şirket|会社
++ 話|はなし|hikâye, söz
++ 紹介|しょうかい|tanıtma, tanıştırma
+// 3V
+14 「この書類{しょるい}、30部{ぶ}コピーしておいて」と秘書{ひしょ}に指示{しじ}した。
+= "Bu belge-den 30 kopya çek-ip koy" diye sekreter-e talimat ver-di-m.
++ 書類|しょるい|belge, evrak
++ 部|ぶ|(kopya sayacı)
++ 秘書|ひしょ|sekreter
++ 指示|しじ|talimat
+// 3R1
+15 もしかしたら持{も}っている本{ほん}かもしれないと思{おも}って本棚{ほんだな}を探{さが}してみたら、やっぱりありました。
+= Belki de bende ol-an bir kitap-tır diye kitaplığ-ı ara-yıp bak-tı-m, gerçekten de var-dı.
++ 持つ|もつ|sahip olmak|持っ
++ 本棚|ほんだな|kitaplık, kitap rafı
++ 探す|さがす|aramak|探し
+// 3S
+16 ものを作{つく}る仕事{しごと}も楽{たの}しかったけど、学生{がくせい}のうちに、いろいろな仕事{しごと}をやってみたくてね。
+= Bir şey üret-en iş de eğlenceli-ydi ama öğrenci-yken çeşit çeşit iş dene-mek isti-yor-um.
++ 作る|つくる|yapmak, üretmek
++ 仕事|しごと|iş
++ 楽しい|たのしい|eğlenceli|楽しかっ
++ 学生|がくせい|öğrenci
+// 3R
+17 そして、昔{むかし}住{す}んでいた家{いえ}の庭{にわ}には、春{はる}になると、白{しろ}くて小{ちい}さな、かわいい花{はな}がたくさん咲{さ}いていたことを思{おも}い出{だ}しました。
+= Ve eskiden otur-duğ-um ev-in bahçe-si-nde bahar gel-ince beyaz, küçük, sevimli çiçek-ler-in bol bol aç-tığ-ı-nı hatırla-dı-m.
++ 昔|むかし|eskiden
++ 住む|すむ|oturmak, yaşamak|住ん
++ 家|いえ|ev
++ 庭|にわ|bahçe
++ 春|はる|ilkbahar
++ 白い|しろい|beyaz|白く
++ 小さな|ちいさな|küçük
++ 咲く|さく|(çiçek) açmak|咲い
+// 3V1
+18 社会{しゃかい}には共通{きょうつう}のルールがあります。
+= Toplum-da ortak kural-lar var.
++ 社会|しゃかい|toplum
++ 共通|きょうつう|ortak
+// 3V
+19 日本{にほん}の首都{しゅと}はどこですか。
+= Japonya-nın başkent-i nere-si?
++ 日本|にほん|Japonya
++ 首都|しゅと|başkent
+// 3V1
+20 ここは横断{おうだん}禁止{きんし}です。
+= Bura-dan karşı-ya geç-mek yasak.
++ 横断|おうだん|karşıya geçme
++ 禁止|きんし|yasak

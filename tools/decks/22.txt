@@ -1,0 +1,176 @@
+@ 22 第22回
+1 途中{とちゅう}で道{みち}を間違{まちが}えてしまったので、約束{やくそく}の時間{じかん}に間{ま}に合{あ}わなかった。
+= Yol-da yol-u şaşır-dı-ğ-ım için, randevu saat-i-ne yetiş-e-me-di-m.
++ 途中|とちゅう|yolda, yarı yolda
++ 道|みち|yol
++ 間違える|まちがえる|yanlış yapmak, şaşırmak|間違え
++ 約束|やくそく|söz, randevu
++ 時間|じかん|zaman, saat
++ 間に合う|まにあう|yetişmek|間に合わ
+2 急{いそ}いでいたので、間違{まちが}って友達{ともだち}の傘{かさ}を持{も}ってきてしまった。
+= Acele et-tiğ-im için, yanlışlıkla arkadaş-ım-ın şemsiye-si-ni al-ıp gel-di-m.
++ 急ぐ|いそぐ|acele etmek|急い
++ 間違う|まちがう|yanılmak (間違って: yanlışlıkla)|間違っ
++ 友達|ともだち|arkadaş
++ 傘|かさ|şemsiye
++ 持つ|もつ|tutmak (持ってくる: getirmek)|持っ
+3 国{くに}によって文化{ぶんか}も習慣{しゅうかん}も違{ちが}う。
+= Ülke-ye göre kültür de gelenek-ler de farklı-dır.
++ 国|くに|ülke
++ 文化|ぶんか|kültür
++ 習慣|しゅうかん|alışkanlık, gelenek
++ 違う|ちがう|farklı olmak
+4 ルールに違反{いはん}した人{ひと}は罰{ばっ}せられる。
+= Kural-a aykırı davran-an kişi cezalandır-ıl-ır.
++ 違反|いはん|ihlal, aykırılık
++ 人|ひと|insan, kişi
++ 罰する|ばっする|cezalandırmak|罰せられる
+5 男女{だんじょ}の問題{もんだい}を考{かんが}える場合{ばあい}、それぞれ逆{ぎゃく}の立場{たちば}から考{かんが}えてみることも大切{たいせつ}だ。
+= Kadın-erkek sorun-lar-ı-nı düşün-ürken, her iki taraf-ın da karşı taraf-ın bakış açı-sı-ndan düşün-me-si de önemli-dir.
++ 男女|だんじょ|kadın ve erkek
++ 問題|もんだい|sorun, mesele
++ 考える|かんがえる|düşünmek|考える
++ 場合|ばあい|durum (〜場合: -dığında)
++ 逆|ぎゃく|ters, karşıt
++ 立場|たちば|konum, bakış açısı
++ 大切|たいせつ|önemli
+6 日本{にほん}経済{けいざい}の再建{さいけん}を助{たす}けたアメリカが、今{いま}は逆{ぎゃく}にジャパン・マネーによって支{ささ}えられているというのは、歴史{れきし}の逆説{ぎゃくせつ}だ。
+= Japon ekonomi-si-nin yeniden yapılanma-sı-na yardım et-miş ol-an Amerika-nın şimdi tam tersine Japon parası-yla ayakta dur-uyor ol-ma-sı, tarih-in bir paradoks-u-dur.
++ 日本|にほん|Japonya
++ 経済|けいざい|ekonomi
++ 再建|さいけん|yeniden kurma, yeniden yapılanma
++ 助ける|たすける|yardım etmek|助け
++ 今|いま|şimdi
++ 逆に|ぎゃくに|tam tersine|逆に
++ 支える|ささえる|desteklemek, ayakta tutmak|支え
++ 歴史|れきし|tarih
++ 逆説|ぎゃくせつ|paradoks
+7 どんな子供{こども}でも親{おや}に逆{さか}らう時期{じき}がある。
+= Hangi çocuk ol-ur-sa ol-sun anne baba-sı-na karşı gel-diğ-i bir dönem ol-ur.
++ 子供|こども|çocuk
++ 親|おや|ebeveyn, anne baba
++ 逆らう|さからう|karşı gelmek, itaat etmemek
++ 時期|じき|dönem, zaman
+8 本{ほん}や資料{しりょう}はきちんと整理{せいり}しておかないと、必要{ひつよう}な時{とき}にすぐに使{つか}えない。
+= Kitap-lar-ı ve belge-ler-i düzgünce düzenle-me-zsen, gerek-tiğ-i zaman hemen kullan-a-maz-sın.
++ 本|ほん|kitap
++ 資料|しりょう|belge, kaynak, malzeme
++ 整理|せいり|düzenleme, toparlama
++ 必要|ひつよう|gerekli
++ 時|とき|zaman
++ 使う|つかう|kullanmak|使え
+9 官僚{かんりょう}として仕事{しごと}をするためには、事務{じむ}能力{のうりょく}も大切{たいせつ}だが、いろいろな人{ひと}の意見{いけん}を調整{ちょうせい}して一{ひと}つにまとめることも上手{じょうず}にできなければならない。
+= Bürokrat olarak çalış-mak için büro iş-ler-i-ndeki yetenek de önemli ama, farklı insan-lar-ın görüş-ler-i-ni uzlaştır-ıp bir-e toplama-yı da iyi becer-ebil-mek gerek-ir.
++ 官僚|かんりょう|bürokrat
++ 仕事|しごと|iş
++ 事務|じむ|büro işi, idari iş
++ 能力|のうりょく|yetenek
++ 大切|たいせつ|önemli
++ 人|ひと|insan, kişi
++ 意見|いけん|görüş, fikir
++ 調整|ちょうせい|ayarlama, uzlaştırma
++ 一つ|ひとつ|bir (tane)
++ 上手|じょうず|becerikli, iyi
+10 オイルショックの時{とき}はみんな一生懸命{いっしょうけんめい}省{しょう}エネルギーに気{き}をつけたが、最近{さいきん}は気{き}にしなくなった。
+= Petrol kriz-i sıra-sı-nda herkes canla başla enerji tasarruf-u-na dikkat et-ti ama, son zaman-lar-da kimse umursa-mı-yor.
++ 時|とき|zaman
++ 一生懸命|いっしょうけんめい|var gücüyle, canla başla
++ 省エネルギー|しょうエネルギー|enerji tasarrufu
++ 気をつける|きをつける|dikkat etmek|気をつけ
++ 最近|さいきん|son zamanlarda
++ 気にする|きにする|önemsemek, kafaya takmak|気にし
+11 過去{かこ}の過{あやま}ちを反省{はんせい}し、二度{にど}とあのような過{あやま}ちを繰{く}り返{かえ}さないと心{こころ}に決{き}める。
+= Geçmiş-teki hata-lar-ım üzerine düşün-üp, bir daha öyle hata-lar-ı tekrarla-ma-ma-ya karar ver-iyor-um.
++ 過去|かこ|geçmiş
++ 過ち|あやまち|hata, kusur|過ち
++ 反省|はんせい|kendini sorgulama, pişmanlıkla düşünme
++ 二度と|にどと|bir daha (asla)
++ 繰り返す|くりかえす|tekrarlamak|繰り返さ
++ 心|こころ|kalp, gönül
++ 決める|きめる|karar vermek|決める
+12 首脳{しゅのう}会談{かいだん}の後{あと}、首相{しゅしょう}は短{みじか}い談話{だんわ}を発表{はっぴょう}した。
+= Zirve görüşme-si-nin ardından başbakan kısa bir açıklama yap-tı.
++ 首脳会談|しゅのうかいだん|zirve görüşmesi
++ 後|あと|sonra
++ 首相|しゅしょう|başbakan
++ 短い|みじかい|kısa
++ 談話|だんわ|açıklama, demeç
++ 発表|はっぴょう|duyuru, açıklama
+13 昨日{きのう}の夜{よる}テレビで有名{ゆうめい}な作家{さっか}と有名{ゆうめい}な画家{がか}の対談{たいだん}があった。
+= Dün gece televizyon-da ünlü bir yazar ile ünlü bir ressam-ın söyleşi-si var-dı.
++ 昨日|きのう|dün
++ 夜|よる|gece
++ 有名|ゆうめい|ünlü
++ 作家|さっか|yazar
++ 画家|がか|ressam
++ 対談|たいだん|söyleşi, karşılıklı konuşma
+14 「お元気{げんき}ですか。私{わたし}の方{ほう}は相変{あいか}わらず忙{いそが}しい毎日{まいにち}を過{す}ごしています。」（手紙{てがみ}）
+= "Nasıl-sın? Ben her zamanki gibi yoğun gün-ler geçir-iyor-um." (mektup)
++ 元気|げんき|sağlıklı, iyi
++ 私|わたし|ben
++ 方|ほう|taraf (私の方は: bana gelince)
++ 相変わらず|あいかわらず|her zamanki gibi
++ 忙しい|いそがしい|meşgul, yoğun
++ 毎日|まいにち|her gün
++ 過ごす|すごす|(zaman) geçirmek|過ごし
++ 手紙|てがみ|mektup
+15 A：「日本{にほん}」というと、何{なに}を連想{れんそう}しますか。B：富士山{ふじさん}。
+= A: "Japonya" de-yince akl-ın-a ne gel-ir? B: Fuji Dağ-ı.
++ 日本|にほん|Japonya
++ 何|なに|ne
++ 連想|れんそう|çağrışım
++ 富士山|ふじさん|Fuji Dağı
+16 毎日{まいにち}同{おな}じ人{ひと}に会{あ}って、同{おな}じような仕事{しごと}をしていると、発想{はっそう}が乏{とぼ}しくなる。
+= Her gün aynı insan-lar-la görüş-üp aynı tür iş-i yap-ınca, fikir üret-me yeteneğ-i zayıfla-r.
++ 毎日|まいにち|her gün
++ 同じ|おなじ|aynı
++ 人|ひと|insan, kişi
++ 会う|あう|görüşmek, buluşmak|会っ
++ 仕事|しごと|iş
++ 発想|はっそう|fikir üretme, buluş
++ 乏しい|とぼしい|kıt, yetersiz|乏しく
+17 国家{こっか}元首{げんしゅ}は、国王{こくおう}の場合{ばあい}もあるし大統領{だいとうりょう}の場合{ばあい}もある。
+= Devlet başkan-ı bazen kral, bazen de cumhurbaşkan-ı ol-ur.
++ 国家元首|こっかげんしゅ|devlet başkanı
++ 国王|こくおう|kral
++ 場合|ばあい|durum
++ 大統領|だいとうりょう|cumhurbaşkanı
+18 昨日{きのう}の夜{よる}、変{へん}なふうに寝{ね}てしまったようで首{くび}が痛{いた}い。
+= Dün gece galiba ters yat-mış-ım, boyn-um ağrı-yor.
++ 昨日|きのう|dün
++ 夜|よる|gece
++ 変|へん|tuhaf, garip
++ 寝る|ねる|uyumak, yatmak|寝
++ 首|くび|boyun
++ 痛い|いたい|ağrıyan, acıyan
+19 テニスをして手首{てくび}を痛{いた}めてしまったので当分{とうぶん}テニスもバドミントンもできそうにない。
+= Tenis oyna-yıp bilek-im-i incit-tiğ-im için bir süre ne tenis ne de badminton oyna-yabil-ecek gibi-yim.
++ 手首|てくび|bilek
++ 痛める|いためる|incitmek, sakatlamak|痛め
++ 当分|とうぶん|bir süre, şimdilik
+20 現在{げんざい}の東京{とうきょう}の文化{ぶんか}は東京{とうきょう}出身{しゅっしん}の人達{ひとたち}というよりも地方{ちほう}出身{しゅっしん}の人達{ひとたち}が作{つく}ったものである。
+= Bugünkü Tokyo kültür-ü-nü Tokyo-lu-lar-dan çok taşra-dan gel-en insan-lar yarat-mış-tır.
++ 現在|げんざい|şimdiki, bugünkü
++ 東京|とうきょう|Tokyo
++ 文化|ぶんか|kültür
++ 出身|しゅっしん|-li, memleketi, mezunu
++ 人達|ひとたち|insanlar
++ 地方|ちほう|taşra, bölge
++ 作る|つくる|yapmak, yaratmak|作っ
+21 当時{とうじ}の日本{にほん}は厳{きび}しい身分{みぶん}社会{しゃかい}で、農民{のうみん}に生{う}まれた者{もの}は一生{いっしょう}農民{のうみん}のままだった。
+= O zaman-ki Japonya katı bir sınıf toplum-u-ydu, çiftçi ol-arak doğ-an kişi ömür boyu çiftçi kal-ır-dı.
++ 当時|とうじ|o zaman, o dönem
++ 日本|にほん|Japonya
++ 厳しい|きびしい|sert, katı
++ 身分|みぶん|toplumsal statü, sınıf
++ 社会|しゃかい|toplum
++ 農民|のうみん|çiftçi, köylü
++ 生まれる|うまれる|doğmak|生まれ
++ 者|もの|kişi
++ 一生|いっしょう|ömür boyu
+22 人間{にんげん}は顔{かお}じゃない。中身{なかみ}が勝負{しょうぶ}です。
+= İnsan yüz-den ibaret değil-dir. Asıl önemli ol-an iç-i-dir.
++ 人間|にんげん|insan
++ 顔|かお|yüz
++ 中身|なかみ|içerik, iç (insanın özü)
++ 勝負|しょうぶ|kazanıp kaybetme; belirleyici olan

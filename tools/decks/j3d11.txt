@@ -1,0 +1,143 @@
+@ j3d11 N3 · 11
+// 3S
+1 それから、ノートと封筒{ふうとう}、あれ、封筒{ふうとう}はまだけっこう残{のこ}ってたようだけど。
+= Bir de defter ve zarf… Aa, zarf-tan daha epey kal-mış gibi-ydi.
++ 封筒|ふうとう|zarf
++ 残る|のこる|kalmak, artmak|残っ
+// 3G
+2 東京{とうきょう}に来{き}て、電車{でんしゃ}を使{つか}う人{ひと}がとても多{おお}いのにびっくりしました。
+= Tokyo'ya gel-ince tren kullan-an insan-lar-ın çok fazla ol-ma-sı-na şaşır-dı-m.
++ 東京|とうきょう|Tokyo
++ 電車|でんしゃ|tren
++ 使う|つかう|kullanmak
++ 多い|おおい|çok
+// 3G1
+3 「山下{やました}さん、来{き}ませんね。携帯{けいたい}に電話{でんわ}をしても出{で}ないし、どうしますか。」「これ以上{いじょう}待{ま}つと私{わたし}たちも間{ま}に合{あ}わないから、先{さき}に行{い}ってしまいましょうか。」
+= "Yamashita-san gel-me-di. Cep-i-ni ara-sa-m da aç-mı-yor; ne yap-alım?" "Daha fazla bekle-r-sek biz de yetiş-e-me-yeceğ-iz; önden gid-i-ver-elim mi?"
++ 山下|やました|Yamashita (soyadı)
++ 携帯|けいたい|cep telefonu
++ 電話|でんわ|telefon
++ 出る|でる|(telefona) çıkmak|出
++ 以上|いじょう|daha fazla
++ 待つ|まつ|beklemek
++ 間に合う|まにあう|yetişmek|間に合わ
++ 先に|さきに|önden, önce
+// 3R1
+4 しかし、いつどこにいても電話{でんわ}に出{で}なければいけない気{き}がして、それが嫌{いや}で持{も}つのをやめてしまったのだ。
+= Ama ne zaman nere-de olursa olsun telefon-a cevap ver-mek zorunda-ymış gibi hissed-iyor-du-m; bu-ndan hoşlan-ma-dığ-ım için taşı-mak-tan vazgeç-ti-m.
++ 気がする|きがする|… gibi gelmek|気がし
++ 嫌|いや|hoşa gitmeyen
++ 持つ|もつ|taşımak, sahip olmak
+// 3R
+5 支店{してん}で難{むずか}しい問題{もんだい}が発生{はっせい}し、広島{ひろしま}に出張{しゅっちょう}することになった。
+= Şube-de zor bir sorun çık-tı ve Hiroşima'ya iş seyahati-ne git-mem gerek-ti.
++ 支店|してん|şube
++ 難しい|むずかしい|zor
++ 問題|もんだい|sorun
++ 発生|はっせい|ortaya çıkma
++ 広島|ひろしま|Hiroşima
++ 出張|しゅっちょう|iş seyahati
+// 3S
+6 あれ？リビングのエアコンは消{け}したよね。
+= Aa? Salon-daki klima-yı kapat-tı-n, değil mi?
++ 消す|けす|kapatmak, söndürmek|消し
+// 3V
+7 この計算{けいさん}は複雑{ふくざつ}なので、コンピューターを使{つか}っても時間{じかん}がかかる。
+= Bu hesap karmaşık ol-duğ-u için bilgisayar kullan-sa-k da zaman al-ır.
++ 計算|けいさん|hesap, hesaplama
++ 複雑|ふくざつ|karmaşık
++ 時間|じかん|zaman
+// 3V1
+8 高田{たかだ}さんが引{ひ}っ越{こ}すといううわさを聞{き}いたが、本当{ほんとう}かどうか気{き}になる。
+= Takada-san-ın taşın-acağ-ı-na dair bir söylenti duy-du-m ama doğru mu değil mi merak ed-iyor-um.
++ 高田|たかだ|Takada (soyadı)
++ 引っ越す|ひっこす|taşınmak
++ 聞く|きく|duymak|聞い
++ 本当|ほんとう|gerçek
++ 気になる|きになる|merak etmek, aklına takılmak
+// 3S1
+9 あ、申{もう}し訳{わけ}ありません。明日{あした}は定休日{ていきゅうび}なので。
+= Ah, çok özür dile-r-im. Yarın düzenli tatil gün-ümüz.
++ 申し訳ない|もうしわけない|özür dilerim (resmî)|申し訳
++ 明日|あした|yarın
++ 定休日|ていきゅうび|düzenli kapalı gün
+// 3S
+10 一日{いちにち}に五{いつ}つぐらいの村{むら}に行{い}きます。
+= Bir gün-de beş kadar köy-e gid-iyor-um.
++ 一日|いちにち|bir gün
++ 五つ|いつつ|beş (tane)
++ 村|むら|köy
+// 3S
+11 赤{あか}ちゃんが生{う}まれると、着替{きが}えとかタオルとかいろいろ持{も}ち歩{ある}くものが多{おお}くなるでしょ。
+= Bebek doğ-unca yedek giysi, havlu falan, yanında taşı-n-acak şey-ler çoğal-ır ya.
++ 赤ちゃん|あかちゃん|bebek
++ 生まれる|うまれる|doğmak|生まれる
++ 着替え|きがえ|yedek giysi
++ 持ち歩く|もちあるく|yanında taşımak
+// 3V1
+12 水{みず}の表面{ひょうめん}がかがやいています。
+= Su-yun yüzey-i parıl parıl parla-yor.
++ 水|みず|su
++ 表面|ひょうめん|yüzey
+// 3R1
+13 それが面白{おもしろ}くない本{ほん}だったときは、つまらない本{ほん}のために二度{にど}もお金{かね}を払{はら}ったことが悔{くや}しくなります。
+= O, ilginç olmayan bir kitap-sa, sıkıcı bir kitap için iki kez para öde-miş ol-mak-tan dolayı hayıflan-ır-ım.
++ 面白い|おもしろい|ilginç|面白く
++ 本|ほん|kitap
++ 二度|にど|iki kez
++ お金|おかね|para
++ 払う|はらう|ödemek|払っ
++ 悔しい|くやしい|hayıflandırıcı|悔しく
+// 3V1
+14 父{ちち}から借{か}りた本{ほん}をなくしてしまったので謝{あやま}ったら、父{ちち}はすぐに許{ゆる}してくれた。
+= Baba-m-dan ödünç al-dığ-ım kitab-ı kaybet-ti-ğ-im için özür dile-yince baba-m hemen affet-ti.
++ 父|ちち|(kendi) baba
++ 借りる|かりる|ödünç almak|借り
++ 謝る|あやまる|özür dilemek|謝っ
++ 許す|ゆるす|affetmek|許し
+// 3G
+15 「明{あか}るい色{いろ}のシャツが欲{ほ}しいんだけど……。」「だったら、これなんかどう？山田{やまだ}さんにすごく似合{にあ}うと思{おも}うよ。」
+= "Açık renk bir gömlek isti-yor-um ama…" "O zaman bu-na ne dersin? Sana çok yakış-ır bence, Yamada-san."
++ 明るい|あかるい|açık (renk), aydınlık
++ 色|いろ|renk
++ 欲しい|ほしい|istenen
++ 山田|やまだ|Yamada (soyadı)
++ 似合う|にあう|yakışmak
++ 思う|おもう|düşünmek
+// 3S
+16 「あれ、雨{あめ}ですか。そんなに濡{ぬ}れちゃって。」「急{きゅう}に降{ふ}ってきたんです。」
+= "Aa, yağmur mu yağ-ıyor? Ne kadar ıslan-mış-sın." "Birden yağ-ma-ya başla-dı."
++ 雨|あめ|yağmur
++ 濡れる|ぬれる|ıslanmak|濡れ
++ 急に|きゅうに|birden
++ 降る|ふる|yağmak|降っ
+// 3V
+17 全員{ぜんいん}が自分{じぶん}の意見{いけん}を主張{しゅちょう}したので、会議{かいぎ}がなかなか終{お}わらなかった。
+= Herkes kendi görüş-ü-nde ısrar et-tiğ-i için toplantı bir türlü bit-me-di.
++ 全員|ぜんいん|herkes
++ 自分|じぶん|kendi
++ 意見|いけん|görüş, fikir
++ 主張|しゅちょう|savunma, iddia
++ 会議|かいぎ|toplantı
++ 終わる|おわる|bitmek|終わら
+// 3V
+18 セミナーに参加{さんか}したい人{ひと}は、申込書{もうしこみしょ}に住所{じゅうしょ}、氏名{しめい}、希望日{きぼうび}を書{か}いてください。
+= Seminer-e katıl-mak iste-yen-ler başvuru form-u-na adres, ad soyad ve iste-diğ-i gün-ü yaz-sın.
++ 参加|さんか|katılım
++ 申込書|もうしこみしょ|başvuru formu
++ 住所|じゅうしょ|adres
++ 氏名|しめい|ad soyad
++ 希望日|きぼうび|istenen gün
++ 書く|かく|yazmak|書い
+// 3R
+19 では、大人{おとな}になった今{いま}はどうでしょう。
+= Peki, yetişkin ol-duğ-unuz şimdi nasıl?
++ 大人|おとな|yetişkin
+// 3G
+20 「今度{こんど}のさよならパーティーで、みんなで歌{うた}う歌{うた}は、これでいいですか。」「すみません。この歌{うた}は好{す}きなんですが、少{すこ}しむずかしいですからほかのにしてほしいです。」
+= "Bir dahaki veda parti-si-nde hep birlikte söyle-yeceğ-imiz şarkı bu olsun mu?" "Kusura bakma-yın. Bu şarkı-yı sev-iyor-um ama biraz zor, başka bir-i ol-sun isti-yor-um."
++ 今度|こんど|bir dahaki
++ 歌う|うたう|şarkı söylemek
++ 歌|うた|şarkı|歌#2
++ 好き|すき|sevilen
++ 少し|すこし|biraz

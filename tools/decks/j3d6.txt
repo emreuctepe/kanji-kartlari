@@ -1,0 +1,142 @@
+@ j3d6 N3 · 6
+// 3R
+1 記念品{きねんひん}としてネクタイを贈{おく}りたいと思{おも}います。
+= Hatıra hediye-si olarak kravat hediye et-mek isti-yor-uz.
++ 記念品|きねんひん|hatıra hediyesi
++ 贈る|おくる|hediye etmek|贈り
++ 思う|おもう|düşünmek|思い
+// 3G
+2 「すみません、山田{やまだ}さんはどこですか。」「山田{やまだ}さんは会議中{かいぎちゅう}ですが、会議{かいぎ}は11時半{じはん}までには終{お}わると思{おも}いますよ。」
+= "Affedersiniz, Yamada-san nere-de?" "Yamada-san toplantı-da ama toplantı 11.30'a kadar bit-er herhalde."
++ 山田|やまだ|Yamada (soyadı)
++ 会議中|かいぎちゅう|toplantıda
++ 会議|かいぎ|toplantı|会議#2
++ 半|はん|buçuk
++ 終わる|おわる|bitmek|終わる
+// 3S
+3 温泉{おんせん}に入{はい}れば疲{つか}れが取{と}れると思{おも}ってたんだけど、僕{ぼく}はずっと運転{うんてん}だったからね。
+= Kaplıca-ya gir-ince yorgunluk geç-er sanı-yor-du-m ama ben hep araba kullan-dı-m.
++ 温泉|おんせん|kaplıca
++ 入る|はいる|girmek|入れ
++ 疲れ|つかれ|yorgunluk
++ 取れる|とれる|geçmek, gitmek (yorgunluk)|取れる
++ 僕|ぼく|ben (erkek)
++ 運転|うんてん|araba kullanma
+// 3V
+4 頭{あたま}が痛{いた}いので、薬{くすり}を飲{の}んだ。
+= Baş-ım ağrı-dığ-ı için ilaç iç-ti-m.
++ 頭|あたま|baş, kafa
++ 痛い|いたい|ağrıyan
++ 薬|くすり|ilaç
++ 飲む|のむ|içmek|飲ん
+// 3G1
+5 ところが、ある冬{ふゆ}の寒{さむ}い朝{あさ}、日本人{にほんじん}の友達{ともだち}に会{あ}ったとき、「おはよう。」の後{あと}で自然{しぜん}に「寒{さむ}いね。」と言{い}ってしまいました。
+= Ama bir kış sabah-ı soğuk-ta Japon bir arkadaş-ım-la karşılaş-tığ-ım-da "Günaydın"-dan sonra kendiliğ-im-den "Soğuk, değil mi?" de-yi-ver-di-m.
++ 冬|ふゆ|kış
++ 寒い|さむい|soğuk
++ 朝|あさ|sabah
++ 日本人|にほんじん|Japon
++ 友達|ともだち|arkadaş
++ 会う|あう|karşılaşmak|会っ
++ 後|あと|sonra
++ 自然|しぜん|doğal; kendiliğinden
+// 3S
+6 やっぱり、そんな時間{じかん}もないし。鈴木{すずき}さんがよさそうな場所{ばしょ}を決{き}めてください。
+= Düşündüm de, o kadar vakit de yok. Suzuki-san siz uygun görünen bir yer seç-in.
++ 時間|じかん|zaman, vakit
++ 鈴木|すずき|Suzuki (soyadı)
++ 場所|ばしょ|yer
++ 決める|きめる|belirlemek, seçmek|決め
+// 3S1
+7 店{みせ}がオープンしてやっと1か月{げつ}経{た}ったけど、何{なに}か気{き}づいたことある？
+= Dükkân açıl-alı nihayet bir ay ol-du; fark ett-iğ-in bir şey var mı?
++ 店|みせ|dükkân, restoran
++ 月|げつ|ay (süre)|月
++ 経つ|たつ|(zaman) geçmek|経っ
++ 気づく|きづく|fark etmek|気づい
+// 3V
+8 試験{しけん}の成績{せいせき}が発表{はっぴょう}された。
+= Sınav sonuç-lar-ı açıkla-n-dı.
++ 試験|しけん|sınav
++ 成績|せいせき|not, başarı derecesi
++ 発表|はっぴょう|açıklama, ilan
+// 3R
+9 ぶらぶら歩{ある}いていると、どこからか花{はな}のいいにおいがしてきました。
+= Aylak aylak yürü-rken bir yer-den güzel bir çiçek koku-su gel-di.
++ 歩く|あるく|yürümek|歩い
++ 花|はな|çiçek
+// 3S
+10 友達{ともだち}と食事{しょくじ}をしています。しょうゆを使{つか}いたいです。「しょうゆ、取{と}ってくれない？」
+= Arkadaş-ın-la yemek yi-yor-sun. Soya sos-u kullan-mak isti-yor-sun. "Soya sos-u-nu uzat-ır mı-sın?"
++ 食事|しょくじ|yemek (yeme)
++ 使う|つかう|kullanmak|使い
++ 取る|とる|almak; uzatmak|取っ
+// 3S1
+11 こちらのお店{みせ}には、日常{にちじょう}使{つか}うものからパソコンのキーボードなどの電気{でんき}製品{せいひん}、ギターなどの楽器{がっき}まであるんですよ。
+= Bu dükkân-da gündelik kullan-ıl-an eşya-lar-dan bilgisayar klavye-si gibi elektrikli ürün-ler-e, gitar gibi çalgı-lar-a kadar her şey var.
++ 日常|にちじょう|gündelik
++ 電気製品|でんきせいひん|elektrikli ürün
++ 楽器|がっき|müzik aleti, çalgı
+// 3R
+12 これからも日本{にほん}の町{まち}は発展{はってん}していくだろうが、それが子{こ}どもに与{あた}える影響{えいきょう}も忘{わす}れてはいけない。
+= Bundan sonra da Japon şehir-ler-i gelişme-ye devam ed-ecek-tir ama bu-nun çocuk-lar üzerinde-ki etki-si-ni de unut-ma-mak gerek.
++ 町|まち|kasaba, şehir
++ 発展|はってん|gelişme
++ 子供|こども|çocuk|子ども
++ 与える|あたえる|vermek|与える
++ 影響|えいきょう|etki
++ 忘れる|わすれる|unutmak|忘れ
+// 3S1
+13 この前{まえ}一度{いちど}、「インターネットで会話{かいわ}のレッスン」っていうの受{う}けてみたんだけど、日本語{にほんご}の説明{せつめい}少{すく}なくて困{こま}ったんだよ。
+= Geçen-ler-de bir kez "İnternet-ten konuşma ders-i" denen şey-i dene-di-m ama Japonca açıklama az-dı, zor-da kal-dı-m.
++ 一度|いちど|bir kez
++ 会話|かいわ|konuşma, sohbet
++ 受ける|うける|almak (ders, sınav)|受け
++ 日本語|にほんご|Japonca
++ 説明|せつめい|açıklama
++ 少ない|すくない|az|少なく
++ 困る|こまる|zor durumda kalmak|困っ
+// 3R
+14 旅行社{りょこうしゃ}で直接{ちょくせつ}お支払{しはら}いされる場合{ばあい}、出発{しゅっぱつ}の3日{か}前{まえ}までにお願{ねが}いします。
+= Seyahat acenta-sı-nda doğrudan öde-yecek-se-niz, kalkış-tan 3 gün önce-si-ne kadar öde-me-niz rica olun-ur.
++ 旅行社|りょこうしゃ|seyahat acentası
++ 直接|ちょくせつ|doğrudan
++ 支払い|しはらい|ödeme|支払い
++ 場合|ばあい|durum, hâl
++ 出発|しゅっぱつ|kalkış, hareket
++ 願う|ねがう|rica etmek|願い
+// 3V1
+15 この豆{まめ}はスープに使{つか}うといいですよ。
+= Bu fasulye-yi çorba-da kullan-ır-sa-n iyi olur.
++ 豆|まめ|fasulye, bakla
+// 3S1
+16 作{つく}るのは嫌{きら}いじゃないんだ。でも、一人{ひとり}だと。
+= Yemek yap-mak-tan hoşlan-ma-dığ-ım-dan değil. Ama tek başına ol-unca…
++ 作る|つくる|yapmak
++ 嫌い|きらい|sevmeyen, hoşlanmayan
++ 一人|ひとり|tek başına
+// 3R
+17 それは、田舎{いなか}の、広{ひろ}い庭{にわ}がある家{いえ}でした。
+= O, taşra-da, geniş bir bahçe-si ol-an bir ev-di.
++ 田舎|いなか|taşra, kırsal
++ 広い|ひろい|geniş
++ 庭|にわ|bahçe
++ 家|いえ|ev
+// 3V1
+18 パソコンの前{まえ}でずっと同{おな}じ姿勢{しせい}でいたので、体{からだ}が痛{いた}くなった。
+= Bilgisayar-ın önü-nde hep aynı duruş-ta kal-dığ-ım için vücud-um ağrı-dı.
++ 同じ|おなじ|aynı
++ 姿勢|しせい|duruş, poz
++ 体|からだ|vücut
+// 3V
+19 実験{じっけん}がうまくいかなかったので、もう一度{いちど}やった。
+= Deney iyi git-me-diğ-i için bir kez daha yap-tı-m.
++ 実験|じっけん|deney
+// 3S1
+20 あの広告{こうこく}で見{み}てた掃除機{そうじき}、値段{ねだん}もそんなに高{たか}くなかったし、もうそれを買{か}おうって決{き}めてたんだけど。
+= O reklam-da gör-düğ-üm elektrik süpürge-si-nin fiyat-ı da o kadar yüksek değil-di, onu al-ma-ya karar ver-miş-ti-m bile.
++ 広告|こうこく|reklam, ilan
++ 掃除機|そうじき|elektrik süpürgesi
++ 値段|ねだん|fiyat
++ 高い|たかい|pahalı|高く
++ 買う|かう|satın almak|買お

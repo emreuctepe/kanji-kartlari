@@ -1,0 +1,165 @@
+@ 25 第25回
+1 地位{ちい}が高{たか}くなれば、その分{ぶん}給料{きゅうりょう}も上{あ}がる。
+= Mevki yüksel-dikçe, o oran-da maaş da art-ar.
++ 地位|ちい|mevki, statü
++ 高い|たかい|yüksek|高く
++ 分|ぶん|pay, oran (その分: o oranda)
++ 給料|きゅうりょう|maaş
++ 上がる|あがる|yükselmek, artmak|上がる
+2 海外{かいがい}旅行{りょこう}をする時{とき}、パスポートは必{かなら}ず必要{ひつよう}だが、ビザは必{かなら}ずしも必要{ひつよう}ではない。
+= Yurt dışı-na seyahat ed-er-ken pasaport mutlaka gerekli ama, vize her zaman gerekli değil.
++ 海外旅行|かいがいりょこう|yurt dışı seyahati
++ 時|とき|zaman, -ken
++ 必ず|かならず|mutlaka
++ 必要|ひつよう|gerekli
++ 必ずしも|かならずしも|her zaman (değil), illa ki (değil)
+3 台風{たいふう}10号{ごう}の現在{げんざい}の位置{いち}は、伊豆{いず}半島{はんとう}の南{みなみ}100キロの海上{かいじょう}です。
+= 10 numara-lı tayfun-un şu anki konum-u, İzu Yarımada-sı-nın 100 kilometre güney-i-ndeki deniz-in üzeri-dir.
++ 台風|たいふう|tayfun
++ 号|ごう|numara
++ 現在|げんざい|şu an, şimdiki
++ 位置|いち|konum, yer
++ 伊豆半島|いずはんとう|İzu Yarımadası
++ 南|みなみ|güney
++ 海上|かいじょう|deniz üstü, denizde
+4 先生{せんせい}のお供{とも}をして、学会{がっかい}に行{い}った。
+= Hoca-m-a eşlik ed-ip bilimsel kongre-ye git-ti-m.
++ 先生|せんせい|öğretmen, hoca
++ お供|おとも|eşlik etme, refakat
++ 学会|がっかい|bilimsel kongre, akademik dernek
++ 行く|いく|gitmek|行っ
+5 彼{かれ}の自供{じきょう}はどうも信{しん}じられない。
+= O-nun itiraf-ı-na nedense inan-a-mı-yor-um.
++ 彼|かれ|o (erkek)
++ 自供|じきょう|itiraf (suçlunun)
++ 信じる|しんじる|inanmak|信じ
+6 彼{かれ}と私{わたし}の共通点{きょうつうてん}は、気{き}が長{なが}いことだ。
+= O-nunla ben-im ortak nokta-mız sabırlı ol-ma-mız.
++ 彼|かれ|o (erkek)
++ 私|わたし|ben
++ 共通点|きょうつうてん|ortak nokta
++ 気が長い|きがながい|sabırlı|気が長い
+7 学生{がくせい}と共{とも}に学{まな}ぶという気持{きも}ちを持{も}っている先生{せんせい}は、どんどん成長{せいちょう}していきます。
+= Öğrenci-ler-le birlikte öğren-me anlayış-ı-na sahip öğretmen-ler gittikçe gelişir.
++ 学生|がくせい|öğrenci
++ 共に|ともに|birlikte
++ 学ぶ|まなぶ|öğrenmek
++ 気持ち|きもち|duygu, anlayış
++ 持つ|もつ|sahip olmak|持っ
++ 先生|せんせい|öğretmen
++ 成長|せいちょう|büyüme, gelişme
+8 時代{じだい}の移{うつ}り変{か}わりとともに、男性{だんせい}と女性{じょせい}の役割{やくわり}も変化{へんか}している。しかしながら、性{せい}による役割{やくわり}の違{ちが}いというのは、そもそもどういうことなのだろう。
+= Çağ-ın değiş-me-si-yle birlikte erkek ve kadın-ın rol-ler-i de değiş-iyor. Ancak cinsiyet-e göre rol farkı aslında ne demek-tir acaba?
++ 時代|じだい|çağ, dönem
++ 移り変わり|うつりかわり|değişim, geçiş
++ 男性|だんせい|erkek
++ 女性|じょせい|kadın
++ 役割|やくわり|rol, görev
++ 変化|へんか|değişim
++ 性|せい|cinsiyet|性に
++ 違い|ちがい|fark
+9 このレストランでは夜{よる}でも3,000円{えん}以下{いか}で食事{しょくじ}ができます。
+= Bu restoran-da akşam bile 3.000 yen ve altı-na yemek yi-ye-bil-ir-siniz.
++ 夜|よる|gece, akşam
++ 円|えん|yen
++ 以下|いか|-den az, ve altı
++ 食事|しょくじ|yemek
+10 生{なま}ものですので、10日{か}以内{いない}にお召{め}し上{あ}がりください。
+= Çiğ (taze) bir ürün ol-duğ-u için lütfen 10 gün içinde tüket-in.
++ 生もの|なまもの|çiğ yiyecek, bozulabilir gıda
++ 日|か|gün (sayaç)
++ 以内|いない|içinde, -den fazla olmamak üzere
++ 召し上がる|めしあがる|yemek (saygı dili)|召し上がり
+11 以前{いぜん}はたばこを毎日{まいにち}40本{ぽん}以上{いじょう}吸{す}っていましたが、今{いま}は10本{ぽん}以下{いか}です。
+= Eskiden her gün 40-tan fazla sigara iç-er-di-m, şimdi 10 ve altı.
++ 以前|いぜん|eskiden
++ 毎日|まいにち|her gün
++ 本|ほん|(uzun nesneler için sayaç)|本
++ 以上|いじょう|-den fazla, ve üstü
++ 吸う|すう|(sigara) içmek|吸っ
++ 今|いま|şimdi
++ 以下|いか|-den az, ve altı
+12 日本{にほん}の履歴書{りれきしょ}には性別{せいべつ}を書{か}く欄{らん}がある。
+= Japon özgeçmiş-ler-i-nde cinsiyet-i yaz-acak bir bölme var.
++ 日本|にほん|Japonya
++ 履歴書|りれきしょ|özgeçmiş
++ 性別|せいべつ|cinsiyet
++ 書く|かく|yazmak|書く
++ 欄|らん|sütun, bölme (formda)
+13 人間{にんげん}の本性{ほんしょう}は善{ぜん}であると言{い}う人{ひと}もいるし、悪{あく}であると考{かんが}えている人{ひと}もいる。
+= İnsan-ın öz doğa-sı-nın iyi ol-duğ-u-nu söyle-yen-ler de var, kötü ol-duğ-u-nu düşün-en-ler de.
++ 人間|にんげん|insan
++ 本性|ほんしょう|öz doğa, asıl karakter
++ 善|ぜん|iyilik
++ 言う|いう|söylemek|言う
++ 人|ひと|insan, kişi|人も
++ 悪|あく|kötülük
++ 考える|かんがえる|düşünmek|考え
+14 海外{かいがい}旅行{りょこう}は楽{たの}しいのですが、言葉{ことば}ができないので不安{ふあん}な面{めん}もあります。
+= Yurt dışı seyahat-i eğlenceli ama, dil bil-me-diğ-im için endişe verici yan-lar-ı da var.
++ 海外旅行|かいがいりょこう|yurt dışı seyahati
++ 楽しい|たのしい|eğlenceli
++ 言葉|ことば|dil, kelime
++ 不安|ふあん|endişe, kaygı
++ 面|めん|yön, taraf
+15 説明{せつめい}が不十分{ふじゅうぶん}だったので、うまくできなかった。
+= Açıklama yetersiz ol-duğ-u için iyi yap-a-ma-dı-m.
++ 説明|せつめい|açıklama
++ 不十分|ふじゅうぶん|yetersiz
+16 日本{にほん}の子供{こども}たちはいい学校{がっこう}に入{はい}るために必死{ひっし}になって勉強{べんきょう}している。
+= Japon çocuk-lar-ı iyi bir okul-a gir-mek için var güç-ler-i-yle çalış-ıyor.
++ 日本|にほん|Japonya
++ 子供|こども|çocuk
++ 学校|がっこう|okul
++ 入る|はいる|girmek|入る
++ 必死|ひっし|çaresizce, var gücüyle (必死になる)
++ 勉強|べんきょう|ders çalışma
+17 （会社{かいしゃ}で）気楽{きらく}に話{はな}している時{とき}でも、重要{じゅうよう}なことは必{かなら}ずメモしています。
+= (Şirket-te) rahat rahat konuş-ur-ken bile önemli şey-ler-i mutlaka not al-ır-ım.
++ 会社|かいしゃ|şirket
++ 気楽|きらく|rahat, kaygısız
++ 話す|はなす|konuşmak|話し
++ 時|とき|zaman, -ken
++ 重要|じゅうよう|önemli
++ 必ず|かならず|mutlaka
+18 会議{かいぎ}の要点{ようてん}を10分{ぷん}くらいに要約{ようやく}して話{はな}してください。
+= Toplantı-nın ana nokta-lar-ı-nı 10 dakika kadar-a özetle-yip anlat-ın.
++ 会議|かいぎ|toplantı
++ 要点|ようてん|ana nokta, öz
++ 分|ふん|dakika|分
++ 要約|ようやく|özet
++ 話す|はなす|anlatmak, konuşmak|話し
+19 中国{ちゅうごく}の主要{しゅよう}な産業{さんぎょう}は農業{のうぎょう}です。
+= Çin-in başlıca sektör-ü tarım-dır.
++ 中国|ちゅうごく|Çin
++ 主要|しゅよう|başlıca, ana
++ 産業|さんぎょう|sanayi, sektör
++ 農業|のうぎょう|tarım
+20 この本{ほん}は定価{ていか}は1万円{まんえん}だが、今月{こんげつ}末{まつ}までは特別{とくべつ}価格{かかく}で9,000円{えん}だ。
+= Bu kitab-ın liste fiyat-ı 10.000 yen ama, bu ay-ın son-u-na kadar özel fiyat-la 9.000 yen.
++ 本|ほん|kitap
++ 定価|ていか|liste fiyatı, etiket fiyatı
++ 万円|まんえん|on bin yen
++ 今月|こんげつ|bu ay
++ 末|まつ|son, sonu
++ 特別|とくべつ|özel
++ 価格|かかく|fiyat
++ 円|えん|yen|円#2
+21 コストを計算{けいさん}して単価{たんか}を決{き}める。
+= Maliyet-i hesapla-yıp birim fiyat-ı belirle-r-iz.
++ 計算|けいさん|hesap
++ 単価|たんか|birim fiyat
++ 決める|きめる|belirlemek|決める
+22 あまり親{した}しくない人{ひと}から高価{こうか}な物{もの}をプレゼントされると困{こま}ってしまう。
+= Pek yakın ol-ma-dığ-ım birin-den pahalı bir şey hediye al-ınca zor durum-da kal-ır-ım.
++ 親しい|したしい|yakın, samimi|親しく
++ 人|ひと|insan, kişi
++ 高価|こうか|pahalı, değerli
++ 物|もの|şey, eşya
++ 困る|こまる|zor durumda kalmak|困っ
+23 この本{ほん}は一度{いちど}読{よ}んでみる価値{かち}はあります。
+= Bu kitap bir kez oku-n-ma-ya değ-er.
++ 本|ほん|kitap
++ 一度|いちど|bir kez
++ 読む|よむ|okumak|読ん
++ 価値|かち|değer

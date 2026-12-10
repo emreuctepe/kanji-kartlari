@@ -1,0 +1,152 @@
+@ j3d21 N3 · 21
+// 3S1
+1 「昨日{きのう}貸{か}してくれた本{ほん}、読{よ}み出{だ}したら止{と}まらなくなっちゃったよ。」「けっこうおもしろかったでしょう。」
+= "Dün ver-diğ-in kitab-ı oku-ma-ya başla-yınca bırak-a-ma-dı-m." "Epey ilginç-ti, değil mi?"
++ 昨日|きのう|dün
++ 貸す|かす|ödünç vermek|貸し
++ 本|ほん|kitap
++ 読み出す|よみだす|okumaya başlamak|読み出し
++ 止まる|とまる|durmak|止まら
+// 3S1
+2 このくらいなら大丈夫{だいじょうぶ}。読{よ}めるし。
+= Bu kadar-ı sorun değil. Okun-abil-iyor nasılsa.
++ 大丈夫|だいじょうぶ|sorun yok
++ 読む|よむ|okumak|読め
+// 3S1
+3 自分{じぶん}もその場所{ばしょ}に立{た}ちたいと思{おも}い、選手{せんしゅ}を育{そだ}てるのはもう少{すこ}し先{さき}でもいいと思{おも}ったんです。
+= Ben de o yer-de dur-mak iste-di-m; sporcu yetiştir-mek biraz daha sonra-ya kal-sa da olur diye düşün-dü-m.
++ 自分|じぶん|kendi
++ 場所|ばしょ|yer
++ 立つ|たつ|durmak, ayakta durmak|立ち
++ 選手|せんしゅ|sporcu
++ 育てる|そだてる|yetiştirmek
++ 少し|すこし|biraz
++ 先|さき|ileri, sonra
+// 3R
+4 雲{くも}が動物{どうぶつ}の形{かたち}に見{み}えたり、壁{かべ}のしみや汚{よご}れが顔{かお}に見{み}えたりしたことはありませんか。
+= Bulut-lar-ın hayvan şekl-i-nde, duvar-daki leke ve kir-ler-in yüz gibi görün-düğ-ü ol-ma-dı mı hiç?
++ 雲|くも|bulut
++ 動物|どうぶつ|hayvan
++ 形|かたち|şekil
++ 見える|みえる|görünmek|見え
++ 壁|かべ|duvar
++ 汚れ|よごれ|kir, leke
++ 顔|かお|yüz
+// 3S1
+5 準備{じゅんび}も終{お}わったし、発表{はっぴょう}を待{ま}つだけだね。
+= Hazırlık da bit-ti, sadece sunum-u bekle-mek kal-dı.
++ 準備|じゅんび|hazırlık
++ 終わる|おわる|bitmek|終わっ
++ 発表|はっぴょう|sunum
++ 待つ|まつ|beklemek
+// 3V1
+6 しばらく、きれいな波{なみ}を見{み}ていた。
+= Bir süre güzel dalga-lar-ı izle-di-m.
++ 波|なみ|dalga
+// 3S1
+7 でも、子供{こども}に正{ただ}しく分{わ}かってもらおうと、つい大人{おとな}に説明{せつめい}するときのように数学的{すうがくてき}な話{はなし}や専門的{せんもんてき}な話{はなし}をしていませんか。
+= Ama çocuğ-un doğru anla-ma-sı için, farkı-na var-ma-dan yetişkin-e açıkla-r gibi matematiksel ya da uzmanlık gerektiren şey-ler anlat-mı-yor mu-sunuz?
++ 子供|こども|çocuk
++ 正しい|ただしい|doğru|正しく
++ 分かる|わかる|anlamak|分かっ
++ 大人|おとな|yetişkin
++ 説明|せつめい|açıklama
++ 数学的|すうがくてき|matematiksel
++ 話|はなし|söz, anlatım
++ 専門的|せんもんてき|uzmanlık gerektiren, teknik
+// 3R1
+8 授業{じゅぎょう}を行{おこな}うかどうか10時{じ}にメールでお知{し}らせしますので、必{かなら}ず確認{かくにん}してください。
+= Ders-in yap-ıl-ıp yap-ıl-ma-yacağ-ı-nı saat 10'da e-posta ile bildir-eceğ-iz; mutlaka kontrol ed-in.
++ 授業|じゅぎょう|ders
++ 行う|おこなう|yapmak
++ 知らせる|しらせる|bildirmek|知らせ
++ 必ず|かならず|mutlaka
++ 確認|かくにん|kontrol
+// 3S1
+9 それから、もうすぐ荷物{にもつ}が届{とど}くことになってるから、受{う}け取{と}っといて。
+= Bir de az sonra bir paket gel-ecek, teslim al-ıver.
++ 荷物|にもつ|paket
++ 届く|とどく|gelmek, ulaşmak
++ 受け取る|うけとる|teslim almak|受け取っ
+// 3G1
+10 「ねえ、このトマト、もう食{た}べられる？赤{あか}くなっているよ。」「うん。そろそろ食{た}べてもよさそうだね。」
+= "Baksana, bu domates yen-ebil-ir mi artık? Kızar-mış." "Evet. Artık yen-ebil-ir gibi."
++ 食べる|たべる|yemek|食べ
++ 赤い|あかい|kırmızı|赤く
+// 3S1
+11 年{とし}を取{と}ってからの生活{せいかつ}のためにっていうのが、いちばん多{おお}くて、家{いえ}とか車{くるま}とか高価{こうか}な買{か}い物{もの}のためっていうのも多{おお}かったよ。
+= En çok "yaşlılık-taki yaşam için" deniyor, ev ya da araba gibi pahalı alışveriş-ler için di-yen-ler de çok-muş.
++ 年を取る|としをとる|yaşlanmak|年を取っ
++ 生活|せいかつ|yaşam
++ 多い|おおい|çok|多く
++ 家|いえ|ev
++ 車|くるま|araba
++ 高価|こうか|pahalı, değerli
++ 買い物|かいもの|alışveriş
+// 3S1
+12 何{なに}かすぐ食{た}べられるもの買{か}って帰{かえ}るから。それより、庭{にわ}の花{はな}に水{みず}やっといてもらえない？
+= Hemen yen-ebil-ecek bir şey al-ıp dön-er-im. O-ndan ziyade bahçe-deki çiçek-ler-e su ver-ir mi-sin?
++ 何か|なにか|bir şey
++ 買う|かう|satın almak|買っ
++ 帰る|かえる|dönmek
++ 庭|にわ|bahçe
++ 花|はな|çiçek
++ 水|みず|su
+// 3S1
+13 「トムさんは日本{にほん}に来{き}たばかりなのに、日本{にほん}のことよくご存{ぞん}じですね。」「来{く}る前{まえ}にいろいろ調{しら}べたんです。」
+= "Tom-san, Japonya'ya yeni gel-miş ol-ma-nız-a rağmen Japonya hakkında çok şey bil-iyor-sunuz." "Gel-me-den önce çok araştır-dı-m."
++ 日本|にほん|Japonya
++ ご存じ|ごぞんじ|bilmek (saygılı)
++ 前|まえ|önce
++ 調べる|しらべる|araştırmak|調べ
+// 3G1
+14 日本{にほん}へ来{き}て、多{おお}くの人{ひと}が天気{てんき}の話{はなし}をすることに気{き}がつきました。
+= Japonya'ya gel-ince birçok insan-ın hava-dan söz et-tiğ-i-ni fark et-ti-m.
++ 天気|てんき|hava
++ 気がつく|きがつく|fark etmek|気がつき
+// 3R1
+15 突然{とつぜん}の雨{あめ}で、傘{かさ}がなくて困{こま}ったり、慌{あわ}てて傘{かさ}を買{か}ったのにすぐ晴{は}れてしまった、という経験{けいけん}をした人{ひと}は多{おお}いだろう。
+= Ani yağmur-da şemsiye-siz zor-da kal-an ya da telaş-la şemsiye al-dık-tan hemen sonra hava-nın açıl-dığ-ı-nı yaşa-yan çok insan vardır.
++ 突然|とつぜん|ani, birden
++ 雨|あめ|yağmur
++ 傘|かさ|şemsiye
++ 困る|こまる|zor durumda kalmak|困っ
++ 慌てる|あわてる|telaşlanmak|慌て
++ 晴れる|はれる|(hava) açılmak|晴れ
++ 経験|けいけん|deneyim
+// 3R
+16 多{おお}くの人{ひと}が、大人{おとな}になると、そのように感{かん}じる「子{こ}どもの心{こころ}」をなくしてしまいます。
+= Çoğu insan yetişkin ol-unca öyle hisset-tir-en "çocuk kalb-i"-ni kaybed-er.
++ 多く|おおく|birçoğu
++ 感じる|かんじる|hissetmek
++ 心|こころ|kalp, gönül
+// 3R1
+17 それで、走{はし}り出{だ}してすぐにスピードを上{あ}げたり、前{まえ}の車{くるま}が遅{おそ}いときは追{お}い越{こ}したりしていた。
+= Bu yüzden hareket et-er etmez hız-ı art-tır-ır, ön-deki araç yavaş ol-unca da sollar-dı-k.
++ 走り出す|はしりだす|hareket etmek, yola koyulmak|走り出し
++ 上げる|あげる|artırmak, yükseltmek|上げ
++ 遅い|おそい|yavaş
++ 追い越す|おいこす|sollamak, geçmek|追い越し
+// 3S
+18 映画{えいが}のあと、食事{しょくじ}ごちそうするから。じゃ、また電話{でんわ}するよ。
+= Film-den sonra yemeğ-i ben ısmarla-r-ım. Neyse, yine ara-r-ım.
++ 映画|えいが|film
++ 食事|しょくじ|yemek
++ 電話|でんわ|telefon
+// 3S1
+19 私{わたし}も日本語{にほんご}を習{なら}ったとき、日本語{にほんご}だけで教{おそ}わったからきっと大丈夫{だいじょうぶ}。
+= Ben de Japonca öğren-ir-ken yalnızca Japonca-yla ders al-mış-tı-m; kesin sorun olmaz.
++ 日本語|にほんご|Japonca
++ 習う|ならう|öğrenmek|習っ
++ 教わる|おそわる|ders almak, öğrenmek|教わっ
+// 3R
+20 三日目{みっかめ}にやっと解決{かいけつ}でき、ほっとしてホテルに戻{もど}ったのだが、荷物{にもつ}を整理{せいり}したとき、間違{まちが}えて重要{じゅうよう}な書類{しょるい}を捨{す}ててしまった。
+= Üçüncü gün nihayet çöz-ebil-di-m ve rahatla-yıp otel-e dön-dü-m; ama eşya-lar-ı topar-lar-ken yanlışlıkla önemli belge-ler-i at-ıver-di-m.
++ 三日目|みっかめ|üçüncü gün
++ 解決|かいけつ|çözüm
++ 戻る|もどる|dönmek|戻っ
++ 整理|せいり|düzenleme
++ 間違える|まちがえる|yanılmak, hata yapmak|間違え
++ 重要|じゅうよう|önemli
++ 書類|しょるい|belge
++ 捨てる|すてる|atmak|捨て

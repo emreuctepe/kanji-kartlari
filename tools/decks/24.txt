@@ -1,0 +1,130 @@
+@ 24 第24回
+1 火事{かじ}の原因{げんいん}は、タバコの火{ひ}の消{け}し忘{わす}れだった。
+= Yangın-ın sebeb-i, sigara-nın söndür-ül-me-yi unut-ul-ma-sı-ydı.
++ 火事|かじ|yangın
++ 原因|げんいん|sebep, neden
++ 火|ひ|ateş
++ 消し忘れ|けしわすれ|söndürmeyi (kapatmayı) unutma
+2 ビールの原料{げんりょう}は麦{むぎ}だけではありません。その他{た}の原料{げんりょう}も使{つか}われます。
+= Bira-nın ham madde-si sadece arpa değil-dir. Diğer ham madde-ler de kullan-ıl-ır.
++ 原料|げんりょう|ham madde
++ 麦|むぎ|arpa, buğday
++ その他|そのた|diğer, öteki
++ 使う|つかう|kullanmak|使わ
+3 大学{だいがく}時代{じだい}には、経済{けいざい}の原理{げんり}もまだ分{わ}かっていないのに、英語{えいご}の経済{けいざい}の原書{げんしょ}を読{よ}まされた。
+= Üniversite yıllar-ım-da daha ekonomi-nin ilke-ler-i-ni bile anla-ma-mış-ken, bana İngilizce ekonomi kitap-lar-ı-nı aslı-ndan oku-t-tu-lar.
++ 大学|だいがく|üniversite
++ 時代|じだい|dönem, çağ
++ 経済|けいざい|ekonomi
++ 原理|げんり|ilke, prensip
++ 分かる|わかる|anlamak|分かっ
++ 英語|えいご|İngilizce
++ 原書|げんしょ|kitabın aslı, orijinal metin
++ 読む|よむ|okumak|読ま
+4 アメリカにはまだ農地{のうち}になっていない原野{げんや}がたくさんある。
+= Amerika-da henüz tarım arazi-si-ne dönüş-me-miş çok sayıda boş arazi var.
++ 農地|のうち|tarım arazisi
++ 原野|げんや|bozkır, işlenmemiş arazi
+5 死因{しいん}を調{しら}べるために死体{したい}が解剖{かいぼう}された。
+= Ölüm sebeb-i-ni araştır-mak için ceset-e otopsi yap-ıl-dı.
++ 死因|しいん|ölüm sebebi
++ 調べる|しらべる|araştırmak, incelemek|調べる
++ 死体|したい|ceset
++ 解剖|かいぼう|otopsi, teşrih
+6 問題{もんだい}が難{むずか}しくて誰{だれ}も正解{せいかい}を出{だ}すことができませんでした。
+= Soru zor ol-duğ-u için kimse doğru cevab-ı ver-e-me-di.
++ 問題|もんだい|soru, problem
++ 難しい|むずかしい|zor|難しく
++ 誰|だれ|kim (誰も: hiç kimse)
++ 正解|せいかい|doğru cevap
++ 出す|だす|çıkarmak, vermek|出す
+7 正午{しょうご}から1時{じ}までお昼休{ひるやす}みです。
+= Öğlen on iki-den bir-e kadar öğle tatil-i-dir.
++ 正午|しょうご|öğle vakti, saat on iki
++ 時|じ|saat
++ お昼休み|おひるやすみ|öğle tatili
+8 お正月{しょうがつ}には家族{かぞく}全員{ぜんいん}が集{あつ}まって、お節{せち}料理{りょうり}を食{た}べます。
+= Yılbaşı-nda bütün aile toplan-ıp osechi yemek-ler-i-ni ye-r-iz.
++ お正月|おしょうがつ|Yılbaşı (Japon yeni yıl bayramı)
++ 家族|かぞく|aile
++ 全員|ぜんいん|herkes
++ 集まる|あつまる|toplanmak|集まっ
++ お節料理|おせちりょうり|osechi (yeni yıl yemekleri)
++ 食べる|たべる|yemek|食べ
+9 会議室{かいぎしつ}には椅子{いす}が幾{いく}つありますか。
+= Toplantı oda-sı-nda kaç sandalye var?
++ 会議室|かいぎしつ|toplantı odası
++ 椅子|いす|sandalye
++ 幾つ|いくつ|kaç (tane)
+10 昨日{きのう}久{ひさ}しぶりに高校{こうこう}時代{じだい}の同級生{どうきゅうせい}に会{あ}った。
+= Dün uzun zaman sonra lise-den bir sınıf arkadaş-ım-la karşılaş-tı-m.
++ 昨日|きのう|dün
++ 久しぶり|ひさしぶり|uzun zaman sonra
++ 高校|こうこう|lise
++ 時代|じだい|dönem, çağ
++ 同級生|どうきゅうせい|sınıf arkadaşı
++ 会う|あう|görüşmek, karşılaşmak|会っ
+11 仕事{しごと}の能力{のうりょく}だけではサラリーマン社会{しゃかい}では成功{せいこう}しない。
+= Maaşlı çalışan-lar dünya-sı-nda yalnızca iş yeteneğ-i-yle başarılı ol-un-maz.
++ 仕事|しごと|iş
++ 能力|のうりょく|yetenek
++ 社会|しゃかい|toplum, dünya
++ 成功|せいこう|başarı
+12 その計画{けいかく}はほとんど実現{じつげん}不可能{ふかのう}です。実現{じつげん}の可能性{かのうせい}のないことに時間{じかん}とエネルギーを使{つか}うのは無駄{むだ}です。もっと実現{じつげん}可能{かのう}な案{あん}を出{だ}してください。
+= O plan-ı gerçekleştir-mek neredeyse imkânsız. Gerçekleş-me ihtimal-i ol-ma-yan bir şey-e zaman ve enerji harca-mak boşuna. Daha uygulanabilir bir öneri getir-in.
++ 計画|けいかく|plan
++ 実現|じつげん|gerçekleşme, gerçekleştirme
++ 不可能|ふかのう|imkânsız
++ 可能性|かのうせい|olasılık, ihtimal
++ 時間|じかん|zaman
++ 使う|つかう|kullanmak, harcamak|使う
++ 無駄|むだ|boşuna, israf
++ 可能|かのう|mümkün|可能#3
++ 案|あん|öneri, tasarı
++ 出す|だす|ortaya koymak, sunmak|出し
+13 いろいろな意見{いけん}が出{で}たが、結局{けっきょく}、政府{せいふ}原案{げんあん}が可決{かけつ}された。
+= Çeşitli görüş-ler orta-ya çık-tı ama, sonunda hükümet-in ilk tasarı-sı kabul edil-di.
++ 意見|いけん|görüş, fikir
++ 出る|でる|çıkmak|出
++ 結局|けっきょく|sonunda, nihayetinde
++ 政府|せいふ|hükümet
++ 原案|げんあん|ilk tasarı, taslak
++ 可決|かけつ|(oylamayla) kabul edilme
+14 病気{びょうき}でテストを受{う}けることができなかったので、その代{か}わりにレポートを提出{ていしゅつ}した。
+= Hasta-lık yüzünden sınav-a gir-e-me-diğ-im için, onun yerine rapor teslim et-ti-m.
++ 病気|びょうき|hastalık
++ 受ける|うける|(sınava) girmek|受け
++ 代わりに|かわりに|yerine
++ 提出|ていしゅつ|teslim, sunma
+15 60年代{ねんだい}はヒッピーの時代{じだい}でした。
+= 60'lı yıl-lar hippi-ler-in dönem-i-ydi.
++ 年代|ねんだい|-li yıllar, dönem
++ 時代|じだい|dönem, çağ
+16 冷戦{れいせん}の時代{じだい}には地域{ちいき}紛争{ふんそう}がしばしば米{べい}ソの代理{だいり}戦争{せんそう}になった。
+= Soğuk Savaş dönem-i-nde bölgesel çatışma-lar sık sık ABD ile Sovyetler arasında vekâlet savaş-ı-na dönüş-tü.
++ 冷戦|れいせん|Soğuk Savaş
++ 時代|じだい|dönem, çağ
++ 地域紛争|ちいきふんそう|bölgesel çatışma
++ 米ソ|べいソ|ABD ve Sovyetler Birliği
++ 代理戦争|だいりせんそう|vekâlet savaşı
+17 化学{かがく}は自然{しぜん}科学{かがく}の一{ひと}つの分野{ぶんや}です。
+= Kimya doğa bilim-ler-i-nin alan-lar-ı-ndan biri-dir.
++ 化学|かがく|kimya
++ 自然科学|しぜんかがく|doğa bilimleri
++ 一つ|ひとつ|bir (tane)
++ 分野|ぶんや|alan
+18 経営{けいえい}の合理化{ごうりか}により企業{きぎょう}の体質{たいしつ}を強化{きょうか}する。
+= Yönetim-i rasyonelleştir-erek şirket-in yapı-sı-nı güçlendir-ir-iz.
++ 経営|けいえい|işletme, yönetim
++ 合理化|ごうりか|rasyonelleştirme
++ 企業|きぎょう|şirket, işletme
++ 体質|たいしつ|yapı, bünye
++ 強化|きょうか|güçlendirme
+19 サラリーマンは、一方{いっぽう}で労働{ろうどう}時間{じかん}が長{なが}すぎると言{い}いながら、他方{たほう}でサービス残業{ざんぎょう}をしている。
+= Maaşlı çalışan-lar bir yandan çalışma saat-ler-i-nin çok uzun ol-duğ-u-nu söyle-r-ken, öte yandan ücretsiz fazla mesai yap-ıyor-lar.
++ 一方|いっぽう|bir yandan
++ 労働時間|ろうどうじかん|çalışma saatleri
++ 長い|ながい|uzun|長
++ 言う|いう|söylemek|言い
++ 他方|たほう|öte yandan
++ 残業|ざんぎょう|fazla mesai (サービス残業: ücretsiz fazla mesai)

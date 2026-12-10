@@ -1,0 +1,154 @@
+@ j3d3 N3 · 3
+// 3V1
+1 わたしのふるさとは農業{のうぎょう}が盛{さか}んで、米{こめ}や野菜{やさい}をたくさん作{つく}っています。
+= Benim memleket-im-de tarım gelişmiş; çok miktar-da pirinç ve sebze yetiştir-il-iyor.
++ 農業|のうぎょう|tarım
++ 盛ん|さかん|canlı, gelişmiş, yaygın
++ 米|こめ|pirinç
++ 野菜|やさい|sebze
++ 作る|つくる|yapmak; yetiştirmek|作っ
+// 3S
+2 いや、早起{はやお}きは平気{へいき}なんだ。それに、時給{じきゅう}もまあまあよかったし。
+= Yok, erken kalk-mak dert değil. Üstelik saat ücret-i de fena değil-di.
++ 早起き|はやおき|erken kalkma
++ 平気|へいき|umursamaz, sorun değil
++ 時給|じきゅう|saat ücreti
+// 3S1
+3 今日{きょう}の夕方{ゆうがた}はアルバイトがあるからクラブの話{はな}し合{あ}いに出{で}られないって言{い}ってたけど、バイトの日{ひ}が変{か}わって、行{い}けることになったよ。
+= Bugün akşamüstü yarı zamanlı iş-im ol-duğ-u için kulüp toplantı-sı-na katıl-a-ma-yacağ-ım-ı söyle-miş-ti-m ama iş gün-üm değiş-ti, gid-ebil-ecek ol-du-m.
++ 今日|きょう|bugün
++ 夕方|ゆうがた|akşamüstü
++ 話し合い|はなしあい|görüşme, toplantı
++ 出る|でる|katılmak; çıkmak|出
++ 言う|いう|söylemek|言っ
++ 日|ひ|gün
++ 変わる|かわる|değişmek|変わっ
++ 行く|いく|gitmek|行け
+// 3S1
+4 その日{ひ}に結婚式{けっこんしき}があるんで、その前日{ぜんじつ}までには取{と}りに来{き}たいんですが。
+= O gün düğün var, o yüzden bir gün önce-si-ne kadar al-ma-ya gel-mek isti-yor-um.
++ 結婚式|けっこんしき|düğün, nikâh töreni
++ 前日|ぜんじつ|önceki gün
++ 取る|とる|almak|取り
++ 来る|くる|gelmek|来
+// 3R
+5 会費{かいひ}と記念品{きねんひん}代{だい}は会場{かいじょう}で集{あつ}めます。
+= Katılım ücret-i ile hatıra hediye-si para-sı salon-da topla-n-acak.
++ 会費|かいひ|katılım ücreti, aidat
++ 記念品|きねんひん|hatıra hediyesi
++ 代|だい|ücret, bedel
++ 会場|かいじょう|salon, etkinlik yeri
++ 集める|あつめる|toplamak|集め
+// 3S1
+6 「どうぞお入{はい}りください。すぐお茶{ちゃ}入{い}れますから。」「おかまいなく。」
+= "Buyurun gir-in. Hemen çay koy-uyor-um." "Zahmet etme-yin."
++ 入る|はいる|girmek|入り
++ 茶|ちゃ|çay
++ 入れる|いれる|(çay) yapmak, koymak|入れ
+// 3G
+7 わたしは、これがなぜなのかわかりません。
+= Ben bu-nun neden böyle ol-duğ-u-nu anla-mı-yor-um.
+// 3S1
+8 お弁当{べんとう}？自分{じぶん}で作{つく}らないの？時間{じかん}ないか。
+= Hazır yemek mi? Kendi-n yap-mı-yor mu-sun? Vakt-in mi yok?
++ 弁当|べんとう|yemek kutusu, bento|弁当
++ 自分|じぶん|kendi, kendisi
++ 時間|じかん|zaman, vakit
+// 3R
+9 外{そと}で体{からだ}を動{うご}かして遊{あそ}ぶ機会{きかい}が減{へ}ったことが、最大{さいだい}の原因{げんいん}だと考{かんが}えられている。
+= Dışarı-da vücut-u hareket ettir-ip oyna-ma fırsat-ı-nın azal-ma-sı-nın en büyük sebep ol-duğ-u düşün-ül-üyor.
++ 外|そと|dışarı
++ 体|からだ|vücut, beden
++ 動かす|うごかす|hareket ettirmek|動かし
++ 遊ぶ|あそぶ|oynamak|遊ぶ
++ 機会|きかい|fırsat
++ 減る|へる|azalmak|減っ
++ 最大|さいだい|en büyük
++ 原因|げんいん|sebep, neden
++ 考える|かんがえる|düşünmek|考え
+// 3S
+10 先生{せんせい}の話{はなし}を聞{き}いたあと、小{ちい}さなグループに分{わ}かれて料理{りょうり}を作{つく}ります。
+= Öğretmen-in anlatım-ı-nı dinle-dik-ten sonra küçük grup-lar-a ayrıl-ıp yemek yap-ıyor-uz.
++ 先生|せんせい|öğretmen
++ 話|はなし|konuşma, anlatım
++ 聞く|きく|dinlemek|聞い
++ 小さな|ちいさな|küçük
++ 分かれる|わかれる|ayrılmak, bölünmek|分かれ
++ 料理|りょうり|yemek
+// 3S1
+11 昨日{きのう}の夜{よる}、うちの猫{ねこ}が怪我{けが}してね、今日{きょう}母{はは}が病院{びょういん}に連{つ}れてく予定{よてい}だったんだけど、急{きゅう}な用事{ようじ}ができたから私{わたし}に行{い}ってくれって。
+= Dün gece kedi-miz yaralan-dı; bugün annem veteriner-e götür-ecek-ti ama acil bir iş-i çık-tı, "sen git" de-di.
++ 昨日|きのう|dün
++ 夜|よる|gece
++ 猫|ねこ|kedi
++ 怪我|けが|yara, sakatlık
++ 母|はは|(kendi) anne
++ 病院|びょういん|hastane; (hayvan) veteriner
++ 連れる|つれる|yanında götürmek|連れ
++ 予定|よてい|plan, program
++ 急|きゅう|ani, acil
++ 用事|ようじ|iş, yapılacak şey
++ 私|わたし|ben
+// 3R
+12 隣{となり}の家{いえ}の明子{あきこ}ちゃんという女{おんな}の子{こ}と、家{いえ}の裏{うら}にある山{やま}に行{い}ったり、近{ちか}くの川{かわ}に行{い}ったりして、よく一緒{いっしょ}に遊{あそ}びました。
+= Komşu ev-deki Akiko-chan adlı kız-la ev-in arka-sı-ndaki dağ-a gid-er, yakın-daki nehr-e gid-er, sık sık birlikte oyna-r-dı-k.
++ 隣|となり|yan, komşu
++ 家|いえ|ev
++ 明子|あきこ|Akiko (kadın adı)
++ 女の子|おんなのこ|kız çocuk
++ 裏|うら|arka
++ 山|やま|dağ
++ 近く|ちかく|yakın, civar
++ 川|かわ|nehir, dere
++ 一緒に|いっしょに|birlikte
+// 3R1
+13 これからも同{おな}じようなことをしてしまうかもしれません。
+= Bundan sonra da aynı şey-i yap-ı-ver-ebil-ir-im.
++ 同じ|おなじ|aynı
+// 3R1
+14 そして、観光客{かんこうきゃく}の多{おお}い町{まち}でもある。
+= Ayrıca turist-i çok bir kasaba.
++ 観光客|かんこうきゃく|turist
++ 多い|おおい|çok
++ 町|まち|kasaba, şehir
+// 3S1
+15 うちの店{みせ}は若{わか}い店員{てんいん}が多{おお}いから、上手{じょうず}に伝{つた}えるのは難{むずか}しいかもしれないね。
+= Bizim dükkân-da genç çalışan-lar çok, o yüzden bu-nu ustaca ilet-mek zor ola-bilir.
++ 店|みせ|dükkân, mağaza
++ 若い|わかい|genç
++ 店員|てんいん|tezgâhtar, çalışan
++ 上手|じょうず|usta, becerikli
++ 伝える|つたえる|iletmek, söylemek
++ 難しい|むずかしい|zor
+// 3S
+16 あのう、出張{しゅっちょう}から帰{かえ}った次{つぎ}の日{ひ}って、忙{いそが}しいですか。
+= Şey, iş seyahati-nden dön-düğ-ün-üz-ün ertesi gün-ü meşgul mü-sünüz?
++ 出張|しゅっちょう|iş seyahati
++ 帰る|かえる|dönmek|帰っ
++ 次|つぎ|sonraki
++ 忙しい|いそがしい|meşgul
+// 3G
+17 実際{じっさい}に、わたしが使{つか}っている電車{でんしゃ}は、ラッシュアワーには3分{ぷん}に1本{ぽん}来{き}ます。
+= Gerçekten de benim kullan-dığ-ım tren iş saati-nde 3 dakika-da bir gel-iyor.
++ 実際|じっさい|gerçekte, fiilen
++ 使う|つかう|kullanmak|使っ
++ 電車|でんしゃ|tren
++ 分|ふん|dakika|分
++ 本|ほん|(uzun nesne/sefer sayacı)|本
+// 3S
+18 はい、まだ間{ま}に合{あ}いますよ。参加{さんか}は初{はじ}めてですか。
+= Evet, hâlâ yetiş-ir-siniz. Katılım ilk kez mi?
++ 間に合う|まにあう|yetişmek|間に合い
++ 参加|さんか|katılım
++ 初めて|はじめて|ilk kez
+// 3R
+19 第三{だいさん}の工夫{くふう}は「農業{のうぎょう}を教{おし}えること」。
+= Üçüncü yenilik "tarım öğret-mek".
++ 第三|だいさん|üçüncü
++ 工夫|くふう|yaratıcı çözüm, yenilik
++ 教える|おしえる|öğretmek|教える
+// 3V
+20 あの時計{とけい}は遅{おく}れている。
+= O saat geri kal-ıyor.
++ 時計|とけい|saat (alet)
++ 遅れる|おくれる|geç kalmak, geri kalmak|遅れ

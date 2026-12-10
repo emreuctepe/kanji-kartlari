@@ -1,0 +1,141 @@
+@ 23 第23回
+1 会社{かいしゃ}で新{あたら}しいプロジェクトが始{はじ}まったので当分{とうぶん}の間{あいだ}忙{いそが}しくなるだろう。
+= Şirket-te yeni bir proje başla-dığ-ı için bir süre yoğun ol-acağ-ım herhalde.
++ 会社|かいしゃ|şirket
++ 新しい|あたらしい|yeni|新し
++ 始まる|はじまる|başlamak|始まっ
++ 当分|とうぶん|bir süre, şimdilik
++ 間|あいだ|süre, ara
++ 忙しい|いそがしい|meşgul, yoğun|忙しく
+2 社員{しゃいん}全員{ぜんいん}協力{きょうりょく}して円高{えんだか}不況{ふきょう}を乗{の}り切{き}ろう。
+= Bütün çalışan-lar el ele ver-ip güçlü yen-in yol aç-tığ-ı durgunluğ-u atlat-alım.
++ 社員|しゃいん|şirket çalışanı
++ 全員|ぜんいん|herkes, bütün üyeler
++ 協力|きょうりょく|iş birliği
++ 円高|えんだか|yenin değer kazanması
++ 不況|ふきょう|ekonomik durgunluk
++ 乗り切る|のりきる|atlatmak, üstesinden gelmek|乗り切
+3 会員{かいいん}になるとゴルフ練習場{れんしゅうじょう}やフィットネス・クラブが無料{むりょう}で利用{りよう}できます。
+= Üye ol-unca golf antrenman saha-sı-nı ve fitness kulüb-ü-nü ücretsiz kullan-abil-ir-siniz.
++ 会員|かいいん|üye
++ 練習場|れんしゅうじょう|antrenman sahası
++ 無料|むりょう|ücretsiz
++ 利用|りよう|kullanma, yararlanma
+4 彼女{かのじょ}のことは高校{こうこう}の時{とき}から知{し}っています。当時{とうじ}はおとなしくて目立{めだ}たない人{ひと}でしたが、今{いま}はとても活発{かっぱつ}で、まるで別人{べつじん}のようです。
+= O-nu lise-den beri tanı-r-ım. O zaman-lar sessiz, göze çarp-ma-yan biri-ydi ama, şimdi çok hareketli, sanki bambaşka biri gibi.
++ 彼女|かのじょ|o (kadın)
++ 高校|こうこう|lise
++ 時|とき|zaman
++ 知る|しる|bilmek, tanımak|知っ
++ 当時|とうじ|o zaman, o dönem
++ 目立つ|めだつ|göze çarpmak|目立た
++ 人|ひと|insan, kişi
++ 今|いま|şimdi
++ 活発|かっぱつ|hareketli, canlı
++ 別人|べつじん|başka biri
+5 このお皿{さら}は特別{とくべつ}なお客様{きゃくさま}が来{き}た時{とき}にだけ使{つか}います。
+= Bu tabak-lar-ı sadece özel misafir-ler gel-diğ-i zaman kullan-ır-ız.
++ お皿|おさら|tabak
++ 特別|とくべつ|özel
++ お客様|おきゃくさま|misafir; müşteri
++ 来る|くる|gelmek|来
++ 時|とき|zaman
++ 使う|つかう|kullanmak|使い
+6 これからの大学{だいがく}は、特色{とくしょく}を出{だ}さないと生{い}き残{のこ}れないと言{い}われている。
+= Bundan sonra üniversite-ler-in kendi-ne özgü özellik-ler-i-ni orta-ya koy-ma-zsa ayakta kal-a-ma-yacağ-ı söyle-n-iyor.
++ 大学|だいがく|üniversite
++ 特色|とくしょく|kendine özgü özellik
++ 出す|だす|çıkarmak, ortaya koymak|出さ
++ 生き残る|いきのこる|hayatta kalmak, ayakta kalmak|生き残れ
++ 言う|いう|söylemek|言わ
+7 ジャスミン特有{とくゆう}の香{かお}りが部屋{へや}いっぱいに広{ひろ}がった。
+= Yasemin-e özgü koku oda-nın her yer-i-ne yayıl-dı.
++ 特有|とくゆう|-e özgü
++ 香り|かおり|güzel koku|香り
++ 部屋|へや|oda
++ 広がる|ひろがる|yayılmak|広がっ
+8 今日{きょう}は特{とく}に変{か}わったことはありませんでした。
+= Bugün özellikle değişik bir şey ol-ma-dı.
++ 今日|きょう|bugün
++ 特に|とくに|özellikle
++ 変わる|かわる|değişmek (変わった: değişik, tuhaf)|変わっ
+9 昔{むかし}はマッチでコンロに火{ひ}をつけたが、今{いま}はボタンを押{お}すだけで点火{てんか}できる。
+= Eskiden ocağ-ı kibrit-le yak-ar-dık ama, şimdi sadece düğme-ye bas-arak ateşle-yebil-iyor-uz.
++ 昔|むかし|eskiden
++ 火|ひ|ateş
++ 今|いま|şimdi
++ 押す|おす|basmak, itmek
++ 点火|てんか|ateşleme, yakma
+10 週刊誌{しゅうかんし}は読者{どくしゃ}の興味{きょうみ}を引{ひ}くために有{あ}ること無{な}いこと何{なん}でも書{か}くので、あまり信用{しんよう}できない。
+= Haftalık dergi-ler okur-un ilgi-si-ni çek-mek için doğru-yu yalan-ı ne ol-ur-sa yaz-dığ-ı için pek güven-il-mez.
++ 週刊誌|しゅうかんし|haftalık dergi
++ 読者|どくしゃ|okur
++ 興味|きょうみ|ilgi
++ 引く|ひく|çekmek|引く
++ 有る|ある|var olmak|有る
++ 無い|ない|yok
++ 何でも|なんでも|her şey, ne olursa
++ 書く|かく|yazmak|書く
++ 信用|しんよう|güven
+11 こんなにたくさんの漢字{かんじ}を1日{にち}で覚{おぼ}えるのは無理{むり}ですよ。
+= Bu kadar çok kanji-yi bir gün-de ezberle-mek imkânsız.
++ 漢字|かんじ|kanji
++ 日|にち|gün (sayaç)
++ 覚える|おぼえる|ezberlemek, öğrenmek|覚える
++ 無理|むり|imkânsız, zor
+12 昨日{きのう}成田{なりた}空港{くうこう}で航空機{こうくうき}の接触{せっしょく}事故{じこ}がありましたが、乗客{じょうきゃく}・乗員{じょういん}は全員{ぜんいん}無事{ぶじ}でした。
+= Dün Narita Havalimanı-nda uçak-lar-ın çarpış-ma kaza-sı ol-du ama, yolcu-lar ve mürettebat-ın hepsi sağ salim-di.
++ 昨日|きのう|dün
++ 成田空港|なりたくうこう|Narita Havalimanı
++ 航空機|こうくうき|uçak
++ 接触事故|せっしょくじこ|çarpışma kazası
++ 乗客|じょうきゃく|yolcu
++ 乗員|じょういん|mürettebat
++ 全員|ぜんいん|herkes
++ 無事|ぶじ|sağ salim, sorunsuz
+13 あまり勉強{べんきょう}しなかったので、テストの点{てん}が悪{わる}いのは当然{とうぜん}です。
+= Pek çalış-ma-dığ-ın için sınav not-un-un kötü ol-ma-sı doğal.
++ 勉強|べんきょう|ders çalışma
++ 点|てん|puan, not
++ 悪い|わるい|kötü
++ 当然|とうぜん|doğal, elbette
+14 当{あ}たり前{まえ}のことをきちんとしていれば百点{ひゃくてん}がとれるはずです。
+= Yapıl-ma-sı gerek-en-i düzgünce yap-ar-san tam puan al-ır-sın.
++ 当たり前|あたりまえ|olağan, doğal, yapılması gereken
++ 百点|ひゃくてん|yüz puan, tam puan
+15 このところ天気{てんき}の変化{へんか}が激{はげ}しくて、天気{てんき}予報{よほう}が全然{ぜんぜん}当{あ}たらない。
+= Son zaman-lar-da hava çok değişken, hava tahmin-i hiç tut-mu-yor.
++ 天気|てんき|hava
++ 変化|へんか|değişim
++ 激しい|はげしい|şiddetli|激しく
++ 天気予報|てんきよほう|hava tahmini
++ 全然|ぜんぜん|hiç (olumsuzla)
++ 当たる|あたる|isabet etmek, tutmak|当たら
+16 本当{ほんとう}の気持{きも}ちを正直{しょうじき}に言{い}ってください。
+= Gerçek duygu-lar-ın-ı dürüstçe söyle.
++ 本当|ほんとう|gerçek
++ 気持ち|きもち|duygu, his
++ 正直|しょうじき|dürüst
++ 言う|いう|söylemek|言っ
+17 早{はや}く予定{よてい}を決{き}めて、飛行機{ひこうき}とホテルの予約{よやく}をしましょう。
+= Bir an önce plan-ı-mız-ı belirle-yip uçak ve otel rezervasyon-u-nu yap-alım.
++ 早い|はやい|erken (早く: bir an önce)|早く
++ 予定|よてい|plan, program
++ 決める|きめる|karar vermek, belirlemek|決め
++ 飛行機|ひこうき|uçak
++ 予約|よやく|rezervasyon
+18 分野{ぶんや}によって論文{ろんぶん}の書{か}き方{かた}のスタイルが違{ちが}います。
+= Alan-a göre makale yaz-ım tarz-ı farklı-dır.
++ 分野|ぶんや|alan (bilim, uzmanlık)
++ 論文|ろんぶん|makale, tez
++ 書き方|かきかた|yazış biçimi
++ 違う|ちがう|farklı olmak|違い
+19 車{くるま}の窓{まど}から外{そと}をながめると、野原{のはら}一面{いちめん}にコスモスの花{はな}が咲{さ}いていた。
+= Araba-nın pencere-si-nden dışarı bak-ınca, bütün kır-da kozmos çiçek-ler-i açmış-tı.
++ 車|くるま|araba
++ 窓|まど|pencere
++ 外|そと|dışarı
++ 野原|のはら|kır, çayır
++ 一面|いちめん|her yer, bir baştan bir başa
++ 花|はな|çiçek
++ 咲く|さく|(çiçek) açmak|咲い

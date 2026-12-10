@@ -23,7 +23,18 @@ Yarıda kesilirse buradan devam et. Her faz bitince işaretle (☑).
 - [x] 3. app.js: JLPT > N5–N4 iç içe klasör, Ortak tekrardan sonra (FOLDERS/PARENT/leaves; JLPT kendi kilit zinciri — ana destelerin kilidini etkilemez). Tarayıcıda denendi.
 - [x] 4. Derle, tarayıcıda dene, commit + push
 
-## Sonraki: N3–N2 ve N1
-- PDF'ler ~/İndirilenler/JLPT/N3*, N2*, N1* (aynı yapı: V/G/R/script + "(1)" seti).
-- Aynı akış: metin çıkar (tools/jlpt/pdftext.py; "(1)" dosyalarında rakamlar glyphs.py+label.py ile) → `n3n2_cumleler.md` → sabit tohumla karıştır → 20'lik desteler.
-- Id öneki AYRI olmalı: app.js N5–N4 için /^jl\d+$/ kullanıyor. N3–N2 için ör. `jm1…`, N1 için `jn1…`; app.js'te JLPT klasörüne `makeFolder('jl32', 'N3–N2', …)` gibi alt klasör ekle (JLPT kilit zinciri leaves(JLPT) ile otomatik genişler).
+## N3, N2, N1 (kullanıcı isteği 2026-12-10: her seviye ayrı alt klasör)
+- JLPT > N5–N4 / **N3** / **N2** / **N1**; id önekleri: N3 `j3dN`, N2 `j2dN`, N1 `j1dN`; başlık `N3 · N`.
+- Her seviye kendi kilit zinciri (app.js CHAINS).
+- Metin: `metin2/*.txt` (pdftext.py çıktısı; CMap /run/host/usr/share/poppler/cMap/Adobe-Japan1/UniJIS-UTF32-H'den kopyalandı).
+  Taranmış V/G/R (ilk dosyalar) → sayfa JPEG'leri (ext.py) görüntüden okundu.
+- Faz 1 çıktısı: `n3_cumleler.md`, `n2_cumleler.md`, `n1_cumleler.md`
+- Faz 2 dağılımı: `python3 karistir.py nX_cumleler.md jXd 20261210 karisik_nX.txt` (bir kez; yeniden karıştırma!)
+- Kontrol: `python3 check.py karisik_n3.txt` (furiganasız kanji + metin birebir)
+
+Durum:
+- [x] N3 Faz 1 (471 cümle) → karisik_n3.txt (24 deste)
+- [x] N3 desteler j3d1–j3d24 (hepsi; check.py tamam)
+- [ ] N2 Faz 1
+- [ ] N1 Faz 1
+- [x] app.js alt klasörler (JL_LEVELS, her seviye ayrı CHAINS) + İngilizce çeviri ayarı (prefs.en; tools/en/61–69.txt, build_decks.py uygular). Tarayıcıda denendi.

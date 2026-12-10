@@ -1,0 +1,137 @@
+@ 26 第26回
+1 東北{とうほく}地方{ちほう}に行{い}くと、さまざまな昔話{むかしばなし}が残{のこ}っている。
+= Tōhoku bölge-si-ne gid-ince, çeşit çeşit halk masal-ı-nın yaşa-dığ-ı-nı gör-ür-sün.
++ 東北地方|とうほくちほう|Tōhoku bölgesi
++ 行く|いく|gitmek|行く
++ 昔話|むかしばなし|halk masalı, eski hikâye
++ 残る|のこる|kalmak, yaşamak|残っ
+2 この辺{あた}りは大昔{おおむかし}は海{うみ}の底{そこ}だった。
+= Bu civar çok eski çağ-lar-da deniz-in dib-i-ydi.
++ 辺り|あたり|civar, yöre|辺り
++ 大昔|おおむかし|çok eski çağlar
++ 海|うみ|deniz
++ 底|そこ|dip
+3 過去{かこ}10年間{ねんかん}の海外{かいがい}旅行者{りょこうしゃ}数{すう}の増減{ぞうげん}を調{しら}べる。
+= Son 10 yıl-da yurt dışı-na seyahat ed-en-ler-in sayı-sı-ndaki artış ve azalış-ı incele-r-iz.
++ 過去|かこ|geçmiş (過去10年間: son 10 yıl)
++ 年間|ねんかん|yıl boyunca, yıllık süre
++ 海外|かいがい|yurt dışı
++ 旅行者|りょこうしゃ|gezgin, turist
++ 数|すう|sayı
++ 増減|ぞうげん|artış ve azalış
++ 調べる|しらべる|incelemek, araştırmak|調べる
+4 スープを作{つく}る時{とき}は塩{しお}加減{かげん}が大切{たいせつ}です。
+= Çorba yap-ar-ken tuz ayar-ı önemli-dir.
++ 作る|つくる|yapmak|作る
++ 時|とき|zaman, -ken
++ 塩|しお|tuz
++ 加減|かげん|ayar, kıvam
++ 大切|たいせつ|önemli
+5 彼{かれ}の日本語{にほんご}がうまいのには感心{かんしん}した。
+= O-nun Japonca-sı-nın iyi ol-ma-sı-na hayran kal-dı-m.
++ 彼|かれ|o (erkek)
++ 日本語|にほんご|Japonca
++ 感心|かんしん|hayranlık, takdir
+6 外国語{がいこくご}を勉強{べんきょう}する時{とき}には五感{ごかん}をすべて使{つか}うのがよい。
+= Yabancı dil çalış-ır-ken beş duyu-nun hepsi-ni kullan-mak iyi-dir.
++ 外国語|がいこくご|yabancı dil
++ 勉強|べんきょう|ders çalışma
++ 時|とき|zaman, -ken
++ 五感|ごかん|beş duyu
++ 使う|つかう|kullanmak|使う
+7 易{やさ}しい問題{もんだい}だったので容易{ようい}に解{と}くことができた。
+= Kolay bir soru ol-duğ-u için rahatça çöz-ebil-di-m.
++ 易しい|やさしい|kolay
++ 問題|もんだい|soru, problem
++ 容易|ようい|kolay (容易に: kolayca)
++ 解く|とく|çözmek
+8 東京{とうきょう}の6月{がつ}の平均{へいきん}雨量{うりょう}は約{やく}200ミリです。
+= Tokyo-nun Haziran ay-ı ortalama yağış miktar-ı yaklaşık 200 milimetre-dir.
++ 東京|とうきょう|Tokyo
++ 月|がつ|ay (takvim)
++ 平均|へいきん|ortalama
++ 雨量|うりょう|yağış miktarı
++ 約|やく|yaklaşık
+9 彼{かれ}は表裏{ひょうり}のない人{ひと}だ。
+= O, iki yüzlü ol-ma-yan biri-dir.
++ 彼|かれ|o (erkek)
++ 表裏|ひょうり|iç ve dış (表裏のない: iki yüzlü olmayan)
++ 人|ひと|insan, kişi
+10 友人{ゆうじん}を裏切{うらぎ}るようなことをしてはいけない。
+= Arkadaş-ın-a ihanet ed-ecek bir şey yap-ma-ma-lı-sın.
++ 友人|ゆうじん|arkadaş, dost
++ 裏切る|うらぎる|ihanet etmek
+11 彼{かれ}は裏表{うらおもて}のある人間{にんげん}だから、信用{しんよう}できない。
+= O iki yüzlü bir insan ol-duğ-u için güven-il-mez.
++ 彼|かれ|o (erkek)
++ 裏表|うらおもて|iki yüz (裏表のある: iki yüzlü)
++ 人間|にんげん|insan
++ 信用|しんよう|güven
+12 自信{じしん}とコンプレックスは表裏{ひょうり}一体{いったい}の関係{かんけい}にある。
+= Özgüven ile kompleks madalyon-un iki yüz-ü gibi-dir.
++ 自信|じしん|özgüven
++ 表裏一体|ひょうりいったい|ayrılmaz iki yüz, bir bütünün iki yanı
++ 関係|かんけい|ilişki
+13 彼女{かのじょ}は表{ひょう}やグラフを使{つか}いながら上手{じょうず}に発表{はっぴょう}した。
+= O tablo ve grafik-ler kullan-arak güzel bir sunum yap-tı.
++ 彼女|かのじょ|o (kadın)
++ 表|ひょう|tablo, çizelge
++ 使う|つかう|kullanmak|使い
++ 上手|じょうず|becerikli, iyi
++ 発表|はっぴょう|sunum, açıklama
+14 若{わか}い人{ひと}たちが話{はな}す、いわゆる乱{みだ}れた日本語{にほんご}は、彼{かれ}らの心{こころ}の表{あらわ}れである。
+= Gençler-in konuş-tuğ-u, sözde bozuk Japonca, onlar-ın iç dünya-sı-nın bir yansıma-sı-dır.
++ 若い|わかい|genç
++ 人|ひと|insan, kişi
++ 話す|はなす|konuşmak|話す
++ 乱れる|みだれる|bozulmak, karışmak|乱れ
++ 日本語|にほんご|Japonca
++ 彼ら|かれら|onlar
++ 心|こころ|kalp, iç dünya
++ 表れ|あらわれ|yansıma, dışa vurum
+15 東京{とうきょう}周辺{しゅうへん}の代表的{だいひょうてき}な観光地{かんこうち}と言{い}えば、日光{にっこう}、鎌倉{かまくら}、それに箱根{はこね}です。
+= Tokyo çevre-si-nin başlıca turistik yer-ler-i de-yince Nikkō, Kamakura ve bir de Hakone gel-ir.
++ 東京|とうきょう|Tokyo
++ 周辺|しゅうへん|çevre, civar
++ 代表的|だいひょうてき|tipik, başlıca
++ 観光地|かんこうち|turistik yer
++ 言う|いう|söylemek (と言えば: deyince)|言え
++ 日光|にっこう|Nikkō (yer adı)
++ 鎌倉|かまくら|Kamakura (yer adı)
++ 箱根|はこね|Hakone (yer adı)
+16 隣{となり}のおじさんは面白{おもしろ}い人{ひと}で、いつも冗談{じょうだん}を言{い}って人{ひと}を笑{わら}わせている。
+= Komşu amca komik biri, hep şaka yap-ıp insan-lar-ı güldür-üyor.
++ 隣|となり|komşu, yan
++ 面白い|おもしろい|komik, ilginç
++ 人|ひと|insan, kişi
++ 冗談|じょうだん|şaka
++ 言う|いう|söylemek|言っ
++ 笑わせる|わらわせる|güldürmek|笑わせ
+17 海外{かいがい}旅行{りょこう}は楽{たの}しいのですが、言葉{ことば}ができないので不安{ふあん}な面{めん}もあります。
+= Yurt dışı seyahat-i eğlenceli ama, dil bil-me-diğ-im için endişe verici yan-lar-ı da var.
++ 海外旅行|かいがいりょこう|yurt dışı seyahati
++ 楽しい|たのしい|eğlenceli
++ 言葉|ことば|dil, kelime
++ 不安|ふあん|endişe, kaygı
++ 面|めん|yön, taraf
+18 しばらく使{つか}わなかったので、机{つくえ}の表面{ひょうめん}にほこりがたまった。
+= Bir süre kullan-ma-dığ-ım için masa-nın yüzey-i-nde toz birik-ti.
++ 使う|つかう|kullanmak|使わ
++ 机|つくえ|masa
++ 表面|ひょうめん|yüzey
+19 「関西{かんさい}方面{ほうめん}にお越{こ}しの節{せつ}は、ぜひお立{た}ち寄{よ}りください。」（手紙{てがみ}）
+= "Kansai taraf-lar-ı-na gel-diğ-iniz-de mutlaka uğra-yın." (mektup)
++ 関西|かんさい|Kansai bölgesi
++ 方面|ほうめん|yön, taraf
++ お越し|おこし|gelme (saygı dili)
++ 節|せつ|zaman, sıra (〜の節は: -dığında)
++ 立ち寄る|たちよる|uğramak|立ち寄り
++ 手紙|てがみ|mektup
+20 トイレは「トイレ」とも言{い}うし、「洗面所{せんめんじょ}」とも「お手洗{てあら}い」とも言{い}います。場面{ばめん}によって使{つか}い分{わ}けている人{ひと}もいます。
+= Tuvalet-e "toire" da de-n-ir, "senmenjo" da "otearai" da. Duruma göre bun-lar-ı ayırt ed-ip kullan-an-lar da var.
++ 言う|いう|söylemek|言う
++ 洗面所|せんめんじょ|lavabo, tuvalet
++ お手洗い|おてあらい|tuvalet
++ 場面|ばめん|durum, sahne
++ 使い分ける|つかいわける|yerine göre ayırarak kullanmak|使い分け
++ 人|ひと|insan, kişi

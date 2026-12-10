@@ -1,0 +1,158 @@
+// JLPT N3 resmî örnek sorularından (2011 ve 2018 örnek setleri) tamamlanmış cümleler; dağılım tools/jlpt/karisik_n3.txt.
+// Her cümlenin kaynağı yorum satırında: 3V 文字・語彙, 3G 文法, 3R 読解, 3S 聴解; 1 = "(1)" dosyası.
+@ j3d1 N3 · 1
+// 3R
+1 スキー用具{ようぐ}を持{も}っていないので、無料{むりょう}で用具{ようぐ}を借{か}りられる旅行{りょこう}がいい。
+= Kayak malzeme-si-m ol-ma-dığ-ı için ücretsiz malzeme kirala-yabil-eceğ-im bir gezi iyi olur.
++ 用具|ようぐ|alet, malzeme
++ 持つ|もつ|sahip olmak; tutmak|持っ
++ 無料|むりょう|ücretsiz
++ 借りる|かりる|ödünç almak, kiralamak|借り
++ 旅行|りょこう|seyahat, gezi
+// 3S1
+2 あのう、この前{まえ}借{か}りた本{ほん}なんだけど、ちょっと破{やぶ}れちゃって。
+= Şey, geçen-ler-de ödünç al-dığ-ım kitap var ya, biraz yırtıl-ı-ver-di.
++ 前|まえ|önce, geçen
++ 本|ほん|kitap
++ 破れる|やぶれる|yırtılmak|破れ
+// 3R1
+3 このサービスを喜{よろこ}ぶ利用者{りようしゃ}は多{おお}く、会社{かいしゃ}のイメージも上{あ}がって、予約{よやく}が15%もアップしたそうだ。
+= Bu hizmet-ten memnun ol-an kullanıcı çok-muş; şirket-in imaj-ı da yüksel-miş ve rezervasyon-lar %15 art-mış.
++ 喜ぶ|よろこぶ|sevinmek, memnun olmak
++ 利用者|りようしゃ|kullanıcı
++ 多い|おおい|çok|多く
++ 会社|かいしゃ|şirket
++ 上がる|あがる|yükselmek, artmak|上がっ
++ 予約|よやく|rezervasyon
+// 3G1
+4 アパートの管理人{かんりにん}さんは朝{あさ}会{あ}うと、「おはよう。」の後{あと}に「今日{きょう}は暑{あつ}いね。」とか「いい天気{てんき}だね。」と言{い}います。
+= Apartman-ın yönetici-si sabah karşılaş-ınca "Günaydın"-dan sonra "Bugün sıcak, değil mi?" ya da "Hava güzel, değil mi?" di-yor.
++ 管理人|かんりにん|yönetici, kapıcı
++ 朝|あさ|sabah
++ 会う|あう|karşılaşmak, buluşmak
++ 後|あと|sonra
++ 今日|きょう|bugün
++ 暑い|あつい|sıcak (hava)
++ 天気|てんき|hava (durumu)
++ 言う|いう|söylemek|言い
+// 3G
+5 今度{こんど}の試合{しあい}に勝{か}てるように一生{いっしょう}けんめいがんばります。
+= Bu-nki maç-ı kazan-abil-mek için var gücü-m-le çalış-acağ-ım.
++ 今度|こんど|bu sefer; bir dahaki
++ 試合|しあい|maç, karşılaşma
++ 勝つ|かつ|kazanmak, yenmek|勝て
++ 一生懸命|いっしょうけんめい|var gücüyle, canla başla|一生けんめい
+// 3S1
+6 子供{こども}には難{むずか}しい話{はなし}をしてもしかたありません。
+= Çocuk-lar-a zor şey-ler anlat-ma-nın faydası yok.
++ 子供|こども|çocuk
++ 難しい|むずかしい|zor
++ 話|はなし|konuşma, söz, konu
+// 3V
+7 地球{ちきゅう}は太陽{たいよう}のまわりを回{まわ}っている。
+= Dünya Güneş-in etrafı-nda dön-üyor.
++ 地球|ちきゅう|Dünya (gezegen)
++ 太陽|たいよう|Güneş
++ 回る|まわる|dönmek|回っ
+// 3S1
+8 ねえ、社会学{しゃかいがく}の授業{じゅぎょう}で一緒{いっしょ}にやる発表{はっぴょう}のことなんだけど。
+= Baksana, sosyoloji ders-i-nde birlikte yap-acağ-ımız sunum hakkında konuş-acak-tı-m.
++ 社会学|しゃかいがく|sosyoloji
++ 授業|じゅぎょう|ders
++ 一緒に|いっしょに|birlikte
++ 発表|はっぴょう|sunum; açıklama
+// 3S
+9 自動車{じどうしゃ}工場{こうじょう}のアルバイトは？朝{あさ}早{はや}くからだったし、大変{たいへん}だったの？
+= Otomobil fabrika-sı-ndaki yarı zamanlı iş ne ol-du? Sabah erken-den-di, zor mu-ydu?
++ 自動車|じどうしゃ|otomobil
++ 工場|こうじょう|fabrika
++ 早い|はやい|erken|早く
++ 大変|たいへん|zor, zahmetli
+// 3R
+10 しかし、今{いま}は部屋{へや}で一人{ひとり}で過{す}ごす時間{じかん}が長{なが}くなり、人間{にんげん}関係{かんけい}がうまく作{つく}れない子{こ}どもが増{ふ}えてしまった。
+= Ama şimdi oda-da tek başına geçir-il-en zaman uza-dı ve insan ilişki-ler-i-ni iyi kur-a-ma-yan çocuk-lar art-tı.
++ 今|いま|şimdi
++ 部屋|へや|oda
++ 一人|ひとり|tek başına; bir kişi
++ 過ごす|すごす|(zaman) geçirmek
++ 時間|じかん|zaman, süre
++ 長い|ながい|uzun|長く
++ 人間関係|にんげんかんけい|insan ilişkileri
++ 作る|つくる|yapmak, kurmak|作れ
++ 増える|ふえる|artmak, çoğalmak|増え
+// 3S
+11 それから、DVDは見{み}られますか。
+= Bir de, DVD izle-yebil-ir miyim?
++ 見る|みる|bakmak, izlemek|見られ
+// 3R
+12 そして、農業{のうぎょう}をしている人{ひと}の60%以上{いじょう}は65歳{さい}以上{いじょう}のお年寄{としよ}りだ。
+= Ve tarım yap-an insan-lar-ın %60'ından fazla-sı 65 yaş üstü yaşlı-lar.
++ 農業|のうぎょう|tarım
++ 人|ひと|insan, kişi
++ 以上|いじょう|… ve üstü, fazlası
++ 歳|さい|yaş
++ 年寄り|としより|yaşlı
+// 3G1
+13 Ａ市{し}は、保育園{ほいくえん}の数{かず}が少{すく}なく、保育園{ほいくえん}を利用{りよう}したくても利用{りよう}できない人{ひと}がいることが問題{もんだい}になっている。
+= A şehr-i-nde kreş sayı-sı az; kreş-ten yararlan-mak iste-se de yararlan-a-ma-yan insan-lar-ın ol-ma-sı sorun ol-uyor.
++ 市|し|şehir
++ 保育園|ほいくえん|kreş
++ 数|かず|sayı
++ 少ない|すくない|az|少なく
++ 利用|りよう|kullanma, yararlanma
++ 問題|もんだい|sorun; soru
+// 3G1
+14 彼{かれ}は小説家{しょうせつか}として有名{ゆうめい}になったが、普段{ふだん}は小{ちい}さな病院{びょういん}で働{はたら}く医者{いしゃ}だ。
+= O, romancı olarak ünlü ol-du ama normal-de küçük bir hastane-de çalış-an bir doktor.
++ 彼|かれ|o (erkek)
++ 小説家|しょうせつか|romancı
++ 有名|ゆうめい|ünlü
++ 普段|ふだん|normalde, her zaman
++ 小さな|ちいさな|küçük
++ 病院|びょういん|hastane
++ 働く|はたらく|çalışmak
++ 医者|いしゃ|doktor
+// 3S1
+15 近所{きんじょ}の方{かた}がよく朝食{ちょうしょく}を食{た}べに来{き}てくださるので、驚{おどろ}きました。
+= Komşu-lar sık sık kahvaltı-ya gel-diği için şaşır-dı-m.
++ 近所|きんじょ|komşuluk, civar
++ 方|かた|kişi (saygılı)
++ 朝食|ちょうしょく|kahvaltı
++ 食べる|たべる|yemek|食べ
++ 来る|くる|gelmek|来
++ 驚く|おどろく|şaşırmak|驚き
+// 3G
+16 「沖縄{おきなわ}旅行{りょこう}はどうだった？」「海{うみ}が青{あお}くて、料理{りょうり}もおいしくて、最高{さいこう}だったよ。」「いいなあ。わたしもいつか一度{いちど}行{い}ってみたいなあ。」
+= "Okinawa gezi-si nasıl-dı?" "Deniz masmavi, yemek-ler de lezzetli-ydi; harika-ydı." "Ne güzel. Ben de bir gün bir kere git-mek isti-yor-um."
++ 沖縄|おきなわ|Okinawa
++ 海|うみ|deniz
++ 青い|あおい|mavi|青く
++ 料理|りょうり|yemek
++ 最高|さいこう|en iyi, harika
++ 一度|いちど|bir kez
++ 行く|いく|gitmek|行っ
+// 3S1
+17 30分{ぷん}もあれば着{つ}きますね。
+= 30 dakika-da var-ır-sınız.
++ 分|ふん|dakika|分
++ 着く|つく|varmak|着き
+// 3S
+18 実{じつ}は、このホームステイは、来日{らいにち}してから半年{はんとし}以内{いない}の留学生{りゅうがくせい}しか申{もう}し込{こ}みができないことになっているんですよ。
+= Aslında bu ev konaklama-sı-na yalnız Japonya'ya gel-dik-ten sonra altı ay-ı geçme-miş öğrenci-ler başvur-abil-iyor.
++ 実は|じつは|aslında
++ 来日|らいにち|Japonya'ya gelme
++ 半年|はんとし|altı ay
++ 以内|いない|içinde, … içi
++ 留学生|りゅうがくせい|yabancı (değişim) öğrenci
++ 申し込み|もうしこみ|başvuru
+// 3S1
+19 一生{いっしょう}懸命{けんめい}作{つく}っても一人{ひとり}で食{た}べるだけじゃ、なんか寂{さび}しくて。
+= Var gücü-m-le yap-sa-m da tek başına yi-yince bir tuhaf, yalnız hissed-iyor-um.
++ 寂しい|さびしい|yalnız, hüzünlü|寂しく
+// 3S
+20 急{きゅう}なんだけど、明日{あした}の夜{よる}、ご飯{はん}一緒{いっしょ}にどう？
+= Ani ol-acak ama yarın akşam birlikte yemek-e ne der-sin?
++ 急|きゅう|ani, acele
++ 明日|あした|yarın
++ 夜|よる|gece, akşam
++ ご飯|ごはん|yemek; pilav

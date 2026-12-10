@@ -1,0 +1,144 @@
+@ j3d18 N3 · 18
+// 3R1
+1 日本{にほん}には飲{の}み物{もの}の自動{じどう}販売機{はんばいき}がたくさんある。
+= Japonya'da çok sayı-da içecek otomat-ı var.
++ 日本|にほん|Japonya
++ 飲み物|のみもの|içecek
++ 自動販売機|じどうはんばいき|otomat, satış makinesi
+// 3G1
+2 昼寝{ひるね}をするのは気持{きも}ちがいいが、夜{よる}寝{ね}られないと困{こま}るので、いつも15分{ふん}ぐらいで起{お}きる。
+= Öğle uyku-su hoş ama gece uyu-ya-ma-z-sa-m zor-da kal-ır-ım; o yüzden hep 15 dakika kadar-da kalk-ar-ım.
++ 昼寝|ひるね|öğle uykusu
++ 気持ち|きもち|duygu, his
++ 夜|よる|gece
++ 寝る|ねる|uyumak|寝られ
++ 困る|こまる|zor durumda kalmak
++ 分|ふん|dakika|分
++ 起きる|おきる|kalkmak, uyanmak
+// 3R1
+3 みんなとても寒{さむ}そうだったので、それを見{み}た飲料{いんりょう}会社{がいしゃ}の社長{しゃちょう}が、冬{ふゆ}には温{あたた}かい物{もの}を飲{の}んでほしいと考{かんが}えた。
+= Hepsi çok üşü-müş görün-üyor-du; bunu gör-en içecek şirket-i-nin başkan-ı, kış-ın sıcak bir şey iç-me-ler-i-ni iste-di.
++ 寒い|さむい|soğuk|寒
++ 飲料|いんりょう|içecek
++ 会社|かいしゃ|şirket|会社
++ 社長|しゃちょう|şirket başkanı
++ 冬|ふゆ|kış
++ 温かい|あたたかい|sıcak (yiyecek/içecek)
++ 物|もの|şey
++ 考える|かんがえる|düşünmek|考え
+// 3S1
+4 セミナーに申{もう}し込{こ}みたい人{ひと}は、インターネットでテストを受{う}けてください。
+= Seminer-e başvur-mak iste-yen-ler internet-te sınav-a gir-sin.
++ 申し込む|もうしこむ|başvurmak|申し込み
++ 受ける|うける|(sınava) girmek|受け
+// 3S
+5 じゃあ、その日{ひ}にしましょう。午後{ごご}、時間{じかん}空{あ}けておきます。
+= O zaman o gün olsun. Öğleden sonra vakit ayır-ır-ım.
++ 日|ひ|gün
++ 午後|ごご|öğleden sonra
++ 空ける|あける|boşaltmak, (vakit) ayırmak|空け
+// 3R
+6 でも、そのとき自然{しぜん}に、昔{むかし}住{す}んでいた家{いえ}のことを思{おも}い出{だ}しました。
+= Ama o an kendiliğ-in-den eskiden otur-duğ-um ev-i hatırla-dı-m.
++ 自然|しぜん|doğal; kendiliğinden
++ 昔|むかし|eskiden
++ 住む|すむ|oturmak|住ん
++ 思い出す|おもいだす|hatırlamak|思い出し
+// 3V1
+7 この紙{かみ}は、ぬれても破{やぶ}れにくいという特長{とくちょう}があります。
+= Bu kâğıd-ın ıslan-sa da zor yırtıl-ma-sı gibi bir üstün özelliğ-i var.
++ 紙|かみ|kâğıt
++ 破れる|やぶれる|yırtılmak|破れ
++ 特長|とくちょう|üstün özellik
+// 3S1
+8 佐藤{さとう}さん、ちょっとアンケート調査{ちょうさ}の結果{けっか}の入力{にゅうりょく}をお願{ねが}いしたいんだけど、今{いま}忙{いそが}しい？
+= Satō-san, anket sonuç-lar-ı-nın gir-iş-i-ni rica ed-ecek-ti-m; şu an meşgul mü-sün?
++ 佐藤|さとう|Satō (soyadı)
++ 調査|ちょうさ|araştırma
++ 結果|けっか|sonuç
++ 入力|にゅうりょく|veri girişi
++ 忙しい|いそがしい|meşgul
+// 3R
+9 なつかしい思{おも}い出{で}です。
+= Özlem-le an-ıl-an bir hatıra.
++ 思い出|おもいで|hatıra, anı
+// 3S
+10 月{つき}に1回{かい}、最初{さいしょ}の土曜日{どようび}の午後{ごご}です。
+= Ay-da bir, ilk cumartesi-nin öğleden sonra-sı.
++ 月|つき|ay
++ 回|かい|kez
++ 最初|さいしょ|ilk
++ 土曜日|どようび|cumartesi
+// 3S1
+11 私{わたし}たちの主張{しゅちょう}が発表{はっぴょう}の最後{さいご}にしかないから、途中{とちゅう}まで何{なに}が言{い}いたいのか分{わ}からないって。
+= Bizim iddia-mız sunum-un yalnızca son-u-nda ol-duğ-u için, yarı-ya kadar ne de-mek iste-diğ-imiz anlaşıl-mı-yor-muş.
++ 主張|しゅちょう|iddia, görüş
++ 発表|はっぴょう|sunum
++ 最後|さいご|son
++ 途中|とちゅう|yarı yol, ortası
++ 言う|いう|söylemek|言い
++ 分かる|わかる|anlamak|分から
+// 3S1
+12 それから、メンバーが決{き}まったら、僕{ぼく}にもメールで教{おし}えて。
+= Bir de katılımcı-lar belli ol-unca bana da e-posta-yla bildir.
++ 決まる|きまる|belli olmak|決まっ
++ 僕|ぼく|ben (erkek)
++ 教える|おしえる|bildirmek|教え
+// 3S1
+13 昨日{きのう}、ゼミの先輩{せんぱい}に発表{はっぴょう}で使{つか}う資料{しりょう}とか発表{はっぴょう}の流{なが}れを見{み}てもらったら、先輩{せんぱい}が問題点{もんだいてん}をいくつかあげてくれて。
+= Dün seminer-deki kıdemli-ye sunum-da kullan-acağ-ımız belge-ler-e ve sunum-un akış-ı-na bak-tır-dı-m; birkaç sorun-lu nokta söyle-di.
++ 昨日|きのう|dün
++ 先輩|せんぱい|kıdemli
++ 使う|つかう|kullanmak
++ 資料|しりょう|belge, materyal
++ 流れ|ながれ|akış
++ 問題点|もんだいてん|sorunlu nokta
+// 3G
+14 このお菓子{かし}は小麦粉{こむぎこ}と卵{たまご}と砂糖{さとう}だけでできています。バターや牛乳{ぎゅうにゅう}は使{つか}っていません。
+= Bu tatlı sadece un, yumurta ve şeker-den yap-ıl-ıyor. Tereyağı ve süt kullan-ıl-mı-yor.
++ 菓子|かし|tatlı, şekerleme
++ 小麦粉|こむぎこ|un
++ 卵|たまご|yumurta
++ 砂糖|さとう|şeker
++ 牛乳|ぎゅうにゅう|süt
+// 3S1
+15 その友達{ともだち}、日本語{にほんご}はあまりできないんだけど、国{くに}で外国人{がいこくじん}に教{おし}えたこともあるよ。
+= O arkadaş pek Japonca bil-mi-yor ama ülke-si-nde yabancı-lar-a ders ver-miş-liğ-i var.
++ 友達|ともだち|arkadaş
++ 日本語|にほんご|Japonca
++ 国|くに|ülke
++ 外国人|がいこくじん|yabancı
+// 3R1
+16 また、どこかに置{お}いたままの「貸{か}し傘{がさ}」を見{み}つけたら傘立{かさた}てに戻{もど}すなどの協力{きょうりょく}もしてほしいと呼{よ}びかけている。
+= Ayrıca bir yer-de bırak-ıl-mış "ödünç şemsiye" bul-ur-sa-nız şemsiyelik-e geri koy-mak gibi işbirliğ-i yap-ma-nız çağrı-sı-nda bulun-uyor-lar.
++ 置く|おく|koymak, bırakmak|置い
++ 貸し傘|かしがさ|ödünç şemsiye
++ 見つける|みつける|bulmak|見つけ
++ 傘立て|かさたて|şemsiyelik
++ 戻す|もどす|geri koymak
++ 協力|きょうりょく|işbirliği
++ 呼びかける|よびかける|çağrıda bulunmak|呼びかけ
+// 3G
+17 しかし、今{いま}でもわからないことが一{ひと}つあります。
+= Ama hâlâ anla-ya-ma-dığ-ım bir şey var.
++ 一つ|ひとつ|bir (tane)
+// 3S1
+18 セミナーの申{もう}し込{こ}みは、結果{けっか}が出{で}たあとにします。参加費{さんかひ}の振{ふ}り込{こ}みも同様{どうよう}です。
+= Seminer başvuru-su sonuç-lar çık-tık-tan sonra yap-ıl-ır. Katılım ücret-i-nin havale-si de aynı şekil-de.
++ 申し込み|もうしこみ|başvuru
++ 出る|でる|çıkmak|出
++ 参加費|さんかひ|katılım ücreti
++ 振り込み|ふりこみ|havale
++ 同様|どうよう|aynı şekilde
+// 3V
+19 先生{せんせい}に理由{りゆう}を話{はな}した。
+= Öğretmen-e sebeb-i anlat-tı-m.
++ 先生|せんせい|öğretmen
++ 理由|りゆう|sebep
++ 話す|はなす|anlatmak|話し
+// 3V
+20 みんなで話{はな}し合{あ}って、問題{もんだい}を解決{かいけつ}した。
+= Hep birlikte konuş-up sorun-u çöz-dü-k.
++ 話し合う|はなしあう|görüşmek, tartışmak|話し合っ
++ 問題|もんだい|sorun
++ 解決|かいけつ|çözüm

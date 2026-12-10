@@ -1,0 +1,137 @@
+@ j3d15 N3 · 15
+// 3R
+1 「あおぞら」では今{いま}までにないいくつかの工夫{くふう}によって、若者{わかもの}も働{はたら}きやすい環境{かんきょう}を作{つく}っている。
+= "Aozora" şimdi-ye kadar ol-ma-yan birkaç yenilik-le genç-ler-in de rahat çalış-abil-eceğ-i bir ortam yarat-ıyor.
++ 工夫|くふう|yaratıcı çözüm, yenilik
++ 若者|わかもの|genç
++ 働く|はたらく|çalışmak|働き
++ 環境|かんきょう|ortam, çevre
++ 作る|つくる|yaratmak, yapmak|作っ
+// 3V
+2 二人{ふたり}で協力{きょうりょく}すれば、仕事{しごと}も早{はや}く終{お}わるだろう。
+= İki kişi işbirliği yap-ar-sa iş de çabuk bit-er herhalde.
++ 二人|ふたり|iki kişi
++ 協力|きょうりょく|işbirliği
++ 仕事|しごと|iş
++ 早い|はやい|çabuk, erken|早く
++ 終わる|おわる|bitmek
+// 3V1
+3 わたしは今{いま}の生活{せいかつ}に満足{まんぞく}している。
+= Şimdi-ki hayat-ım-dan memnun-um.
++ 生活|せいかつ|hayat
++ 満足|まんぞく|memnuniyet, tatmin
+// 3V
+4 山口{やまぐち}さんに東京{とうきょう}を案内{あんない}してもらった。
+= Yamaguchi-san bana Tokyo'yu gez-dir-di.
++ 山口|やまぐち|Yamaguchi (soyadı)
++ 東京|とうきょう|Tokyo
++ 案内|あんない|gezdirme, rehberlik
+// 3S1
+5 休{やす}んでいる間{あいだ}も応援{おうえん}してくださった方{かた}たちのためにも、新{あたら}しい気持{きも}ちでやっていきたいと思{おも}います。
+= Ara ver-diğ-im süre-de de beni destekle-yen-ler için de, yeni bir heves-le devam et-mek isti-yor-um.
++ 休む|やすむ|ara vermek, dinlenmek|休ん
++ 間|あいだ|süre, ara
++ 応援|おうえん|destek, tezahürat
++ 方|かた|kişi (saygılı)
++ 新しい|あたらしい|yeni
++ 気持ち|きもち|duygu, heves
+// 3V
+6 最近{さいきん}、この川{かわ}は水{みず}が少{すく}なくなった気{き}がする。
+= Son zaman-lar-da bu nehr-in su-yu azal-mış gibi geli-yor.
++ 最近|さいきん|son zamanlarda
++ 川|かわ|nehir
++ 水|みず|su
++ 少ない|すくない|az|少なく
++ 気がする|きがする|… gibi gelmek
+// 3S
+7 雨{あめ}降{ふ}りそうですね。傘{かさ}、持{も}ってったほうがいいですか。
+= Yağmur yağ-acak gibi. Şemsiye götür-se-m iyi olur mu?
++ 雨|あめ|yağmur
++ 降る|ふる|yağmak|降り
++ 傘|かさ|şemsiye
++ 持つ|もつ|tutmak, götürmek|持っ
+// 3V
+8 街{まち}をぶらぶらしていたら、山本{やまもと}さんに会{あ}った。
+= Şehir-de aylak aylak dolaş-ır-ken Yamamoto-san-la karşılaş-tı-m.
++ 街|まち|şehir, cadde
++ 山本|やまもと|Yamamoto (soyadı)
++ 会う|あう|karşılaşmak|会っ
+// 3V1
+9 父{ちち}は腕{うで}を組{く}んで何{なに}か考{かんが}えていた。
+= Baba-m kol-lar-ı-nı kavuştur-up bir şey düşün-üyor-du.
++ 父|ちち|(kendi) baba
++ 腕|うで|kol
++ 組む|くむ|kavuşturmak, birleştirmek|組ん
++ 考える|かんがえる|düşünmek|考え
+// 3V1
+10 来年{らいねん}から税金{ぜいきん}が上{あ}がるそうだ。
+= Seneye vergi-ler art-acak-mış.
++ 来年|らいねん|gelecek yıl
++ 税金|ぜいきん|vergi
++ 上がる|あがる|artmak
+// 3V1
+11 部屋{へや}から急{きゅう}に人{ひと}が飛{と}び出{だ}してきたので、ぶつかりそうになった。
+= Oda-dan birden biri fırla-yıp çık-tı, nerdeyse çarpış-acak-tı-k.
++ 部屋|へや|oda
++ 急に|きゅうに|birden
++ 飛び出す|とびだす|fırlayıp çıkmak|飛び出し
+// 3R
+12 7月{がつ}8日{ようか}（金{きん}）までに参加{さんか}するかどうかを返信{へんしん}してください。
+= 8 Temmuz (cuma) tarih-i-ne kadar katıl-ıp katıl-ma-yacağ-ınız-ı cevap ver-in.
++ 参加|さんか|katılım
++ 返信|へんしん|cevap (mesaj)
+// 3S
+13 すみません。パソコンを使{つか}いたいんですが。
+= Affedersiniz. Bilgisayar kullan-mak isti-yor-um.
++ 使う|つかう|kullanmak|使い
+// 3S1
+14 例{たと}えば、月{つき}での重{おも}さの感{かん}じ方{かた}を教{おし}えるときだったら、地球{ちきゅう}で1キログラムのものが月{つき}ではどのくらいの重{おも}さに感{かん}じるか、持{も}った感覚{かんかく}で分{わ}かるようにするといいですよ。
+= Örneğin Ay'da ağırlığ-ın nasıl hissed-il-diğ-i-ni öğret-ir-ken, Dünya'da 1 kilo-luk bir şey-in Ay'da ne kadar ağır hissed-il-diğ-i-ni tut-ma duyu-su-yla anla-ma-sı-nı sağla-mak iyi olur.
++ 例えば|たとえば|örneğin
++ 月|つき|Ay
++ 重さ|おもさ|ağırlık
++ 感じ方|かんじかた|hissediş biçimi
++ 教える|おしえる|öğretmek
++ 地球|ちきゅう|Dünya
++ 感じる|かんじる|hissetmek
++ 感覚|かんかく|duyu, his
++ 分かる|わかる|anlamak
+// 3S1
+15 急{いそ}ぐようでしたら、500円{えん}高{たか}くなってしまいますが、預{あず}かった翌日{よくじつ}にできるコースもあります。
+= Acele-niz var-sa 500 yen daha pahalı ol-ur ama teslim al-dığ-ımız-ın ertesi gün-ü hazır ol-an bir seçenek de var.
++ 急ぐ|いそぐ|acele etmek
++ 円|えん|yen
++ 高い|たかい|pahalı|高く
++ 預かる|あずかる|emanet almak|預かっ
++ 翌日|よくじつ|ertesi gün
+// 3R1
+16 私{わたし}はたまにこんな失敗{しっぱい}をします。
+= Ara sıra böyle hata-lar yap-ar-ım.
++ 失敗|しっぱい|hata
+// 3R
+17 しかし、気{き}がつかずにその日{ひ}夜{よる}遅{おそ}く東京{とうきょう}に帰{かえ}ってきた。
+= Ama fark et-me-den o gün gece geç saat-te Tokyo'ya dön-dü-m.
++ 気がつく|きがつく|fark etmek|気がつか
++ 日|ひ|gün
++ 夜|よる|gece
++ 遅い|おそい|geç|遅く
++ 帰る|かえる|dönmek|帰っ
+// 3G1
+18 私{わたし}はしてもしなくてもいいと考{かんが}え、自分{じぶん}からはしていませんでした。
+= Yap-sa-m da yap-ma-sa-m da olur diye düşün-üp kendi-liğ-im-den yap-mı-yor-du-m.
++ 自分|じぶん|kendi
+// 3V
+19 このシャツは工場{こうじょう}で大量{たいりょう}に作{つく}られている。
+= Bu gömlek fabrika-da büyük miktar-da üret-il-iyor.
++ 工場|こうじょう|fabrika
++ 大量|たいりょう|büyük miktar
+// 3S1
+20 結果{けっか}は、来週{らいしゅう}、学生課{がくせいか}の前{まえ}の掲示板{けいじばん}で発表{はっぴょう}しますので、そちらで確認{かくにん}してください。
+= Sonuç-lar gelecek hafta öğrenci işleri-nin önü-ndeki ilan panosu-nda açıkla-n-acak; ora-dan kontrol ed-in.
++ 結果|けっか|sonuç
++ 来週|らいしゅう|gelecek hafta
++ 学生課|がくせいか|öğrenci işleri
++ 前|まえ|ön
++ 掲示板|けいじばん|ilan panosu
++ 発表|はっぴょう|açıklama
++ 確認|かくにん|kontrol, teyit

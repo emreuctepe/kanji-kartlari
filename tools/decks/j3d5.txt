@@ -1,0 +1,166 @@
+@ j3d5 N3 · 5
+// 3R
+1 二{ふた}つ目{め}は「付{つ}き合{あ}い方{かた}」への影響{えいきょう}である。
+= İkinci-si "insan-lar-la ilişki kur-ma biçim-i" üzerine-ki etki-dir.
++ 二つ目|ふたつめ|ikinci|二つ目
++ 付き合い方|つきあいかた|ilişki kurma biçimi
++ 影響|えいきょう|etki
+// 3S
+2 あのう、明日{あした}映画{えいが}に行{い}くことになってたよね。でも、急{きゅう}に出張{しゅっちょう}が入{はい}っちゃって。
+= Şey, yarın sinema-ya gid-ecek-ti-k ya. Ama birden iş seyahat-i çık-ı-ver-di.
++ 明日|あした|yarın
++ 映画|えいが|film, sinema
++ 行く|いく|gitmek
++ 急に|きゅうに|aniden, birden
++ 出張|しゅっちょう|iş seyahati
++ 入る|はいる|girmek; (iş) çıkmak|入っ
+// 3S
+3 ま、それは場所{ばしょ}が決{き}まってから、考{かんが}えよう。調{しら}べたら、教{おし}えてくれる？
+= Neyse, onu yer belli ol-duk-tan sonra düşün-elim. Araştır-ınca bana söyl-er mi-sin?
++ 場所|ばしょ|yer
++ 決まる|きまる|kararlaşmak, belli olmak|決まっ
++ 考える|かんがえる|düşünmek|考えよ
++ 調べる|しらべる|araştırmak|調べ
++ 教える|おしえる|söylemek, öğretmek|教え
+// 3S1
+4 少{すこ}し帰{かえ}る時間{じかん}が遅{おそ}くなっちゃうと思{おも}う。そろそろ暗{くら}くなるし、洗濯物{せんたくもの}取{と}り込{こ}んどいてくれる？
+= Sanırım dönüş-üm biraz gecik-ecek. Yakında hava karar-ır, çamaşır-lar-ı içeri al-ıver-ir mi-sin?
++ 少し|すこし|biraz
++ 帰る|かえる|(eve) dönmek
++ 時間|じかん|zaman, saat
++ 遅い|おそい|geç|遅く
++ 思う|おもう|düşünmek|思う
++ 暗い|くらい|karanlık|暗く
++ 洗濯物|せんたくもの|çamaşır
++ 取り込む|とりこむ|içeri almak, toplamak|取り込ん
+// 3R
+5 このような町{まち}の変化{へんか}によって、屋外{おくがい}で子{こ}どもの遊{あそ}ぶ場所{ばしょ}が減少{げんしょう}した。
+= Bu tür şehir değişim-ler-i yüzünden dışarı-da çocuk-lar-ın oyna-yacağ-ı yer-ler azal-dı.
++ 町|まち|kasaba, şehir
++ 変化|へんか|değişim
++ 屋外|おくがい|açık hava, dışarı
++ 子供|こども|çocuk|子ども
++ 遊ぶ|あそぶ|oynamak
++ 減少|げんしょう|azalma
+// 3S1
+6 少{すこ}し言葉{ことば}を習{なら}いたいんだけど、だれか教{おし}えてくれる人{ひと}いない？
+= Biraz dil öğren-mek isti-yor-um; bana öğret-ecek biri yok mu?
++ 言葉|ことば|dil, kelime
++ 習う|ならう|öğrenmek (ders almak)|習い
++ 人|ひと|insan, kişi
+// 3R1
+7 タクシーの運転手{うんてんしゅ}は、利用者{りようしゃ}から「急{いそ}いでください。」と言{い}われることが多{おお}いので、急{いそ}ぐことがサービスになると思{おも}っている人{ひと}が多{おお}い。
+= Taksi şoför-ler-i-ne müşteri-ler sık sık "Acele ed-in" de-diğ-i için, acele et-me-nin hizmet ol-duğ-u-nu düşün-en-ler çok.
++ 運転手|うんてんしゅ|şoför, sürücü
++ 利用者|りようしゃ|kullanıcı, müşteri
++ 急ぐ|いそぐ|acele etmek|急い
++ 言う|いう|söylemek|言わ
++ 多い|おおい|çok
+// 3S1
+8 せっかく自分{じぶん}たちで調査{ちょうさ}して、面白{おもしろ}い結果{けっか}が出{で}てるのに、数字{すうじ}が並{なら}んでるだけだから、伝{つた}わりにくいって。
+= Kendi-miz araştırma yap-ıp ilginç sonuç-lar çık-mış-ken, sadece rakam-lar sıra-lan-mış ol-duğ-u için anlaşıl-ma-sı zor-muş.
++ 自分|じぶん|kendi
++ 調査|ちょうさ|araştırma, inceleme
++ 面白い|おもしろい|ilginç
++ 結果|けっか|sonuç
++ 出る|でる|çıkmak|出
++ 数字|すうじ|rakam, sayı
++ 並ぶ|ならぶ|sıralanmak, dizilmek|並ん
++ 伝わる|つたわる|iletilmek, aktarılmak|伝わり
+// 3G1
+9 先週{せんしゅう}、会社{かいしゃ}の面接{めんせつ}で「もし自分{じぶん}を色{いろ}で表{あらわ}すとしたら、何{なに}色{いろ}ですか。」と聞{き}かれ、オレンジ色{いろ}と答{こた}えた。
+= Geçen hafta şirket mülakat-ı-nda "Kendi-n-i bir renk-le anlat-acak ol-sa-n hangi renk olur?" diye soru-l-du, turuncu diye cevap ver-di-m.
++ 先週|せんしゅう|geçen hafta
++ 会社|かいしゃ|şirket
++ 面接|めんせつ|mülakat
++ 色|いろ|renk
++ 表す|あらわす|ifade etmek, göstermek|表す
++ 何|なに|ne
++ 聞く|きく|sormak|聞か
++ 答える|こたえる|cevap vermek|答え
+// 3R1
+10 でも、面白{おもしろ}くて感動{かんどう}した本{ほん}だったときには、悔{くや}しいだけではなく自分{じぶん}が嫌{いや}になります。
+= Ama ilginç olup duygulan-dığ-ım bir kitap ise, sadece hayıflan-mak-la kalmaz, kendi-m-den nefret ed-er-im.
++ 感動|かんどう|duygulanma
++ 本|ほん|kitap
++ 悔しい|くやしい|hayıflandırıcı, içerleten
++ 嫌|いや|hoşa gitmeyen, nefret edilen
+// 3V1
+11 正月{しょうがつ}には親戚{しんせき}が集{あつ}まって、みんなでテーブルを囲{かこ}み、楽{たの}しく食事{しょくじ}をした。
+= Yılbaşı-nda akraba-lar topla-n-ıp hep birlikte masa-nın etrafı-nı sar-dı-k ve keyifle yemek ye-di-k.
++ 正月|しょうがつ|yılbaşı (Japon yeni yılı)
++ 親戚|しんせき|akraba
++ 集まる|あつまる|toplanmak|集まっ
++ 囲む|かこむ|çevrelemek, etrafını sarmak|囲み
++ 楽しい|たのしい|eğlenceli|楽しく
++ 食事|しょくじ|yemek (yeme)
+// 3S1
+12 その店{みせ}、今日{きょう}は休{やす}みだから、明日{あした}以降{いこう}でいいよ。
+= O dükkân bugün kapalı, yarın-dan sonra ol-sa da olur.
++ 店|みせ|dükkân, restoran
++ 今日|きょう|bugün
++ 休み|やすみ|tatil, kapalı olma
++ 以降|いこう|… -den sonra
+// 3R1
+13 「貸{か}し傘{がさ}」を始{はじ}めたグループでは、借{か}りた傘{かさ}は大切{たいせつ}に使{つか}い、きちんと返{かえ}してほしいと言{い}っている。
+= "Ödünç şemsiye"-yi başlat-an grup, ödünç al-ın-an şemsiye-ler-in özen-le kullan-ıl-ıp düzgünce iade ed-il-me-si-ni isti-yor.
++ 貸し傘|かしがさ|ödünç şemsiye
++ 始める|はじめる|başlatmak|始め
++ 借りる|かりる|ödünç almak|借り
++ 傘|かさ|şemsiye|傘#2
++ 大切|たいせつ|değerli; özenle
++ 使う|つかう|kullanmak|使い
++ 返す|かえす|geri vermek|返し
+// 3R1
+14 それから10年{ねん}近{ちか}くかけて作{つく}られたのが、今{いま}の販売機{はんばいき}なのだそうだ。
+= O-ndan sonra 10 yıl-a yakın süre-de yap-ıl-an şey, bugün-kü satış makine-si-ymiş.
++ 年|ねん|yıl
++ 近く|ちかく|yaklaşık, -e yakın
++ 作る|つくる|yapmak|作ら
++ 今|いま|şimdi, bugün
++ 販売機|はんばいき|satış makinesi
+// 3R
+15 このことは、二{ふた}つの点{てん}で子{こ}どもたちに重大{じゅうだい}な影響{えいきょう}を与{あた}えた。
+= Bu durum iki bakım-dan çocuk-lar üzerinde ciddi bir etki bırak-tı.
++ 二つ|ふたつ|iki (tane)
++ 点|てん|nokta, bakım
++ 重大|じゅうだい|ciddi, önemli
++ 与える|あたえる|vermek|与え
+// 3S1
+16 テレビの外国語{がいこくご}学習{がくしゅう}の番組{ばんぐみ}見{み}てやってみたけど、なんかよく分{わ}からなくて。
+= Televizyon-daki yabancı dil öğren-me program-ı-nı izle-yip dene-di-m ama pek anla-ya-ma-dı-m.
++ 外国語|がいこくご|yabancı dil
++ 学習|がくしゅう|öğrenme
++ 番組|ばんぐみ|program (TV)
++ 見る|みる|izlemek|見
++ 分かる|わかる|anlamak|分から
+// 3R
+17 お申{もう}し込{こ}みは旅行社{りょこうしゃ}窓口{まどぐち}、電話{でんわ}、メールで、出発日{しゅっぱつび}の1週間{しゅうかん}前{まえ}までにお願{ねが}いします。
+= Başvuru-lar-ı seyahat acenta-sı gişe-si-nden, telefon-la ya da e-posta ile, kalkış gün-ü-nden 1 hafta önce-si-ne kadar yap-ın-ız.
++ 申し込み|もうしこみ|başvuru
++ 旅行社|りょこうしゃ|seyahat acentası
++ 窓口|まどぐち|gişe
++ 電話|でんわ|telefon
++ 出発日|しゅっぱつび|kalkış günü
++ 週間|しゅうかん|hafta (süre)
++ 前|まえ|önce
++ 願う|ねがう|rica etmek|願い
+// 3S
+18 「このプリント、クラスのみんなに配{くば}っといてもらえますか。」「はい、やっておきます。」
+= "Bu föy-ü sınıf-taki herkes-e dağıt-ıver-ir mi-sin?" "Tamam, yap-ar-ım."
++ 配る|くばる|dağıtmak|配っ
+// 3R1
+19 最近{さいきん}は料金{りょうきん}が安{やす}いものもあるようだし、携帯{けいたい}電話{でんわ}がない生活{せいかつ}には不便{ふべん}なこともある。
+= Son zaman-lar-da ücret-i ucuz ol-an-lar da var gibi; cep telefon-u ol-ma-yan bir yaşam-da rahatsız edici şey-ler de var.
++ 最近|さいきん|son zamanlarda
++ 料金|りょうきん|ücret
++ 安い|やすい|ucuz
++ 携帯電話|けいたいでんわ|cep telefonu
++ 生活|せいかつ|yaşam, hayat
++ 不便|ふべん|elverişsiz, zahmetli
+// 3R1
+20 いろいろなイベントに参加{さんか}して、動物{どうぶつ}のことをもっとよく知{し}ってください。
+= Çeşitli etkinlik-ler-e katıl-ıp hayvan-lar-ı daha iyi tanı-yın.
++ 参加|さんか|katılım
++ 動物|どうぶつ|hayvan
++ 知る|しる|bilmek, tanımak|知っ

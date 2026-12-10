@@ -1,0 +1,140 @@
+@ j3d16 N3 · 16
+// 3S
+1 今年{ことし}は週末{しゅうまつ}に日帰{ひがえ}りで、どこかに行{い}くのはどうだろう。
+= Bu yıl hafta sonu günübirlik bir yer-e git-sek nasıl olur?
++ 今年|ことし|bu yıl
++ 週末|しゅうまつ|hafta sonu
++ 日帰り|ひがえり|günübirlik
+// 3S
+2 面白{おもしろ}そう。でも、今度{こんど}の日曜日{にちようび}だよね。月曜{げつよう}にテストがあるんだ。
+= Eğlenceli görün-üyor. Ama bu pazar, değil mi? Pazartesi sınav-ım var.
++ 面白い|おもしろい|eğlenceli, ilginç|面白
++ 今度|こんど|bu (gelecek)
++ 日曜日|にちようび|pazar
++ 月曜|げつよう|pazartesi
+// 3R1
+3 「携帯{けいたい}電話{でんわ}は持{も}っていないんです。」私{わたし}がそう言{い}うと、たいていの人{ひと}は驚{おどろ}く。
+= "Cep telefon-um yok." de-yince çoğu insan şaşır-ır.
++ 携帯電話|けいたいでんわ|cep telefonu
++ 持つ|もつ|sahip olmak|持っ
++ 言う|いう|söylemek
++ 驚く|おどろく|şaşırmak
+// 3S
+4 ボールペンはいいわ。もう私{わたし}の方{ほう}で注文{ちゅうもん}して、今日{きょう}届{とど}くことになってるから。
+= Tükenmez kalem-e gerek yok. Ben sipariş et-ti-m bile, bugün gel-ecek.
++ 方|ほう|taraf
++ 注文|ちゅうもん|sipariş
++ 届く|とどく|ulaşmak, gelmek
+// 3S
+5 でもまあ、両親{りょうしん}は久{ひさ}しぶりにゆっくりできてよかったって言{い}ってくれたから。
+= Ama neyse, anne baba-m uzun zaman sonra dinlen-ebil-diler, iyi ol-du de-diler.
++ 両親|りょうしん|anne baba
++ 久しぶり|ひさしぶり|uzun zaman sonra
+// 3S1
+6 普段{ふだん}はあまり意識{いしき}しないかもしれませんが、普通{ふつう}のはさみ、包丁{ほうちょう}などは右手{みぎて}で使{つか}うように作{つく}られています。
+= Normalde pek fark-ı-na var-ma-yabil-ir-siniz ama sıradan makas-lar, mutfak bıçak-lar-ı gibi şey-ler sağ el-le kullan-ıl-acak şekil-de yap-ıl-ır.
++ 普段|ふだん|normalde
++ 意識|いしき|bilinç, fark etme
++ 普通|ふつう|sıradan
++ 包丁|ほうちょう|mutfak bıçağı
++ 右手|みぎて|sağ el
++ 使う|つかう|kullanmak
++ 作る|つくる|yapmak|作ら
+// 3G
+7 「お父{とう}さん、どこにいるか知{し}らない？」「さっき部屋{へや}にいたけど、忙{いそが}しそうだったよ。」「そうか。じゃあ今{いま}は話{はな}しかけないほうがよさそうだな。進学{しんがく}のこと、相談{そうだん}したかったんだけど。」
+= "Babam nere-de bil-iyor mu-sun?" "Az önce oda-sı-ndaydı ama meşgul görün-üyor-du." "Öyle mi. O zaman şimdi konuş-ma-sam iyi olacak gibi. Üniversite-ye gidiş konusu-nu danış-mak isti-yor-du-m oysa."
++ お父さん|おとうさん|baba (saygılı)
++ 知る|しる|bilmek|知ら
++ 部屋|へや|oda
++ 忙しい|いそがしい|meşgul|忙し
++ 話しかける|はなしかける|konuşmaya başlamak, laf atmak|話しかけ
++ 進学|しんがく|üst okula geçme
++ 相談|そうだん|danışma
+// 3S
+8 すみません、このホームステイに申{もう}し込{こ}みをしたいんですが。締{し}め切{き}りまだですよね？
+= Affedersiniz, bu ev konaklama program-ı-na başvur-mak isti-yor-um. Son tarih geç-me-di, değil mi?
++ 申し込み|もうしこみ|başvuru
++ 締め切り|しめきり|son tarih
+// 3V
+9 将来{しょうらい}のために、お金{かね}をためています。
+= Gelecek için para biriktir-iyor-um.
++ 将来|しょうらい|gelecek
++ お金|おかね|para
+// 3R
+10 昨日{きのう}プリンターが故障{こしょう}したので、川名{かわな}電気{でんき}に修理{しゅうり}を頼{たの}みました。
+= Dün yazıcı arıza-lan-dı-ğ-ı için Kawana Elektrik-ten tamir iste-di-m.
++ 昨日|きのう|dün
++ 故障|こしょう|arıza
++ 川名|かわな|Kawana (ad)
++ 電気|でんき|elektrik
++ 修理|しゅうり|tamir
++ 頼む|たのむ|rica etmek, istemek|頼み
+// 3R
+11 実際{じっさい}に印刷{いんさつ}した紙{かみ}がプリンターのところに置{お}いてありますから、それを修理{しゅうり}の人{ひと}に見{み}せて説明{せつめい}してください。
+= Gerçekten bas-ıl-mış kâğıt yazıcı-nın yanı-nda duruyor; onu tamirci-ye göster-ip açıkla-yın.
++ 実際|じっさい|gerçekte
++ 印刷|いんさつ|baskı
++ 紙|かみ|kâğıt
++ 置く|おく|koymak|置い
++ 見せる|みせる|göstermek|見せ
++ 説明|せつめい|açıklama
+// 3V1
+12 この国{くに}は主{おも}に米{こめ}を輸出{ゆしゅつ}している。
+= Bu ülke başlıca pirinç ihraç ed-iyor.
++ 国|くに|ülke
++ 主に|おもに|başlıca
++ 米|こめ|pirinç
++ 輸出|ゆしゅつ|ihracat
+// 3S1
+13 ホテルのテレビが壊{こわ}れています。「テレビがつかないんですが。」
+= Otel-deki televizyon bozuk. "Televizyon açıl-mı-yor da."
++ 壊れる|こわれる|bozulmak|壊れ
+// 3S1
+14 営業課{えいぎょうか}全員{ぜんいん}に出{で}られるかどうかを聞{き}いてくれる？
+= Satış bölüm-ü-ndeki herkes-e katıl-abil-ip katıl-a-ma-yacak-lar-ı-nı sor-ar mı-sın?
++ 営業課|えいぎょうか|satış bölümü
++ 全員|ぜんいん|herkes
++ 出る|でる|katılmak|出
++ 聞く|きく|sormak|聞い
+// 3S
+15 「田中{たなか}さん、明日{あした}の旅行{りょこう}は8時{じ}出発{しゅっぱつ}ですよ。遅{おく}れないようにね。」「気{き}をつけます。」
+= "Tanaka-san, yarın-ki gezi saat 8'de kalk-ıyor. Gecik-me-me-ye bak." "Dikkat ed-er-im."
++ 田中|たなか|Tanaka (soyadı)
++ 旅行|りょこう|gezi
++ 出発|しゅっぱつ|kalkış
++ 遅れる|おくれる|gecikmek|遅れ
++ 気をつける|きをつける|dikkat etmek|気をつけ
+// 3S1
+16 先輩{せんぱい}にお礼{れい}言{い}っといてね。
+= Kıdemli-ye benim yerime teşekkür et, olur mu?
++ 先輩|せんぱい|kıdemli
++ お礼|おれい|teşekkür
+// 3S1
+17 体操{たいそう}がいいと思{おも}うよ。体操{たいそう}教室{きょうしつ}とか申{もう}し込{こ}んでみたら？
+= Bence egzersiz iyi gel-ir. Bir jimnastik kurs-u-na falan yazıl-sa-n?
++ 体操|たいそう|egzersiz, jimnastik
++ 思う|おもう|düşünmek
++ 教室|きょうしつ|kurs
++ 申し込む|もうしこむ|başvurmak, yazılmak|申し込ん
+// 3R
+18 農業{のうぎょう}は自然{しぜん}が相手{あいて}なので、どうしても収入{しゅうにゅう}が多{おお}い時{とき}と少{すく}ない時{とき}が出{で}てしまう。
+= Tarım-da muhatap doğa ol-duğ-u için ister istemez gelir-in çok ol-duğ-u ve az ol-duğ-u zaman-lar ol-ur.
++ 農業|のうぎょう|tarım
++ 自然|しぜん|doğa
++ 相手|あいて|muhatap, karşı taraf
++ 収入|しゅうにゅう|gelir
++ 時|とき|zaman
+// 3V
+19 小川{おがわ}さんは正直{しょうじき}な人{ひと}で、決{けっ}してうそは言{い}いません。
+= Ogawa-san dürüst biri-dir, asla yalan söyle-mez.
++ 小川|おがわ|Ogawa (soyadı)
++ 正直|しょうじき|dürüst
++ 決して|けっして|asla
+// 3R
+20 また、雨{あめ}や風{かぜ}の音{おと}を聞{き}いて、音楽{おんがく}のようだと感{かん}じたことがある人{ひと}もいるかもしれません。
+= Ayrıca yağmur ya da rüzgâr ses-i-ni duy-up müzik gibi ol-duğ-u-nu hisset-miş ol-an-lar da ola-bilir.
++ 雨|あめ|yağmur
++ 風|かぜ|rüzgâr
++ 音|おと|ses
++ 音楽|おんがく|müzik
++ 感じる|かんじる|hissetmek|感じ

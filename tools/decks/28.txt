@@ -1,0 +1,191 @@
+@ 28 第28回
+1 井{い}の頭{かしら}公園{こうえん}の池{いけ}にはたくさん鯉{こい}がいる。
+= İnokashira Park-ı-nın gölet-i-nde çok sazan var.
++ 井の頭公園|いのかしらこうえん|İnokashira Parkı (Tokyo)
++ 池|いけ|gölet, havuz
++ 鯉|こい|sazan balığı
+2 電池{でんち}が切{き}れたので、入{い}れかえた。
+= Pil bit-tiğ-i için değiştir-di-m.
++ 電池|でんち|pil
++ 切れる|きれる|bitmek, tükenmek|切れ
++ 入れかえる|いれかえる|değiştirmek, yenisini takmak|入れかえ
+3 ヒューロン湖{こ}、ミシガン湖{こ}、オンタリオ湖{こ}、エリー湖{こ}、スペリオル湖{こ}を合{あ}わせて五大湖{ごだいこ}と言{い}う。
+= Huron Göl-ü, Michigan Göl-ü, Ontario Göl-ü, Erie Göl-ü ve Superior Göl-ü-ne birlikte Büyük Göller de-n-ir.
++ 湖|こ|göl (göl adlarında)
++ 合わせる|あわせる|birleştirmek (合わせて: hepsi birlikte)|合わせ
++ 五大湖|ごだいこ|Büyük Göller
++ 言う|いう|demek|言う
+4 この辺{あた}りでは湖水{こすい}の汚染{おせん}が進{すす}み、現在{げんざい}では1匹{ぴき}の魚{さかな}も住{す}んでいない。
+= Bu civar-da göl su-yu-nun kirlilik-i ilerle-di, şu anda tek bir balık bile yaşa-mı-yor.
++ 辺り|あたり|civar, yöre
++ 湖水|こすい|göl suyu
++ 汚染|おせん|kirlilik
++ 進む|すすむ|ilerlemek|進み
++ 現在|げんざい|şu an
++ 匹|ひき|(hayvan sayacı)
++ 魚|さかな|balık
++ 住む|すむ|yaşamak, oturmak|住ん
+5 日本{にほん}は島国{しまぐに}なので、外国{がいこく}から攻{せ}められることが少{すく}なかった。
+= Japonya bir ada ülke-si ol-duğ-u için yabancı ülke-ler-in saldırı-sı-na pek uğra-ma-dı.
++ 日本|にほん|Japonya
++ 島国|しまぐに|ada ülkesi
++ 外国|がいこく|yabancı ülke
++ 攻める|せめる|saldırmak|攻められる
++ 少ない|すくない|az|少なかっ
+6 島民{とうみん}がみんな本土{ほんど}に移{うつ}ってしまい、島{しま}は無人島{むじんとう}になってしまった。
+= Ada halk-ı-nın hepsi anakara-ya taşın-ınca ada ıssız ada-ya dönüş-tü.
++ 島民|とうみん|ada halkı
++ 本土|ほんど|anakara
++ 移る|うつる|taşınmak, geçmek|移っ
++ 島|しま|ada|島は
++ 無人島|むじんとう|ıssız ada
+7 小{ちい}さな舟{ふね}で対岸{たいがん}に渡{わた}った。向{む}こう岸{ぎし}に着{つ}くと、村{むら}の人々{ひとびと}が出迎{でむか}えてくれた。
+= Küçük bir kayık-la karşı kıyı-ya geç-ti-k. Karşı kıyı-ya var-ınca köy-ün insan-lar-ı biz-i karşıla-dı.
++ 小さな|ちいさな|küçük
++ 舟|ふね|kayık, sandal
++ 対岸|たいがん|karşı kıyı
++ 渡る|わたる|karşıya geçmek|渡っ
++ 向こう岸|むこうぎし|karşı kıyı
++ 着く|つく|varmak|着く
++ 村|むら|köy
++ 人々|ひとびと|insanlar
++ 出迎える|でむかえる|karşılamak|出迎え
+8 大{おお}きな岩{いわ}が道路{どうろ}の上{うえ}に落{お}ちて通{とお}れなくなってしまった。
+= Büyük bir kaya yol-un üzeri-ne düş-üp geç-il-e-mez hale gel-di.
++ 大きな|おおきな|büyük
++ 岩|いわ|kaya
++ 道路|どうろ|yol
++ 上|うえ|üst
++ 落ちる|おちる|düşmek|落ち
++ 通る|とおる|geçmek|通れ
+9 この谷{たに}は深{ふか}くて谷底{たにぞこ}まで600メートルある。谷底{たにぞこ}には谷川{たにがわ}が流{なが}れている。
+= Bu vadi derin, dib-i-ne kadar 600 metre var. Vadi-nin dib-i-nde bir dere ak-ıyor.
++ 谷|たに|vadi
++ 深い|ふかい|derin|深く
++ 谷底|たにぞこ|vadinin dibi
++ 谷川|たにがわ|vadi deresi
++ 流れる|ながれる|akmak|流れ
+10 林{はやし}の中{なか}を吹{ふ}きぬけてくる風{かぜ}は冷{つめ}たくて気持{きも}ちがいい。
+= Koru-nun için-den es-ip gel-en rüzgâr serin ve insan-ın iç-i-ni açı-yor.
++ 林|はやし|koru, küçük orman
++ 中|なか|iç
++ 吹きぬける|ふきぬける|esip geçmek|吹きぬけ
++ 風|かぜ|rüzgâr
++ 冷たい|つめたい|soğuk, serin|冷たく
++ 気持ち|きもち|his (気持ちがいい: hoş, ferahlatıcı)
+11 この地方{ちほう}は山林{さんりん}が多{おお}く、林業{りんぎょう}が盛{さか}んだ。
+= Bu bölge-de dağ orman-ı çok, ormancılık gelişmiş-tir.
++ 地方|ちほう|bölge
++ 山林|さんりん|dağ ormanı
++ 多い|おおい|çok|多く
++ 林業|りんぎょう|ormancılık
++ 盛ん|さかん|gelişkin, canlı|盛ん
+12 酸性雨{さんせいう}のせいで、ヨーロッパ北部{ほくぶ}の森林{しんりん}が枯{か}れ始{はじ}めている。
+= Asit yağmur-u yüzünden Kuzey Avrupa-daki orman-lar kuru-ma-ya başla-dı.
++ 酸性雨|さんせいう|asit yağmuru
++ 北部|ほくぶ|kuzey kesim
++ 森林|しんりん|orman
++ 枯れる|かれる|kurumak, solmak|枯れ
++ 始める|はじめる|başlamak|始め
+13 人間{にんげん}は昔{むかし}から、鳥{とり}のように自由{じゆう}に大空{おおぞら}を飛{と}んでみたいという夢{ゆめ}を持{も}っていた。
+= İnsan eski-den beri kuş gibi özgürce gökyüz-ü-nde uç-ma hayal-i-ni taşı-mış-tır.
++ 人間|にんげん|insan
++ 昔|むかし|eski zaman (昔から: eskiden beri)
++ 鳥|とり|kuş
++ 自由|じゆう|özgür
++ 大空|おおぞら|gökyüzü, engin gök
++ 飛ぶ|とぶ|uçmak|飛ん
++ 夢|ゆめ|hayal, rüya
++ 持つ|もつ|taşımak, sahip olmak|持っ
+14 高{たか}い山{やま}に登{のぼ}ると空気{くうき}が薄{うす}くなる。
+= Yüksek dağ-a tırman-ınca hava incel-ir.
++ 高い|たかい|yüksek
++ 山|やま|dağ
++ 登る|のぼる|tırmanmak|登る
++ 空気|くうき|hava
++ 薄い|うすい|ince, seyrek|薄く
+15 日本{にほん}の家{いえ}は狭{せま}いので、空間{くうかん}を上手{じょうず}に活用{かつよう}しなければならない。
+= Japon ev-ler-i dar ol-duğ-u için alan-ı iyi değerlendir-mek gerek-ir.
++ 日本|にほん|Japonya
++ 家|いえ|ev
++ 狭い|せまい|dar
++ 空間|くうかん|alan, mekân
++ 上手|じょうず|becerikli, iyi
++ 活用|かつよう|değerlendirme, iyi kullanma
+16 「空室{くうしつ}あり」と書{か}いてあったのに、聞{き}いてみると空{あ}いている部屋{へや}は一{ひと}つもなかった。
+= "Boş oda var" yaz-ıyor-du ama, sor-unca boş tek bir oda bile yok-tu.
++ 空室|くうしつ|boş oda
++ 書く|かく|yazmak|書い
++ 聞く|きく|sormak|聞い
++ 空く|あく|boşalmak, boş olmak|空い
++ 部屋|へや|oda
++ 一つ|ひとつ|bir (tane)
+17 彼女{かのじょ}は虫{むし}も殺{ころ}さないような顔{かお}をしているが、小学生{しょうがくせい}の頃{ころ}から空手{からて}を習{なら}っている。
+= O karınca-yı bile incit-me-yecek gibi bir yüz-e sahip ama, ilkokul-dan beri karate öğren-iyor.
++ 彼女|かのじょ|o (kadın)
++ 虫|むし|böcek
++ 殺す|ころす|öldürmek|殺さ
++ 顔|かお|yüz
++ 小学生|しょうがくせい|ilkokul öğrencisi
++ 頃|ころ|zaman, sıralar
++ 空手|からて|karate
++ 習う|ならう|öğrenmek, ders almak|習っ
+18 A：あしたの天気{てんき}はどう？B：うん、いい天気{てんき}らしいよ。
+= A: Yarın hava nasıl? B: Hmm, güzel ol-acak-mış.
++ 天気|てんき|hava
+19 天文学{てんもんがく}とは星{ほし}の研究{けんきゅう}をする学問{がくもん}である。
+= Astronomi yıldız-lar-ı araştır-an bir bilim dal-ı-dır.
++ 天文学|てんもんがく|astronomi
++ 星|ほし|yıldız
++ 研究|けんきゅう|araştırma
++ 学問|がくもん|bilim, ilim
+20 彼女{かのじょ}は天性{てんせい}のエンタテイナーだ。あの表情{ひょうじょう}と態度{たいど}とユーモアのセンスは天性{てんせい}のものだ。
+= O doğuştan bir eğlendirici. O yüz ifade-si, tavr-ı ve mizah anlayış-ı doğuştan-dır.
++ 彼女|かのじょ|o (kadın)
++ 天性|てんせい|doğuştan, yaradılıştan
++ 表情|ひょうじょう|yüz ifadesi
++ 態度|たいど|tavır
+21 星空{ほしぞら}をながめていたら、流{なが}れ星{ぼし}が見{み}えた。
+= Yıldızlı gökyüz-ü-nü seyred-er-ken bir kayan yıldız gör-dü-m.
++ 星空|ほしぞら|yıldızlı gökyüzü
++ 流れ星|ながれぼし|kayan yıldız
++ 見える|みえる|görünmek|見え
+22 光{ひかり}の速{はや}さは毎秒{まいびょう}約{やく}30万{まん}キロメートルだ。
+= Işığ-ın hız-ı saniye-de yaklaşık 300 bin kilometre-dir.
++ 光|ひかり|ışık
++ 速さ|はやさ|hız
++ 毎秒|まいびょう|saniyede
++ 約|やく|yaklaşık
++ 万|まん|on bin
+23 植物{しょくぶつ}は日光{にっこう}に当{あ}たらないと十分{じゅうぶん}に育{そだ}たない。
+= Bitki-ler güneş ışığ-ı al-ma-zsa yeterince büyü-mez.
++ 植物|しょくぶつ|bitki
++ 日光|にっこう|güneş ışığı
++ 当たる|あたる|(ışık) almak, değmek|当たら
++ 十分|じゅうぶん|yeterli (十分に: yeterince)
++ 育つ|そだつ|büyümek, yetişmek|育た
+24 太陽{たいよう}の光{ひかり}が湖面{こめん}に当{あ}たってキラキラ光{ひか}っている。窓{まど}を開{あ}けると、そよ風{かぜ}が吹{ふ}き込{こ}んできた。窓{まど}の外{そと}には森{もり}と湖{みずうみ}と青空{あおぞら}が広{ひろ}がっていた。
+= Güneş-in ışığ-ı göl-ün yüzey-i-ne vur-up pırıl pırıl parıldı-yor. Pencere-yi aç-ınca hafif bir meltem içeri es-ti. Pencere-nin dışı-nda orman, göl ve mavi gökyüz-ü uzan-ıyor-du.
++ 太陽|たいよう|güneş
++ 光|ひかり|ışık
++ 湖面|こめん|göl yüzeyi
++ 当たる|あたる|vurmak, değmek|当たっ
++ 光る|ひかる|parlamak|光っ
++ 窓|まど|pencere
++ 開ける|あける|açmak|開け
++ そよ風|そよかぜ|meltem, hafif rüzgâr
++ 吹き込む|ふきこむ|içeri esmek|吹き込ん
++ 外|そと|dış
++ 森|もり|orman
++ 湖|みずうみ|göl|湖#2
++ 青空|あおぞら|mavi gökyüzü
++ 広がる|ひろがる|uzanmak, yayılmak|広がっ
+25 それぞれの土地{とち}の風土{ふうど}は人々{ひとびと}の生活{せいかつ}様式{ようしき}や考{かんが}え方{かた}に影響{えいきょう}を与{あた}える。
+= Her yöre-nin iklim ve doğa koşul-lar-ı insan-lar-ın yaşam tarz-ı-nı ve düşünce biçim-i-ni etkile-r.
++ 土地|とち|yöre, arazi
++ 風土|ふうど|iklim ve doğal çevre
++ 人々|ひとびと|insanlar
++ 生活様式|せいかつようしき|yaşam tarzı
++ 考え方|かんがえかた|düşünce biçimi
++ 影響|えいきょう|etki
++ 与える|あたえる|vermek (影響を与える: etkilemek)|与える
