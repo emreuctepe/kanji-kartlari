@@ -197,7 +197,7 @@
   function lsGet(k, def) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : def; } catch (e) { return def; } }
   function lsSet(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; } }
 
-  var prefs = Object.assign({ ctx: true, shuffle: true, lock: false, recent: false, rfont: false, tr: true, en: false, fs: 1, sentSort: 'abc', goal: 60, wait: true, waitSec: 3 }, lsGet('kk.prefs', {}));
+  var prefs = Object.assign({ ctx: true, shuffle: true, lock: false, recent: false, rfont: false, tr: true, en: false, tate: false, fs: 1, sentSort: 'abc', goal: 60, wait: true, waitSec: 3 }, lsGet('kk.prefs', {}));
   if (!(prefs.goal >= 60)) prefs.goal = 60;
   var WAIT_MIN = 1, WAIT_MAX = 30;
   prefs.waitSec = Math.min(WAIT_MAX, Math.max(WAIT_MIN, Math.round(+prefs.waitSec) || 3));
@@ -210,6 +210,8 @@
     document.documentElement.classList.toggle('no-en', !prefs.en);
   }
   // İngilizce çeviri (cümlede "e" varsa; şimdilik 第61–69回), Türkçe gibi ayardan aç/kapa
+  // 蜘蛛の糸 (kumoN) cümleleri ayar açıksa kartlarda dikey (縦書き)
+  function tateC(d) { return prefs.tate && /^kumo\d+$/.test(d.id) ? ' tate' : ''; }
   function enHTML(x, tag) { return x.e ? '<' + tag + ' class="en" lang="en">' + esc(x.e) + '</' + tag + '>' : ''; }
   applyDisplay();
 
@@ -525,6 +527,7 @@
       '<label class="toggle" title="Her oturumda kartlardaki Japonca metin 10 yaygın yazı tipinden biriyle gösterilir"><input type="checkbox" id="opt-rfont"' + (prefs.rfont ? ' checked' : '') + '> Rastgele font</label>' +
       '<label class="toggle" title="Desteleri ve klasörlerin içini en son çalışılandan eskiye sıralar"><input type="checkbox" id="opt-recent"' + (prefs.recent ? ' checked' : '') + '> Son çalışılan üstte</label>' +
       '<label class="toggle" title="Kelime anlamları ve cümle çevirileri"><input type="checkbox" id="opt-tr"' + (prefs.tr ? ' checked' : '') + '> Türkçe çeviriler</label>' +
+      '<label class="toggle" title="蜘蛛の糸 destelerinde kartlardaki Japonca cümleler yukarıdan aşağı, sağdan sola yazılır"><input type="checkbox" id="opt-tate"' + (prefs.tate ? ' checked' : '') + '> <span lang="ja">蜘蛛の糸</span> dikey</label>' +
       '<label class="toggle" title="Cümlelerin İngilizce çevirileri (şimdilik 第61–69回 desteleri)"><input type="checkbox" id="opt-en"' + (prefs.en ? ' checked' : '') + '> İngilizce çeviriler</label>' +
       '<span class="fsctl" role="group" aria-label="Cevap bekletme"><label class="toggle" title="Kart açıldıktan sonra Cevabı göster seçilen süre boyunca kapalı kalır"><input type="checkbox" id="opt-wait"' + (prefs.wait ? ' checked' : '') + '> Cevabı beklet</label>' +
       '<button class="iconbtn" id="wait-dn" aria-label="Süreyi azalt"' + (prefs.waitSec <= WAIT_MIN ? ' disabled' : '') + '>−</button>' +
@@ -581,6 +584,7 @@
     document.getElementById('wait-dn').addEventListener('click', function () { setWait(prefs.waitSec - 1); });
     document.getElementById('wait-up').addEventListener('click', function () { setWait(prefs.waitSec + 1); });
     document.getElementById('opt-tr').addEventListener('change', function (e) { prefs.tr = e.target.checked; savePrefs(); applyDisplay(); });
+    document.getElementById('opt-tate').addEventListener('change', function (e) { prefs.tate = e.target.checked; savePrefs(); });
     document.getElementById('opt-en').addEventListener('change', function (e) { prefs.en = e.target.checked; savePrefs(); applyDisplay(); });
     var setFs = function (x) {
       prefs.fs = Math.round(Math.min(FS_MAX, Math.max(FS_MIN, x)) * 10) / 10; savePrefs(); applyDisplay();
@@ -1011,7 +1015,7 @@
     var one = function (x) {
       var s = x.d.sents[x.oc[0]];
       return '<div class="ex"><div class="no">' + (s.from ? esc(s.from) : esc(x.d.title) + ' · ' + s.n + '. cümle' + (x.d === card.deck ? '' : ' · diğer deste')) +
-        (s.tid ? ' · <a href="https://tatoeba.org/tr/sentences/show/' + encodeURIComponent(s.tid) + '" target="_blank" rel="noopener">#' + esc(s.tid) + '</a>' : '') + '</div><p class="ja" lang="ja">' + sentenceHTML(s.g, x.oc[1], x.oc[2], true) + '</p><p class="tr">' + esc(s.t) + '</p>' + enHTML(s, 'p') + '</div>';
+        (s.tid ? ' · <a href="https://tatoeba.org/tr/sentences/show/' + encodeURIComponent(s.tid) + '" target="_blank" rel="noopener">#' + esc(s.tid) + '</a>' : '') + '</div><p class="ja' + tateC(x.d) + '" lang="ja">' + sentenceHTML(s.g, x.oc[1], x.oc[2], true) + '</p><p class="tr">' + esc(s.t) + '</p>' + enHTML(s, 'p') + '</div>';
     };
     var h = '<div class="exs">' + (list.length > 1 ? '<div class="exn">' + list.length + ' cümlede geçiyor</div>' : '');
     h += list.slice(0, EX_OPEN).map(one).join('');
@@ -1030,7 +1034,7 @@
     h += '<div class="card' + (v.flipped ? ' revealed' : '') + '" id="card"' + (v.flipped ? '' : ' role="button" tabindex="0" aria-label="Cevabı göster"') + '>';
     h += '<div class="front"><div class="bigword" lang="ja">' + esc(card.w) + '</div>';
     if (!v.flipped) {
-      if (prefs.ctx) h += '<div class="ctx" lang="ja">' + sentenceHTML(d.sents[o[0]].g, o[1], o[2], false) + '</div>';
+      if (prefs.ctx) h += '<div class="ctx' + tateC(d) + '" lang="ja">' + sentenceHTML(d.sents[o[0]].g, o[1], o[2], false) + '</div>';
       h += '<div class="hint">Okunuşu ve anlamı düşün, sonra kartı çevir</div>';
     } else {
       h += '<div class="answer"><div class="reading" lang="ja">' + esc(card.r) + '</div><div class="meaning">' + esc(card.m) + '</div>' +
@@ -1090,7 +1094,7 @@
     h += '<div class="card' + (v.flipped ? ' revealed' : '') + '" id="rcard"' + (v.flipped ? '' : ' role="button" tabindex="0" aria-label="Cevabı göster"') + '>';
     h += '<div class="front"><div class="bigword" lang="ja">' + esc(card.w) + '</div>';
     if (!v.flipped) {
-      if (prefs.ctx) h += '<div class="ctx" lang="ja">' + sentenceHTML(d.sents[o[0]].g, o[1], o[2], false) + '</div>';
+      if (prefs.ctx) h += '<div class="ctx' + tateC(d) + '" lang="ja">' + sentenceHTML(d.sents[o[0]].g, o[1], o[2], false) + '</div>';
       h += '<div class="hint">Okunuşu ve anlamı düşün, sonra kartı çevir</div>';
     } else {
       h += '<div class="answer"><div class="reading" lang="ja">' + esc(card.r) + '</div><div class="meaning">' + esc(card.m) + '</div>' +

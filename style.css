@@ -209,6 +209,9 @@ h1 .jp { font-family: var(--font-kanji); font-weight: 700; letter-spacing: .02em
 .extra .no { display: flex; justify-content: space-between; gap: .6rem; flex-wrap: wrap; padding-top: .6rem; }
 .extra a { color: var(--muted); text-decoration: underline; text-underline-offset: 2px; }
 .extra a:hover { color: var(--text); }
+/* 縦書き: 蜘蛛の糸 cümleleri (ayar); satır boyu ekrana sığar, uzun cümle yana kayar */
+.tate { writing-mode: vertical-rl; text-orientation: mixed; max-height: min(24em, 60vh); max-width: 100%; overflow-x: auto; margin-left: auto; margin-right: auto; line-height: 2; text-align: start; }
+.ex .ja.tate, .ctx.tate { line-height: 2.1; }
 ruby { ruby-position: over; } rt { font-size: .55em; color: var(--ruby); letter-spacing: 0; }
 
 .answerbar {
