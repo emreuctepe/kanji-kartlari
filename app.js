@@ -141,9 +141,13 @@
   // Edebiyat bilimine giriş: 15 cümlelik mini desteler (edebNN) tek klasörde
   var EDEB = makeFolder('edebf', 'Edebiyat bilimine giriş', DECKS.filter(function (d) { return /^edeb\d+$/.test(d.id); })
     .sort(function (a, b) { return +a.id.slice(4) - +b.id.slice(4); }));
-  // Japon edebiyatına giriş: 日本文学の流れ dönem desteleri (jedebN)
-  var JEDEB = makeFolder('jedebf', 'Japon edebiyatına giriş', DECKS.filter(function (d) { return /^jedeb\d+$/.test(d.id); })
-    .sort(function (a, b) { return +a.id.slice(5) - +b.id.slice(5); }));
+  // Japon edebiyatına giriş: 日本文学の流れ dönem desteleri (jedebN) + hikâye alt klasörleri (蜘蛛の糸: kumoN, 鼻: hanaN)
+  function byNum(re, n) {
+    return DECKS.filter(function (d) { return re.test(d.id); }).sort(function (a, b) { return +a.id.slice(n) - +b.id.slice(n); });
+  }
+  var STORIES = [['kumof', '蜘蛛の糸', byNum(/^kumo\d+$/, 4)], ['hanaf', '鼻', byNum(/^hana\d+$/, 4)]]
+    .filter(function (x) { return x[2].length; }).map(function (x) { return makeFolder(x[0], x[1], x[2]); });
+  var JEDEB = makeFolder('jedebf', 'Japon edebiyatına giriş', byNum(/^jedeb\d+$/, 5).concat(STORIES));
   // Arşiv: bitmiş/ara sıra bakılan desteler tek klasörde, ana listenin sonunda; kilit zincirine girmez (hep açık)
   var ARCHIVE = makeFolder('arsiv', 'Arşiv', ['keigo', 'wiki', 'y67', 'g2d', 'tato']
     .map(function (id) { return DECKS.filter(function (d) { return d.id === id; })[0]; }).filter(Boolean));
@@ -649,7 +653,7 @@
     'k11': { t: '第11–20回', open: 'kai1', re: /^(1[1-9]|20)$/ },
     'k61': { t: '第61–69回', open: 'kai6', re: /^6\d$/ },
     'edeb': { t: 'Edebiyat bilimine giriş', open: 'edebf', re: /^edeb\d+$/ },
-    'jedeb': { t: 'Japon edebiyatına giriş', open: 'jedebf', re: /^jedeb\d+$/ },
+    'jedeb': { t: 'Japon edebiyatına giriş', open: 'jedebf', re: /^(jedeb|kumo|hana)\d+$/ },
     'ya': { t: '文章表現 (Yazılı anlatım)', open: 'y67', re: /^y67$/ },
     'tarih': { t: 'Tarih', open: null },
     'fk': { t: '復習 Fukushū', open: 'all', fk: true }

@@ -1,0 +1,213 @@
+// Japon edebiyatına giriş › 蜘蛛の糸 (芥川龍之介; にほんご よむよむ文庫 レベル3 vol.1, 簡約: 粟野真紀子).
+// Cümleler kitaptan olduğu gibi alındı; kaynaktaki furigana korundu. Çok kolay cümleler (ör. 地獄はどんなところでしょう。) ve
+// 三. bölümde aynen tekrarlanan iki cümle alınmadı. Numaralar alınan cümlelerin sırasıdır (en fazla 20 cümlelik desteler).
+@ kumo1 蜘蛛の糸 1 | 芥川龍之介 · 一 · 1–16. cümle
+1 生{い}きているときにいいことをした人{ひと}は、死{し}んでから極楽{ごくらく}へ行{い}きます。
+= Yaşa-r-ken iyi şey yap-mış insan, öl-dük-ten sonra cennet-e gid-er.
++ 極楽|ごくらく|cennet (Budizm'de Saf Ülke)
+2 罪人{ざいにん}（悪{わる}いことをした人{ひと}）は、地獄{じごく}へ行{い}きます。
+= Günahkâr (kötü şey yap-mış insan) cehennem-e gid-er.
++ 罪人|ざいにん|günahkâr, suçlu
++ 地獄|じごく|cehennem
+3 極楽{ごくらく}にはお釈迦{しゃか}様{さま}が住{す}んでいます。
+= Cennet-te Buda yaşa-r.
++ お釈迦様|おしゃかさま|Buda (Şakyamuni)|お釈迦様
+4 とても静{しず}かで、花{はな}がたくさん咲{さ}いていて、いいにおいがしています。
+= Çok sessiz-dir, çok çiçek aç-mış-tır ve güzel koku-lu-dur.
++ 咲く|さく|(çiçek) açmak|咲い
++ におい|におい|koku
+5 鬼{おに}は、罪人{ざいにん}たちを棒{ぼう}で打{う}ちます。
+= İblis-ler günahkâr-lar-ı sopa-yla döv-er.
++ 鬼|おに|iblis, cin (oni)
++ 棒|ぼう|sopa, değnek
++ 打つ|うつ|vurmak, dövmek|打ち
+6 罪人{ざいにん}たちは毎日{まいにち}苦{くる}しくて、痛{いた}くて、逃{に}げることはできません。
+= Günahkâr-lar her gün acı çek-er, can-ları yan-ar ve kaç-a-maz-lar.
++ 苦しい|くるしい|acı veren, ıstıraplı|苦しく
++ 逃げる|にげる|kaçmak|逃げる
+7 お釈迦{しゃか}様{さま}は、極楽{ごくらく}の池{いけ}の周{まわ}りを一人{ひとり}で歩{ある}いていました。
+= Buda cennet-in gölet-i-nin çevre-si-nde tek başına yürü-yor-du.
++ 池|いけ|gölet, havuz
++ 周り|まわり|çevre, etraf
+8 池{いけ}には蓮{はす}の花{はな}が咲{さ}いています。
+= Gölet-te nilüfer çiçek-ler-i aç-mış.
++ 蓮|はす|nilüfer, lotus
+9 蓮{はす}の花{はな}は真{ま}っ白{しろ}で、その真{ま}ん中{なか}の金色{きんいろ}のところから、とてもいいにおいがしています。
+= Nilüfer çiçek-ler-i bembeyaz-dır; orta-ları-ndaki altın renk-li yer-den çok güzel bir koku gel-ir.
++ 真っ白|まっしろ|bembeyaz
++ 真ん中|まんなか|tam orta
++ 金色|きんいろ|altın rengi
+10 しばらくして、お釈迦{しゃか}様{さま}は立{た}ち止{ど}まって、蓮{はす}の葉{は}の間{あいだ}から池{いけ}の中{なか}を見{み}ました。
+= Bir süre sonra Buda dur-up nilüfer yaprak-lar-ı-nın ara-sı-ndan gölet-in iç-i-ne bak-tı.
++ しばらく|しばらく|bir süre
++ 立ち止まる|たちどまる|durmak, duraklamak|立ち止まっ
++ 葉|は|yaprak
+11 池{いけ}のずっと下{した}の方{ほう}には地獄{じごく}があります。
+= Gölet-in çok aşağı-sı-nda cehennem var-dır.
+12 池{いけ}の水{みず}はとてもきれいなので、地獄{じごく}がよく見{み}えました。
+= Gölet-in su-yu çok temiz ol-duğ-u için cehennem iyi görün-üyor-du.
+13 すると、地獄{じごく}の血{ち}の池{いけ}に、カンダタという男{おとこ}が、他{ほか}の罪人{ざいにん}たちと一緒{いっしょ}にいるのが見{み}えました。
+= Derken cehennem-in kan gölet-i-nde Kandata ad-lı bir adam-ın başka günahkâr-lar-la birlikte ol-duğ-u görün-dü.
++ すると|すると|derken, bunun üzerine
++ 血|ち|kan
++ 他|ほか|başka, diğer
+14 このカンダタという男{おとこ}は、生{い}きているとき、人{ひと}を殺{ころ}したり、家{いえ}に火{ひ}をつけたり、人{ひと}のものをとったり、いろいろ悪{わる}いことをしました。
+= Bu Kandata ad-lı adam yaşa-r-ken insan öldür-müş, ev-ler-i ateş-e ver-miş, başkaları-nın mal-ı-nı al-mış; çeşit çeşit kötülük yap-mış-tı.
++ 殺す|ころす|öldürmek|殺し
++ 火をつける|ひをつける|ateşe vermek, tutuşturmak|火をつけ
+15 カンダタが山{やま}の中{なか}を歩{ある}いていると、小{ちい}さな蜘蛛{くも}が一匹{いっぴき}、道{みち}にいました。
+= Kandata dağ-ın iç-i-nde yürü-r-ken yol-da küçük bir örümcek var-dı.
++ 蜘蛛|くも|örümcek
++ 一匹|いっぴき|bir tane (hayvan sayacı)
+16 カンダタは、その蜘蛛{くも}を踏{ふ}み殺{ころ}そうとしました。
+= Kandata o örümceğ-i ezip öldür-mek iste-di.
++ 踏み殺す|ふみころす|ezip öldürmek, çiğneyerek öldürmek|踏み殺そう
+@ kumo2 蜘蛛の糸 2 | 芥川龍之介 · 一–二 · 17–32. cümle
+17 しかし、そのとき、――いや、やめよう。蜘蛛{くも}は小{ちい}さい虫{むし}だが、こんな虫{むし}でも生{い}きている。殺{ころ}すのはかわいそうだ――と思{おも}って、蜘蛛{くも}を殺{ころ}すのをやめたのです。
+= Ama o an "Hayır, vazgeç-eyim. Örümcek küçük bir böcek ama böyle bir böcek bile yaşı-yor. Öldür-mek yazık" diye düşün-üp örümceğ-i öldür-mek-ten vazgeç-ti.
++ 虫|むし|böcek
++ かわいそう|かわいそう|zavallı, yazık
++ やめる|やめる|vazgeçmek, bırakmak|やめた
+18 お釈迦{しゃか}様{さま}はカンダタを見{み}て、そのときのことを思{おも}い出{だ}しました。
+= Buda Kandata-yı gör-ünce o zaman-ki olay-ı hatırla-dı.
++ 思い出す|おもいだす|hatırlamak|思い出し
+19 ――ああ、そうだ。カンダタは蜘蛛{くも}を殺{ころ}さなかった。
+= Ha, doğru. Kandata örümceğ-i öldür-me-miş-ti.
+20 カンダタにもやさしい心{こころ}があったのだな……。
+= Kandata-da da yumuşak bir kalp var-mış demek…
++ 心|こころ|kalp, gönül
+21 よし、それでは、カンダタを地獄{じごく}から出{だ}してやろう――
+= Pekâlâ, o halde Kandata-yı cehennem-den çıkar-ıver-eyim.
++ ～てやる|てやる|(birine) -ivermek (lütfen yapmak)|出してやろう
+22 ちょうどそのとき、蓮{はす}の葉{は}の上{うえ}に、蜘蛛{くも}が一匹{いっぴき}いました。
+= Tam o sıra-da nilüfer yaprağ-ı-nın üst-ü-nde bir örümcek var-dı.
++ ちょうど|ちょうど|tam (o sırada)
+23 蜘蛛{くも}は美{うつく}しい銀色{ぎんいろ}の糸{いと}を出{だ}しています。
+= Örümcek güzel gümüş renk-li bir ip-lik çıkar-ıyor.
++ 美しい|うつくしい|güzel
++ 銀色|ぎんいろ|gümüş rengi
++ 糸|いと|iplik, ip
+24 お釈迦{しゃか}様{さま}は、その蜘蛛{くも}の糸{いと}を手{て}に取{と}りました。
+= Buda o örümcek ağ-ı-nı el-i-ne al-dı.
++ 手に取る|てにとる|eline almak|手に取り
+25 そして、白{しろ}い蓮{はす}の花{はな}と花{はな}の間{あいだ}から、ずっと下{した}の地獄{じごく}へ静{しず}かに蜘蛛{くも}の糸{いと}を下{お}ろしました。
+= Ve beyaz nilüfer çiçek-ler-i-nin ara-sı-ndan, çok aşağı-daki cehennem-e sessiz-ce örümcek ip-i-ni sarkıt-tı.
++ 下ろす|おろす|indirmek, sarkıtmak|下ろし
+26 カンダタは、他{ほか}の罪人{ざいにん}たちと血{ち}の池{いけ}の中{なか}にいます。
+= Kandata başka günahkâr-lar-la birlikte kan gölet-i-nin iç-i-nde-dir.
+27 時々{ときどき}、針{はり}の山{やま}の針{はり}が光{ひか}って見{み}えるだけです。
+= Yalnızca ara sıra iğne dağ-ı-nın iğne-ler-i parla-yıp görün-ür.
++ 時々|ときどき|ara sıra, bazen
++ 針|はり|iğne
++ 光る|ひかる|parlamak|光っ
+28 罪人{ざいにん}たちは、ここで、鬼{おに}に顔{かお}を焼{や}かれたり、鳥{とり}に目{め}を食{た}べられたり、針{はり}の山{やま}に登{のぼ}らされたりします。
+= Günahkâr-lar burada iblis-ler-ce yüz-ler-i yak-ıl-ır, kuş-lar-a göz-ler-i ye-dir-il-ir, iğne dağ-ı-na tırman-dır-ıl-ır.
++ 焼く|やく|yakmak|焼か
++ 登る|のぼる|tırmanmak|登らされ
+29 ですから、とても疲{つか}れて、泣{な}くこともできません。
+= Bu yüzden çok yorgun-dur-lar, ağla-ya-maz-lar bile.
++ 疲れる|つかれる|yorulmak|疲れ
++ 泣く|なく|ağlamak|泣く
+30 カンダタも長{なが}い間{あいだ}ここにいますから、疲{つか}れて声{こえ}を出{だ}すこともできませんでした。
+= Kandata da uzun süre-dir burada ol-duğ-u için yorgun-luk-tan ses bile çıkar-a-mı-yor-du.
++ 声を出す|こえをだす|ses çıkarmak|声を出す
+31 あるとき、カンダタは顔{かお}を上{あ}げて血{ち}の池{いけ}から暗{くら}い空{そら}を見上{みあ}げました。
+= Bir keresinde Kandata baş-ı-nı kaldır-ıp kan gölet-i-nden karanlık gökyüz-ü-ne bak-tı.
++ 見上げる|みあげる|yukarı bakmak|見上げ
+32 すると、その静{しず}かな暗{くら}い空{そら}の中{なか}で、何{なに}かが光{ひか}っています。
+= Derken o sessiz karanlık gökyüz-ü-nde bir şey parlı-yor.
+@ kumo3 蜘蛛の糸 3 | 芥川龍之介 · 二 · 33–47. cümle
+33 蜘蛛{くも}の糸{いと}が光{ひか}りながら、カンダタの頭{あたま}の上{うえ}に下{お}りてきたのです。
+= Örümcek ip-i parlı-yarak Kandata-nın baş-ı-nın üst-ü-ne in-iyor-du.
++ 下りる|おりる|inmek|下り
+34 カンダタはこれを見{み}ると、手{て}を打{う}って喜{よろこ}びました。
+= Kandata bun-u gör-ünce el çırp-ıp sevin-di.
++ 手を打つ|てをうつ|el çırpmak|手を打っ
++ 喜ぶ|よろこぶ|sevinmek|喜び
+35 この糸{いと}を上{のぼ}っていけば、きっと地獄{じごく}から出{で}ることができる。
+= Bu ip-e tırman-ıp gid-er-se-m kesin-likle cehennem-den çık-abil-ir-im.
++ 上る|のぼる|tırmanmak, yukarı çıkmak|上っ
++ きっと|きっと|kesinlikle, mutlaka
+36 極楽{ごくらく}へも行{い}けるかもしれない――
+= Belki cennet-e bile gid-ebil-ir-im.
+37 こう思{おも}ったら、元気{げんき}が出{で}てきました。
+= Böyle düşün-ünce içi-ne güç gel-di.
++ 元気が出る|げんきがでる|canlanmak, güç gelmek|元気が出
+38 カンダタは、すぐにその蜘蛛{くも}の糸{いと}を両手{りょうて}で持{も}って、一生懸命{いっしょうけんめい}、上{うえ}へ上{うえ}へと上{のぼ}り始{はじ}めました。
+= Kandata hemen o örümcek ip-i-ni iki el-i-yle tut-up var gücü-yle yukarı yukarı tırman-ma-ya başla-dı.
++ 両手|りょうて|iki el
++ 一生懸命|いっしょうけんめい|var gücüyle, canla başla
+39 しかし、極楽{ごくらく}は、とてもとても遠{とお}くて、地獄{じごく}からは簡単{かんたん}に行{い}くことはできません。
+= Ama cennet çok çok uzak-tır; cehennem-den kolay-ca gid-il-e-mez.
++ 簡単|かんたん|kolay, basit
+40 しばらくすると、カンダタは疲{つか}れたので、止{と}まって少{すこ}し休{やす}みました。
+= Bir süre sonra Kandata yorul-duğ-u için dur-up biraz dinlen-di.
++ 休む|やすむ|dinlenmek|休み
+41 すると、さっきまで自分{じぶん}がいた血{ち}の池{いけ}は、もう見{み}えません。
+= Bir de bak-tı ki az önce-ye kadar kendi-si-nin bulun-duğ-u kan gölet-i artık görün-mü-yor.
++ さっき|さっき|az önce
+42 とても高{たか}いところまで上{のぼ}ってきたのでしょう。
+= Herhalde çok yüksek bir yer-e kadar tırman-mış-tı.
+43 ――ああ、血{ち}の池{いけ}がもう見{み}えない。このまま上{のぼ}っていけば、もうすぐ地獄{じごく}から出{で}ることができるかもしれない――
+= Ah, kan gölet-i artık görün-mü-yor. Böyle-ce tırman-ma-ya devam ed-er-se-m belki az sonra cehennem-den çık-abil-ir-im.
++ このまま|このまま|böylece, bu şekilde devam ederek
+44 それは、地獄{じごく}へ来{き}てから何年{なんねん}も出{だ}したことがない明{あか}るい声{こえ}でした。
+= Bu, cehennem-e gel-eli beri yıl-lar-dır hiç çıkar-ma-dığ-ı neşe-li bir ses-ti.
++ 明るい|あかるい|aydınlık; neşeli|明るい
+45 ところが、蜘蛛{くも}の糸{いと}の下{した}の方{ほう}に何{なに}かが見{み}えます。
+= Ne var ki örümcek ip-i-nin aşağı-sı-nda bir şey görün-üyor.
++ ところが|ところが|ne var ki, oysa
+46 たくさんの罪人{ざいにん}たちが上{うえ}へ上{うえ}へと上{のぼ}ってくるのです。
+= Bir sürü günahkâr yukarı yukarı tırman-ıp gel-iyor.
+47 この細{ほそ}い蜘蛛{くも}の糸{いと}は、カンダタ一人{ひとり}だけでも切{き}れそうです。
+= Bu ince örümcek ip-i yalnız Kandata-yla bile kop-acak gibi-dir.
++ 細い|ほそい|ince
++ 切れる|きれる|kopmak, kesilmek|切れ
+@ kumo4 蜘蛛の糸 4 | 芥川龍之介 · 二–三 · 48–62. cümle
+48 ――あんなにたくさんの人{ひと}が上{のぼ}ったら、蜘蛛{くも}の糸{いと}は切{き}れてしまう。
+= O kadar çok insan tırman-ır-sa örümcek ip-i kop-ar gid-er.
+49 そうしたら、自分{じぶん}もまた地獄{じごく}に落{お}ちてしまう。
+= O zaman ben de yine cehennem-e düş-er-im.
++ 落ちる|おちる|düşmek|落ち
+50 やっとここまで上{のぼ}ったのに――
+= Oysa güç bela bura-ya kadar tırman-mış-tım.
++ やっと|やっと|sonunda, güç bela
++ ～のに|のに|-dığı halde, oysa|のに
+51 何百人{なんびゃくにん}も、いいえ、何千人{なんぜんにん}も、暗{くら}い血{ち}の池{いけ}から、光{ひか}る細{ほそ}い糸{いと}をどんどん上{のぼ}ってきます。
+= Yüz-ler-ce, hayır, bin-ler-ce kişi karanlık kan gölet-i-nden parlak ince ip-e durmadan tırman-ıp gel-iyor.
++ 何百人|なんびゃくにん|yüzlerce kişi
++ 何千人|なんぜんにん|binlerce kişi
++ どんどん|どんどん|durmadan, gittikçe hızla
+52 このままでは、すぐに糸{いと}が切{き}れて落{お}ちてしまいます。
+= Böyle gid-er-se ip hemen kop-up düş-ecek.
+53 「こら！罪人{ざいにん}たち。この蜘蛛{くも}の糸{いと}は私{わたし}のものだ。
+= "Hey! Günahkâr-lar. Bu örümcek ip-i benim-dir.
++ こら|こら|hey! (azarlama ünlemi)
+54 こら！どうして上{のぼ}ってくるのだ。下{お}りろ、下{お}りろ！」
+= Hey! Neden tırman-ıp gel-iyor-sunuz? İn-in, in-in!"
+55 すると、そのとき、蜘蛛{くも}の糸{いと}が急{きゅう}に「ぷつり」と切{き}れました。
+= Derken tam o an örümcek ip-i birden "çat" diye kop-tu.
++ 急に|きゅうに|birden, aniden
++ ぷつり|ぷつり|çat (ipin kopma sesi)
+56 カンダタは大声{おおごえ}を出{だ}しながら、遠{とお}い暗{くら}い地獄{じごく}の血{ち}の池{いけ}へ、他{ほか}の罪人{ざいにん}たちと一緒{いっしょ}に落{お}ちていってしまいました。
+= Kandata bağır-a bağır-a uzak karanlık cehennem-in kan gölet-i-ne başka günahkâr-lar-la birlikte düş-üp git-ti.
++ 大声|おおごえ|yüksek ses, bağırış
+57 後{あと}には極楽{ごくらく}の蜘蛛{くも}の糸{いと}だけが、きらきらと光{ひか}りながら、月{つき}も星{ほし}もない空{そら}の途中{とちゅう}に短{みじか}く下{さ}がっていました。
+= Geri-de yalnızca cennet-in örümcek ip-i pırıl pırıl parlı-yarak ay-ı da yıldız-ı da ol-ma-yan gökyüz-ü-nün orta-sı-nda kısa-cık sark-ıyor-du.
++ きらきら|きらきら|pırıl pırıl
++ 途中|とちゅう|yarı yol, ortası
++ 下がる|さがる|sarkmak, asılı durmak|下がっ
+58 お釈迦{しゃか}様{さま}は極楽{ごくらく}の池{いけ}のそばに立{た}って、水{みず}の中{なか}をずっと見{み}ていました。
+= Buda cennet-in gölet-i-nin yanı-nda dur-up su-yun iç-i-ne uzun uzun bak-ıyor-du.
++ そば|そば|yanı, yakını
+59 カンダタが血{ち}の池{いけ}に落{お}ちて見{み}えなくなってしまうと、悲{かな}しそうな顔{かお}をしながら、またゆっくり歩{ある}き始{はじ}めました。
+= Kandata kan gölet-i-ne düş-üp görün-mez ol-unca, üzgün bir yüz-le yine yavaş yavaş yürü-me-ye başla-dı.
++ 悲しい|かなしい|üzgün, hüzünlü|悲し
++ ゆっくり|ゆっくり|yavaş yavaş
+60 ――カンダタは、自分{じぶん}だけ地獄{じごく}から出{で}ようとしたから、また地獄{じごく}に落{お}ちてしまった。
+= Kandata yalnız kendi-si cehennem-den çık-ma-ya çalış-tığ-ı için yine cehennem-e düş-tü.
+61 「自分{じぶん}一人{ひとり}」が大切{たいせつ}だったから――
+= Çünkü ona "yalnız kendi-si" önemli-ydi.
++ 大切|たいせつ|önemli, değerli
+62 極楽{ごくらく}の池{いけ}には、蓮{はす}の花{はな}が咲{さ}いています。
+= Cennet-in gölet-i-nde nilüfer çiçek-ler-i aç-mış.

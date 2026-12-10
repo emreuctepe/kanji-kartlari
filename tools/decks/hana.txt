@@ -1,0 +1,253 @@
+// Japon edebiyatına giriş › 鼻 (芥川龍之介; にほんご よむよむ文庫 レベル3 vol.1, 簡約: 水野文寿貴).
+// Cümleler kitaptan olduğu gibi alındı; kaynaktaki furigana korundu. Çok kolay cümleler (ör. 鼻は短いままでした。) alınmadı.
+// Numaralar alınan cümlelerin sırasıdır (20 cümlelik desteler).
+@ hana1 鼻 1 | 芥川龍之介 · 1–20. cümle
+1 京都{きょうと}の近{ちか}くの「池{いけ}の尾{お}」というところに住{す}んでいました。
+= Kyōto-nun yakın-ı-ndaki "Ike-no-o" de-n-en bir yer-de yaşı-yor-du.
++ 池の尾|いけのお|Ike-no-o (yer adı)|池の尾
+2 禅智{ぜんち}は池{いけ}の尾{お}でとても有名{ゆうめい}でした。
+= Zenchi Ike-no-o-da çok ünlü-ydü.
++ 禅智|ぜんち|Zenchi (keşişin adı)
++ 有名|ゆうめい|ünlü
+3 鼻{はな}がとても大{おお}きくて長{なが}かったからです。
+= Çünkü burn-u çok büyük ve uzun-du.
++ 鼻|はな|burun
+4 禅智{ぜんち}は、この鼻{はな}が大嫌{だいきら}いでした。
+= Zenchi bu burn-un-dan hiç hoşlan-mı-yor-du.
++ 大嫌い|だいきらい|hiç sevmeme, nefret etme
+5 もう五十歳{ごじゅっさい}を過{す}ぎていましたが、子{こ}どものときから、人{ひと}が自分{じぶん}の鼻{はな}をどう思{おも}うか、ずっと心配{しんぱい}でした。
+= Elli yaş-ı-nı çoktan geç-miş-ti ama çocuk-luğ-un-dan beri insan-lar-ın burn-u hakkında ne düşün-düğ-ü-nü hep dert edin-miş-ti.
++ 過ぎる|すぎる|geçmek, aşmak|過ぎ
++ 心配|しんぱい|endişe, kaygı
+6 でも、そのことを他{ほか}の人{ひと}に知{し}られたくありませんでした。
+= Ama bu-nu başka insan-lar-ın bil-me-si-ni iste-mi-yor-du.
++ 知られる|しられる|bilinmek|知られ
+7 だから、他{ほか}の人{ひと}の前{まえ}では、心配{しんぱい}していないような顔{かお}をしていました。
+= Bu yüzden başka-ları-nın önü-nde hiç dert et-me-z gibi bir yüz takın-ır-dı.
++ 顔をする|かおをする|(öyle) bir yüz takınmak|顔をし
+8 禅智{ぜんち}が自分{じぶん}の鼻{はな}が大嫌{だいきら}いな理由{りゆう}の一{ひと}つは、不便{ふべん}だったからです。
+= Zenchi-nin burn-un-dan nefret et-me-si-nin neden-ler-in-den bir-i, kullanışsız ol-ma-sı-ydı.
++ 理由|りゆう|neden, sebep
++ 不便|ふべん|kullanışsız, zahmetli
+9 食事{しょくじ}のとき、禅智{ぜんち}は一人{ひとり}でご飯{はん}を食{た}べることができません。
+= Yemek-te Zenchi tek başı-na yemek yi-ye-mez.
++ 食事|しょくじ|yemek (öğün)
+10 茶碗{ちゃわん}の中{なか}に鼻{はな}が入{はい}ってしまうからです。
+= Çünkü burn-u kâse-nin iç-i-ne gir-er.
++ 茶碗|ちゃわん|pirinç kâsesi, çay kâsesi
+11 禅智{ぜんち}には弟子{でし}がいましたから、弟子{でし}に手伝{てつだ}ってもらいました。
+= Zenchi-nin bir çırağ-ı var-dı, o yüzden çırağ-ı-na yardım et-tir-ir-di.
++ 弟子|でし|çırak, öğrenci (bir ustanın)
++ 手伝う|てつだう|yardım etmek|手伝っ
+12 弟子{でし}というのは、勉強{べんきょう}や仕事{しごと}を先生{せんせい}から教{おし}えてもらう人{ひと}のことです。
+= Çırak, ders-i ve iş-i hoca-sı-ndan öğren-en kişi de-mek-tir.
++ ～というのは|というのは|-denilen şey, -dır|というのは
+13 食事{しょくじ}の間{あいだ}は、弟子{でし}に板{いた}で鼻{はな}を持{も}ち上{あ}げてもらいます。
+= Yemek boyunca çırağ-ı-na bir tahta-yla burn-u-nu kaldır-t-ır.
++ 板|いた|tahta
++ 持ち上げる|もちあげる|kaldırmak|持ち上げ
+14 あるとき、弟子{でし}がくしゃみをしたので、鼻{はな}が熱{あつ}いご飯{はん}の中{なか}に落{お}ちてしまいました。
+= Bir keresinde çırak hapşır-dığ-ı için burun sıcak pilav-ın iç-i-ne düş-üver-di.
++ くしゃみ|くしゃみ|hapşırık
+15 この話{はなし}は池{いけ}の尾{お}だけではなく、京都{きょうと}でも有名{ゆうめい}になりました。
+= Bu hikâye yalnız Ike-no-o-da değil, Kyōto-da da ünlen-di.
+16 しかし、禅智{ぜんち}が自分{じぶん}の鼻{はな}が大嫌{だいきら}いだった一番{いちばん}大{おお}きい理由{りゆう}は、不便{ふべん}だからではありません。
+= Ama Zenchi-nin burn-un-dan nefret et-me-si-nin en büyük neden-i kullanışsız ol-ma-sı değil-di.
+17 他{ほか}の人{ひと}がびっくりして、ずっと禅智{ぜんち}の鼻{はな}を見続{みつづ}けたり、遠{とお}くの方{ほう}で自分{じぶん}の鼻{はな}の話{はなし}をして、笑{わら}ったりするからでした。
+= Çünkü başka-ları şaşır-ıp Zenchi-nin burn-u-na durmadan bak-ar, uzak-ta onun burn-u-ndan söz ed-ip gül-er-ler-di.
++ びっくりする|びっくりする|şaşırmak|びっくりし
++ 見続ける|みつづける|bakmayı sürdürmek|見続け
+18 そんなとき、禅智{ぜんち}は逃{に}げ出{だ}したくなるのでした。
+= Öyle zaman-lar-da Zenchi-nin kaç-ıp git-es-i gel-ir-di.
++ 逃げ出す|にげだす|kaçıp gitmek|逃げ出し
+19 池{いけ}の尾{お}の人{ひと}たちは、――禅智{ぜんち}はお坊{ぼう}さんになってよかった。あの鼻{はな}では、だれも奥{おく}さんになる人{ひと}はいないだろう――と思{おも}っていました。
+= Ike-no-o halk-ı "Zenchi keşiş ol-up iyi et-ti. O burun-la kimse ona eş ol-maz-dı herhalde" diye düşün-üyor-du.
++ お坊さん|おぼうさん|Budist keşiş|お坊さん
++ 奥さん|おくさん|eş (kadın), hanım
+20 お坊{ぼう}さんは結婚{けっこん}しないからです。
+= Çünkü keşiş-ler evlen-mez.
++ 結婚|けっこん|evlilik
+@ hana2 鼻 2 | 芥川龍之介 · 21–40. cümle
+21 でも、お坊{ぼう}さんになっても、禅智{ぜんち}の苦{くる}しみは少{すこ}しも変{か}わりませんでした。
+= Ama keşiş ol-sa da Zenchi-nin acı-sı hiç değiş-me-di.
++ 苦しみ|くるしみ|acı, ıstırap
++ 少しも|すこしも|hiç, zerre kadar (olumsuzla)
+22 禅智{ぜんち}は鼻{はな}を短{みじか}く見{み}せる方法{ほうほう}を一生懸命{いっしょうけんめい}考{かんが}えました。
+= Zenchi burn-u-nu kısa göster-ecek bir yol-u var gücü-yle düşün-dü.
++ 方法|ほうほう|yöntem, yol
+23 人{ひと}のいないときに、鏡{かがみ}で顔{かお}を見{み}ました。
+= Kimse-nin ol-ma-dığ-ı zaman-lar-da ayna-da yüz-ü-ne bak-tı.
++ 鏡|かがみ|ayna
+24 右{みぎ}を見{み}たり、左{ひだり}を見{み}たり、下{した}を見{み}たりしましたが、鼻{はな}は全然{ぜんぜん}短{みじか}く見{み}えませんでした。
+= Sağ-a bak-tı, sol-a bak-tı, aşağı bak-tı ama burun hiç kısa görün-me-di.
++ 全然|ぜんぜん|hiç (olumsuzla)
+25 また、禅智{ぜんち}はいつも他{ほか}の人{ひと}の鼻{はな}を見{み}ていました。
+= Ayrıca Zenchi hep başka-lar-ı-nın burn-u-na bak-ar-dı.
+26 寺{てら}にはお坊{ぼう}さんや町{まち}の人{ひと}がたくさん来{き}ますから、自分{じぶん}のような鼻{はな}の人{ひと}を見{み}つけて安心{あんしん}したいと思{おも}ったのです。
+= Tapınağ-a keşiş-ler ve kasaba halk-ı çok gel-diğ-i için kendi-si-ninki gibi burun-lu birin-i bul-up içi rahatla-sın iste-di.
++ 寺|てら|Budist tapınağı
++ 見つける|みつける|bulmak|見つけ
++ 安心|あんしん|içi rahatlama, gönül rahatlığı
+27 でも、禅智{ぜんち}のような鼻{はな}は一{ひと}つもありませんでした。
+= Ama Zenchi-ninki gibi bir burun hiç yok-tu.
+28 それから、本{ほん}の中{なか}に自分{じぶん}と同{おな}じような鼻{はな}の人{ひと}の話{はなし}がないか探{さが}しました。
+= Sonra kitap-lar-da kendi-si-ninki-ne benze-r burun-lu birin-in hikâye-si var mı diye ara-dı.
++ 探す|さがす|aramak|探し
+29 耳{みみ}の長{なが}い人{ひと}の話{はなし}はありましたが、鼻{はな}の長{なが}い人{ひと}の話{はなし}はありませんでした。
+= Kulak-ları uzun insan-lar-ın hikâye-si var-dı ama burn-u uzun insan-ın hikâye-si yok-tu.
+30 ――鼻{はな}の長{なが}い人{ひと}の話{はなし}はないなあ――禅智{ぜんち}は残念{ざんねん}に思{おも}いました。
+= "Burn-u uzun birin-in hikâye-si yok-muş" diye Zenchi hayal kırıklığ-ı-na uğra-dı.
++ 残念|ざんねん|yazık, hayal kırıklığı
+31 禅智{ぜんち}は鼻{はな}を短{みじか}くする方法{ほうほう}も調{しら}べました。
+= Zenchi burn-u-nu kısalt-ma yol-lar-ı-nı da araştır-dı.
++ 調べる|しらべる|araştırmak, incelemek|調べ
+32 そして、少{すこ}しでもいい方法{ほうほう}を見{み}つけると、必{かなら}ずしてみました。
+= Ve az-ıcık iyi bir yol bul-du mu mutlaka dene-r-di.
++ 必ず|かならず|mutlaka, her seferinde
+33 草{くさ}から作{つく}った薬{くすり}がいいとわかると、それを作{つく}って飲{の}んだり、鼻{はな}につけたりしました。
+= Ot-tan yapıl-an ilac-ın iyi ol-duğ-u-nu öğren-ince onu yap-ıp iç-er, burn-u-na sür-er-di.
++ 草|くさ|ot
++ 薬|くすり|ilaç
+34 しかし、どんなことをしても、鼻{はな}は長{なが}いままで、短{みじか}くなりませんでした。
+= Ama ne yap-sa da burun uzun kal-dı, kısal-ma-dı.
++ ～まま|まま|olduğu gibi, -ken kalarak|ままで
+35 ある年{とし}の秋{あき}、弟子{でし}が京都{きょうと}に行{い}ったときに、医者{いしゃ}から鼻{はな}を短{みじか}くする方法{ほうほう}を教{おし}えてもらいました。
+= Bir yıl-ın sonbahar-ı-nda çırak Kyōto-ya git-tiğ-i-nde bir hekim-den burn-u kısalt-ma-nın yol-u-nu öğren-di.
++ 医者|いしゃ|doktor, hekim
+36 「鼻{はな}を短{みじか}くする方法{ほうほう}を聞{き}いてきましたから、すぐしてみましょう」
+= "Burn-u kısalt-ma-nın yol-u-nu öğren-ip gel-di-m, hemen dene-yelim."
+37 しかし、弟子{でし}は、禅智{ぜんち}の本当{ほんとう}の気持{きも}ちがわかっていたので、「してみましょう」と何回{なんかい}も言{い}いました。
+= Ama çırak Zenchi-nin gerçek duygu-lar-ı-nı bil-diğ-i için "Dene-yelim" diye defalarca söyle-di.
++ 気持ち|きもち|duygu, his
++ 何回も|なんかいも|defalarca|何回も
+38 禅智{ぜんち}は、「そうか……。そんなに言{い}うなら、してみよう」と言{い}いましたが、本当{ほんとう}はその方法{ほうほう}を早{はや}くしてみたかったのです。
+= Zenchi "Öyle mi… O kadar ısrar ed-iyor-san dene-yelim" de-di ama aslında o yol-u bir an önce dene-mek isti-yor-du.
++ ～なら|なら|-se, madem|なら
+39 その方法{ほうほう}というのは、お湯{ゆ}の中{なか}に鼻{はな}を入{い}れて柔{やわ}らかくしてから、その鼻{はな}を人{ひと}に踏{ふ}んでもらうというものでした。
+= O yol, burn-u sıcak su-ya sok-up yumuşat-tık-tan sonra o burn-u birin-e çiğne-t-mek-ti.
++ お湯|おゆ|sıcak su
++ 柔らかい|やわらかい|yumuşak|柔らかく
++ 踏む|ふむ|basmak, çiğnemek|踏ん
+40 お湯{ゆ}はとても熱{あつ}いのに、鼻{はな}は少{すこ}しも熱{あつ}くありません。
+= Su çok sıcak ol-duğ-u halde burun hiç yan-mı-yor.
+@ hana3 鼻 3 | 芥川龍之介 · 41–60. cümle
+41 禅智{ぜんち}がお湯{ゆ}から鼻{はな}を出{だ}すと、弟子{でし}が柔{やわ}らかくなった鼻{はな}を踏{ふ}み始{はじ}めました。
+= Zenchi burn-u-nu su-dan çıkar-ınca çırak yumuşa-mış burn-u çiğne-me-ye başla-dı.
+42 弟子{でし}は、時々{ときどき}、「医者{いしゃ}に言{い}われた通{とお}りに強{つよ}く踏{ふ}んでいますが、痛{いた}くありませんか」と聞{き}きました。
+= Çırak ara sıra "Hekim-in de-diğ-i gibi sert bas-ıyor-um, can-ınız yan-mı-yor mu?" diye sor-du.
++ ～通りに|とおりに|-dığı gibi|通りに
+43 しかし、禅智{ぜんち}は怒{おこ}ったように、「痛{いた}くない」と答{こた}えました。
+= Ama Zenchi kız-mış gibi "Yan-mı-yor" diye cevap ver-di.
++ 怒る|おこる|kızmak, öfkelenmek|怒っ
++ 答える|こたえる|cevap vermek|答え
+44 本当{ほんとう}は鼻{はな}を踏{ふ}まれて、とても気持{きも}ちがよかったのです。
+= Aslında burn-u çiğne-n-ince çok hoş-u-na git-miş-ti.
++ 気持ちがいい|きもちがいい|hoş, rahatlatıcı|気持ちがよかった
+45 しばらくすると、鼻{はな}から何{なに}か白{しろ}い物{もの}がたくさん出{で}てきました。
+= Bir süre sonra burn-un-dan beyaz bir şey-ler bol bol çık-tı.
++ 物|もの|şey, nesne
+46 禅智{ぜんち}は、自分{じぶん}の鼻{はな}が物{もの}のように熱{あつ}いお湯{ゆ}に入{い}れられたり、踏{ふ}まれたりするので、嫌{いや}な気持{きも}ちになって、ずっと怒{おこ}ったような顔{かお}をしていました。
+= Zenchi burn-u-nun bir eşya gibi sıcak su-ya sok-ul-up çiğne-n-me-si-ne içerle-di ve hep kız-gın bir yüz-le dur-du.
++ 嫌|いや|hoşa gitmeyen, tatsız
+47 そして、「もう一度{いちど}、鼻{はな}を熱{あつ}いお湯{ゆ}に入{い}れれば終{お}わりです」と言{い}いました。
+= Ve "Burn-u bir kez daha sıcak su-ya sok-ar-sa-k bit-er" de-di.
++ 終わり|おわり|son, bitiş
+48 すぐに鼻{はな}をさわってみると、短{みじか}くなっているのがわかりました。
+= Hemen burn-u-na dokun-unca kısal-mış ol-duğ-u-nu anla-dı.
++ さわる|さわる|dokunmak|さわっ
+49 ――短{みじか}くなっている！これなら普通{ふつう}の鼻{はな}と変{か}わらない！――
+= Kısal-mış! Bu-ysa sıradan bir burun-dan fark-ı yok!
++ 普通|ふつう|olağan, sıradan
++ 変わる|かわる|değişmek; farklı olmak|変わらない
+50 禅智{ぜんち}は、短{みじか}くなった鼻{はな}をさわりながら、恥{は}ずかしそうに鏡{かがみ}の中{なか}を見{み}てみました。
+= Zenchi kısal-an burn-u-na dokun-arak utan-gaç utan-gaç ayna-ya bak-tı.
++ 恥ずかしい|はずかしい|utandırıcı, mahcup|恥ずかし
+51 ――本当{ほんとう}に短{みじか}くなっている！これなら、もうだれも笑{わら}わないだろう――
+= Gerçek-ten kısal-mış! Bu-ysa artık kimse gül-mez herhalde.
++ 笑う|わらう|gülmek|笑わ
+52 鼻{はな}は小{ちい}さくなって、今{いま}では口{くち}の上{うえ}までの長{なが}さになっています。
+= Burun küçül-üp şimdi ağz-ın üst-ü-ne kadar-lık bir uzunluğ-a in-miş.
++ 長さ|ながさ|uzunluk
+53 禅智{ぜんち}は鏡{かがみ}を見{み}ながら、うれしそうに笑{わら}いました。
+= Zenchi ayna-ya bak-arak sevinç-le gül-dü.
+54 その日{ひ}は一日中{いちにちじゅう}、また鼻{はな}が長{なが}くなるかもしれないと心配{しんぱい}でした。
+= O gün bütün gün burn-u yine uzay-abil-ir diye endişe-len-di.
++ 一日中|いちにちじゅう|bütün gün
+55 鼻{はな}は口{くち}の上{うえ}にあって、それより下{さ}がってはいません。
+= Burun ağz-ın üst-ü-nde duruyor, ondan aşağı sark-mı-yor.
+56 しかし、二{に}、三日{さんにち}経{た}つと、その気持{きも}ちも変{か}わってきました。
+= Ama iki üç gün geç-ince o duygu da değiş-me-ye başla-dı.
++ 経つ|たつ|(zaman) geçmek|経つ
+57 人々{ひとびと}が前{まえ}よりもっと、禅智{ぜんち}の鼻{はな}を見{み}るようになったからです。
+= Çünkü insan-lar Zenchi-nin burn-u-na eskisi-nden daha çok bak-ar ol-muş-tu.
++ 人々|ひとびと|insanlar
++ ～ようになる|ようになる|-r olmak, -meye başlamak|ようになった
+58 用事{ようじ}があって、寺{てら}に来{き}た客{きゃく}は、話{はなし}をあまりしないで、禅智{ぜんち}の鼻{はな}ばかり見{み}ていました。
+= İş-i ol-up tapınağ-a gel-en misafir-ler pek konuş-ma-dan hep Zenchi-nin burn-u-na bak-ıyor-du.
++ 用事|ようじ|iş, işi olma
++ 客|きゃく|misafir, ziyaretçi
++ ～ばかり|ばかり|hep, sadece|ばかり
+59 前{まえ}に禅智{ぜんち}の鼻{はな}をご飯{はん}の中{なか}に落{お}としてしまった弟子{でし}は、短{みじか}くなった鼻{はな}を見{み}て、声{こえ}を出{だ}して笑{わら}いました。
+= Daha önce Zenchi-nin burn-u-nu pilav-ın iç-i-ne düşür-en çırak kısal-an burn-u gör-üp sesli sesli gül-dü.
++ 落とす|おとす|düşürmek|落とし
+60 ――短{みじか}い鼻{はな}が珍{めずら}しいのだろうか。見慣{みな}れないので、笑{わら}うのだろうか――
+= Kısa burun garip mi gel-iyor? Alış-ık ol-ma-dık-lar-ı için mi gül-üyor-lar?
++ 珍しい|めずらしい|nadir, alışılmadık|珍しい
++ 見慣れる|みなれる|görmeye alışmak|見慣れ
+@ hana4 鼻 4 | 芥川龍之介 · 61–80. cümle
+61 禅智{ぜんち}には、人{ひと}がどうして前{まえ}より笑{わら}うようになったのか、わかりませんでした。
+= Zenchi insan-lar-ın neden eskisi-nden çok gül-er ol-duğ-u-nu anla-ya-ma-dı.
+62 人{ひと}はみんな、優{やさ}しい気持{きも}ちを持{も}っていますが、冷{つめ}たい気持{きも}ちも持{も}っています。
+= İnsan-lar-ın hepsi-nde şefkat-li duygu-lar var-dır ama soğuk duygu-lar da var-dır.
++ 優しい|やさしい|şefkatli, nazik
++ 冷たい|つめたい|soğuk
+63 だれでも、幸{しあわ}せではない人{ひと}を見{み}ると、かわいそうだと思{おも}います。
+= Kim ol-sa mutlu ol-ma-yan birin-i gör-ünce ona acı-r.
++ 幸せ|しあわせ|mutlu, mutluluk
+64 でも、その人{ひと}が幸{しあわ}せになると、ちょっとつまらない気持{きも}ちになるのです。
+= Ama o kişi mutlu ol-unca biraz can-ı sıkıl-ır.
++ つまらない|つまらない|sıkıcı; tatsız|つまらない
+65 そして、心{こころ}のどこかで、その人{ひと}がまた幸{しあわ}せでなくなればよいと思{おも}うのです。
+= Ve gönl-ü-nün bir köşe-si-nde o kişi-nin yine mutsuz ol-ma-sı-nı iste-r.
+66 禅智{ぜんち}の周{まわ}りの人々{ひとびと}も、鼻{はな}が短{みじか}くなって幸{しあわ}せになった禅智{ぜんち}を見{み}て、ちょっとつまらない気持{きも}ちになったのでしょう。
+= Zenchi-nin çevre-si-ndeki insan-lar da burn-u kısal-ıp mutlu ol-an Zenchi-yi gör-ünce herhalde biraz can-ları sıkıl-dı.
+67 ですから、禅智{ぜんち}の鼻{はな}を見{み}て笑{わら}ったり、禅智{ぜんち}のことを悪{わる}く言{い}うようになったのでしょう。
+= Bu yüzden herhalde Zenchi-nin burn-u-na bak-ıp gül-er, onun hakkında kötü konuş-ur ol-du-lar.
++ 悪く言う|わるくいう|kötü konuşmak, çekiştirmek|悪く言う
+68 禅智{ぜんち}は、人{ひと}にはこのような冷{つめ}たい心{こころ}があるということが、はっきりとはわかりませんでした。
+= Zenchi insan-lar-da böyle soğuk bir kalp ol-duğ-u-nu tam olarak anla-ya-ma-dı.
++ はっきり|はっきり|açıkça, net
+69 でも、前{まえ}より笑{わら}われるようになったので、嫌{いや}な気持{きも}ちになって、よく怒{おこ}るようになりました。
+= Ama eskisi-nden çok gül-ün-ür ol-duğ-u için can-ı sıkıl-dı ve sık sık kız-ar ol-du.
+70 ある日{ひ}、犬{いぬ}が鳴{な}いているので庭{にわ}に出{で}てみると、禅智{ぜんち}の鼻{はな}をご飯{はん}の中{なか}に落{お}とした弟子{でし}が、板{いた}を持{も}って犬{いぬ}を打{う}っています。
+= Bir gün köpek havla-dığ-ı için bahçe-ye çık-ınca, Zenchi-nin burn-u-nu pilav-a düşür-en çırağ-ın elinde tahta-yla köpeğ-i döv-düğ-ü-nü gör-dü.
++ 鳴く|なく|(hayvan) ötmek, havlamak|鳴い
++ 庭|にわ|bahçe
+71 板{いた}は、鼻{はな}を持{も}ち上{あ}げるとき、使{つか}ったものでした。
+= Tahta, burn-u kaldır-ır-ken kullan-ıl-an şey-di.
+72 「鼻{はな}を打{う}つぞ。鼻{はな}を打{う}つぞ」と言{い}いながら、犬{いぬ}を打{う}っていました。
+= "Burn-u-na vur-uyor-um ha! Burn-u-na vur-uyor-um ha!" di-ye-rek köpeğ-i döv-üyor-du.
++ ～ぞ|ぞ|(erkek dili vurgu eki) ha!, bak!|ぞ
+73 禅智{ぜんち}は怒{おこ}って、弟子{でし}から板{いた}をとって、その板{いた}で弟子{でし}を強{つよ}く打{う}ちました。
+= Zenchi öfkelen-ip çırağ-ın el-in-den tahta-yı al-dı ve o tahta-yla çırağ-ı sert-çe döv-dü.
+74 こんなことがたくさんあって、禅智{ぜんち}は、鼻{はな}が短{みじか}くなったことがだんだん嫌{いや}になっていきました。
+= Böyle şey-ler çok ol-unca Zenchi burn-u-nun kısal-ma-sı-ndan giderek bık-tı.
++ だんだん|だんだん|giderek, yavaş yavaş
+75 前{まえ}の鼻{はな}のほうがよかった、と思{おも}うようになっていきました。
+= "Eski burn-um daha iyi-ydi" diye düşün-ür ol-du.
+76 禅智{ぜんち}は、寒{さむ}くてなかなか眠{ねむ}れませんでした。
+= Zenchi soğuk-tan bir türlü uyu-ya-ma-dı.
++ なかなか|なかなか|bir türlü (olumsuzla)
++ 眠る|ねむる|uyumak|眠れ
+77 「急{きゅう}に短{みじか}くしたから、病気{びょうき}になったのかもしれない」禅智{ぜんち}は、心配{しんぱい}そうに鼻{はな}をさわりながら言{い}いました。
+= "Birden kısalt-tığ-ım için hastalan-mış ol-abil-ir" de-di Zenchi endişe-yle burn-u-na dokun-arak.
++ 病気|びょうき|hastalık
+78 昨日{きのう}の晩{ばん}の強{つよ}い風{かぜ}で、黄色{きいろ}い木{き}の葉{は}がたくさん落{お}ちて、寺{てら}の庭{にわ}は明{あか}るく光{ひか}っていました。
+= Dün akşam-ki sert rüzgâr-la sarı yaprak-lar bol bol düş-müş, tapınağ-ın bahçe-si parıl parıl parlı-yor-du.
++ 晩|ばん|akşam
++ 黄色い|きいろい|sarı|黄色い
+79 禅智{ぜんち}は、鼻{はな}が短{みじか}くなったときと同{おな}じようにうれしくなりました。
+= Zenchi burn-u-nun kısal-dığ-ı zaman-ki gibi sevin-di.
+80 朝{あさ}の光{ひかり}の中{なか}で、長{なが}い鼻{はな}を大切{たいせつ}そうにさわりながら……。
+= Sabah ışığ-ı-nda uzun burn-u-na özen-le dokun-arak…
++ 光|ひかり|ışık
