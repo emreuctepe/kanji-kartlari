@@ -1,0 +1,116 @@
+@ 20 第20回
+1 社長{しゃちょう}の独断的{どくだんてき}なやり方{かた}に社員{しゃいん}はみんな強{つよ}く反発{はんぱつ}した。
+= Şirket başkan-ı-nın tek başına karar ver-en tavr-ı-na çalışan-lar-ın hepsi şiddetle tepki göster-di.
++ 社長|しゃちょう|şirket başkanı, patron
++ 独断的|どくだんてき|keyfî, tek başına karar veren
++ やり方|やりかた|yöntem, tarz
++ 社員|しゃいん|şirket çalışanı
++ 強い|つよい|güçlü (強く: şiddetle)|強く
++ 反発|はんぱつ|tepki, karşı çıkma
+2 以前{いぜん}はアメリカとソ連{れん}という二{ふた}つの大国{たいこく}が対立{たいりつ}していた。
+= Eskiden Amerika ve Sovyetler Birliği de-n-en iki büyük devlet karşı karşıya-ydı.
++ 以前|いぜん|eskiden, önceden
++ ソ連|それん|Sovyetler Birliği
++ 二つ|ふたつ|iki (tane)
++ 大国|たいこく|büyük devlet, büyük güç
++ 対立|たいりつ|karşıtlık, çatışma
+3 南北{なんぼく}の対話{たいわ}の結果{けっか}、二{ふた}つに分{わ}かれていた国{くに}がようやく一{ひと}つになった。
+= Kuzey ile güney arasındaki diyalog-un sonuc-u-nda, ikiye ayrıl-mış ol-an ülke nihayet bir ol-du.
++ 南北|なんぼく|kuzey ve güney
++ 対話|たいわ|diyalog, karşılıklı konuşma
++ 結果|けっか|sonuç
++ 二つ|ふたつ|iki (tane)
++ 分かれる|わかれる|ayrılmak, bölünmek|分かれ
++ 国|くに|ülke
++ 一つ|ひとつ|bir (tane)
+4 うちの村{むら}の村長{そんちょう}さんは親切{しんせつ}でやさしいとてもいい村長{そんちょう}だ。
+= Bizim köy-ün muhtar-ı nazik ve yumuşak huylu, çok iyi bir muhtar.
++ 村|むら|köy
++ 村長|そんちょう|köy muhtarı
++ 親切|しんせつ|nazik, yardımsever
+5 このアパートには初{はじ}めからエアコンが付{つ}いていた。
+= Bu apartman daire-si-nde baştan beri klima takılı-ydı.
++ 初め|はじめ|başlangıç (初めから: baştan beri)
++ 付く|つく|takılı olmak, bağlı olmak|付い
+6 書類{しょるい}には必{かなら}ず日付{ひづけ}を付{つ}けてください。
+= Belge-ler-e mutlaka tarih at-ın.
++ 書類|しょるい|belge, evrak
++ 必ず|かならず|mutlaka
++ 日付|ひづけ|tarih (belgedeki)
++ 付ける|つける|takmak, eklemek; (tarih) atmak|付け
+7 首相{しゅしょう}官邸{かんてい}付近{ふきん}はいつも警察{けいさつ}がパトロールしている。
+= Başbakanlık konut-u-nun civar-ı-nda her zaman polis devriye gez-iyor.
++ 首相官邸|しゅしょうかんてい|başbakanlık konutu
++ 付近|ふきん|civar, yakın çevre
++ 警察|けいさつ|polis
+8 集団{しゅうだん}生活{せいかつ}では集団{しゅうだん}のルールを守{まも}らなければならない。
+= Toplu yaşam-da grub-un kural-lar-ı-na uy-mak zorunda-sın.
++ 集団|しゅうだん|grup, topluluk
++ 生活|せいかつ|yaşam, hayat
++ 守る|まもる|korumak; (kurala) uymak|守
+9 社員{しゃいん}全員{ぜんいん}団結{だんけつ}して、この不況{ふきょう}を乗{の}り切{き}ろう。
+= Bütün çalışan-lar birleş-ip, bu ekonomik durgunluğ-u atlat-alım.
++ 社員|しゃいん|şirket çalışanı
++ 全員|ぜんいん|herkes, bütün üyeler
++ 団結|だんけつ|birlik, dayanışma
++ 不況|ふきょう|ekonomik durgunluk
++ 乗り切る|のりきる|atlatmak, üstesinden gelmek|乗り切
+10 一寸{いっすん}は約{やく}3センチです。
+= Bir sun yaklaşık 3 santim-dir.
++ 一寸|いっすん|bir sun (eski uzunluk birimi, ~3 cm)
++ 約|やく|yaklaşık
+11 私{わたし}は共和党{きょうわとう}を支持{しじ}しています。
+= Ben Cumhuriyetçi Parti-yi destekl-iyor-um.
++ 私|わたし|ben
++ 共和党|きょうわとう|Cumhuriyetçi Parti
++ 支持|しじ|destek
+12 彼{かれ}はまだ学生{がくせい}なのに、アルバイトをして家族{かぞく}4人{にん}の生活{せいかつ}を支{ささ}えている。
+= O daha öğrenci ol-duğ-u halde, yarı zamanlı çalış-ıp dört kişi-lik aile-si-nin geçim-i-ni sağl-ıyor.
++ 彼|かれ|o (erkek)
++ 学生|がくせい|öğrenci
++ 家族|かぞく|aile
++ 人|にん|kişi (sayaç)
++ 生活|せいかつ|yaşam, geçim
++ 支える|ささえる|desteklemek, ayakta tutmak|支え
+13 去年{きょねん}胃{い}の手術{しゅじゅつ}をして以来{いらい}、お酒{さけ}はやめている。
+= Geçen yıl mide ameliyat-ı ol-duğ-um-dan beri, içki-yi bırak-tı-m.
++ 去年|きょねん|geçen yıl
++ 胃|い|mide
++ 手術|しゅじゅつ|ameliyat
++ 以来|いらい|-den beri
++ お酒|おさけ|içki, alkol; sake
+14 父{ちち}は友人{ゆうじん}の東大{とうだい}病院{びょういん}の田中{たなか}先生{せんせい}に手術{しゅじゅつ}をしてもらった。
+= Baba-m arkadaş-ı ol-an Tokyo Üniversitesi Hastane-si'nden Doktor Tanaka-ya ameliyat ol-du.
++ 父|ちち|(kendi) babam
++ 友人|ゆうじん|arkadaş, dost
++ 東大|とうだい|Tokyo Üniversitesi (kısaltma)
++ 病院|びょういん|hastane
++ 田中|たなか|Tanaka (soyadı)
++ 先生|せんせい|öğretmen; doktor
++ 手術|しゅじゅつ|ameliyat
+15 学術{がくじゅつ}用語{ようご}の辞書{じしょ}はとても高{たか}い。
+= Akademik terim sözlük-ler-i çok pahalı.
++ 学術用語|がくじゅつようご|akademik terim, bilimsel terim
++ 辞書|じしょ|sözlük
++ 高い|たかい|pahalı; yüksek
+16 ニューヨークの五番街{ごばんがい}には高級{こうきゅう}ブティックや宝石店{ほうせきてん}が並{なら}んでいて、街{まち}を歩{ある}いているだけで楽{たの}しい。
+= New York'un Beşinci Cadde-si-nde lüks butik-ler ve kuyumcu-lar sıra-lan-mış, sokak-ta yürü-mek bile eğlenceli.
++ 五番街|ごばんがい|Beşinci Cadde
++ 高級|こうきゅう|lüks, üst sınıf
++ 宝石店|ほうせきてん|kuyumcu
++ 並ぶ|ならぶ|sıralanmak, dizilmek|並ん
++ 街|まち|sokak, şehir merkezi, çarşı|街#2
++ 歩く|あるく|yürümek|歩い
++ 楽しい|たのしい|eğlenceli, keyifli
+17 モントリオールの地下街{ちかがい}は有名{ゆうめい}だ。
+= Montreal'in yeraltı çarşı-sı ünlü-dür.
++ 地下街|ちかがい|yeraltı çarşısı
++ 有名|ゆうめい|ünlü, meşhur
+18 手紙{てがみ}が来{き}ていたので、開封{かいふう}して読{よ}み始{はじ}めたら、私{わたし}への手紙{てがみ}ではなく妹{いもうと}への手紙{てがみ}だった。
+= Mektup gel-miş ol-duğ-u için, zarf-ı aç-ıp oku-ma-ya başla-yınca, (o) ban-a değil kız kardeş-im-e gel-en mektup çık-tı.
++ 手紙|てがみ|mektup
++ 来る|くる|gelmek|来
++ 開封|かいふう|(zarfı) açma
++ 読み始める|よみはじめる|okumaya başlamak|読み始め
++ 私|わたし|ben
++ 妹|いもうと|kız kardeş (küçük)

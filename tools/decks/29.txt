@@ -1,0 +1,84 @@
+@ 29 第29回
+1 天才{てんさい}が考{かんが}えていることは凡人{ぼんじん}には分{わ}からない。
+= Bir dâhi-nin düşün-dük-ler-i-ni sıradan insan-lar anla-ya-maz.
++ 天才|てんさい|dâhi
++ 考える|かんがえる|düşünmek|考え
++ 凡人|ぼんじん|sıradan insan
++ 分かる|わかる|anlamak|分から
+2 彼{かれ}はさっきから冗談{じょうだん}ばかり言{い}っていて全然{ぜんぜん}仕事{しごと}が進{すす}んでいない。
+= O deminden beri hep şaka yap-ıyor, iş hiç ilerle-mi-yor.
++ 彼|かれ|o (erkek)
++ 冗談|じょうだん|şaka
++ 言う|いう|söylemek|言っ
++ 全然|ぜんぜん|hiç (olumsuzla)
++ 仕事|しごと|iş
++ 進む|すすむ|ilerlemek|進ん
+3 集団{しゅうだん}主義{しゅぎ}の日本{にほん}では個人{こじん}の能力{のうりょく}よりもチームワークが強調{きょうちょう}される。そのため、学校{がっこう}教育{きょういく}でも子供{こども}たちはできるだけ個性{こせい}を抑{おさ}えて、みんなで協力{きょうりょく}して物事{ものごと}を進{すす}めるように教育{きょういく}される。これに対{たい}し、アメリカでは、一人{ひとり}一人{ひとり}の個性{こせい}と能力{のうりょく}に合{あ}った個別的{こべつてき}な指導{しどう}が重視{じゅうし}される。
+= Kolektivist Japonya-da bireyin yeteneğ-i-nden çok takım çalışma-sı vurgula-n-ır. Bu yüzden okul eğitim-i-nde de çocuk-lar mümkün olduğunca kişilik-ler-i-ni bastır-ıp herkes-le iş birliği yap-arak iş yürüt-ecek şekilde eğit-il-ir. Buna karşılık Amerika-da her bir kişi-nin kişiliğ-i-ne ve yeteneğ-i-ne uygun bireysel rehberlik-e önem ver-il-ir.
++ 集団主義|しゅうだんしゅぎ|kolektivizm, toplulukçuluk
++ 日本|にほん|Japonya
++ 個人|こじん|birey
++ 能力|のうりょく|yetenek
++ 強調|きょうちょう|vurgulama
++ 学校教育|がっこうきょういく|okul eğitimi
++ 子供|こども|çocuk
++ 個性|こせい|kişilik, bireysellik
++ 抑える|おさえる|bastırmak|抑え
++ 協力|きょうりょく|iş birliği
++ 物事|ものごと|şeyler, işler
++ 進める|すすめる|ilerletmek, yürütmek|進め
++ 教育|きょういく|eğitim|教育#2
++ 対する|たいする|karşı olmak (これに対し: buna karşılık)|対し
++ 一人一人|ひとりひとり|her bir kişi
++ 合う|あう|uymak|合っ
++ 個別的|こべつてき|bireysel, ayrı ayrı
++ 指導|しどう|rehberlik, yönlendirme
++ 重視|じゅうし|önem verme
+4 水{みず}は気体{きたい}になると水蒸気{すいじょうき}に、固体{こたい}になると氷{こおり}になります。
+= Su gaz hal-i-ne geç-ince su buhar-ı, katı hal-e geç-ince buz ol-ur.
++ 水|みず|su
++ 気体|きたい|gaz
++ 水蒸気|すいじょうき|su buharı
++ 固体|こたい|katı (madde)
++ 氷|こおり|buz
+5 地震{じしん}に備{そな}えて、タンスを壁{かべ}に固定{こてい}した。
+= Deprem-e karşı önlem olarak dolab-ı duvar-a sabitle-di-m.
++ 地震|じしん|deprem
++ 備える|そなえる|hazırlıklı olmak, önlem almak|備え
++ 壁|かべ|duvar
++ 固定|こてい|sabitleme
+6 豆{まめ}にはタンパク質{しつ}がたくさん含{ふく}まれています。
+= Fasulye-ler-de bol protein bulun-ur.
++ 豆|まめ|fasulye, baklagil
++ タンパク質|タンパクしつ|protein
++ 含む|ふくむ|içermek|含ま
+7 私{わたし}は3年{ねん}前{まえ}から登山{とざん}を始{はじ}めました。
+= Ben 3 yıl önce dağcılığ-a başla-dı-m.
++ 私|わたし|ben
++ 年|ねん|yıl
++ 前|まえ|önce
++ 登山|とざん|dağcılık, dağa tırmanma
++ 始める|はじめる|başlamak|始め
+8 財布{さいふ}を拾{ひろ}ったので警察{けいさつ}に届{とど}けた。
+= Bir cüzdan bul-du-ğ-um için polis-e teslim et-ti-m.
++ 財布|さいふ|cüzdan
++ 拾う|ひろう|(yerden) bulmak, toplamak|拾っ
++ 警察|けいさつ|polis
++ 届ける|とどける|teslim etmek, bildirmek|届け
+9 東京{とうきょう}に初{はじ}めて来{き}た時{とき}は、人{ひと}と車{くるま}が多{おお}いのに驚{おどろ}いた。
+= Tokyo-ya ilk gel-diğ-im-de insan ve araba-nın çokluğ-u-na şaşır-dı-m.
++ 東京|とうきょう|Tokyo
++ 初めて|はじめて|ilk kez
++ 来る|くる|gelmek|来
++ 時|とき|zaman
++ 人|ひと|insan
++ 車|くるま|araba
++ 多い|おおい|çok
++ 驚く|おどろく|şaşırmak|驚い
+10 あなたの早耳{はやみみ}にはいつも驚{おどろ}かされる。一体{いったい}、いつどこで話{はなし}を聞{き}いてくるの？
+= Senin her şey-i çabucak duy-ma-n beni hep şaşırt-ıyor. Allah aşkına, ne zaman nerede duy-up gel-iyor-sun bu laf-lar-ı?
++ 早耳|はやみみ|kulağı delik, haberleri çabuk duyan
++ 驚く|おどろく|şaşırmak (驚かされる: şaşırtılmak)|驚かされる
++ 一体|いったい|Allah aşkına, acaba (soruyu güçlendirir)
++ 話|はなし|söz, haber
++ 聞く|きく|duymak, dinlemek|聞い

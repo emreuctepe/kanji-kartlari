@@ -1,0 +1,168 @@
+@ 21 第21回
+1 近{ちか}くのお寺{てら}の庭{にわ}には竹{たけ}がたくさん生{は}えていて、5月{がつ}になると竹{たけ}の子{こ}がとれる。
+= Yakın-daki tapınağ-ın bahçe-si-nde çok bambu yetiş-iyor, Mayıs gel-ince bambu filiz-i topla-n-abil-iyor.
++ 近く|ちかく|yakın, civar
++ お寺|おてら|Budist tapınağı
++ 庭|にわ|bahçe
++ 竹|たけ|bambu
++ 生える|はえる|(bitki) yetişmek, bitmek|生え
++ 月|がつ|ay (takvim)
++ 竹の子|たけのこ|bambu filizi
+2 十円玉{じゅうえんだま}がなかったので、キオスクで両替{りょうがえ}を頼{たの}んだら、嫌{いや}な顔{かお}をされた。
+= On yen-lik bozuk para-m yok-tu, büfe-de para bozdur-mak iste-yince surat as-tı-lar.
++ 十円玉|じゅうえんだま|on yenlik madeni para
++ 両替|りょうがえ|para bozdurma, döviz değişimi
++ 頼む|たのむ|rica etmek, istemek|頼ん
++ 嫌|いや|hoş olmayan (嫌な顔をする: surat asmak)
++ 顔|かお|yüz
+3 毎日{まいにち}お風呂{ふろ}の水{みず}を替{か}える家{いえ}もあるし、2、3日{にち}替{か}えない家{いえ}もある。
+= Banyo küvet-i-nin su-yu-nu her gün değiştir-en ev-ler de var, iki üç gün değiştir-me-yen ev-ler de var.
++ 毎日|まいにち|her gün
++ お風呂|おふろ|banyo, küvet
++ 水|みず|su
++ 替える|かえる|değiştirmek|替える
++ 家|いえ|ev
+4 雨{あめ}に濡{ぬ}れた時{とき}に着替{きが}えられるように、必{かなら}ず着替{きが}えの服{ふく}を持{も}ってきてください。
+= Yağmur-da ıslan-dığ-ın-da üst-ün-ü değiştir-ebil-mek için, mutlaka yedek kıyafet getir-in.
++ 雨|あめ|yağmur
++ 濡れる|ぬれる|ıslanmak|濡れ
++ 時|とき|zaman, -dığında
++ 着替える|きがえる|üstünü değiştirmek|着替えられる
++ 必ず|かならず|mutlaka
++ 着替え|きがえ|yedek kıyafet, değiştirilecek giysi|着替え#2
++ 服|ふく|giysi, kıyafet
++ 持つ|もつ|tutmak, taşımak (持ってくる: getirmek)|持っ
+5 子供{こども}が成長{せいちょう}して一人{ひとり}立{だ}ちしていくことは、親{おや}にとってうれしい反面{はんめん}、寂{さび}しさもある。
+= Çocuğ-un büyü-yüp kendi ayak-lar-ı üzerinde dur-ma-sı, anne baba için sevindirici ol-duğ-u kadar hüzün de ver-ir.
++ 子供|こども|çocuk
++ 成長|せいちょう|büyüme, gelişme
++ 一人立ち|ひとりだち|kendi ayakları üzerinde durma, bağımsızlaşma
++ 親|おや|ebeveyn, anne baba
++ 反面|はんめん|öte yandan, -dığı kadar
++ 寂しさ|さびしさ|yalnızlık, hüzün
+6 来年度{らいねんど}の予算{よさん}が3月{がつ}末{まつ}になってようやく成立{せいりつ}した。
+= Gelecek mali yıl-ın bütçe-si ancak Mart sonu-nda kabul edil-di.
++ 来年度|らいねんど|gelecek mali yıl
++ 予算|よさん|bütçe
++ 月|がつ|ay (takvim)
++ 末|まつ|son, sonu
++ 成立|せいりつ|kurulma; (yasa, bütçe) kabul edilme
+7 1カ月{げつ}15万円{まんえん}では生活{せいかつ}が成{な}り立{た}たない。
+= Ay-da 150 bin yen ile geçin-mek mümkün değil.
++ 月|げつ|ay (süre)
++ 万円|まんえん|on bin yen
++ 生活|せいかつ|yaşam, geçim
++ 成り立つ|なりたつ|kurulmak, mümkün olmak, ayakta durmak|成り立た
+8 「失敗{しっぱい}は成功{せいこう}のもと」（ことわざ）
+= "Başarısızlık başarı-nın kaynağ-ı-dır" (atasöz-ü)
++ 失敗|しっぱい|başarısızlık, hata
++ 成功|せいこう|başarı
+9 日本{にほん}の産業{さんぎょう}は大企業{だいきぎょう}ではなく、実{じつ}は小{ちい}さな町{まち}工場{こうば}によって支{ささ}えられている。
+= Japonya-nın sanayi-si büyük şirket-ler tarafından değil, aslında küçük mahalle atölye-ler-i tarafından ayakta tut-ul-uyor.
++ 日本|にほん|Japonya
++ 産業|さんぎょう|sanayi, endüstri
++ 大企業|だいきぎょう|büyük şirket
++ 実は|じつは|aslında
++ 小さな|ちいさな|küçük
++ 町工場|まちこうば|mahalle atölyesi, küçük fabrika
++ 支える|ささえる|desteklemek, ayakta tutmak|支え
+10 コンピュータの技術{ぎじゅつ}の基礎{きそ}は電子{でんし}工学{こうがく}である。
+= Bilgisayar teknoloji-si-nin temel-i elektronik mühendisliğ-i-dir.
++ 技術|ぎじゅつ|teknik, teknoloji
++ 基礎|きそ|temel
++ 電子工学|でんしこうがく|elektronik mühendisliği
+11 はっきりした目的{もくてき}を持{も}っていないと外国語{がいこくご}の勉強{べんきょう}は続{つづ}けられない。
+= Net bir amac-ın yok-sa yabancı dil çalış-ma-sı-nı sürdür-e-mez-sin.
++ 目的|もくてき|amaç
++ 持つ|もつ|sahip olmak|持っ
++ 外国語|がいこくご|yabancı dil
++ 勉強|べんきょう|çalışma, ders çalışma
++ 続ける|つづける|sürdürmek, devam ettirmek|続け
+12 日本{にほん}のフィギュアスケートの選手{せんしゅ}は技術的{ぎじゅつてき}には非常{ひじょう}に素晴{すば}らしいが、表現力{ひょうげんりょく}がいま一{ひと}つだ。
+= Japon artistik patinaj sporcu-lar-ı teknik olarak son derece mükemmel ama, ifade güç-ler-i pek yeterli değil.
++ 日本|にほん|Japonya
++ 選手|せんしゅ|sporcu, oyuncu
++ 技術的|ぎじゅつてき|teknik (技術的に: teknik olarak)
++ 非常に|ひじょうに|son derece
++ 素晴らしい|すばらしい|harika, mükemmel
++ 表現力|ひょうげんりょく|ifade gücü
++ いま一つ|いまひとつ|biraz eksik, pek iyi değil
+13 彼{かれ}は日本語力{にほんごりょく}はまだ十分{じゅうぶん}ではないが、授業{じゅぎょう}では非常{ひじょう}に的{まと}を射{い}た質問{しつもん}をする。
+= Onun Japonca-sı henüz yeterli değil ama, ders-te son derece yerinde soru-lar sor-uyor.
++ 彼|かれ|o (erkek)
++ 日本語力|にほんごりょく|Japonca yeteneği
++ 十分|じゅうぶん|yeterli
++ 授業|じゅぎょう|ders
++ 非常に|ひじょうに|son derece
++ 的を射る|まとをいる|hedefi tutturmak, tam yerinde olmak|的を射
++ 質問|しつもん|soru
+14 守{まも}れないような公約{こうやく}なら、最初{さいしょ}からしないほうがいい。
+= Tut-a-ma-yacağ-ın bir seçim vaad-i ise, baştan hiç ver-me-sen daha iyi.
++ 守る|まもる|(söz) tutmak|守れ
++ 公約|こうやく|seçim vaadi, kamuya verilen söz
++ 最初|さいしょ|ilk, başlangıç
+15 申{もう}し訳{わけ}ありませんが、その日{ひ}は先約{せんやく}がございまして……。その次{つぎ}の日{ひ}はいかがでしょうか。
+= Çok özür dilerim, o gün önceden ver-il-miş bir söz-üm var da…. Ertesi gün nasıl olur?
++ 申し訳ない|もうしわけない|özür dilerim (申し訳ありません)|申し訳
++ 日|ひ|gün
++ 先約|せんやく|önceden verilmiş söz, randevu
++ 次|つぎ|sonraki
+16 東京{とうきょう}の人口{じんこう}は約{やく}1,200万人{まんにん}です。
+= Tokyo-nun nüfus-u yaklaşık 12 milyon-dur.
++ 東京|とうきょう|Tokyo
++ 人口|じんこう|nüfus
++ 約|やく|yaklaşık
++ 万人|まんにん|on bin kişi
+17 外国{がいこく}から見{み}ると、日本{にほん}は産業界{さんぎょうかい}と政治家{せいじか}と官僚{かんりょう}が結束{けっそく}して、経済{けいざい}発展{はってん}を進{すす}めているように見{み}える。これが「日本{にほん}株式{かぶしき}会社{がいしゃ}（Japan Inc.）」のイメージとなっている。
+= Dışarı-dan bak-ınca, Japonya-da sanayi dünya-sı, politikacı-lar ve bürokrat-lar birleş-ip ekonomik kalkınma-yı ilerlet-iyor gibi görün-ür. "Japonya Anonim Şirket-i (Japan Inc.)" imaj-ı da bu-dur.
++ 外国|がいこく|yabancı ülke
++ 見る|みる|bakmak, görmek|見る
++ 日本|にほん|Japonya
++ 産業界|さんぎょうかい|sanayi dünyası
++ 政治家|せいじか|politikacı
++ 官僚|かんりょう|bürokrat
++ 結束|けっそく|birlik, kenetlenme
++ 経済発展|けいざいはってん|ekonomik kalkınma
++ 進める|すすめる|ilerletmek|進め
++ 見える|みえる|görünmek|見える
++ 株式会社|かぶしきがいしゃ|anonim şirket
+18 フランスのTGVは新幹線{しんかんせん}より速{はや}い。
+= Fransa-nın TGV-si Shinkansen-den hızlı-dır.
++ 新幹線|しんかんせん|Shinkansen (hızlı tren)
++ 速い|はやい|hızlı
+19 光{ひかり}の速度{そくど}は秒速{びょうそく}約{やく}30万{まん}キロメートルです。
+= Işığ-ın hız-ı saniye-de yaklaşık 300 bin kilometre-dir.
++ 光|ひかり|ışık
++ 速度|そくど|hız
++ 秒速|びょうそく|saniyedeki hız
++ 約|やく|yaklaşık
++ 万|まん|on bin
+20 久{ひさ}しぶりに大学{だいがく}時代{じだい}の友達{ともだち}に手紙{てがみ}を書{か}いたら、早速{さっそく}返事{へんじ}がきた。
+= Uzun zaman sonra üniversite yıllar-ı-ndan bir arkadaş-ım-a mektup yaz-ınca, hemen cevap gel-di.
++ 久しぶり|ひさしぶり|uzun zaman sonra
++ 大学|だいがく|üniversite
++ 時代|じだい|dönem, çağ
++ 友達|ともだち|arkadaş
++ 手紙|てがみ|mektup
++ 書く|かく|yazmak|書い
++ 早速|さっそく|hemen, derhal
++ 返事|へんじ|cevap
+21 （テニスを）一生懸命{いっしょうけんめい}練習{れんしゅう}しているのですが、なかなか上達{じょうたつ}しません。
+= (Tenis-i) var gücüm-le çalış-ıyor-um ama, bir türlü ilerle-y-e-m-iyor-um.
++ 一生懸命|いっしょうけんめい|var gücüyle, canla başla
++ 練習|れんしゅう|alıştırma, antrenman
++ 上達|じょうたつ|ilerleme, gelişme (beceride)
+22 スイスの心理学者{しんりがくしゃ}ピアジェは子供{こども}の知能{ちのう}の発達{はったつ}を研究{けんきゅう}した。
+= İsviçreli psikolog Piaget çocuk-lar-ın zekâ-sı-nın gelişim-i-ni araştır-dı.
++ 心理学者|しんりがくしゃ|psikolog
++ 子供|こども|çocuk
++ 知能|ちのう|zekâ
++ 発達|はったつ|gelişim
++ 研究|けんきゅう|araştırma
+23 近{ちか}い将来{しょうらい}人工的{じんこうてき}に雨{あめ}を降{ふ}らせることができるようになるだろう。
+= Yakın gelecek-te yapay olarak yağmur yağdır-abil-ir hale gel-eceğ-iz herhalde.
++ 近い|ちかい|yakın
++ 将来|しょうらい|gelecek
++ 人工的|じんこうてき|yapay (人工的に: yapay olarak)
++ 雨|あめ|yağmur
++ 降らせる|ふらせる|yağdırmak
