@@ -670,11 +670,17 @@
     'tarih': { t: 'Tarih', open: null },
     'fk': { t: '復習 Fukushū', open: 'all', fk: true }
   };
-  // getDay(): 1 Pazartesi … 5 Cuma; görev olmayan günlerde (hafta sonu) Fukushū (Tüm kelimeler → 復習) görevi
+  // getDay(): 1 Pazartesi … 5 Cuma; görev olmayan günlerde (hafta sonu) yalnızca Fukushū (Tüm kelimeler → 復習) görevi
   var WEEK_FK = ['fk'];
   var WEEK = { 1: ['gu', 'gram', 'k11'], 2: ['gram', 'k61', 'edeb'], 3: ['k11'], 4: ['jedeb'], 5: ['ya', 'tarih'] };
   var DAY_TR = ['Pazar', 'Pazartesi', 'Salı', 'Çarşamba', 'Perşembe', 'Cuma', 'Cumartesi'];
-  function dayTasks(t) { return WEEK[new Date(t - DAY_SHIFT).getDay()] || WEEK_FK; }
+  // 10 Aralık 2026'dan itibaren her güne bir Fukushū görevi de eklenir (önceki günlerin 🇯🇵 kutuları değişmesin diye tarihli)
+  var FK_DAILY_FROM = new Date(2026, 11, 10).getTime();
+  function dayTasks(t) {
+    var w = WEEK[new Date(t - DAY_SHIFT).getDay()];
+    if (!w) return WEEK_FK;
+    return t - DAY_SHIFT >= FK_DAILY_FROM ? w.concat('fk') : w;
+  }
   // o günün (deste hazır olan) bütün görevleri TASK_TURS tura ulaştı mı
   function allTasksDone(t) {
     var keys = dayTasks(t), live = keys.filter(function (k) { return TASKS[k].open; });
