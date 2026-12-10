@@ -210,8 +210,8 @@
     document.documentElement.classList.toggle('no-en', !prefs.en);
   }
   // İngilizce çeviri (cümlede "e" varsa; şimdilik 第61–69回), Türkçe gibi ayardan aç/kapa
-  // 蜘蛛の糸 (kumoN) cümleleri ayar açıksa kartlarda dikey (縦書き)
-  function tateC(d) { return prefs.tate && /^kumo\d+$/.test(d.id) ? ' tate' : ''; }
+  // 縦書き: ayar açıksa bütün kartlarda Japonca kelime, okunuş ve cümleler dikey
+  function tateC() { return prefs.tate ? ' tate' : ''; }
   function enHTML(x, tag) { return x.e ? '<' + tag + ' class="en" lang="en">' + esc(x.e) + '</' + tag + '>' : ''; }
   applyDisplay();
 
@@ -527,7 +527,7 @@
       '<label class="toggle" title="Her oturumda kartlardaki Japonca metin 10 yaygın yazı tipinden biriyle gösterilir"><input type="checkbox" id="opt-rfont"' + (prefs.rfont ? ' checked' : '') + '> Rastgele font</label>' +
       '<label class="toggle" title="Desteleri ve klasörlerin içini en son çalışılandan eskiye sıralar"><input type="checkbox" id="opt-recent"' + (prefs.recent ? ' checked' : '') + '> Son çalışılan üstte</label>' +
       '<label class="toggle" title="Kelime anlamları ve cümle çevirileri"><input type="checkbox" id="opt-tr"' + (prefs.tr ? ' checked' : '') + '> Türkçe çeviriler</label>' +
-      '<label class="toggle" title="蜘蛛の糸 destelerinde kartlardaki Japonca cümleler yukarıdan aşağı, sağdan sola yazılır"><input type="checkbox" id="opt-tate"' + (prefs.tate ? ' checked' : '') + '> <span lang="ja">蜘蛛の糸</span> dikey</label>' +
+      '<label class="toggle" title="Bütün kartlarda Japonca kelime, okunuş ve cümleler yukarıdan aşağı, sağdan sola yazılır (縦書き)"><input type="checkbox" id="opt-tate"' + (prefs.tate ? ' checked' : '') + '> Dikey yazı <span lang="ja">縦書き</span></label>' +
       '<label class="toggle" title="Cümlelerin İngilizce çevirileri (şimdilik 第61–69回 desteleri)"><input type="checkbox" id="opt-en"' + (prefs.en ? ' checked' : '') + '> İngilizce çeviriler</label>' +
       '<span class="fsctl" role="group" aria-label="Cevap bekletme"><label class="toggle" title="Kart açıldıktan sonra Cevabı göster seçilen süre boyunca kapalı kalır"><input type="checkbox" id="opt-wait"' + (prefs.wait ? ' checked' : '') + '> Cevabı beklet</label>' +
       '<button class="iconbtn" id="wait-dn" aria-label="Süreyi azalt"' + (prefs.waitSec <= WAIT_MIN ? ' disabled' : '') + '>−</button>' +
@@ -1015,7 +1015,7 @@
     var one = function (x) {
       var s = x.d.sents[x.oc[0]];
       return '<div class="ex"><div class="no">' + (s.from ? esc(s.from) : esc(x.d.title) + ' · ' + s.n + '. cümle' + (x.d === card.deck ? '' : ' · diğer deste')) +
-        (s.tid ? ' · <a href="https://tatoeba.org/tr/sentences/show/' + encodeURIComponent(s.tid) + '" target="_blank" rel="noopener">#' + esc(s.tid) + '</a>' : '') + '</div><p class="ja' + tateC(x.d) + '" lang="ja">' + sentenceHTML(s.g, x.oc[1], x.oc[2], true) + '</p><p class="tr">' + esc(s.t) + '</p>' + enHTML(s, 'p') + '</div>';
+        (s.tid ? ' · <a href="https://tatoeba.org/tr/sentences/show/' + encodeURIComponent(s.tid) + '" target="_blank" rel="noopener">#' + esc(s.tid) + '</a>' : '') + '</div><p class="ja' + tateC() + '" lang="ja">' + sentenceHTML(s.g, x.oc[1], x.oc[2], true) + '</p><p class="tr">' + esc(s.t) + '</p>' + enHTML(s, 'p') + '</div>';
     };
     var h = '<div class="exs">' + (list.length > 1 ? '<div class="exn">' + list.length + ' cümlede geçiyor</div>' : '');
     h += list.slice(0, EX_OPEN).map(one).join('');
@@ -1032,7 +1032,7 @@
       '<button class="iconbtn" id="undo"' + (v.hist.length ? '' : ' disabled') + ' title="Son cevabı geri al">↶ Geri al</button></div>';
     h += '<div class="progress"><i style="width:' + (v.pos / v.queue.length * 100) + '%"></i></div>' + fontTag(v);
     h += '<div class="card' + (v.flipped ? ' revealed' : '') + '" id="card"' + (v.flipped ? '' : ' role="button" tabindex="0" aria-label="Cevabı göster"') + '>';
-    var tf = !!tateC(d); // 縦書き: kelime, cümle ve okunuş sağdan sola dikey sütunlarda
+    var tf = prefs.tate; // 縦書き: kelime, cümle ve okunuş sağdan sola dikey sütunlarda
     h += '<div class="front">' + (tf ? '<div class="tatebox">' : '') + '<div class="bigword" lang="ja">' + esc(card.w) + '</div>';
     if (!v.flipped) {
       if (prefs.ctx) h += '<div class="ctx" lang="ja">' + sentenceHTML(d.sents[o[0]].g, o[1], o[2], false) + '</div>';
@@ -1050,7 +1050,7 @@
       if (v.extraShown) {
         h += '<div class="extra"><div class="no"><span>Ek örnek · daha önce kırmızı bastığın için</span>' +
           '<a href="https://tatoeba.org/tr/sentences/show/' + encodeURIComponent(ex.id) + '" target="_blank" rel="noopener">Tatoeba #' + esc(ex.id) + '</a></div>' +
-          '<p class="ja" lang="ja">' + sentenceHTML(ex.g, ex.h[0], ex.h[1], true) + '</p><p class="tr">' + esc(ex.t) + '</p></div>';
+          '<p class="ja' + tateC() + '" lang="ja">' + sentenceHTML(ex.g, ex.h[0], ex.h[1], true) + '</p><p class="tr">' + esc(ex.t) + '</p></div>';
       }
     }
     h += '</div>';
@@ -1094,7 +1094,7 @@
       '<span class="spacer"></span><span class="tally"><span class="r">✗ ' + (s ? s.r : 0) + '</span></span></div>';
     h += '<div class="progress"><i style="width:' + (v.pos / v.queue.length * 100) + '%"></i></div>' + fontTag(v);
     h += '<div class="card' + (v.flipped ? ' revealed' : '') + '" id="rcard"' + (v.flipped ? '' : ' role="button" tabindex="0" aria-label="Cevabı göster"') + '>';
-    var tf = !!tateC(d); // 縦書き: kelime, cümle ve okunuş sağdan sola dikey sütunlarda
+    var tf = prefs.tate; // 縦書き: kelime, cümle ve okunuş sağdan sola dikey sütunlarda
     h += '<div class="front">' + (tf ? '<div class="tatebox">' : '') + '<div class="bigword" lang="ja">' + esc(card.w) + '</div>';
     if (!v.flipped) {
       if (prefs.ctx) h += '<div class="ctx" lang="ja">' + sentenceHTML(d.sents[o[0]].g, o[1], o[2], false) + '</div>';
@@ -1111,7 +1111,7 @@
       if (ex) {
         h += '<div class="extra"><div class="no"><span>Ek örnek</span>' +
           '<a href="https://tatoeba.org/tr/sentences/show/' + encodeURIComponent(ex.id) + '" target="_blank" rel="noopener">Tatoeba #' + esc(ex.id) + '</a></div>' +
-          '<p class="ja" lang="ja">' + sentenceHTML(ex.g, ex.h[0], ex.h[1], true) + '</p><p class="tr">' + esc(ex.t) + '</p></div>';
+          '<p class="ja' + tateC() + '" lang="ja">' + sentenceHTML(ex.g, ex.h[0], ex.h[1], true) + '</p><p class="tr">' + esc(ex.t) + '</p></div>';
       }
     }
     h += '</div>';
