@@ -224,6 +224,23 @@
   // İngilizce çeviri (cümlede "e" varsa; şimdilik 第61–69回), Türkçe gibi ayardan aç/kapa
   // 縦書き: ayar açıksa bütün kartlarda Japonca kelime, okunuş ve cümleler dikey
   function tateC() { return prefs.tate ? ' tate' : ''; }
+  // 縦書き: dikey metinde Arap rakamları yan yatıp bozuk göründüğü için kanji rakama çevrilir (2050年 → 二〇五〇年,
+  // 1.29 → 一・二九, 1,000 → 一〇〇〇, % → ％). Yalnızca ekrandaki dikey kutularda; veri ve yatay görünüm değişmez.
+  var KANJI_DIG = '〇一二三四五六七八九';
+  function tateDigits(t) {
+    return t.replace(/[0-9０-９](?:[0-9０-９]|[.,．，](?=[0-9０-９]))*/g, function (m) {
+      return m.replace(/[,，]/g, '').replace(/[.．]/g, '・').replace(/[0-9０-９]/g, function (d) {
+        var c = d.charCodeAt(0); return KANJI_DIG[c >= 0xff10 ? c - 0xff10 : c - 48];
+      });
+    }).replace(/%/g, '％');
+  }
+  function tateFix(root) {
+    if (!prefs.tate) return;
+    Array.prototype.forEach.call(root.querySelectorAll('.tate, .tatebox'), function (box) {
+      var w = document.createTreeWalker(box, NodeFilter.SHOW_TEXT), n;
+      while ((n = w.nextNode())) if (/[0-9０-９%]/.test(n.nodeValue)) n.nodeValue = tateDigits(n.nodeValue);
+    });
+  }
   function enHTML(x, tag) { return x.e ? '<' + tag + ' class="en" lang="en">' + esc(x.e) + '</' + tag + '>' : ''; }
   applyDisplay();
 
@@ -506,6 +523,8 @@
   var view = { name: 'home' };
   function go(v) { view = v; render(); window.scrollTo(0, 0); }
 
+  // dikey kutular her çizimde (kart çevirme dahil) yeniden işlenir
+  new MutationObserver(function () { tateFix(app); }).observe(app, { childList: true, subtree: true });
   function render() {
     if (view.name === 'home') renderHome();
     else if (view.name === 'folder') renderFolder();
@@ -523,7 +542,7 @@
     var h = '<div class="wrap">';
     // başlık satırı: sağda ⚙ Ayarlar ve en alta atlama; ayarlar paneli başlığın altında açılır
     h += '<div class="hd"><h1><span class="jp">漢字の授業</span> · Kelime kartları</h1><span class="hd-act">' +
-      '<button class="btn" id="settings-btn" aria-expanded="' + settingsOpen + '" aria-controls="settings">⚙ Ayarlar</button>' +
+      '<button class="btn" id="settings-btn" aria-expanded="' + settingsOpen + '" aria-controls="settings" aria-label="Ayarlar">⚙<span class="btn-lbl"> Ayarlar</span></button>' +
       '<button class="btn jump" id="to-bottom" aria-label="En alta git" title="En alta git">↓</button></span></div>';
     h += '<div class="settings" id="settings"' + (settingsOpen ? '' : ' hidden') + '>' +
       '<label class="toggle"><input type="checkbox" id="opt-shuffle"' + (prefs.shuffle ? ' checked' : '') + '> Karıştır</label>' +

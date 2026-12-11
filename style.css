@@ -258,7 +258,16 @@ ruby { ruby-position: over; } rt { font-size: .55em; color: var(--ruby); letter-
 .kbd { display: none; }
 @media (hover: hover) and (pointer: fine) { .kbd { display: inline; } }
 @media (max-width: 30rem) {
-  .summary { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  /* mobil: başlık, alt satır ve özet sayılar küçük; özet tek satırda 5 sütun, Ayarlar yalnızca ⚙ */
+  .hd { gap: .4rem; }
+  .hd h1 { font-size: 1.02rem; margin: .2rem 0 .1rem; }
+  .hd-act .btn { padding: .3rem .6rem; font-size: .85rem; }
+  .btn-lbl { display: none; }
+  .sub { font-size: .74rem; }
+  .summary { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: .3rem; margin: .7rem 0 .4rem; }
+  .stat { padding-block: .2rem; }
+  .stat b { font-size: 1rem; }
+  .stat span { display: block; font-size: .58rem; letter-spacing: 0; line-height: 1.25; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 
@@ -313,3 +322,10 @@ ruby { ruby-position: over; } rt { font-size: .55em; color: var(--ruby); letter-
 @keyframes kk-shine { 0% { transform: translateX(-60%); } 60%, 100% { transform: translateX(60%); } }
 @media (prefers-reduced-motion: reduce) { .day.epic::after { animation: none; display: none; } }
 .sheet textarea.ja-plain { font-family: var(--font-kanji); font-size: 1.05rem; line-height: 1.9; min-height: 22rem; }
+/* mobil: günlük kutusunun üst satırı tek satırda (temel .streak kurallarından sonra gelmeli) */
+@media (max-width: 30rem) {
+  .streak-top { gap: .3rem .5rem; flex-wrap: nowrap; align-items: center; white-space: nowrap; }
+  .streak-n { font-size: .95rem; } .streak-n b { font-size: 1.1rem; }
+  .streak-today { font-size: .8rem; }
+  .streak-goal { font-size: .75rem; }
+}
