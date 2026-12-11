@@ -57,6 +57,12 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
 h1 { font-size: 1.35rem; font-weight: 600; margin: .4rem 0 .2rem; text-wrap: balance; }
 h1 .jp { font-family: var(--font-kanji); font-weight: 700; letter-spacing: .02em; }
 .sub { color: var(--muted); font-size: .92rem; margin: 0; }
+.hd { display: flex; align-items: center; gap: .6rem; }
+.hd h1 { flex: 1; min-width: 0; }
+.hd-act { display: flex; gap: .4rem; flex-shrink: 0; }
+.jump { padding-inline: .75rem; }
+.wrap > .settings { margin: .7rem 0 .2rem; }
+.to-top-row { display: flex; justify-content: flex-end; margin: .8rem 0 0; }
 
 /* summary */
 .summary { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: .5rem; margin: 1.1rem 0 .6rem; }
@@ -265,6 +271,12 @@ ruby { ruby-position: over; } rt { font-size: .55em; color: var(--ruby); letter-
 .streak-goal { margin-left: auto; font-size: .82rem; color: var(--muted); display: inline-flex; align-items: center; gap: .35rem; }
 .streak-goal select { font: inherit; color: var(--text); background: var(--chip); border: 1px solid var(--rule); border-radius: 6px; padding: .1rem .3rem; }
 .streak-bar { margin-bottom: .6rem; }
+.streak-tog { padding: .1rem .45rem; font-size: .85rem; align-self: center; }
+.streak-mini { display: none; margin-left: auto; font-size: .85rem; }
+.streak.min .streak-mini { display: inline; }
+.streak.min .streak-goal { display: none; }
+.streak.min .streak-top { margin-bottom: 0; }
+.streak.min > :not(.streak-top) { display: none; }
 .days { display: grid; grid-template-columns: repeat(14, minmax(0, 1fr)); gap: 4px; }
 .day { aspect-ratio: 1; max-height: 28px; border-radius: 4px; border: 1px solid var(--rule); background: transparent; padding: 0; cursor: pointer; }
 .day.part { background: color-mix(in srgb, var(--good) 35%, transparent); border-color: transparent; }
@@ -276,6 +288,14 @@ ruby { ruby-position: over; } rt { font-size: .55em; color: var(--ruby); letter-
   background: var(--chip); border: 1px solid var(--rule); border-radius: 6px; padding: .35rem .55rem; text-align: left; cursor: pointer; }
 .task.ok button { border-color: var(--good); }
 .task.missing { cursor: default; opacity: .75; }
+/* GEÇİCİ: görev satırları çerçevesiz (sade görünüm denemesi); geri almak için bu bloğu sil */
+.task button, .task.missing { background: none; border-color: transparent; border-radius: 0; padding-inline: 0; }
+.task.ok button { border-color: transparent; }
+.task button:hover span:first-child { text-decoration: underline; text-underline-offset: 3px; }
+/* GEÇİCİ: özet sayıları çerçevesiz (sade görünüm denemesi); geri almak için bu iki satırı sil */
+.stat { background: none; border-color: transparent; padding-inline: 0; }
+/* GEÇİCİ: günlük kutusu çerçevesiz (sade görünüm denemesi); geri almak için bu iki satırı sil */
+.streak { background: none; border-color: transparent; padding-inline: 0; }
 .trip { margin-top: .75rem; border-top: 1px solid var(--rule); padding-top: .6rem; }
 .trip-row { display: flex; align-items: center; gap: .7rem; margin: .55rem 0 .2rem; font-size: .82rem; color: var(--muted); }
 .trip-row .tnum { min-width: 4.5rem; text-align: right; }

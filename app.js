@@ -44,7 +44,7 @@
   });
 
   // tüm kelimeler: her kelime bir kez, kendi (ilk) destesindeki kartıyla
-  var ALL = { id: 'all', title: 'Tüm kelimeler', sents: [], cards: [] };
+  var ALL = { id: 'all', title: 'すべての単語', sents: [], cards: [] };
   WORDS.forEach(function (w, gk) { ALL.cards.push(CARD.get(w.decks[0] + '/' + gk)); });
 
   // ---------- Gramer uygulaması (3. sınıf): yönlendirme desteleri ----------
@@ -124,13 +124,13 @@
   }
   var JL_LEVELS = [jlLevel('jl45', 'N5–N4', /^jl\d+$/), jlLevel('jl3', 'N3', /^j3d\d+$/),
     jlLevel('jl2', 'N2', /^j2d\d+$/), jlLevel('jl1', 'N1', /^j1d\d+$/)].filter(Boolean);
-  var JLPT = JL_LEVELS.length ? makeFolder('jlpt', 'JLPT', JL_LEVELS) : null;
+  var JLPT = JL_LEVELS.length ? makeFolder('jlpt', '日本語能力試験', JL_LEVELS) : null;
   // preply (eski adı Wakako): 1:1 özel ders desteleri (wkN = ders N), JLPT gibi kendi kilit zinciri
   var WK = DECKS.filter(function (d) { return /^wk\d+$/.test(d.id); })
     .sort(function (a, b) { return +a.id.slice(2) - +b.id.slice(2); });
   var WAKAKO = WK.length ? makeFolder('wako', 'preply', WK) : null;
   // 第N回 desteleri onluk klasörlerde (1–10, 11–20, …); klasör ana listede ilk destesinin yerinde durur
-  var FIRST = {}; FIRST[GRAMMAR[0] && GRAMMAR[0].id] = FOLDER;
+  var FIRST = {}, KAIS = []; FIRST[GRAMMAR[0] && GRAMMAR[0].id] = FOLDER;
   (function () {
     var groups = {};
     DECKS.forEach(function (d) {
@@ -142,10 +142,14 @@
       var kids = groups[g].sort(function (a, b) { return +a.id - +b.id; });
       var lo = kids[0].id, hi = kids[kids.length - 1].id;
       FIRST[lo] = makeFolder('kai' + g, '第' + lo + (lo === hi ? '' : '–' + hi) + '回', kids);
+      KAIS.push(FIRST[lo]);
     });
   })();
+  // Kanji in Context: bütün 第N回 onluk klasörleri tek ana klasörde; ana listede ilk onluğun yerinde durur
+  KAIS.sort(function (a, b) { return +a.id.slice(3) - +b.id.slice(3); });
+  var KIC = KAIS.length ? makeFolder('kic', '文脈の中の漢字', KAIS) : null;
   // Edebiyat bilimine giriş: 15 cümlelik mini desteler (edebNN) tek klasörde
-  var EDEB = makeFolder('edebf', 'Edebiyat bilimine giriş', DECKS.filter(function (d) { return /^edeb\d+$/.test(d.id); })
+  var EDEB = makeFolder('edebf', '文学研究入門', DECKS.filter(function (d) { return /^edeb\d+$/.test(d.id); })
     .sort(function (a, b) { return +a.id.slice(4) - +b.id.slice(4); }));
   // Japon edebiyatına giriş: 日本文学の流れ dönem desteleri (jedebN) + hikâye alt klasörleri (蜘蛛の糸: kumoN, 鼻: hanaN)
   function byNum(re, n) {
@@ -153,18 +157,26 @@
   }
   var STORIES = [['kumof', '蜘蛛の糸', byNum(/^kumo\d+$/, 4)], ['hanaf', '鼻', byNum(/^hana\d+$/, 4)]]
     .filter(function (x) { return x[2].length; }).map(function (x) { return makeFolder(x[0], x[1], x[2]); });
-  var JEDEB = makeFolder('jedebf', 'Japon edebiyatına giriş', byNum(/^jedeb\d+$/, 5).concat(STORIES));
+  var JEDEB = makeFolder('jedebf', '日本文学入門', byNum(/^jedeb\d+$/, 5).concat(STORIES));
+  // 文章表現 8・9: konu sınırlarında en fazla 20 cümlelik alt desteler (yaN)
+  var YA = byNum(/^ya\d+$/, 2);
+  var YAF = YA.length ? makeFolder('yaf', '文章表現 8・9', YA) : null;
   // Arşiv: bitmiş/ara sıra bakılan desteler tek klasörde, ana listenin sonunda; kilit zincirine girmez (hep açık)
-  var ARCHIVE = makeFolder('arsiv', 'Arşiv', ['keigo', 'wiki', 'y67', 'g2d', 'tato']
-    .map(function (id) { return DECKS.filter(function (d) { return d.id === id; })[0]; }).filter(Boolean));
-  var SONGS = USER_DECKS.length ? makeFolder('songs', 'Şarkılar', USER_DECKS) : null;
-  var GU = makeFolder('guf', 'Gramer uygulaması', GU_WEEK_FOLDERS.map(function (x) { return makeFolder('guw' + x.w, x.w + '. hafta · ' + x.t, x.kids); }));
-  var HOME = [GU].concat(JLPT ? [JLPT] : [], WAKAKO ? [WAKAKO] : []);
+  var ARCHIVE = makeFolder('arsiv', 'アーカイブ', ['keigo', 'wiki', 'y67', 'g2d', 'tato', 'ono', 'kotw', 'kany']
+    .map(function (id) { return DECKS.filter(function (d) { return d.id === id; })[0]; }).filter(Boolean).concat(WAKAKO ? [WAKAKO] : []));
+  var SONGS = USER_DECKS.length ? makeFolder('songs', '歌', USER_DECKS) : null;
+  var GU = makeFolder('guf', '文法演習', GU_WEEK_FOLDERS.map(function (x) { return makeFolder('guw' + x.w, x.w + '. hafta · ' + x.t, x.kids); }));
+  var HOME = [GU].concat(JLPT ? [JLPT] : []);
   DECKS.forEach(function (d) {
     if (PARENT[d.id]) {
-      if (FIRST[d.id] && PARENT[d.id] === FIRST[d.id]) HOME.push(FIRST[d.id]);
+      var f0 = FIRST[d.id];
+      if (f0 && PARENT[d.id] === f0) {
+        if (KIC && PARENT[f0.id] === KIC) { if (f0 === KAIS[0]) HOME.push(KIC); }
+        else HOME.push(f0);
+      }
       if (d.id === 'edeb1') HOME.push(EDEB);
       if (d.id === 'jedeb1') HOME.push(JEDEB);
+      if (d.id === 'ya1') HOME.push(YAF);
     }
     else HOME.push(d);
   });
@@ -173,7 +185,7 @@
   // kilit sırası: ana listede yukarıdan aşağı, klasörün içindekiler kendi sırasıyla; JLPT kendi zinciri (ana listeyi kilitlemez)
   var ORDER = [];
   HOME.forEach(function (x) { if (FREE.indexOf(x.id) < 0 && x !== JLPT && x !== WAKAKO && x !== ARCHIVE && x !== GU && x !== SONGS) ORDER = ORDER.concat(leaves(x)); });
-  var CHAINS = [ORDER].concat(JL_LEVELS.map(leaves), WAKAKO ? [leaves(WAKAKO)] : []);
+  var CHAINS = [ORDER].concat(JL_LEVELS.map(leaves));
 
   // tüm cümleler: aynı metin birden çok destede geçiyorsa tek satır; gks = cümlede geçen kartların kelimeleri
   function plainOf(g) { return g.map(function (x) { return typeof x === 'string' ? x : x[0]; }).join(''); }
@@ -509,18 +521,11 @@
     WORDS.forEach(function (w, gk) { tot[status(gk)]++; var s = stats.get(gk); if (s) { presses.g += s.g; presses.r += s.r; } });
     var loading = !store.ready;
     var h = '<div class="wrap">';
-    h += '<h1><span class="jp">漢字の授業</span> · Kelime kartları</h1>';
-    h += '<p class="sub">' + DECKS.length + ' bölüm · ' + WORDS.size + ' kelime · cümlelerdeki kanjili kelimeler</p>';
-    h += '<div class="summary">' +
-      '<div class="stat g"><b>' + (loading ? '…' : tot.g) + '</b><span>Öğrendim</span></div>' +
-      '<div class="stat y"><b>' + (loading ? '…' : tot.y) + '</b><span>Kısmen</span></div>' +
-      '<div class="stat r"><b>' + (loading ? '…' : tot.r) + '</b><span>Öğrenemedim</span></div>' +
-      '<div class="stat"><b>' + (loading ? '…' : tot.n) + '</b><span>Yeni</span></div>' +
-      '<div class="stat"><b>' + (loading ? '…' : (presses.g + presses.r)) + '</b><span>Toplam basış</span></div></div>';
-    h += streakHTML();
-    h += '<div class="toolbar">' +
+    // başlık satırı: sağda ⚙ Ayarlar ve en alta atlama; ayarlar paneli başlığın altında açılır
+    h += '<div class="hd"><h1><span class="jp">漢字の授業</span> · Kelime kartları</h1><span class="hd-act">' +
       '<button class="btn" id="settings-btn" aria-expanded="' + settingsOpen + '" aria-controls="settings">⚙ Ayarlar</button>' +
-      '<div class="settings" id="settings"' + (settingsOpen ? '' : ' hidden') + '>' +
+      '<button class="btn jump" id="to-bottom" aria-label="En alta git" title="En alta git">↓</button></span></div>';
+    h += '<div class="settings" id="settings"' + (settingsOpen ? '' : ' hidden') + '>' +
       '<label class="toggle"><input type="checkbox" id="opt-shuffle"' + (prefs.shuffle ? ' checked' : '') + '> Karıştır</label>' +
       '<label class="toggle"><input type="checkbox" id="opt-ctx"' + (prefs.ctx ? ' checked' : '') + '> Ön yüzde cümle</label>' +
       '<label class="toggle" title="Desteler sırayla açılır: bir destenin tamamı yeşil olunca sıradaki açılır"><input type="checkbox" id="opt-lock"' + (prefs.lock ? ' checked' : '') + '> Kilit</label>' +
@@ -539,29 +544,36 @@
       '<button class="iconbtn" id="fs-up" aria-label="Büyüt"' + (prefs.fs >= FS_MAX - 1e-9 ? ' disabled' : '') + '>A+</button>' +
       '<button class="iconbtn" id="fs-reset"' + (prefs.fs === 1 ? ' hidden' : '') + '>Sıfırla</button></span>' +
       '<p class="fsdemo" lang="ja">' + sentenceHTML([['漢字', 'かんじ'], 'を', ['勉強', 'べんきょう'], 'する。'], 0, 0, true) + '</p>' +
-      '<p class="fonts">Rastgele font açıkken her deste açılışında kartlar şu yazı tiplerinden biriyle gösterilir: ' +
-      FONTS.map(function (x) { return esc(x.f) + ' (' + x.k + ')'; }).join(', ') + '.</p>' +
       '<div class="setio"><span>İlerleme</span><button class="btn" id="dl">JSON indir</button>' +
       '<input type="file" id="ul-file" class="vh"><label class="btn" for="ul-file">JSON yükle</label></div>' +
-      '</div></div>';
-    h += '<div class="legend"><span><i class="dot g"></i>Öğrendim (son ✓, ✓ &gt; ✗)</span><span><i class="dot y"></i>Kısmen (son ✓, ✓ ≤ ✗)</span><span><i class="dot r"></i>Öğrenemedim</span><span><i class="dot n"></i>Yeni</span></div>';
+      '</div>';
+    h += '<p class="sub">' + DECKS.length + ' bölüm · ' + WORDS.size + ' kelime · cümlelerdeki kanjili kelimeler</p>';
+    h += '<div class="summary">' +
+      '<div class="stat g"><b>' + (loading ? '…' : tot.g) + '</b><span>Öğrendim</span></div>' +
+      '<div class="stat y"><b>' + (loading ? '…' : tot.y) + '</b><span>Kısmen</span></div>' +
+      '<div class="stat r"><b>' + (loading ? '…' : tot.r) + '</b><span>Öğrenemedim</span></div>' +
+      '<div class="stat"><b>' + (loading ? '…' : tot.n) + '</b><span>Yeni</span></div>' +
+      '<div class="stat"><b>' + (loading ? '…' : (presses.g + presses.r)) + '</b><span>Toplam basış</span></div></div>';
+    h += streakHTML();
     var rk = loading ? [] : reviewKeys();
     h += '<ul class="decks"><li><button class="deck" id="rev" style="border-color:var(--bad)"' + (rk.length ? '' : ' disabled') + '>' +
-      '<span class="t">Ortak tekrar</span><span class="n tnum">' + rk.length + ' kart</span>' +
+      '<span class="t">共通復習</span><span class="n tnum">' + rk.length + ' kart</span>' +
       '<span class="meta">' + (loading ? 'yükleniyor…' : 'Tüm destelerden en az ' + REV_MIN + ' kez kırmızı basılmış ve son cevabı kırmızı olan kelimeler · karışık · cevap kaydedilmez') + '</span></button></li></ul>';
     var lk = locks();
     h += '<ul class="decks">';
     byRecent(HOME).concat([ALL]).forEach(function (d) { h += deckItemHTML(d, lk, loading); });
-    h += '<li><button class="deck" data-deck="sents"><span class="t">Tüm cümleler</span><span class="n tnum">' + SENTS.length + ' cümle</span>' +
+    h += '<li><button class="deck" data-deck="sents"><span class="t">すべての文</span><span class="n tnum">' + SENTS.length + ' cümle</span>' +
       '<span class="meta">Ara · alfabetik ya da en çok yanlış yapılan kelimeye göre sırala · cümleye dokununca furigana ve çeviri</span></button></li>';
     h += '</ul>';
-    h += '<p class="storage">' + storageNote() + '<br>Ek örnek cümleler <a href="https://tatoeba.org" target="_blank" rel="noopener">Tatoeba</a>\'dan alındı (CC BY 2.0 FR); Türkçe çevirileri Claude yazdı. Bir kelimeye en az bir kez kırmızı bastıysan kartın arka yüzünde görünür.</p>';
+    h += '<p class="to-top-row"><button class="btn jump" id="to-top" aria-label="En üste git" title="En üste git">↑</button></p>';
     h += '</div>';
     app.innerHTML = h;
     var revBtn = document.getElementById('rev');
     if (revBtn) revBtn.addEventListener('click', startReview);
     bindDecks();
     bindStreak();
+    document.getElementById('to-bottom').addEventListener('click', function () { window.scrollTo(0, document.documentElement.scrollHeight); });
+    document.getElementById('to-top').addEventListener('click', function () { window.scrollTo(0, 0); });
     document.getElementById('settings-btn').addEventListener('click', function (e) {
       settingsOpen = !settingsOpen;
       e.currentTarget.setAttribute('aria-expanded', settingsOpen);
@@ -642,12 +654,20 @@
     var today = at(0), streak = today.ms >= goal ? 1 : 0;
     for (var i = 1; at(i).ms >= goal; i++) streak++;
     var min = Math.floor(today.ms / 60000), pct = Math.min(100, today.ms / goal * 100);
-    var h = '<div class="streak"><div class="streak-top">' +
+    // daraltılmış görünüm (prefs.smin): yalnızca üst satır + kısa özet (Japonya'ya kalan gün, bugünkü görevler)
+    var tk = dayTasks(now), tc = taskTurs(tk, now), tl = tk.filter(function (k) { return TASKS[k].open; });
+    var tdone = tl.filter(function (k) { return tc[k] >= TASK_TURS; }).length;
+    var t0 = new Date(now - DAY_SHIFT); t0.setHours(0, 0, 0, 0);
+    var tleft = Math.round((TRIP - t0) / 86400000);
+    var mini = (tleft >= 0 ? '🇯🇵 ' + tleft + ' gün · ' : '') + 'görevler ' + tdone + ' / ' + tl.length + (tdone === tl.length ? ' ✓' : '');
+    var h = '<div class="streak' + (prefs.smin ? ' min' : '') + '"><div class="streak-top">' +
       '<span class="streak-n' + (streak ? '' : ' off') + '">🔥 <b class="tnum">' + streak + '</b> gün</span>' +
       '<span class="streak-today tnum">Bugün <b>' + min + '</b> / ' + prefs.goal + ' dk' + (today.ms >= goal ? ' ✓' : '') + '</span>' +
       '<label class="streak-goal">Hedef <select id="opt-goal">' + [60, 75, 90, 120, 150, 180, 240].map(function (g) {
         return '<option value="' + g + '"' + (g === prefs.goal ? ' selected' : '') + '>' + g + ' dk</option>';
-      }).join('') + '</select></label></div>';
+      }).join('') + '</select></label>' +
+      '<span class="streak-mini muted tnum">' + mini + '</span>' +
+      '<button class="iconbtn streak-tog" id="streak-tog" aria-expanded="' + !prefs.smin + '" aria-label="' + (prefs.smin ? 'Genişlet' : 'Daralt') + '" title="' + (prefs.smin ? 'Genişlet' : 'Daralt') + '">' + (prefs.smin ? '▾' : '▴') + '</button></div>';
     h += '<div class="bar streak-bar"><i class="bg" style="width:' + pct + '%"></i></div><div class="days">';
     for (var j = STRIP_DAYS - 1; j >= 0; j--) {
       var d = at(j), t = now - j * 86400000, cls = d.ms >= goal ? 'full' : d.ms >= 60000 ? 'part' : '';
@@ -664,15 +684,15 @@
   // open: dokununca açılacak klasör/deste; deste henüz yoksa (open: null) ❗️ ile gösterilir.
   var TASK_TURS = 3;
   var TASKS = {
-    'gu': { t: 'Gramer uygulaması', open: 'guf', re: /^gu\d/ },
-    'gram': { t: '2年文法 (Japonca grameri)', open: 'gram', re: /^gp\d+$/ },
+    'gu': { t: '文法演習', open: 'guf', re: /^gu\d/ },
+    'gram': { t: '2年文法', open: 'gram', re: /^gp\d+$/ },
     'k11': { t: '第11–20回', open: 'kai1', re: /^(1[1-9]|20)$/ },
     'k61': { t: '第61–69回', open: 'kai6', re: /^6\d$/ },
-    'edeb': { t: 'Edebiyat bilimine giriş', open: 'edebf', re: /^edeb\d+$/ },
-    'jedeb': { t: 'Japon edebiyatına giriş', open: 'jedebf', re: /^(jedeb|kumo|hana)\d+$/ },
-    'ya': { t: '文章表現 (Yazılı anlatım)', open: 'y67', re: /^y67$/ },
-    'tarih': { t: 'Tarih', open: null },
-    'fk': { t: '復習 Fukushū', open: 'all', fk: true }
+    'edeb': { t: '文学研究入門', open: 'edebf', re: /^edeb\d+$/ },
+    'jedeb': { t: '日本文学入門', open: 'jedebf', re: /^(jedeb|kumo|hana)\d+$/ },
+    'ya': { t: '文章表現', open: 'yaf', re: /^(y67|y89|ya\d+)$/ },
+    'tarih': { t: '歴史', open: null },
+    'fk': { t: '復習', open: 'all', fk: true }
   };
   // getDay(): 1 Pazartesi … 5 Cuma; görev olmayan günlerde (hafta sonu) yalnızca Fukushū (Tüm kelimeler → 復習) görevi
   var WEEK_FK = ['fk'];
@@ -705,7 +725,7 @@
     return count;
   }
   // ---------- Japonya geri sayımı ----------
-  // Ölçü: Arşiv dışındaki destelerdeki kelimelerin ne kadarı öğrenildi (yeşil); yalnızca Arşiv'de geçen kelimeler sayılmaz. 🏃 = şu anki oran.
+  // Ölçü: アーカイブ dışındaki destelerdeki kelimelerin ne kadarı öğrenildi (yeşil); yalnızca Arşiv'de geçen kelimeler sayılmaz. 🏃 = şu anki oran.
   // 🐇 = TRIP_FROM'daki orandan TRIP'e kadar %100'e eşit günlük adımlarla gidilseydi bugünün sonunda olunacak oran.
   var TRIP = new Date(2027, 0, 15), TRIP_FROM = new Date(2026, 11, 1);
   var ARCH_IDS = leaves(ARCHIVE).map(function (d) { return d.id; });
@@ -740,8 +760,7 @@
     return '<div class="trip"><div class="tasks-head"><b>' + (left ? 'Japonya\'ya ' + left + ' gün kaldı!' : 'Bugün Japonya!') + '</b>' +
       '<span class="muted tnum">' + (diff >= 0 ? 'tavşanın ' + diff + ' kelime önünde' : 'tavşanın ' + (-diff) + ' kelime gerisinde') + '</span></div>' +
       bar('🏃', mine, 'me') + bar('🐇', ideal, 'rab') +
-      '<p class="tasks-note muted">Arşiv dışındaki destelerdeki ' + total + ' kelimeden öğrendiklerin (yeşil). 🏃 şu an · 🐇 1 Aralık\'taki ' + base + ' kelimeden 15 Ocak\'ta hepsine eşit adımlarla gidilseydi bugün sonunda olacağın yer. ' +
-      (left ? 'Yetişmek için kalan günlerde günde ' + perDay + ' kelime.' : '') + '</p></div>';
+      '</div>';
   }
   function tasksHTML() {
     var t = Date.now(), wd = new Date(t - DAY_SHIFT).getDay(), keys = dayTasks(t);
@@ -756,10 +775,18 @@
       h += '<li class="task' + (ok ? ' ok' : '') + '"><button data-task="' + x.open + '"><span>' + (ok ? '✅ ' : '◻️ ') + esc(x.t) + '</span>' +
         '<span class="tnum">' + n + ' / ' + TASK_TURS + ' tur</span></button></li>';
     });
-    h += '</ul><p class="tasks-note muted">' + (keys.indexOf('fk') >= 0 ? 'Tur: Tüm kelimeler → 復習 Fukushū ile başlayıp yarıda bırakılmadan sonuna kadar bitirilen oturum.' : 'Tur: görevin bir destesinde ya da klasör birleşiğinde yarıda bırakılmadan sonuna kadar bitirilen oturum.') + '</p></div>';
+    h += '</ul></div>';
     return h;
   }
   function bindStreak() {
+    var tog = document.getElementById('streak-tog');
+    if (tog) tog.addEventListener('click', function () {
+      prefs.smin = !prefs.smin; savePrefs();
+      tog.closest('.streak').classList.toggle('min', prefs.smin);
+      tog.textContent = prefs.smin ? '▾' : '▴';
+      tog.setAttribute('aria-expanded', !prefs.smin);
+      tog.setAttribute('aria-label', prefs.smin ? 'Genişlet' : 'Daralt'); tog.title = tog.getAttribute('aria-label');
+    });
     var sel = document.getElementById('opt-goal');
     if (sel) sel.addEventListener('change', function () { prefs.goal = +sel.value; savePrefs(); render(); });
     Array.prototype.forEach.call(document.querySelectorAll('[data-task]'), function (b) {
@@ -772,7 +799,7 @@
 
   function storageNote() {
     if (!store.ready) return 'İlerleme yükleniyor…';
-    return 'Her basış bu tarayıcıda saklanıyor. Başka cihaza taşımak için burada JSON indir, orada JSON yükle; aynı basışlar iki kez sayılmaz. Kart durumu kelimenin son cevabıdır, bir kelime birden çok bölümde geçiyorsa durumu hepsinde ortaktır. Öğrenilmiş (yeşil) bir kelimeye ✗ basarsan ' + FORGOT_W + ' kırmızı sayılır. Kilit açıkken Ortak tekrar, オノマトペ, ことわざ, 慣用句, Tatoeba, Tüm kelimeler ve Tüm cümleler hep açıktır; JLPT ve preply desteleri kendi içinde sırayla açılır, diğer destelerin kilidini etkilemez.';
+    return 'Her basış bu tarayıcıda saklanıyor. Başka cihaza taşımak için burada JSON indir, orada JSON yükle; aynı basışlar iki kez sayılmaz. Kart durumu kelimenin son cevabıdır, bir kelime birden çok bölümde geçiyorsa durumu hepsinde ortaktır. Öğrenilmiş (yeşil) bir kelimeye ✗ basarsan ' + FORGOT_W + ' kırmızı sayılır. Kilit açıkken 共通復習, アーカイブ, すべての単語 ve すべての文 hep açıktır; 日本語能力試験 seviyeleri kendi içinde sırayla açılır, diğer destelerin kilidini etkilemez.';
   }
   function deckById(id) { if (id === 'all') return ALL; for (var i = 0; i < DECKS.length; i++) if (DECKS[i].id === id) return DECKS[i]; for (i = 0; i < VDECKS.length; i++) if (VDECKS[i].id === id) return VDECKS[i]; return null; }
 
@@ -888,7 +915,7 @@
     var v = view, red = prefs.sentSort === 'red';
     var h = '<div class="wrap">';
     h += '<button class="back" id="back">← Bölümler</button>';
-    h += '<div class="deckhead"><h1>Tüm cümleler</h1><span class="muted tnum">' + SENTS.length + ' cümle · ' + DECKS.length + ' desteden</span></div>';
+    h += '<div class="deckhead"><h1>すべての文</h1><span class="muted tnum">' + SENTS.length + ' cümle · ' + DECKS.length + ' desteden</span></div>';
     h += '<div class="sfind"><input type="search" id="sq" value="' + esc(v.q) + '" placeholder="Ara: 漢字, かな ya da Türkçe" aria-label="Cümlelerde ara" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">' +
       '<div class="seg" role="group" aria-label="Sıralama">' +
       '<button class="btn' + (red ? '' : ' on') + '" data-sort="abc" aria-pressed="' + !red + '">Alfabetik</button>' +
@@ -1090,7 +1117,7 @@
     var homes = WORDS.get(card.gk).decks.map(function (id) { return deckById(id).title; }).join(', ');
     var h = '<div class="study' + fontAttrs(v) + '">';
     h += '<div class="studytop"><button class="iconbtn" id="rquit" aria-label="Bölümlere dön">✕</button>' +
-      '<span class="title">Ortak tekrar</span><span class="muted tnum">' + (v.pos + 1) + ' / ' + v.queue.length + '</span>' +
+      '<span class="title">共通復習</span><span class="muted tnum">' + (v.pos + 1) + ' / ' + v.queue.length + '</span>' +
       '<span class="spacer"></span><span class="tally"><span class="r">✗ ' + (s ? s.r : 0) + '</span></span></div>';
     h += '<div class="progress"><i style="width:' + (v.pos / v.queue.length * 100) + '%"></i></div>' + fontTag(v);
     h += '<div class="card' + (v.flipped ? ' revealed' : '') + '" id="rcard"' + (v.flipped ? '' : ' role="button" tabindex="0" aria-label="Cevabı göster"') + '>';
@@ -1134,7 +1161,7 @@
   function revNext() {
     var v = view; if (v.name !== 'review') return;
     pingActivity();
-    if (v.pos + 1 >= v.queue.length) { go({ name: 'home' }); toast('Ortak tekrar bitti'); return; }
+    if (v.pos + 1 >= v.queue.length) { go({ name: 'home' }); toast('共通復習 bitti'); return; }
     v.pos++; v.flipped = false; renderReview(); window.scrollTo(0, 0);
   }
 
