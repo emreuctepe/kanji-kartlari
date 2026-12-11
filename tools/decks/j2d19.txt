@@ -1,0 +1,154 @@
+@ j2d19 N2 · 19
+// 2R1
+1 エンリケさんは、今度{こんど}の土曜日{どようび}に妻{つま}と一緒{いっしょ}にレストラン「ベルン」の夕食{ゆうしょく}ビュッフェに行{い}き、「窓際{まどぎわ}特別{とくべつ}テーブル」を利用{りよう}したい。
+= Enrique-san bu cumartesi eş-i-yle birlikte "Bern" restoran-ı-nın akşam yemeğ-i açık büfe-si-ne gid-ip "pencere kenarı özel masa"-yı kullan-mak isti-yor.
++ 今度|こんど|bu sefer, bu
++ 土曜日|どようび|cumartesi
++ 妻|つま|eş (kadın)
++ 一緒|いっしょ|birlikte
++ 夕食|ゆうしょく|akşam yemeği
++ 行く|いく|gitmek|行き
++ 窓際|まどぎわ|pencere kenarı
++ 特別|とくべつ|özel
++ 利用|りよう|kullanma
+// 2S
+2 ねえねえ、僕{ぼく}、犬{いぬ}飼{か}いたいんだ。飼{か}ってもいい？
+= Baksana baksana, ben köpek besle-mek isti-yor-um. Besle-yebil-ir mi-yim?
++ 僕|ぼく|ben (erkek)
++ 犬|いぬ|köpek
++ 飼う|かう|(hayvan) beslemek|飼い
+// 2S1
+3 「昨日{きのう}初{はじ}めて劇場{げきじょう}で芝居{しばい}見{み}たんだけど、また行{い}きたくてたまらないんだ。」「そんなに感動{かんどう}したの？」
+= "Dün ilk kez tiyatro-da oyun izle-di-m, yine git-mek için sabırsızlan-ıyor-um." "O kadar mı etkilen-di-n?"
++ 昨日|きのう|dün
++ 初めて|はじめて|ilk kez|初めて
++ 劇場|げきじょう|tiyatro (bina)
++ 芝居|しばい|tiyatro oyunu
++ 見る|みる|izlemek|見
++ 感動|かんどう|duygulanma, etkilenme
+// 2S1
+4 もちろん科学{かがく}は最終的{さいしゅうてき}に人{ひと}の役{やく}に立{た}つものであるべきです。
+= Elbette bilim nihayetinde insan-lar-ın işi-ne yarayan bir şey ol-malı.
++ 科学|かがく|bilim
++ 最終的|さいしゅうてき|nihai
++ 人|ひと|insan
++ 役に立つ|やくにたつ|işe yaramak|役に立つ
+// 2S1
+5 楽{たの}しい夏休{なつやす}みが台無{だいな}しにならないよう、遊{あそ}ぶときのルールを子供{こども}と一緒{いっしょ}に決{き}めるようにしてください。
+= Eğlenceli yaz tatil-i berbat ol-ma-sın diye oyun oyna-r-ken-ki kural-lar-ı çocuk-la birlikte belirle-me-ye çalış-ın.
++ 楽しい|たのしい|eğlenceli
++ 夏休み|なつやすみ|yaz tatili
++ 台無し|だいなし|berbat, mahvolmuş
++ 遊ぶ|あそぶ|oynamak
++ 子供|こども|çocuk
++ 決める|きめる|belirlemek
+// 2S1
+6 夕方{ゆうがた}から夜{よる}にかけて勤務{きんむ}できる人{ひと}が必要{ひつよう}なんだけどね。
+= Akşamüstü-nden gece-ye kadar çalış-abil-ecek biri-ne ihtiyaç var aslında.
++ 夕方|ゆうがた|akşamüstü
++ 夜|よる|gece
++ 勤務|きんむ|çalışma, mesai
++ 必要|ひつよう|gerekli
+// 2S
+7 先輩{せんぱい}、来週{らいしゅう}、海外{かいがい}出張{しゅっちょう}なんですが、特{とく}にしておいたほうがいいことって、ありますか。
+= Ağabey/abla, gelecek hafta yurt dışı iş seyahat-i-m var; önceden yap-sa-m iyi ol-acak özel bir şey var mı?
++ 先輩|せんぱい|kıdemli (okul, iş)
++ 来週|らいしゅう|gelecek hafta
++ 海外|かいがい|yurt dışı
++ 出張|しゅっちょう|iş seyahati
++ 特に|とくに|özellikle|特に
+// 2S
+8 テレビなどで仲間{なかま}やライバルの活躍{かつやく}する姿{すがた}を見{み}ると、焦{あせ}りと悔{くや}しい思{おも}いでいっぱいでした。
+= Televizyon-da arkadaş-lar-ım-ın ve rakip-ler-im-in başarı-lı ol-duğ-u-nu gör-ünce için-im telaş ve hırs-la dolu-y-du.
++ 仲間|なかま|arkadaş, takım arkadaşı
++ 活躍|かつやく|başarılı faaliyet, parlama
++ 姿|すがた|görüntü, hâl
++ 焦り|あせり|telaş, sabırsızlık
++ 悔しい|くやしい|hırs veren, içe dert olan
++ 思い|おもい|duygu
+// 2S
+9 このデータ、ちょっと気{き}になる点{てん}が出{で}てきて、今日中{きょうじゅう}に見{み}ておきたいのよね。
+= Bu veri-ler-de biraz akl-ım-a takıl-an nokta-lar çık-tı, bugün için-de bak-mak isti-yor-um.
++ 気になる|きになる|merak etmek, aklına takılmak|気になる
++ 点|てん|nokta
++ 出る|でる|çıkmak|出
++ 今日中|きょうじゅう|bugün içinde
+// 2S1
+10 もう一度{いちど}、乗車券{じょうしゃけん}を購入{こうにゅう}していただくことになります。
+= Bir kez daha bilet satın al-ma-nız gerek-ecek.
++ 一度|いちど|bir kez
++ 乗車券|じょうしゃけん|yolcu bileti
++ 購入|こうにゅう|satın alma
+// 2V1
+11 以前{いぜん}は、海外{かいがい}で暮{く}らしたいという願望{がんぼう}が強{つよ}かった。
+= Eskiden yurt dışı-nda yaşa-mak arzu-m güçlü-y-dü.
++ 以前|いぜん|eskiden
++ 暮らす|くらす|yaşamak|暮らし
++ 願望|がんぼう|arzu
++ 強い|つよい|güçlü|強かっ
+// 2S1
+12 今{いま}、林{はやし}さんから電話{でんわ}があって、お子{こ}さんが熱{ねつ}を出{だ}して今日{きょう}は会社{かいしゃ}を休{やす}むそうなの。
+= Şimdi Hayashi-san'dan telefon gel-di, çocuğ-u ateş-len-miş, bugün iş-e gel-me-yecek-miş.
++ 今|いま|şimdi
++ 林|はやし|Hayashi (soyadı)
++ 電話|でんわ|telefon
++ お子さん|おこさん|çocuğunuz|子さん
++ 熱|ねつ|ateş
++ 出す|だす|çıkarmak|出し
++ 今日|きょう|bugün
++ 会社|かいしゃ|şirket
++ 休む|やすむ|izin yapmak
+// 2G
+13 ある40代{だい}の「乗{の}り鉄{てつ}」の女性{じょせい}は鉄道{てつどう}の魅力{みりょく}をこう語{かた}る。
+= 40'lı yaş-lar-da bir "Nori-tetsu" kadın, demiryolu-nun cazibe-si-ni şöyle anlat-ıyor.
++ 代|だい|...'lı yaşlar
++ 乗り鉄|のりてつ|trene binmeyi seven demiryolu hayranı
++ 女性|じょせい|kadın
++ 鉄道|てつどう|demiryolu
++ 魅力|みりょく|cazibe
++ 語る|かたる|anlatmak
+// 2S1
+14 違{ちが}うよ、ちゃんと勉強{べんきょう}したんだから。そんなことより、ああ、鏡{かがみ}見{み}るだけで頭{あたま}痛{いた}くなりそう。
+= Öyle değil, düzgün-ce çalış-tı-m. Asıl mesele ş-u: ah, ayna-ya bak-mak bile baş-ım-ı ağrıt-acak.
++ 違う|ちがう|farklı olmak, öyle değil
++ 勉強|べんきょう|ders çalışma
++ 鏡|かがみ|ayna
++ 頭|あたま|baş
++ 痛い|いたい|ağrıyan|痛く
+// 2G1
+15 エアコンを掃除{そうじ}するときは、安全上{あんぜんじょう}、必{かなら}ずコンセントを抜{ぬ}いてからにしてください。
+= Klima-yı temizle-r-ken güvenlik açı-sı-ndan mutlaka fiş-i çek-tik-ten sonra yap-ın.
++ 掃除|そうじ|temizlik
++ 安全上|あんぜんじょう|güvenlik açısından
++ 必ず|かならず|mutlaka
++ 抜く|ぬく|çekmek, çıkarmak|抜い
+// 2S1
+16 どのように運{はこ}んでいたか、向{む}こうの会社{かいしゃ}の担当者{たんとうしゃ}に確認{かくにん}してもらいたいんだよ。
+= Nasıl taşı-dık-lar-ı-nı karşı şirket-in sorumlu-su-na sor-ma-n-ı isti-yor-um.
++ 運ぶ|はこぶ|taşımak|運ん
++ 向こう|むこう|karşı taraf
++ 担当者|たんとうしゃ|sorumlu
++ 確認|かくにん|teyit
+// 2S1
+17 私{わたし}は、大学{だいがく}で40年{ねん}研究{けんきゅう}・教育{きょういく}に取{と}り組{く}んでいます。
+= Ben 40 yıl-dır üniversite-de araştırma ve eğitim-le uğraş-ıyor-um.
++ 私|わたし|ben
++ 大学|だいがく|üniversite
++ 年|ねん|yıl
++ 研究|けんきゅう|araştırma
++ 教育|きょういく|eğitim
++ 取り組む|とりくむ|uğraşmak|取り組ん
+// 2V
+18 来週{らいしゅう}は天気{てんき}がよくなるそうだ。
+= Gelecek hafta hava düzel-ecek-miş.
++ 天気|てんき|hava
+// 2S1
+19 市役所{しやくしょ}のホームページからもダウンロードできるよ。
+= Belediye-nin web site-si-nden de indir-ebil-ir-sin.
++ 市役所|しやくしょ|belediye
+// 2V
+20 現段階{げんだんかい}では詳細{しょうさい}は決{き}まっていないらしい。
+= Şu aşama-da ayrıntı-lar belli değil-miş.
++ 現段階|げんだんかい|şu aşama
++ 詳細|しょうさい|ayrıntı
++ 決まる|きまる|kararlaşmak|決まっ

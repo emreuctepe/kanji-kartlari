@@ -1,0 +1,145 @@
+@ j2d15 N2 · 15
+// 2G
+1 彼女{かのじょ}たちの特徴{とくちょう}は、他{ほか}の「鉄{てつ}」とは異{こと}なり、ホームではなく、電車{でんしゃ}が見{み}えるところにある公園{こうえん}やレストランなど、子{こ}どもと一緒{いっしょ}にゆっくり過{す}ごせる場所{ばしょ}で電車{でんしゃ}を見{み}るという点{てん}である。
+= Onlar-ın özelliğ-i, diğer "Tetsu"-lar-dan farklı ola-rak peron-da değil, tren-in görün-düğ-ü park ya da restoran gibi çocuk-la birlikte rahat-ça vakit geçir-ebil-ecek-ler-i yer-ler-de tren izle-me-ler-i-dir.
++ 彼女|かのじょ|o (kadın)
++ 特徴|とくちょう|özellik
++ 他|ほか|diğer
++ 鉄|てつ|demir
++ 異なる|ことなる|farklı olmak|異なり
++ 電車|でんしゃ|tren
++ 見える|みえる|görünmek
++ 公園|こうえん|park
++ 子ども|こども|çocuk|子ども
++ 一緒|いっしょ|birlikte
++ 過ごす|すごす|vakit geçirmek|過ごせ
++ 場所|ばしょ|yer
++ 見る|みる|bakmak, izlemek|見る
++ 点|てん|nokta, husus
+// 2S1
+2 こちらの照明{しょうめい}は防犯{ぼうはん}を意識{いしき}したものです。
+= Bu aydınlatma suç önleme göz önünde tut-ul-arak yap-ıl-mış-tır.
++ 照明|しょうめい|aydınlatma
++ 防犯|ぼうはん|suç önleme
++ 意識|いしき|bilinç, göz önünde tutma
+// 2V1
+3 友人{ゆうじん}を家{いえ}に招{まね}いた。
+= Arkadaş-ım-ı ev-e davet et-ti-m.
++ 友人|ゆうじん|arkadaş
++ 家|いえ|ev
++ 招く|まねく|davet etmek|招い
+// 2S1
+4 夏休{なつやす}みに家族{かぞく}でキャンプに行{い}きたいんですが、初{はじ}めてなんで、道具{どうぐ}とかどうしたらいいか分{わ}からなくて。
+= Yaz tatil-i-nde aile-ce kamp-a git-mek isti-yor-uz ama ilk kez ol-duğ-u için malzeme fala-n ne yap-acağ-ım-ı bil-mi-yor-um.
++ 夏休み|なつやすみ|yaz tatili
++ 家族|かぞく|aile
++ 行く|いく|gitmek|行き
++ 初めて|はじめて|ilk kez|初めて
++ 道具|どうぐ|malzeme
++ 分かる|わかる|bilmek, anlamak|分から
+// 2V
+5 宿題{しゅくだい}のレポートはほぼ終{お}わった。
+= Ödev rapor-u neredeyse bit-ti.
++ 宿題|しゅくだい|ödev
++ 終わる|おわる|bitmek|終わっ
+// 2S
+6 会議{かいぎ}の資料{しりょう}は、準備{じゅんび}できてるんだよね。
+= Toplantı belge-ler-i hazır, değil mi?
++ 会議|かいぎ|toplantı
++ 資料|しりょう|belge
++ 準備|じゅんび|hazırlık
+// 2R
+7 今後{こんご}とも「ジミック」の製品{せいひん}をご愛用{あいよう}くださいますようお願{ねが}い申{もう}し上{あ}げます。
+= Bundan sonra da "Jimikku" ürün-ler-i-ni sev-erek kullan-ma-nız-ı rica ed-er-iz.
++ 今後|こんご|bundan sonra
++ 製品|せいひん|ürün
++ 愛用|あいよう|severek kullanma
++ 願う|ねがう|rica etmek|願い
++ 申し上げる|もうしあげる|söylemek (alçakgönüllü)|申し上げ
+// 2S1
+8 最近{さいきん}はインターネットにいろんな情報{じょうほう}が載{の}ってるから、まずはネットで調{しら}べてみたら？
+= Son-lar-da internet-te türlü bilgi ol-duğ-u için önce internet-te araştır-sa-n?
++ 最近|さいきん|son zamanlarda
++ 情報|じょうほう|bilgi
++ 載る|のる|yer almak, yayımlanmak|載っ
++ 調べる|しらべる|araştırmak|調べ
+// 2R1
+9 書店{しょてん}にない本{ほん}でも図書館{としょかん}に行{い}けば読{よ}めるというのが本来{ほんらい}の姿{すがた}だろう。
+= Kitapçı-da bulun-ma-yan kitab-ı bile kütüphane-ye gid-ince oku-yabil-mek, asıl ol-ma-sı gereken bu-dur.
++ 書店|しょてん|kitapçı
++ 本|ほん|kitap
++ 図書館|としょかん|kütüphane
++ 読む|よむ|okumak|読め
++ 本来|ほんらい|asıl, esas
++ 姿|すがた|görünüm, hâl
+// 2V1
+10 少{すこ}し息抜{いきぬ}きしたほうがいいよ。
+= Biraz soluklan-sa-n iyi ol-ur.
++ 少し|すこし|biraz
++ 息抜き|いきぬき|soluklanma, mola
+// 2V1
+11 男女{だんじょ}の結婚観{けっこんかん}の違{ちが}いについて調{しら}べた。
+= Kadın ve erkeğ-in evlilik anlayış-ı farklılık-lar-ı-nı araştır-dı-m.
++ 男女|だんじょ|kadın ve erkek
++ 結婚観|けっこんかん|evlilik anlayışı
++ 違い|ちがい|fark
+// 2G
+12 「模型{もけい}鉄{てつ}」である30代{だい}の男性{だんせい}は、模型{もけい}の魅力{みりょく}について「車両{しゃりょう}の形{かたち}を見{み}ているだけでうっとり。本物{ほんもの}は買{か}えないけど模型{もけい}なら買{か}えるし」と説明{せつめい}する。
+= "Model-Tetsu" ol-an 30'lu yaş-lar-daki bir erkek, model-in cazibe-si-ni "Vagon-un şekl-i-ne bak-mak bile ben-i büyülü-yor. Gerçeğ-i-ni al-a-ma-m ama model-i-ni al-abil-ir-im" diye açıkl-ıyor.
++ 模型|もけい|maket, model
++ 代|だい|...'lı yaşlar
++ 男性|だんせい|erkek
++ 魅力|みりょく|cazibe
++ 車両|しゃりょう|vagon, araç
++ 形|かたち|şekil
++ 本物|ほんもの|gerçeği, asıl
++ 買う|かう|satın almak|買え
++ 説明|せつめい|açıklama
+// 2S1
+13 へえ、ぼんやりしてるときは脳{のう}が休{やす}んでるんじゃないの？
+= Hee, dalgın ol-duğ-un zaman beyin dinlen-mi-yor mu?
++ 脳|のう|beyin
++ 休む|やすむ|dinlenmek|休ん
+// 2S
+14 「あの、今{いま}、お時間{じかん}よろしいでしょうか。」「10分{ぷん}ぐらいなら。」
+= "Şey, şu an vakt-iniz var mı?" "10 dakika kadar-sa olur."
++ 今|いま|şimdi
++ 時間|じかん|zaman
++ 分|ふん|dakika|分
+// 2V1
+15 この商品{しょうひん}は安全性{あんぜんせい}が保証{ほしょう}されている。
+= Bu ürün-ün güvenliğ-i garanti edil-iyor.
++ 商品|しょうひん|ürün
++ 安全性|あんぜんせい|güvenlik
++ 保証|ほしょう|garanti
+// 2V1
+16 今日{きょう}はとても運{うん}がよかった。
+= Bugün çok şans-lı-y-dı-m.
++ 今日|きょう|bugün
++ 運|うん|şans
+// 2G1
+17 公衆{こうしゅう}トイレの入{い}り口{ぐち}に描{えが}かれている男女{だんじょ}の絵{え}のマーク。
+= Umumi tuvalet-ler-in giriş-i-nde çiz-il-miş kadın ve erkek resim-li işaret.
++ 公衆|こうしゅう|umumi, kamu
++ 入り口|いりぐち|giriş
++ 描く|えがく|çizmek|描か
++ 絵|え|resim
+// 2R1
+18 最高{さいこう}の眺{なが}めとともにビュッフェをお楽{たの}しみください。
+= En güzel manzara eşliğ-i-nde açık büfe-nin tad-ı-nı çıkar-ın.
++ 最高|さいこう|en iyi
++ 眺め|ながめ|manzara
++ 楽しむ|たのしむ|zevk almak|楽しみ
+// 2V1
+19 高橋{たかはし}さんはとても面白{おもしろ}い人{ひと}だ。
+= Takahashi-san çok eğlenceli bir insan.
++ 高橋|たかはし|Takahashi (soyadı)
++ 面白い|おもしろい|eğlenceli
++ 人|ひと|insan
+// 2V
+20 この小説{しょうせつ}は今{いま}の時代{じだい}を反映{はんえい}した作品{さくひん}だ。
+= Bu roman günümüz-ü yansıt-an bir eser.
++ 小説|しょうせつ|roman
++ 時代|じだい|çağ, dönem
++ 反映|はんえい|yansıtma
++ 作品|さくひん|eser

@@ -1,0 +1,173 @@
+@ j2d6 N2 · 6
+// 2S1
+1 早朝{そうちょう}と深夜{しんや}は時給{じきゅう}が100円{えん}高{たか}くなるそうです。
+= Sabah erken ve gece geç saat-ler-de saat-lik ücret 100 yen art-ıyor-muş.
++ 早朝|そうちょう|sabah erken
++ 深夜|しんや|gece yarısı, geç saat
++ 時給|じきゅう|saatlik ücret
++ 円|えん|yen
++ 高い|たかい|yüksek|高く
+// 2R1
+2 お好{この}みの料理{りょうり}を食{た}べ放題{ほうだい}でお楽{たの}しみください。
+= Sevdiğ-iniz yemek-ler-in sınırsız tad-ı-nı çıkar-ın.
++ 好み|このみ|tercih, beğeni
++ 料理|りょうり|yemek
++ 食べ放題|たべほうだい|sınırsız yemek (açık büfe)
++ 楽しむ|たのしむ|zevk almak|楽しみ
+// 2V1
+3 その話{はなし}を聞{き}いて、とても怪{あや}しいと思{おも}った。
+= O hikâye-yi duy-unca çok şüpheli ol-duğ-u-nu düşün-dü-m.
++ 話|はなし|hikâye, söz
++ 聞く|きく|duymak, dinlemek|聞い
++ 怪しい|あやしい|şüpheli
++ 思う|おもう|düşünmek|思っ
+// 2S1
+4 発表{はっぴょう}のときの声{こえ}の大{おお}きさも適当{てきとう}だったし、受{う}けた質問{しつもん}への対応{たいおう}も好感{こうかん}が持{も}てたし、なかなかのものだったよ。
+= Sunum sırası-nda ses-in yüksekliğ-i de uygun-du, gel-en soru-lar-a cevap-lar-ın da sempati uyandır-dı; epey iyi-y-di.
++ 発表|はっぴょう|sunum
++ 声|こえ|ses
++ 大きさ|おおきさ|büyüklük
++ 適当|てきとう|uygun
++ 受ける|うける|almak|受け
++ 質問|しつもん|soru
++ 対応|たいおう|karşılık verme
++ 好感|こうかん|sempati, iyi izlenim
++ 持てる|もてる|sahip olabilmek|持て
+// 2S1
+5 それで、うちの部{ぶ}が中心{ちゅうしん}となって、可能性{かのうせい}のあるところを調{しら}べて原因{げんいん}を特定{とくてい}することになったんだ。
+= Bu yüzden bizim bölüm merkez-de ol-arak, ihtimal ol-an yer-ler-i araştır-ıp neden-i tespit et-me-ye karar ver-il-di.
++ 部|ぶ|bölüm, departman
++ 中心|ちゅうしん|merkez
++ 可能性|かのうせい|ihtimal, olasılık
++ 調べる|しらべる|araştırmak|調べ
++ 原因|げんいん|neden
++ 特定|とくてい|tespit, belirleme
+// 2V1
+6 それは確{たし}かにしかたないことだと思{おも}う。
+= O gerçekten çare-si ol-ma-yan bir şey bence.
++ 確か|たしか|kesin, gerçekten|確か
+// 2S1
+7 農家{のうか}から工場{こうじょう}までの輸送{ゆそう}は外部{がいぶ}に頼{たの}んでるだろう。
+= Çiftlik-ten fabrika-ya kadar nakliye-yi dış-a-rı-ya yaptır-ıyor-uz ya.
++ 農家|のうか|çiftçi, çiftlik
++ 工場|こうじょう|fabrika
++ 輸送|ゆそう|nakliye
++ 外部|がいぶ|dışarı, dış kaynak
++ 頼む|たのむ|rica etmek, ısmarlamak|頼ん
+// 2R
+8 荷物{にもつ}が10箱{はこ}以上{いじょう}あるのでなるべく安{やす}い料金{りょうきん}で送{おく}りたいが、そのうち帰国後{きこくご}すぐに使{つか}うものが入{はい}った5箱{はこ}は料金{りょうきん}が少{すこ}し高{たか}くてもいいので早{はや}く着{つ}くように送{おく}りたい。
+= Eşya 10 koli-den fazla ol-duğ-u için mümkün ol-duğ-u-nca ucuz ücret-le gönder-mek isti-yor ama bunlar-dan dönüş-ten hemen sonra kullan-acağ-ı şey-ler-in bulun-duğ-u 5 koli-yi ücret biraz yüksek ol-sa da çabuk ulaş-acak şekil-de gönder-mek isti-yor.
++ 荷物|にもつ|eşya, bagaj
++ 箱|はこ|kutu, koli
++ 以上|いじょう|-den fazla
++ 安い|やすい|ucuz
++ 料金|りょうきん|ücret
++ 送る|おくる|göndermek|送り
++ 帰国後|きこくご|ülkeye dönüşten sonra
++ 使う|つかう|kullanmak
++ 入る|はいる|girmek, içinde olmak|入っ
++ 少し|すこし|biraz
++ 早い|はやい|erken, çabuk|早く
++ 着く|つく|varmak, ulaşmak
+// 2V1
+9 これは危険{きけん}を伴{ともな}う実験{じっけん}だ。
+= Bu tehlike içer-en bir deney.
++ 危険|きけん|tehlike
++ 伴う|ともなう|beraberinde getirmek, içermek
++ 実験|じっけん|deney
+// 2G
+10 毎日{まいにち}書{か}いても書{か}かなくてもどちらでもいいことばかりを日記{にっき}に書{か}いているのだが、それがストレス解消{かいしょう}になっている。
+= Her gün yaz-sa-m da yaz-ma-sa-m da fark etme-yen şey-ler-i günlüğ-e yaz-ıyor-um ama bu stres atma-ya yar-ıyor.
++ 毎日|まいにち|her gün
++ 書く|かく|yazmak|書い
++ 日記|にっき|günlük
++ 解消|かいしょう|giderme
+// 2G1
+11 そのほかにも、食堂{しょくどう}、シャワー、公衆電話{こうしゅうでんわ}等{とう}の施設{しせつ}や設備{せつび}を表{あらわ}すマークや、水泳{すいえい}、バレーボール等{とう}の競技{きょうぎ}を表{あらわ}すマークも作{つく}られた。
+= Bun-un dışı-nda yemekhane, duş, ankesörlü telefon gibi tesis ve donanım-lar-ı gösteren işaret-ler ile yüzme, voleybol gibi spor dal-lar-ı-nı gösteren işaret-ler de yap-ıl-dı.
++ 食堂|しょくどう|yemekhane
++ 公衆電話|こうしゅうでんわ|ankesörlü telefon
++ 等|とう|vb., gibi
++ 施設|しせつ|tesis
++ 設備|せつび|donanım
++ 表す|あらわす|göstermek, ifade etmek
++ 水泳|すいえい|yüzme
++ 競技|きょうぎ|yarışma, spor dalı
++ 作る|つくる|yapmak|作ら
+// 2V1
+12 高橋{たかはし}さんはとても愉快{ゆかい}な人{ひと}だ。
+= Takahashi-san çok neşeli bir insan.
++ 高橋|たかはし|Takahashi (soyadı)
++ 愉快|ゆかい|neşeli, hoş
++ 人|ひと|insan, kişi
+// 2S1
+13 今日{きょう}4時半{じはん}まで授業{じゅぎょう}あるのにどうしよう。
+= Bugün 4 buçuk-a kadar ders-im var, ne yap-sa-m?
++ 今日|きょう|bugün
++ 時半|じはん|... buçuk (saat)
++ 授業|じゅぎょう|ders
+// 2S1
+14 もうすぐ夏休{なつやす}みです。海水浴{かいすいよく}や山登{やまのぼ}りなど、いろいろな計画{けいかく}を立{た}てていらっしゃると思{おも}います。
+= Yakında yaz tatil-i. Deniz-e girme, dağ-a tırmanma gibi çeşitli plan-lar yap-ıyor-sunuz-dur.
++ 夏休み|なつやすみ|yaz tatili
++ 海水浴|かいすいよく|denize girme
++ 山登り|やまのぼり|dağa tırmanma
++ 計画|けいかく|plan
++ 立てる|たてる|(plan) yapmak|立て
+// 2S1
+15 子供{こども}が成長{せいちょう}する過程{かてい}で、絵本{えほん}は欠{か}かせないものです。
+= Çocuğ-un büyü-me süreci-nde resim-li kitap-lar vazgeçilmez-dir.
++ 子供|こども|çocuk
++ 成長|せいちょう|büyüme, gelişme
++ 過程|かてい|süreç
++ 絵本|えほん|resimli çocuk kitabı
++ 欠かす|かかす|eksik etmek|欠かせ
+// 2R
+16 数十年後{すうじゅうねんご}には一人{ひとり}一台{いちだい}電気{でんき}自動車{じどうしゃ}を持{も}ち、全国{ぜんこく}どこへでも行{い}ける時代{じだい}が訪{おとず}れるかもしれない。
+= Birkaç on yıl sonra herkes-in bir elektrikli otomobil-i ol-acağ-ı ve ülke-nin her yer-i-ne gid-ebil-eceğ-i bir çağ gel-ebil-ir.
++ 数十年後|すうじゅうねんご|birkaç on yıl sonra
++ 一人|ひとり|bir kişi
++ 一台|いちだい|bir adet (araç)
++ 電気|でんき|elektrik
++ 自動車|じどうしゃ|otomobil
++ 持つ|もつ|sahip olmak|持ち
++ 全国|ぜんこく|tüm ülke
++ 行く|いく|gitmek|行け
++ 時代|じだい|çağ, dönem
++ 訪れる|おとずれる|gelmek, ziyaret etmek|訪れる
+// 2V1
+17 今日{きょう}は大学{だいがく}の講義{こうぎ}で日本式{にほんしき}の経営{けいえい}について学{まな}んだ。
+= Bugün üniversite-deki ders-te Japon usul-ü yönetim hakkı-nda öğren-di-m.
++ 大学|だいがく|üniversite
++ 講義|こうぎ|ders (üniversite)
++ 日本式|にほんしき|Japon usulü
++ 経営|けいえい|işletme yönetimi
++ 学ぶ|まなぶ|öğrenmek|学ん
+// 2G1
+18 彫刻家{ちょうこくか}川村{かわむら}たけるが作{つく}る動物{どうぶつ}の彫刻{ちょうこく}作品{さくひん}は、形{かたち}はシンプルながら今{いま}にも動{うご}き出{だ}しそうな生命力{せいめいりょく}にあふれている。
+= Heykeltıraş Kawamura Takeru'nun yap-tığ-ı hayvan heykel-ler-i, biçim-ce sade ol-ma-sı-na rağmen her an hareket ed-ecek-miş gibi bir canlılık-la dolu.
++ 彫刻家|ちょうこくか|heykeltıraş
++ 川村|かわむら|Kawamura (soyadı)
++ 作る|つくる|yapmak|作る
++ 動物|どうぶつ|hayvan
++ 彫刻|ちょうこく|heykel
++ 作品|さくひん|eser
++ 形|かたち|biçim, şekil
++ 今にも|いまにも|her an|今にも
++ 動き出す|うごきだす|harekete geçmek|動き出し
++ 生命力|せいめいりょく|canlılık, yaşam gücü
+// 2G
+19 ところで、彼{かれ}ら鉄道{てつどう}ファンたちはどのように趣味{しゅみ}を楽{たの}しんでいるのだろうか。
+= Peki bu demiryolu hayran-lar-ı hobi-ler-i-nin tad-ı-nı nasıl çıkar-ıyor acaba?
++ 彼ら|かれら|onlar|彼ら
++ 鉄道|てつどう|demiryolu
++ 趣味|しゅみ|hobi
+// 2S
+20 夏休{なつやす}み中{ちゅう}、ゼミないけど、休{やす}みの間{あいだ}も引{ひ}き続{つづ}きみんなで集{あつ}まって勉強{べんきょう}しない？
+= Yaz tatil-i-nde seminer yok ama tatil boyunca da hep birlikte topla-n-ıp çalış-ma-ya devam et-me-y-elim mi?
++ 中|ちゅう|süresince, içinde
++ 休み|やすみ|tatil
++ 間|あいだ|süre, ara
++ 引き続き|ひきつづき|devamında, aralıksız
++ 集まる|あつまる|toplanmak|集まっ
++ 勉強|べんきょう|ders çalışma

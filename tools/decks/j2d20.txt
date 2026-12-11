@@ -1,0 +1,180 @@
+@ j2d20 N2 · 20
+// 2S1
+1 窓口{まどぐち}は5時{じ}までだから、申請書{しんせいしょ}を用意{ようい}して予{あらかじ}め記入{きにゅう}しておけば、ぎりぎり間{ま}に合{あ}うんじゃない？
+= Gişe saat 5'e kadar açık; başvuru form-u-nu hazırla-yıp önceden doldur-ur-sa-n son dakika yetiş-ir-sin, değil mi?
++ 窓口|まどぐち|gişe
++ 時|じ|saat
++ 申請書|しんせいしょ|başvuru formu
++ 用意|ようい|hazırlık
++ 予め|あらかじめ|önceden|予め
++ 記入|きにゅう|doldurma (form)
++ 間に合う|まにあう|yetişmek|間に合う
+// 2S
+2 で、日程{にってい}が固{かた}まり次第{しだい}、教室{きょうしつ}を確保{かくほ}しておいてもらえる？
+= Ve program kesinleş-ir kesinleş-mez sınıf-ı ayır-t-abil-ir mi-sin?
++ 日程|にってい|program, takvim
++ 固まる|かたまる|kesinleşmek|固まり
++ 次第|しだい|... olur olmaz
++ 教室|きょうしつ|sınıf
++ 確保|かくほ|ayırtma, güvenceye alma
+// 2S1
+3 聞{き}いている人{ひと}にとっては初{はじ}めて聞{き}く話{はなし}なんだから、ああやって細{こま}かいところから伝{つた}えられるとね。
+= Dinle-yen-ler için ilk kez duy-duk-lar-ı bir konu, o yüzden öyle ayrıntı-lar-dan başla-yarak anlat-ıl-ınca (zor oluyor).
++ 聞く|きく|dinlemek, duymak|聞い
++ 人|ひと|kişi
++ 初めて|はじめて|ilk kez|初めて
++ 話|はなし|konu, söz
++ 細かい|こまかい|ayrıntılı, ince
++ 伝える|つたえる|iletmek|伝え
+// 2S
+4 美容院{びよういん}って、大抵{たいてい}どこでも、髪{かみ}切{き}ってる間{あいだ}、お店{みせ}の人{ひと}がいろいろと話{はな}しかけてくるだろう？
+= Kuaför-ler-de genelde her yer-de saç kes-il-ir-ken çalışan-lar sürekli konuş-ur, değil mi?
++ 美容院|びよういん|kuaför
++ 大抵|たいてい|genellikle
++ 髪|かみ|saç
++ 切る|きる|kesmek|切っ
++ 間|あいだ|süre, -ken
++ 店|みせ|dükkân
++ 話しかける|はなしかける|söz açmak, konuşmak|話しかけ
+// 2G1
+5 多様{たよう}な情報{じょうほう}があふれる現代{げんだい}社会{しゃかい}において、大切{たいせつ}なのは、膨大{ぼうだい}な情報{じょうほう}の中{なか}から、自分{じぶん}に必要{ひつよう}な情報{じょうほう}を選{えら}ぶ力{ちから}である。
+= Çeşitli bilgi-ler-in taş-tığ-ı günümüz toplum-u-nda önemli ol-an, devasa bilgi yığın-ı-ndan kendi-ne gerek-en-i seç-me beceri-si-dir.
++ 多様|たよう|çeşitli
++ 情報|じょうほう|bilgi
++ 現代|げんだい|günümüz
++ 社会|しゃかい|toplum
++ 大切|たいせつ|önemli
++ 膨大|ぼうだい|devasa
++ 中|なか|iç
++ 自分|じぶん|kendi
++ 必要|ひつよう|gerekli
++ 選ぶ|えらぶ|seçmek
++ 力|ちから|güç, beceri
+// 2S
+6 また次{つぎ}の機会{きかい}に声{こえ}をかけていただけるよう頑張{がんば}ります。
+= Bir dahaki fırsat-ta yine ben-i çağır-ma-nız için gayret ed-eceğ-im.
++ 次|つぎ|sonraki
++ 機会|きかい|fırsat
++ 声をかける|こえをかける|seslenmek, davet etmek|声をかけ
++ 頑張る|がんばる|gayret etmek|頑張り
+// 2S1
+7 今日{きょう}は物理学{ぶつりがく}の青木{あおき}教授{きょうじゅ}に大学{だいがく}での研究{けんきゅう}が抱{かか}える問題{もんだい}についてお話{はなし}を伺{うかが}います。
+= Bugün fizik-çi Prof. Aoki'den üniversite-deki araştırma-lar-ın sorun-lar-ı hakkı-nda dinl-eyeceğ-iz.
++ 今日|きょう|bugün
++ 物理学|ぶつりがく|fizik
++ 青木|あおき|Aoki (soyadı)
++ 教授|きょうじゅ|profesör
++ 大学|だいがく|üniversite
++ 研究|けんきゅう|araştırma
++ 抱える|かかえる|taşımak, sahip olmak (sorun)
++ 問題|もんだい|sorun
++ 伺う|うかがう|sormak, dinlemek (alçakgönüllü)|伺い
+// 2S1
+8 「駅前{えきまえ}の、あの人気{にんき}のレストラン、昨日{きのう}行{い}ってみたけど、味{あじ}は期待{きたい}したほどじゃなかったよ。」「へえ、なんで人気{にんき}があるんだろう。」
+= "İstasyon ön-ü-ndeki o popüler restoran-a dün git-ti-m ama tad-ı bekle-diğ-im kadar değil-di." "Hee, neden popüler ki?"
++ 駅前|えきまえ|istasyon önü
++ 人気|にんき|popülerlik
++ 昨日|きのう|dün
++ 行く|いく|gitmek|行っ
++ 味|あじ|tat
++ 期待|きたい|beklenti
+// 2S1
+9 午前中{ごぜんちゅう}にその作業{さぎょう}が入{はい}ると、今{いま}やってる調査{ちょうさ}結果{けっか}の入力{にゅうりょく}が、今日中{きょうじゅう}には終{お}わらなくなってしまいますが。
+= Öğleden önce o iş gel-ir-se şu an yap-tığ-ım araştırma sonuç-lar-ı-nın veri giriş-i bugün bit-me-yecek ama.
++ 午前中|ごぜんちゅう|öğleden önce
++ 作業|さぎょう|iş
++ 入る|はいる|girmek|入る
++ 今|いま|şimdi
++ 調査|ちょうさ|araştırma
++ 結果|けっか|sonuç
++ 入力|にゅうりょく|veri girişi
++ 今日中|きょうじゅう|bugün içinde
++ 終わる|おわる|bitmek|終わら
+// 2S
+10 コピーは数{かず}が決{き}まってからでいいから、それより日程{にってい}の調整{ちょうせい}して。
+= Fotokopi-yi sayı belli ol-duk-tan sonra yap-sa-n da olur, o-ndan önce program-ı ayarla.
++ 数|かず|sayı
++ 決まる|きまる|kararlaşmak|決まっ
++ 調整|ちょうせい|ayarlama
+// 2S1
+11 赤{あか}ちゃんが成長{せいちょう}するにつれて、あいさつや生活{せいかつ}のマナーなどが学{まな}べるものを取{と}り入{い}れていくといいですね。
+= Bebek büyü-dükçe selamlaşma ve günlük görgü kural-lar-ı gibi şey-ler-i öğren-ebil-eceğ-i kitap-lar ekle-n-ir-se iyi ol-ur.
++ 赤ちゃん|あかちゃん|bebek
++ 成長|せいちょう|büyüme
++ 生活|せいかつ|günlük yaşam
++ 学ぶ|まなぶ|öğrenmek|学べ
++ 取り入れる|とりいれる|benimsemek, eklemek|取り入れ
+// 2S1
+12 クラブ活動{かつどう}などもあって、勤務日{きんむび}は増{ふ}やせないから、これにします。
+= Kulüp faaliyet-ler-i de ol-duğ-u için çalışma gün-ler-i-ni artır-a-ma-m, bu-nu seç-iyor-um.
++ 活動|かつどう|faaliyet
++ 勤務日|きんむび|çalışma günü
++ 増やす|ふやす|artırmak|増やせ
+// 2S1
+13 そして、和紙{わし}が安{やす}く生産{せいさん}されるようになると、一枚{いちまい}の和紙{わし}からさまざまな形{かたち}を生{う}み出{だ}す遊{あそ}びとして子供{こども}たちの間{あいだ}でも人気{にんき}が出{で}て、折{お}り方{かた}の本{ほん}も出版{しゅっぱん}されるようになりました。
+= Ve washi ucuz-a üret-il-me-ye başla-yınca tek bir kâğıt-tan çeşitli şekil-ler yarat-an bir oyun ola-rak çocuk-lar arası-nda da sev-il-di ve katlama kitap-lar-ı da yayımla-n-ma-ya başla-dı.
++ 和紙|わし|Japon kâğıdı
++ 安い|やすい|ucuz|安く
++ 生産|せいさん|üretim
++ 一枚|いちまい|bir yaprak
++ 形|かたち|şekil
++ 生み出す|うみだす|yaratmak, ortaya çıkarmak|生み出す
++ 遊び|あそび|oyun
++ 子供|こども|çocuk
++ 出る|でる|çıkmak|出
++ 折り方|おりかた|katlama biçimi
++ 本|ほん|kitap
++ 出版|しゅっぱん|yayın
+// 2V
+14 来週{らいしゅう}は天気{てんき}が回復{かいふく}するそうだ。
+= Gelecek hafta hava düzel-ecek-miş.
++ 来週|らいしゅう|gelecek hafta
++ 天気|てんき|hava
++ 回復|かいふく|düzelme, iyileşme
+// 2S
+15 先生{せんせい}は出張{しゅっちょう}でいらっしゃらないから、ゼミの学生{がくせい}だけで論文{ろんぶん}を読{よ}んだりしましょ。
+= Hoca iş seyahat-i-nde ol-duğ-u için gel-mi-yor, seminer öğrenci-ler-i ola-rak kendi-miz makale oku-yalım.
++ 先生|せんせい|hoca
++ 出張|しゅっちょう|iş seyahati
++ 学生|がくせい|öğrenci
++ 論文|ろんぶん|makale
++ 読む|よむ|okumak|読ん
+// 2S
+16 自分{じぶん}の経験{けいけん}から話{はな}し始{はじ}めるのはなかなかいいと思{おも}うよ。
+= Kendi deneyim-in-den söz-e başla-ma-n bence epey iyi.
++ 経験|けいけん|deneyim
++ 話し始める|はなしはじめる|konuşmaya başlamak
++ 思う|おもう|düşünmek
+// 2S1
+17 先生{せんせい}、先{さき}ほどの私{わたし}の発表{はっぴょう}、何{なに}か問題{もんだい}があったでしょうか。
+= Hocam, demin-ki sunum-um-da bir sorun var mı-y-dı?
++ 先ほど|さきほど|demin|先ほど
++ 私|わたし|ben
++ 発表|はっぴょう|sunum
++ 何|なに|ne, bir şey
+// 2R1
+18 公立{こうりつ}の図書館{としょかん}では、利用者{りようしゃ}へのサービス向上{こうじょう}のために、人気{にんき}の高{たか}い本{ほん}を複数冊{ふくすうさつ}置{お}くことが増{ふ}えている。
+= Kamu kütüphane-ler-i-nde kullanıcı-lar-a hizmet-i iyileştir-mek için popüler kitap-lar-dan birkaç tane bulundur-ma-k art-ıyor.
++ 公立|こうりつ|kamu
++ 図書館|としょかん|kütüphane
++ 利用者|りようしゃ|kullanıcı
++ 向上|こうじょう|iyileşme, gelişme
++ 高い|たかい|yüksek
++ 複数冊|ふくすうさつ|birkaç cilt
++ 置く|おく|koymak, bulundurmak
++ 増える|ふえる|artmak|増え
+// 2S
+19 前{ぜん}シーズンにけがをして手術{しゅじゅつ}を受{う}けたので、今{こん}シーズンはずっと回復{かいふく}に向{む}けてトレーニングの毎日{まいにち}でした。
+= Önceki sezon sakatlan-ıp ameliyat ol-duğ-um için bu sezon her gün iyileş-me-ye yönelik antrenman-la geç-ti.
++ 前|ぜん|önceki|前シーズン
++ 手術|しゅじゅつ|ameliyat
++ 受ける|うける|almak, olmak|受け
++ 今|こん|bu (sezon vb.)|今シーズン
++ 向ける|むける|yöneltmek|向け
++ 毎日|まいにち|her gün
+// 2S
+20 「昨日{きのう}デパートで、たまたま高校{こうこう}のときの先生{せんせい}に会{あ}ったんだ。」「へえ、偶然{ぐうぜん}だね。」
+= "Dün mağaza-da tesadüfen lise-deki hoca-m-la karşılaş-tı-m." "Hee, ne tesadüf."
++ 高校|こうこう|lise
++ 会う|あう|karşılaşmak|会っ
++ 偶然|ぐうぜん|tesadüf

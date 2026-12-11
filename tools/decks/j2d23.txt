@@ -1,0 +1,44 @@
+@ j2d23 N2 · 23
+// 2V
+1 このブームは長{なが}くは続{つづ}かないだろう。
+= Bu furya uzun sür-me-yecek-tir.
++ 長い|ながい|uzun|長く
++ 続く|つづく|sürmek|続か
+// 2S1
+2 ほかにも、地域{ちいき}の担当{たんとう}警官{けいかん}が替{か}わったときに、あいさつに回{まわ}ったりすることもあるって。
+= Bun-un dışı-nda bölge-nin sorumlu polis-i değiş-tiğ-i zaman tanış-ma-ya ev ev dolaş-tık-lar-ı da ol-uyor-muş.
++ 地域|ちいき|bölge
++ 担当|たんとう|sorumlu
++ 警官|けいかん|polis
++ 替わる|かわる|değişmek|替わっ
++ 回る|まわる|dolaşmak|回っ
+// 2S1
+3 火事{かじ}とか、何{なに}か災害{さいがい}があったときに住民{じゅうみん}の無事{ぶじ}を確認{かくにん}する必要{ひつよう}があるから、定期的{ていきてき}にそういうのを聞{き}いて回{まわ}ってるんだって。
+= Yangın gibi bir afet ol-duğ-u-nda sakin-ler-in sağ salim ol-up ol-ma-dığ-ı-nı kontrol et-mek gerek-tiğ-i için düzenli ola-rak böyle şey-ler-i sor-arak dolaş-ıyor-lar-mış.
++ 火事|かじ|yangın
++ 何|なに|bir şey
++ 災害|さいがい|afet
++ 住民|じゅうみん|sakin, oturan
++ 無事|ぶじ|sağ salim
++ 確認|かくにん|kontrol
++ 必要|ひつよう|gerek
++ 定期的|ていきてき|düzenli
++ 聞く|きく|sormak|聞い
++ 回る|まわる|dolaşmak|回っ
+// 2G1
+4 登山{とざん}には不思議{ふしぎ}な魅力{みりょく}がある。
+= Dağcılığ-ın tuhaf bir cazibe-si var.
++ 登山|とざん|dağcılık
++ 不思議|ふしぎ|tuhaf, gizemli
++ 魅力|みりょく|cazibe
+// 2R1
+5 いつも「野田{のだ}コーヒー」をご愛飲{あいいん}くださいまして、ありがとうございます。
+= "Noda Kahve"-yi her zaman sev-erek iç-tiğ-iniz için teşekkür ed-er-iz.
++ 野田|のだ|Noda (soyadı)
++ 愛飲|あいいん|severek içme
+// 2S
+6 この間{あいだ}出{だ}してもらったスピーチコンテストの原稿{げんこう}だけどね。
+= Geçen-ler-de ver-diğ-in hitabet yarışma-sı metn-i hakkı-nda.
++ この間|このあいだ|geçenlerde|この間
++ 出す|だす|teslim etmek|出し
++ 原稿|げんこう|metin, müsvedde

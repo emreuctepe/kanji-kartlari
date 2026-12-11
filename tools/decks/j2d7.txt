@@ -1,0 +1,172 @@
+@ j2d7 N2 · 7
+// 2R1
+1 しかし、どうしても早{はや}く読{よ}みたければ自分{じぶん}で買{か}えばいいのだから、図書館{としょかん}がそのために多{おお}くの予算{よさん}を使{つか}う必要{ひつよう}はない。
+= Ama ne olursa olsun erken oku-mak isti-yor-sa kendi-si al-sın, kütüphane-nin bu-nun için çok bütçe harca-ma-sı-na gerek yok.
++ 早い|はやい|erken|早く
++ 読む|よむ|okumak|読み
++ 自分|じぶん|kendi
++ 買う|かう|satın almak|買え
++ 図書館|としょかん|kütüphane
++ 多く|おおく|çok
++ 予算|よさん|bütçe
++ 使う|つかう|kullanmak, harcamak
++ 必要|ひつよう|gerek
+// 2S
+2 犬{いぬ}って家族{かぞく}と一緒{いっしょ}なのよ。一度{いちど}飼{か}ったら、途中{とちゅう}でやめるわけにはいかないのよ。
+= Köpek aile-den biri gibi-dir. Bir kez besle-r-se-n yarı-da bırak-a-maz-sın.
++ 犬|いぬ|köpek
++ 家族|かぞく|aile
++ 一緒|いっしょ|birlikte, aynı
++ 一度|いちど|bir kez
++ 飼う|かう|(hayvan) beslemek|飼っ
++ 途中|とちゅう|yarı yol
+// 2R1
+3 流行{りゅうこう}の本{ほん}を早{はや}く読{よ}みたいという利用者{りようしゃ}の希望{きぼう}に応{こた}えようとする図書館{としょかん}の気持{きも}ちは理解{りかい}できる。
+= Moda ol-an kitab-ı erken oku-mak iste-yen kullanıcı-lar-ın istek-ler-i-ne karşılık ver-me-ye çalış-an kütüphane-nin niyet-i anlaşıl-abil-ir.
++ 流行|りゅうこう|moda, popülerlik
++ 本|ほん|kitap
++ 利用者|りようしゃ|kullanıcı
++ 希望|きぼう|istek, umut
++ 応える|こたえる|karşılık vermek|応えよ
++ 気持ち|きもち|duygu, niyet
++ 理解|りかい|anlama
+// 2S1
+4 駅前{えきまえ}の大通{おおどお}りで、歩道{ほどう}に自転車{じてんしゃ}が多{おお}く止{と}められていて、歩{ある}きにくいと苦情{くじょう}が寄{よ}せられています。
+= İstasyon ön-ü-ndeki ana cadde-de kaldırım-a çok bisiklet park edil-diğ-i için yürü-mek zor diye şikâyet-ler gel-iyor.
++ 駅前|えきまえ|istasyon önü
++ 大通り|おおどおり|ana cadde
++ 歩道|ほどう|kaldırım
++ 自転車|じてんしゃ|bisiklet
++ 止める|とめる|durdurmak, park etmek|止め
++ 歩く|あるく|yürümek|歩き
++ 苦情|くじょう|şikâyet
++ 寄せる|よせる|iletmek, göndermek|寄せ
+// 2V
+5 宿題{しゅくだい}のレポートはだいたい終{お}わった。
+= Ödev rapor-u aşağı yukarı bit-ti.
++ 宿題|しゅくだい|ödev
++ 終わる|おわる|bitmek|終わっ
+// 2R
+6 今日{こんにち}、多{おお}くの国々{くにぐに}で、地球{ちきゅう}環境{かんきょう}に配慮{はいりょ}した車{くるま}が求{もと}められている。
+= Günümüz-de bir çok ülke-de küresel çevre-yi gözet-en araba-lar isten-iyor.
++ 今日|こんにち|günümüz
++ 国々|くにぐに|ülkeler
++ 地球|ちきゅう|Dünya (gezegen)
++ 環境|かんきょう|çevre
++ 配慮|はいりょ|özen, gözetme
++ 車|くるま|araba
++ 求める|もとめる|istemek|求め
+// 2S
+7 2時間{じかん}か。私{わたし}が半分{はんぶん}手伝{てつだ}ったら、時間{じかん}も半分{はんぶん}ね。じゃあ、二人{ふたり}で頑張{がんば}りましょうか。
+= 2 saat mi? Ben yarı-sı-na yardım ed-er-se-m süre de yarı-ya in-er. O zaman iki-miz birlikte gayret ed-elim mi?
++ 時間|じかん|saat, zaman
++ 私|わたし|ben
++ 半分|はんぶん|yarı
++ 手伝う|てつだう|yardım etmek|手伝っ
++ 二人|ふたり|iki kişi
++ 頑張る|がんばる|gayret etmek|頑張り
+// 2S1
+8 大学{だいがく}の本来{ほんらい}の使命{しめい}が見失{みうしな}われてしまうことに、私{わたし}は大変{たいへん}危機感{ききかん}をもっています。
+= Üniversite-nin asıl misyon-u-nun göz-den kaybol-ma-sı konu-su-nda büyük bir kriz duygu-su taşı-yor-um.
++ 大学|だいがく|üniversite
++ 本来|ほんらい|asıl, esas
++ 使命|しめい|misyon, görev
++ 見失う|みうしなう|gözden kaybetmek|見失わ
++ 大変|たいへん|çok, büyük
++ 危機感|ききかん|kriz duygusu
+// 2R
+9 また、電気{でんき}自動車{じどうしゃ}は構造{こうぞう}が複雑{ふくざつ}ではないため、一人用{ひとりよう}または二人用{ふたりよう}の小型{こがた}のものならば、個人{こじん}で製造{せいぞう}できる可能性{かのうせい}もあるそうだ。
+= Ayrıca elektrikli otomobil-in yapı-sı karmaşık ol-ma-dığ-ı için tek ya da iki kişi-lik küçük model-ler-i birey-ler-in kendi-ler-i-nin üret-ebil-me ihtimal-i de var-mış.
++ 電気|でんき|elektrik
++ 自動車|じどうしゃ|otomobil
++ 構造|こうぞう|yapı
++ 複雑|ふくざつ|karmaşık
++ 一人用|ひとりよう|tek kişilik
++ 二人用|ふたりよう|iki kişilik
++ 小型|こがた|küçük boy
++ 個人|こじん|birey
++ 製造|せいぞう|üretim
++ 可能性|かのうせい|ihtimal
+// 2S
+10 田中{たなか}先生{せんせい}の出版{しゅっぱん}記念{きねん}パーティーの会場{かいじょう}、レストランはやめてホテルに変更{へんこう}したんだって？
+= Tanaka Hoca-nın kitap yayın-ı kutlama parti-si-nin mekân-ı-nı restoran-dan vazgeç-ip otel-e değiştir-miş-siniz, öyle mi?
++ 田中|たなか|Tanaka (soyadı)
++ 先生|せんせい|öğretmen, hoca
++ 出版|しゅっぱん|yayın
++ 記念|きねん|anma, kutlama
++ 会場|かいじょう|mekân, salon
++ 変更|へんこう|değişiklik
+// 2S1
+11 疲{つか}れてるときなんかにこれやると、すっきりして体{からだ}がリラックスするとも言{い}ってたな。
+= Yorgun ol-duğ-un zaman bun-u yap-ar-sa-n ferahla-yıp vücud-un gevşe-diğ-i-ni de söylü-yor-du.
++ 疲れる|つかれる|yorulmak|疲れ
++ 体|からだ|vücut
++ 言う|いう|söylemek|言っ
+// 2S1
+12 そこをしっかりやってこそ、さまざまな応用{おうよう}、科学{かがく}の発展{はってん}へと繋{つな}がっていくんです。
+= Ancak o-nu sağlam yap-ar-sa-k çeşitli uygulama-lar-a, bilim-in gelişme-si-ne bağlan-ır.
++ 応用|おうよう|uygulama
++ 科学|かがく|bilim
++ 発展|はってん|gelişme
++ 繋がる|つながる|bağlanmak, yol açmak|繋がっ
+// 2S1
+13 「このアパート、この間取{まど}りと設備{せつび}でこの家賃{やちん}。言{い}うことなしだね。」「こんないい条件{じょうけん}ほかにないよね。」
+= "Bu daire, bu oda düzen-i ve donanım-la bu kira. Söyle-ye-cek söz yok." "Böyle iyi bir koşul başka yok-tur."
++ 間取り|まどり|oda düzeni, plan
++ 設備|せつび|donanım
++ 家賃|やちん|kira
++ 条件|じょうけん|koşul
+// 2S1
+14 赤{あか}ちゃんがまだ言葉{ことば}が分{わ}からないうちは、ストーリーを理解{りかい}できないから絵本{えほん}は無理{むり}だと思{おも}う方{かた}も多{おお}いかもしれません。
+= Bebek daha dil-i anla-ma-dığ-ı süre-ce hikâye-yi kavra-ya-ma-yacağ-ı için resim-li kitap-ın ol-maz ol-duğ-u-nu düşün-en-ler çok ol-abil-ir.
++ 赤ちゃん|あかちゃん|bebek
++ 言葉|ことば|dil, söz
++ 分かる|わかる|anlamak|分から
++ 絵本|えほん|resimli çocuk kitabı
++ 無理|むり|olmaz, imkânsız
++ 思う|おもう|düşünmek
++ 方|かた|kişi (kibar)
++ 多い|おおい|çok
+// 2V1
+15 わが社{しゃ}の商品{しょうひん}はここで製造{せいぞう}されている。
+= Şirket-imiz-in ürün-ler-i bura-da üret-il-iyor.
++ 社|しゃ|şirket
++ 商品|しょうひん|ürün
+// 2G1
+16 作文{さくぶん}が得意{とくい}な友達{ともだち}に「どうやったらうまくなれるの？」と聞{き}いたら、「たくさん書{か}けばそのうちうまくなるよ。」と言{い}われた。
+= Kompozisyon-da iyi ol-an arkadaş-ım-a "Nasıl iyi ol-abil-ir-im?" diye sor-du-ğ-um-da "Çok yaz-ar-sa-n zamanla iyi ol-ur-sun." de-di.
++ 作文|さくぶん|kompozisyon
++ 得意|とくい|iyi olduğu, usta
++ 友達|ともだち|arkadaş
++ 聞く|きく|sormak|聞い
++ 書く|かく|yazmak|書け
+// 2G
+17 彼女{かのじょ}の絵{え}は、国内{こくない}よりむしろ海外{かいがい}での評価{ひょうか}が高{たか}い。
+= O-nun resim-ler-i yurt için-den çok yurt dışı-nda yüksek değer gör-üyor.
++ 彼女|かのじょ|o (kadın)
++ 絵|え|resim
++ 国内|こくない|yurt içi
++ 海外|かいがい|yurt dışı
++ 評価|ひょうか|değerlendirme
++ 高い|たかい|yüksek
+// 2S
+18 あのう、電子{でんし}辞書{じしょ}を探{さが}してるんですけど。なるべく安{やす}いもので。
+= Şey, elektronik sözlük arı-yor-um. Mümkün ol-duğ-u-nca ucuz bir şey.
++ 電子|でんし|elektronik
++ 辞書|じしょ|sözlük
++ 探す|さがす|aramak|探し
++ 安い|やすい|ucuz
+// 2S1
+19 そう思{おも}うでしょ？ところが脳{のう}は活発{かっぱつ}に働{はたら}いてるんだって。
+= Öyle düşün-ür-sün değil mi? Oysa beyin canlı bir şekil-de çalış-ıyor-muş.
++ 脳|のう|beyin
++ 活発|かっぱつ|canlı, aktif
++ 働く|はたらく|çalışmak|働い
+// 2V1
+20 銀行{ぎんこう}に行{い}って、お札{さつ}を硬貨{こうか}に替{か}えた。
+= Banka-ya gid-ip kâğıt para-yı bozuk para-ya çevir-di-m.
++ 銀行|ぎんこう|banka
++ 行く|いく|gitmek|行っ
++ 札|さつ|kâğıt para
++ 硬貨|こうか|madenî para
++ 替える|かえる|değiştirmek, bozdurmak|替え

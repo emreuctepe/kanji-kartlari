@@ -1,0 +1,188 @@
+@ j2d9 N2 · 9
+// 2R1
+1 税金{ぜいきん}で運営{うんえい}されている公立{こうりつ}図書館{としょかん}の存在{そんざい}意義{いぎ}は、学問的{がくもんてき}に価値{かち}のある本{ほん}や手{て}に入{はい}りにくい本{ほん}など、さまざまな種類{しゅるい}の本{ほん}を一冊{いっさつ}でも多{おお}くそろえていることだ。
+= Vergi-yle işlet-il-en kamu kütüphane-ler-i-nin var-oluş anlam-ı, bilimsel değer-i ol-an kitap-lar ya da bul-un-ma-sı zor kitap-lar gibi çeşitli tür-de kitab-ı bir tane bile fazla bulundur-mak-tır.
++ 税金|ぜいきん|vergi
++ 運営|うんえい|işletme, yönetme
++ 公立|こうりつ|kamu, devlete ait
++ 図書館|としょかん|kütüphane
++ 存在|そんざい|varlık
++ 意義|いぎ|anlam, önem
++ 学問的|がくもんてき|bilimsel, akademik
++ 価値|かち|değer
++ 本|ほん|kitap
++ 手に入る|てにはいる|ele geçmek, bulunmak|手に入り
++ 種類|しゅるい|tür
++ 一冊|いっさつ|bir cilt
++ 多い|おおい|çok|多く
+// 2V1
+2 この鉄{てつ}の棒{ぼう}はずっと家{いえ}の外{そと}に置{お}いてあったので、さびて茶色{ちゃいろ}くなっている。
+= Bu demir çubuk hep ev-in dışı-nda dur-duğ-u için paslan-ıp kahverengi ol-muş.
++ 鉄|てつ|demir
++ 棒|ぼう|çubuk
++ 家|いえ|ev
++ 外|そと|dış
++ 置く|おく|koymak|置い
++ 茶色い|ちゃいろい|kahverengi|茶色く
+// 2S
+3 頭{あたま}は痛{いた}いし、吐{は}き気{け}はするし、風邪{かぜ}の症状{しょうじょう}一通{ひととお}り全部{ぜんぶ}やったって感{かん}じだったよ。
+= Baş-ım ağrı-dı, mide-m bulan-dı; soğuk algınlığ-ı-nın bütün belirti-ler-i-ni baştan sona yaşa-dı-m sanki.
++ 頭|あたま|baş
++ 痛い|いたい|ağrıyan
++ 吐き気|はきけ|mide bulantısı
++ 風邪|かぜ|soğuk algınlığı
++ 症状|しょうじょう|belirti
++ 一通り|ひととおり|baştan sona, hepsi
++ 全部|ぜんぶ|hepsi
++ 感じ|かんじ|his
+// 2G1
+4 結婚{けっこん}生活{せいかつ}を送{おく}るうえで何{なに}が大切{たいせつ}かといえば、相手{あいて}への思{おも}いやりの気持{きも}ちを持{も}つことだと思{おも}う。
+= Evlilik hayat-ı sür-er-ken ne önemli diye sor-ar-sa-nız, karşı taraf-a anlayış göster-mek-tir bence.
++ 結婚|けっこん|evlilik
++ 生活|せいかつ|hayat
++ 送る|おくる|sürmek, geçirmek
++ 何|なに|ne
++ 大切|たいせつ|önemli
++ 相手|あいて|karşı taraf, eş
++ 思いやり|おもいやり|anlayış, şefkat
++ 気持ち|きもち|duygu
++ 持つ|もつ|sahip olmak
++ 思う|おもう|düşünmek|思う
+// 2S
+5 申{もう}し訳{わけ}ないけど、なるべく早{はや}くしてもらえるかな。
+= Kusura bakma ama mümkün ol-duğ-u-nca çabuk yap-abil-ir mi-sin?
++ 申し訳ない|もうしわけない|özür dilerim, kusura bakma
++ 早い|はやい|çabuk|早く
+// 2G1
+6 卒業{そつぎょう}論文{ろんぶん}がなかなか書{か}けなくて、一時{いちじ}はあきらめかけたが、何{なん}とか今日{きょう}無事{ぶじ}に提出{ていしゅつ}することができた。
+= Bitirme tez-i-ni bir türlü yaz-a-ma-yıp bir ara vazgeç-mek üzere-y-di-m ama bir şekil-de bugün sorunsuz teslim ed-ebil-di-m.
++ 卒業|そつぎょう|mezuniyet
++ 論文|ろんぶん|tez, makale
++ 書く|かく|yazmak|書け
++ 一時|いちじ|bir ara
++ 何とか|なんとか|bir şekilde|何とか
++ 今日|きょう|bugün
++ 無事|ぶじ|sorunsuz, sağ salim
++ 提出|ていしゅつ|teslim
+// 2S
+7 佐藤{さとう}君{くん}、今朝{けさ}お願{ねが}いした入力{にゅうりょく}の仕事{しごと}、終{お}わった？
+= Satō-kun, bu sabah rica et-tiğ-im veri giriş-i iş-i bit-ti mi?
++ 佐藤|さとう|Satō (soyadı)
++ 君|くん|-kun (hitap)
++ 今朝|けさ|bu sabah
++ 願う|ねがう|rica etmek|願い
++ 入力|にゅうりょく|veri girişi
++ 仕事|しごと|iş
++ 終わる|おわる|bitmek|終わっ
+// 2S1
+8 先月{せんげつ}、20歳代{さいだい}から50歳代{さいだい}の働{はたら}く女性{じょせい}を対象{たいしょう}に「ストレスと香{かお}り」に関{かん}するアンケート調査{ちょうさ}を行{おこな}いました。
+= Geçen ay 20'li yaş-lar-dan 50'li yaş-lar-a kadar çalış-an kadın-lar-a "stres ve koku" konu-lu anket yap-tı-k.
++ 先月|せんげつ|geçen ay
++ 歳代|さいだい|...'lı yaşlar
++ 働く|はたらく|çalışmak
++ 女性|じょせい|kadın
++ 対象|たいしょう|hedef, kapsam
++ 香り|かおり|koku
++ 関する|かんする|ile ilgili
++ 調査|ちょうさ|araştırma, anket
++ 行う|おこなう|yapmak|行い
+// 2S1
+9 初{はじ}めは色{いろ}や形{かたち}や音{おと}のリズムが面白{おもしろ}いものなら、興味{きょうみ}を持{も}つはずです。
+= Başta renk, şekil ya da ses ritm-i ilginç ol-an şey-ler-e ilgi duy-ar-lar.
++ 初め|はじめ|baş, başlangıç
++ 色|いろ|renk
++ 形|かたち|şekil
++ 音|おと|ses
++ 面白い|おもしろい|ilginç
++ 興味|きょうみ|ilgi
+// 2S
+10 まあ、みかん。大好{だいす}きだからうれしいわ。最近{さいきん}高{たか}いのよ。
+= Aa, mandalina. Çok sev-diğ-im için sevin-di-m. Son-lar-da pahalı.
++ 大好き|だいすき|çok sevilen
++ 最近|さいきん|son zamanlarda
++ 高い|たかい|pahalı
+// 2S1
+11 買{か}い物{もの}をするときは店{みせ}に行{い}って、自分{じぶん}の目{め}で確{たし}かめてからしか買{か}わないと言{い}っていた人{ひと}も、最近{さいきん}この方法{ほうほう}を利用{りよう}するようになってきたそうです。
+= Alışveriş yap-ar-ken dükkân-a gid-ip kendi göz-üyle gör-me-den al-ma-dığ-ı-nı söyle-yen-ler de son zaman-lar-da bu yöntem-i kullan-ma-ya başla-mış.
++ 買い物|かいもの|alışveriş
++ 店|みせ|dükkân
++ 行く|いく|gitmek|行っ
++ 自分|じぶん|kendi
++ 目|め|göz
++ 確かめる|たしかめる|kontrol etmek|確かめ
++ 買う|かう|satın almak|買わ
++ 言う|いう|söylemek|言っ
++ 人|ひと|insan, kişi
++ 方法|ほうほう|yöntem
++ 利用|りよう|kullanma
+// 2S
+12 でも、そこは、仮{かり}に空{あ}いているテーブルがあっても、もうだれかいるところに案内{あんない}されるんだ。
+= Ama ora-da boş masa ol-sa bile zaten biri-nin otur-duğ-u yer-e götür-ül-üyor-sun.
++ 仮に|かりに|diyelim ki, olsa bile|仮に
++ 空く|あく|boşalmak|空い
++ 案内|あんない|yol gösterme, götürme
+// 2G1
+13 しかし、それでは世界{せかい}90数{すう}か国{こく}から来日{らいにち}する選手{せんしゅ}たちに理解{りかい}してもらえない。
+= Ama bu şekil-de dünya-nın 90 küsur ülke-si-nden Japonya'ya gel-en sporcu-lar anla-ya-maz.
++ 世界|せかい|dünya
++ 数|すう|küsur, birkaç
++ 国|こく|ülke (sayaç)
++ 来日|らいにち|Japonya'ya gelme
++ 選手|せんしゅ|sporcu
++ 理解|りかい|anlama
+// 2S
+14 2番目{ばんめ}は、世界{せかい}の民俗{みんぞく}音楽{おんがく}をその地域{ちいき}の太鼓{たいこ}で力強{ちからづよ}く演奏{えんそう}したもので、聴{き}いていると力{ちから}がわいてきます。
+= İkinci-si dünya-nın halk müziğ-i-ni o bölge-nin davul-lar-ıyla güçlü-ce çal-an bir şey; dinle-dikçe insan-ın için-de güç doğ-uyor.
++ 番目|ばんめ|-inci (sıra)
++ 民俗|みんぞく|halk (folklor)
++ 音楽|おんがく|müzik
++ 地域|ちいき|bölge
++ 太鼓|たいこ|davul
++ 力強い|ちからづよい|güçlü|力強く
++ 演奏|えんそう|çalma, icra
++ 聴く|きく|dinlemek|聴い
++ 力|ちから|güç|力が
+// 2S1
+15 森{もり}さん、さっきからずっとぼんやりして、何{なに}か考{かんが}え事{ごと}？
+= Mori-san, demin-den beri dalgın-sın, bir şey mi düşün-üyor-sun?
++ 森|もり|Mori (soyadı); orman
++ 考え事|かんがえごと|düşünce, dert
+// 2S
+16 「ねえ、映画{えいが}が始{はじ}まるまで、どっかで時間{じかん}つぶさない？」「じゃあ、コーヒーでも飲{の}みに行{い}こうか。」
+= "Baksana, film başla-yana kadar bir yer-de vakit geçir-me-y-elim mi?" "O zaman bir kahve iç-me-ye gid-elim mi?"
++ 映画|えいが|film
++ 始まる|はじまる|başlamak
++ 時間|じかん|zaman
++ 飲む|のむ|içmek|飲み
++ 行く|いく|gitmek|行こ
+// 2G
+17 面倒{めんどう}だが、やはりこの仕事{しごと}は断{ことわ}れない。引{ひ}き受{う}けるしかあるまい。
+= Zahmetli ama yine de bu iş-i redded-e-mem. Üstlen-mek-ten başka çare yok herhalde.
++ 面倒|めんどう|zahmetli
++ 断る|ことわる|reddetmek|断れ
++ 引き受ける|ひきうける|üstlenmek|引き受ける
+// 2S1
+18 私{わたし}、リンさんに伝{つた}えておきます。同{おな}じ寮{りょう}ですから。
+= Ben Lin-san'a ilet-ir-im. Aynı yurt-ta kal-ıyor-uz.
++ 私|わたし|ben
++ 伝える|つたえる|iletmek|伝え
++ 同じ|おなじ|aynı
++ 寮|りょう|yurt
+// 2S1
+19 時給{じきゅう}はできたら900円{えん}以上{いじょう}で、週{しゅう}三日{みっか}までで探{さが}してるんですけど。
+= Saat-lik ücret-i mümkün-se 900 yen üstü, hafta-da en fazla üç gün-lük iş arı-yor-um.
++ 時給|じきゅう|saatlik ücret
++ 円|えん|yen
++ 以上|いじょう|-den fazla
++ 週|しゅう|hafta
++ 三日|みっか|üç gün
++ 探す|さがす|aramak|探し
+// 2R
+20 このような傾向{けいこう}が続{つづ}けば、個人{こじん}で車{くるま}を持{も}つ必要性{ひつようせい}は薄{うす}れてくるだろう。
+= Bu eğilim sür-er-se birey ola-rak araba sahibi ol-ma gereğ-i azal-acak-tır.
++ 傾向|けいこう|eğilim
++ 続く|つづく|sürmek|続け
++ 個人|こじん|birey
++ 車|くるま|araba
++ 必要性|ひつようせい|gereklilik
++ 薄れる|うすれる|azalmak, zayıflamak|薄れ

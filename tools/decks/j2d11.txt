@@ -1,0 +1,177 @@
+@ j2d11 N2 · 11
+// 2S
+1 「土曜日{どようび}のハイキング、来{く}ればよかったのに。」「次{つぎ}の機会{きかい}には、ぜひ。」
+= "Cumartesi-ki yürüyüş-e gel-se-ydi-n keşke." "Bir dahaki sefer-e mutlaka."
++ 土曜日|どようび|cumartesi
++ 来る|くる|gelmek|来れ
++ 次|つぎ|sonraki
++ 機会|きかい|fırsat
+// 2R1
+2 公立{こうりつ}の図書館{としょかん}は、多{おお}くの人々{ひとびと}に読書{どくしょ}のきっかけを与{あた}え、本{ほん}を読{よ}む楽{たの}しさや喜{よろこ}びを感{かん}じてもらうようにする役割{やくわり}を持{も}っている。
+= Kamu kütüphane-ler-i-nin, birçok insan-a okuma-ya başla-ma vesile-si ver-ip kitap oku-ma-nın zevk-i-ni ve sevinc-i-ni hisset-tir-me gibi bir görev-i var.
++ 公立|こうりつ|kamu
++ 図書館|としょかん|kütüphane
++ 多く|おおく|çok
++ 人々|ひとびと|insanlar
++ 読書|どくしょ|kitap okuma
++ 与える|あたえる|vermek|与え
++ 本|ほん|kitap
++ 読む|よむ|okumak
++ 楽しさ|たのしさ|zevk, eğlence
++ 喜び|よろこび|sevinç
++ 感じる|かんじる|hissetmek|感じ
++ 役割|やくわり|rol, görev
++ 持つ|もつ|sahip olmak|持っ
+// 2S1
+3 「今週{こんしゅう}は仕事{しごと}のスケジュールがぎっしりで、嫌{いや}になっちゃうよ。」「忙{いそが}しそうだけど、無理{むり}しないようにね。」
+= "Bu hafta iş program-ı tıka basa dolu, bık-tı-m." "Meşgul görün-üyor-sun ama kendi-n-i fazla zorla-ma."
++ 今週|こんしゅう|bu hafta
++ 仕事|しごと|iş
++ 嫌|いや|hoş olmayan, bıkkın
++ 忙しい|いそがしい|meşgul|忙し
++ 無理|むり|zorlama, aşırılık
+// 2S
+4 普通{ふつう}なら空{あ}いてるテーブルに案内{あんない}されて一人{ひとり}で食{た}べるでしょ？
+= Normal-de boş bir masa-ya götür-ül-üp tek başı-na ye-r-sin, değil mi?
++ 普通|ふつう|normal
++ 空く|あく|boşalmak|空い
++ 案内|あんない|yol gösterme
++ 一人|ひとり|tek başına
++ 食べる|たべる|yemek
+// 2G1
+5 私{わたし}はスピーチが苦手{にがて}なのに、今度{こんど}友達{ともだち}の結婚{けっこん}パーティーでスピーチをすることになってしまって、困{こま}っている。
+= Konuşma yap-ma-yı hiç beceremem ama bu kez arkadaş-ım-ın düğün parti-si-nde konuşma yap-mak zorunda kal-dı-m, zor durum-da-y-ım.
++ 私|わたし|ben
++ 苦手|にがて|beceremeyen
++ 今度|こんど|bu sefer
++ 友達|ともだち|arkadaş
++ 結婚|けっこん|evlilik
++ 困る|こまる|zor durumda kalmak|困っ
+// 2S
+6 このお店{みせ}の野菜{やさい}は味{あじ}が濃{こ}いんですよ。
+= Bu dükkân-ın sebze-ler-i-nin tad-ı yoğun.
++ 店|みせ|dükkân
++ 野菜|やさい|sebze
++ 味|あじ|tat
++ 濃い|こい|yoğun, koyu
+// 2S
+7 例{たと}えば、パソコンを使{つか}う時間{じかん}を決{き}めるとか、暗{くら}いところで画面{がめん}を見{み}ないなど、普段{ふだん}から気{き}をつけることが大切{たいせつ}です。
+= Örneğin bilgisayar kullan-ma süre-si-ni belirle-mek, karanlık yer-de ekran-a bak-ma-mak gibi, gündelik hayat-ta dikkat et-mek önemli-dir.
++ 例えば|たとえば|örneğin|例えば
++ 使う|つかう|kullanmak
++ 時間|じかん|süre
++ 決める|きめる|belirlemek
++ 暗い|くらい|karanlık
++ 画面|がめん|ekran
++ 見る|みる|bakmak|見
++ 普段|ふだん|her zaman, gündelik
++ 気をつける|きをつける|dikkat etmek
++ 大切|たいせつ|önemli
+// 2S1
+8 それはもういいの、仲直{なかなお}りしたから。それより、見{み}てよ、この前髪{まえがみ}。
+= O mesele kapan-dı, barış-tı-k. Asıl şu-na bak, bu perçem.
++ 仲直り|なかなおり|barışma
++ 前髪|まえがみ|perçem, kâkül
+// 2R
+9 料金{りょうきん}には、荷物{にもつ}の日本{にほん}でのお引{ひ}き取{と}り、輸出入{ゆしゅつにゅう}税関{ぜいかん}手続{てつづ}き、海外{かいがい}でのお届{とど}け費用{ひよう}を含{ふく}みます。
+= Ücret-e eşya-nın Japonya'da teslim alın-ma-sı, ihracat-ithalat gümrük işlem-ler-i ve yurt dışı-nda teslim masraf-lar-ı dahil-dir.
++ 料金|りょうきん|ücret
++ 荷物|にもつ|eşya, bagaj
++ 日本|にほん|Japonya
++ 引き取り|ひきとり|teslim alma
++ 輸出入|ゆしゅつにゅう|ihracat ve ithalat
++ 税関|ぜいかん|gümrük
++ 手続き|てつづき|işlem, prosedür
++ 海外|かいがい|yurt dışı
++ 届け|とどけ|teslim
++ 費用|ひよう|masraf
++ 含む|ふくむ|içermek|含み
+// 2S
+10 あの、この仕事{しごと}、明日{あした}の朝{あさ}までに終{お}わらせればいいんですよね？
+= Şey, bu iş-i yarın sabah-a kadar bitir-me-m yeterli, değil mi?
++ 明日|あした|yarın
++ 朝|あさ|sabah
++ 終わる|おわる|bitmek|終わら
+// 2S
+11 でも、専門的{せんもんてき}な本{ほん}を読{よ}んだりして、トレーニング方法{ほうほう}を客観的{きゃっかんてき}に見直{みなお}すこともできて、それなりに充実{じゅうじつ}していました。
+= Ama uzmanlık kitap-lar-ı oku-yup antrenman yöntem-ler-im-i nesnel ola-rak göz-den geçir-me fırsat-ı da bul-du-m; kendi-nce dolu dolu geç-ti.
++ 専門的|せんもんてき|uzmanlık, profesyonel
++ 方法|ほうほう|yöntem
++ 客観的|きゃっかんてき|nesnel
++ 見直す|みなおす|gözden geçirmek
++ 充実|じゅうじつ|dolu dolu olma, doyurucu
+// 2V1
+12 ここでは高水準{こうすいじゅん}の医療{いりょう}が受{う}けられる。
+= Bura-da yüksek düzey-de sağlık hizmet-i al-ın-abil-ir.
++ 高水準|こうすいじゅん|yüksek düzey
++ 医療|いりょう|tıbbi bakım
++ 受ける|うける|almak|受け
+// 2S1
+13 朝{あさ}とか人通{ひとどお}りが多{おお}いときに、歩道{ほどう}に置{お}いてあると邪魔{じゃま}なんだよね。
+= Sabah gibi insan trafiğ-i yoğun ol-duğ-u zaman kaldırım-da dur-ur-sa engel ol-uyor.
++ 人通り|ひとどおり|yaya trafiği
++ 多い|おおい|çok
++ 歩道|ほどう|kaldırım
++ 置く|おく|koymak|置い
++ 邪魔|じゃま|engel
+// 2G
+14 「窓{まど}の外{そと}の風景{ふうけい}をながめていると旅{たび}の気分{きぶん}が味{あじ}わえるし、車{くるま}と違{ちが}って座{すわ}っているだけで目的地{もくてきち}に着{つ}けるのがいい」。
+= "Pencere-den dışarı-daki manzara-yı seyred-er-ken yolculuk havası-nı tad-abil-iyor-sun, araba-nın aksi-ne sadece otur-arak varış yer-i-ne ulaş-abil-mek de güzel."
++ 窓|まど|pencere
++ 外|そと|dış
++ 風景|ふうけい|manzara
++ 旅|たび|yolculuk
++ 気分|きぶん|ruh hâli, hava
++ 味わう|あじわう|tadını çıkarmak|味わえ
++ 車|くるま|araba
++ 違う|ちがう|farklı olmak|違っ
++ 座る|すわる|oturmak|座っ
++ 目的地|もくてきち|varış yeri
++ 着く|つく|varmak|着け
+// 2G1
+15 それは、あらゆる人{ひと}にわかりやすくという思{おも}いが世界{せかい}に届{とど}いた結果{けっか}に違{ちが}いない。
+= Bu, "herkes için anlaşılır ol-sun" düşünce-si-nin dünya-ya ulaş-ma-sı-nın sonuc-u ol-sa gerek.
++ 人|ひと|insan, kişi
++ 思い|おもい|düşünce, duygu
++ 世界|せかい|dünya
++ 届く|とどく|ulaşmak|届い
++ 結果|けっか|sonuç
++ 違いない|ちがいない|kesin, olsa gerek|違いない
+// 2V
+16 彼{かれ}は医学界{いがくかい}ではかなり知{し}られた存在{そんざい}だ。
+= O, tıp dünya-sı-nda epey tanın-an biri.
++ 彼|かれ|o (erkek)
++ 医学界|いがくかい|tıp dünyası
++ 知る|しる|bilmek|知ら
++ 存在|そんざい|varlık, kişi
+// 2R
+17 チャンさんは来月{らいげつ}帰国{きこく}する際{さい}に、A社{しゃ}を利用{りよう}して引越{ひっこし}をする予定{よてい}である。
+= Chan-san gelecek ay ülke-si-ne dön-er-ken A şirket-i-ni kullan-arak taşın-ma-yı planlı-yor.
++ 来月|らいげつ|gelecek ay
++ 帰国|きこく|ülkeye dönüş
++ 際|さい|-dığında, sırasında
++ 社|しゃ|şirket
++ 利用|りよう|kullanma
++ 引越|ひっこし|taşınma
++ 予定|よてい|plan
+// 2R1
+18 ユンさんは、来週{らいしゅう}ミハマホテルのビュッフェに行{い}きたいと考{かんが}えている。
+= Yun-san gelecek hafta Mihama Otel-i-nin açık büfe-si-ne git-mek isti-yor.
++ 来週|らいしゅう|gelecek hafta
++ 行く|いく|gitmek|行き
++ 考える|かんがえる|düşünmek|考え
+// 2S1
+19 先月{せんげつ}までは店{みせ}の工事{こうじ}が随分{ずいぶん}遅{おく}れてて心配{しんぱい}したんだけど、そっちは何{なん}とか間{ま}に合{あ}ったのに。
+= Geçen ay-a kadar dükkân-ın inşaat-ı epey gecik-iyor-du, endişe-len-miş-ti-m; o taraf bir şekil-de yetiş-ti ama.
++ 先月|せんげつ|geçen ay
++ 工事|こうじ|inşaat
++ 随分|ずいぶん|epey
++ 遅れる|おくれる|gecikmek|遅れ
++ 心配|しんぱい|endişe
++ 何とか|なんとか|bir şekilde|何とか
++ 間に合う|まにあう|yetişmek|間に合っ
+// 2S1
+20 まあ、また、思{おも}い切{き}って短{みじか}くしたわね。
+= Aa, yine cesur-ca kısa kes-tir-miş-sin.
++ 思い切る|おもいきる|cesaret etmek, gözü kara yapmak|思い切っ
++ 短い|みじかい|kısa|短く

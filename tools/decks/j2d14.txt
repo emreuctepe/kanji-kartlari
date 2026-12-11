@@ -1,0 +1,160 @@
+@ j2d14 N2 · 14
+// 2S1
+1 「キムさん、レポート、チェックしたよ。ここの数字{すうじ}さえ直{なお}せば、問題{もんだい}ないよ。」「すぐに、訂正{ていせい}します。」
+= "Kim-san, rapor-u kontrol et-ti-m. Sadece bura-daki rakam-lar-ı düzelt-ir-se-n sorun yok." "Hemen düzelt-iyor-um."
++ 数字|すうじ|rakam, sayı
++ 直す|なおす|düzeltmek|直せ
++ 問題|もんだい|sorun
++ 訂正|ていせい|düzeltme
+// 2S
+2 この前{まえ}の続{つづ}きから、ということでよろしいでしょうか。
+= Geçen sefer-ki-nin devam-ı-ndan başla-sa-k ol-ur mu?
++ 前|まえ|önce, geçen
++ 続き|つづき|devam
+// 2S
+3 そんなに遅{おそ}くなることはないと思{おも}うけど、何{なに}かあったら携帯{けいたい}のほうに連絡{れんらく}して。
+= O kadar gecik-eceğ-im-i san-mı-yor-um ama bir şey ol-ur-sa cep telefon-um-a haber ver.
++ 遅い|おそい|geç|遅く
++ 思う|おもう|düşünmek
++ 何|なに|ne
++ 携帯|けいたい|cep telefonu
++ 連絡|れんらく|haber verme, iletişim
+// 2R1
+4 コーヒー豆{まめ}を定期{ていき}購入{こうにゅう}されているお客様{きゃくさま}に、お得{とく}な割引{わりびき}フェアについてご案内{あんない}いたします。
+= Kahve çekirdeğ-i-ni düzenli satın al-an müşteri-ler-imiz-e avantajlı indirim kampanya-sı hakkı-nda bilgi ver-iyor-uz.
++ 豆|まめ|fasulye, çekirdek
++ 定期|ていき|düzenli
++ 購入|こうにゅう|satın alma
++ お客様|おきゃくさま|müşteri (kibar)|客様
++ 得|とく|avantaj, kazanç
++ 割引|わりびき|indirim
++ 案内|あんない|bilgilendirme
+// 2S1
+5 一人暮{ひとりぐ}らしですか、一緒{いっしょ}に住{す}んでる家族{かぞく}はいますかって聞{き}かれて。何{なに}か疑{うたが}われてるのかなって。
+= Tek başı-na mı yaşı-yor-sun, birlikte otur-duğ-un aile-n var mı diye sor-ul-du. Bir şey-den şüphe-len-iyor-lar mı diye düşün-dü-m.
++ 一人暮らし|ひとりぐらし|yalnız yaşama
++ 一緒|いっしょ|birlikte
++ 住む|すむ|oturmak, yaşamak|住ん
++ 家族|かぞく|aile
++ 聞く|きく|sormak|聞か
++ 疑う|うたがう|şüphelenmek|疑わ
+// 2R1
+6 しかし、借{か}りたい本{ほん}がなかなか借{か}りられない図書館{としょかん}では利用者{りようしゃ}は満足{まんぞく}しないだろう。
+= Ama ödünç al-mak iste-diğ-in kitab-ı bir türlü al-a-ma-dığ-ın kütüphane-den kullanıcı-lar memnun kal-maz.
++ 借りる|かりる|ödünç almak|借り
++ 本|ほん|kitap
++ 図書館|としょかん|kütüphane
++ 利用者|りようしゃ|kullanıcı
++ 満足|まんぞく|memnuniyet
+// 2S
+7 それに、久{ひさ}しぶりに家族{かぞく}ともゆったりした時間{じかん}を持{も}つことができましたしね。
+= Üstelik uzun zaman sonra aile-m-le de rahat bir zaman geçir-ebil-di-m.
++ 久しぶり|ひさしぶり|uzun zaman sonra
++ 時間|じかん|zaman
++ 持つ|もつ|sahip olmak
+// 2S1
+8 アウトドア用品{ようひん}の専門店{せんもんてん}が企画{きかく}してるキャンプの講座{こうざ}があるんだけど、お店{みせ}、紹介{しょうかい}しようか。
+= Açık hava malzeme-ler-i satan bir uzman dükkân-ın düzenle-diğ-i kamp kurs-u var, dükkân-ı tanıt-ayım mı?
++ 用品|ようひん|malzeme, eşya
++ 専門店|せんもんてん|uzman dükkân
++ 企画|きかく|düzenleme, plan
++ 講座|こうざ|kurs
++ 店|みせ|dükkân
++ 紹介|しょうかい|tanıtma
+// 2G
+9 今年{ことし}も卒業生{そつぎょうせい}を送{おく}り出{だ}した。次{つぎ}に会{あ}うときには、彼{かれ}らも立派{りっぱ}な大人{おとな}になっているだろう。
+= Bu yıl da mezun-lar-ı uğurla-dı-k. Bir dahaki karşılaş-ma-mız-da onlar da saygın yetişkin-ler ol-muş ol-acak-lar.
++ 今年|ことし|bu yıl
++ 卒業生|そつぎょうせい|mezun
++ 送り出す|おくりだす|uğurlamak|送り出し
++ 次|つぎ|sonraki
++ 会う|あう|karşılaşmak
++ 彼ら|かれら|onlar|彼ら
++ 立派|りっぱ|saygın, harika
++ 大人|おとな|yetişkin
+// 2S
+10 あのう、文法{ぶんぽう}、自信{じしん}なかったんですけど。
+= Şey, dil bilgisi-nden emin değil-di-m aslında.
++ 文法|ぶんぽう|dil bilgisi
++ 自信|じしん|özgüven, emin olma
+// 2S
+11 あそこ、特別{とくべつ}うまいってわけでもないよ。
+= Ora özellikle lezzetli de değil.
++ 特別|とくべつ|özellikle, özel
+// 2S
+12 あの、みかん、お好{す}きですか。たくさんもらったんで、よろしければ。
+= Şey, mandalina sever mi-siniz? Çok gel-di de, isterseniz.
++ 好き|すき|sevilen
+// 2V1
+13 開封{かいふう}しても、未使用{みしよう}の物{もの}は返品{へんぴん}可能{かのう}です。
+= Paket aç-ıl-mış ol-sa bile kullan-ıl-ma-mış ürün iade edil-ebil-ir.
++ 開封|かいふう|paketi açma
++ 未使用|みしよう|kullanılmamış
++ 物|もの|şey, eşya
++ 返品|へんぴん|iade
++ 可能|かのう|mümkün
+// 2V
+14 この仕事{しごと}には高{たか}い語学力{ごがくりょく}が要求{ようきゅう}される。
+= Bu iş-te yüksek dil yetkinliğ-i aran-ır.
++ 仕事|しごと|iş
++ 高い|たかい|yüksek
++ 語学力|ごがくりょく|dil becerisi
++ 要求|ようきゅう|talep, istek
+// 2S
+15 こういう野菜{やさい}らしい野菜{やさい}を孫{まご}にも食{た}べさせたいと思{おも}って、つい来{き}てしまうんです。
+= Böyle tam sebze gibi sebze-ler-i torun-um-a da yedir-mek isti-yor-um, o yüzden ister istemez gel-iyor-um.
++ 野菜|やさい|sebze
++ 孫|まご|torun
++ 食べる|たべる|yemek|食べ
++ 来る|くる|gelmek|来
+// 2S
+16 4歳{さい}未満{みまん}のお子様{こさま}でお席{せき}をご使用{しよう}にならない場合{ばあい}は、チケットは必要{ひつよう}ございません。
+= 4 yaş-ı-n altı-ndaki çocuk-lar koltuk kullan-ma-z-sa bilet gerek-mez.
++ 歳|さい|yaş
++ 未満|みまん|-den az, altı
++ お子様|おこさま|çocuk (kibar)|子様
++ 席|せき|koltuk
++ 使用|しよう|kullanım
++ 場合|ばあい|durum
++ 必要|ひつよう|gerekli
+// 2G
+17 山田{やまだ}監督{かんとく}の、「私{わたし}、山田{やまだ}は、50年{ねん}ぶりにふるさとに戻{もど}ってまいりました。」というあいさつに、会場{かいじょう}からは大{おお}きな拍手{はくしゅ}が起{お}こった。
+= Yönetmen Yamada'nın "Ben Yamada, 50 yıl sonra memleket-im-e geri dön-dü-m." selamla-ma-sı-na salon-dan büyük bir alkış yüksel-di.
++ 山田|やまだ|Yamada (soyadı)
++ 監督|かんとく|yönetmen, teknik direktör
++ 私|わたし|ben
++ 年|ねん|yıl
++ 戻る|もどる|geri dönmek|戻っ
++ 会場|かいじょう|salon, mekân
++ 大きな|おおきな|büyük
++ 拍手|はくしゅ|alkış
++ 起こる|おこる|olmak, kopmak|起こっ
+// 2G1
+18 競技{きょうぎ}を表{あらわ}すマークは、この東京{とうきょう}オリンピックで初{はじ}めて全面的{ぜんめんてき}に導入{どうにゅう}され、高{たか}い評価{ひょうか}を受{う}けた。
+= Spor dal-lar-ı-nı göster-en işaret-ler bu Tokyo Olimpiyat-lar-ı-nda ilk kez her alan-da kullanım-a sok-ul-du ve yüksek takdir gör-dü.
++ 競技|きょうぎ|spor dalı, yarışma
++ 表す|あらわす|göstermek
++ 東京|とうきょう|Tokyo
++ 初めて|はじめて|ilk kez|初めて
++ 全面的|ぜんめんてき|kapsamlı, her alanda
++ 導入|どうにゅう|uygulamaya koyma
++ 評価|ひょうか|değerlendirme, takdir
++ 受ける|うける|almak, görmek|受け
+// 2G1
+19 就職{しゅうしょく}したときに買{か}って以来{いらい}ずっと使{つか}っていたかばんがとうとう壊{こわ}れたので、買{か}い換{か}えることにした。
+= İş-e gir-diğ-im-de al-dığ-ım-dan beri hep kullan-dığ-ım çanta sonunda bozul-du, yeni-si-ni al-ma-ya karar ver-di-m.
++ 就職|しゅうしょく|işe girme
++ 買う|かう|satın almak|買っ
++ 以来|いらい|-den beri
++ 使う|つかう|kullanmak|使っ
++ 壊れる|こわれる|bozulmak|壊れ
++ 買い換える|かいかえる|yenisini almak|買い換える
+// 2G
+20 日本{にほん}では、これまでは「鉄{てつ}」といえば男性{だんせい}だと思{おも}われていたが、近年{きんねん}は女性{じょせい}のファンが急増{きゅうぞう}しているらしい。
+= Japonya'da şimdiye kadar "Tetsu" de-n-ince erkek akl-a gel-ir-di ama son yıl-lar-da kadın hayran-lar-ın hızla art-tığ-ı söylen-iyor.
++ 日本|にほん|Japonya
++ 鉄|てつ|demir
++ 男性|だんせい|erkek
++ 近年|きんねん|son yıllar
++ 女性|じょせい|kadın
++ 急増|きゅうぞう|hızlı artış

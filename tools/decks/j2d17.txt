@@ -1,0 +1,176 @@
+@ j2d17 N2 · 17
+// 2S1
+1 昨日{きのう}の練習{れんしゅう}だと、10分{ぷん}以内{いない}に収{おさ}まりそうになかったよね。
+= Dün-kü prova-ya bak-ıl-ır-sa 10 dakika için-de bit-ecek gibi değil-di, değil mi?
++ 昨日|きのう|dün
++ 練習|れんしゅう|alıştırma, prova
++ 分|ふん|dakika|分
++ 以内|いない|içinde
++ 収まる|おさまる|sığmak|収まり
+// 2S1
+2 和紙{わし}、伝統的{でんとうてき}な日本{にほん}の紙{かみ}ですね、その和紙{わし}の専門店{せんもんてん}に最近{さいきん}、行{い}ったんですけど、そこにきれいな折{お}り紙{がみ}の作品{さくひん}が飾{かざ}ってあったんですよ。
+= Washi, yani geleneksel Japon kâğıd-ı; son-lar-da o washi-nin uzman dükkân-ı-na git-ti-m, ora-da güzel origami eser-ler-i sergile-n-iyor-du.
++ 和紙|わし|Japon kâğıdı
++ 伝統的|でんとうてき|geleneksel
++ 日本|にほん|Japonya
++ 紙|かみ|kâğıt
++ 専門店|せんもんてん|uzman dükkân
++ 最近|さいきん|son zamanlarda
++ 行く|いく|gitmek|行っ
++ 折り紙|おりがみ|origami
++ 作品|さくひん|eser
++ 飾る|かざる|süslemek, sergilemek|飾っ
+// 2V1
+3 予定{よてい}の時間内{じかんない}に結論{けつろん}が出{で}ず、会議{かいぎ}が1時間{じかん}延長{えんちょう}されることになった。
+= Planla-nan süre için-de sonuç-a var-ıl-a-ma-dı, toplantı 1 saat uzat-ıl-dı.
++ 予定|よてい|plan
++ 時間内|じかんない|süre içinde
++ 結論|けつろん|sonuç, karar
++ 出る|でる|çıkmak|出
++ 会議|かいぎ|toplantı
++ 時間|じかん|saat|時間延長
++ 延長|えんちょう|uzatma
+// 2S
+4 でも、目{め}の健康{けんこう}を考{かんが}えれば、できるかぎり目{め}に負担{ふたん}のかからない生活{せいかつ}をする必要{ひつよう}があります。
+= Ama göz sağlığ-ı-nı düşün-ür-se-k, mümkün ol-duğ-u-nca göz-e yük bin-dir-me-yen bir hayat sür-mek gerek.
++ 目|め|göz
++ 健康|けんこう|sağlık
++ 考える|かんがえる|düşünmek|考えれ
++ 負担|ふたん|yük
++ 生活|せいかつ|hayat
++ 必要|ひつよう|gerek
+// 2S1
+5 あのう、全額{ぜんがく}払{はら}わなければなりませんか。
+= Şey, tüm tutar-ı öde-mek zorunda mı-yım?
++ 全額|ぜんがく|tüm tutar
++ 払う|はらう|ödemek|払わ
+// 2S1
+6 では、生産者{せいさんしゃ}側{がわ}への確認{かくにん}ですか。うちが契約{けいやく}している農家{のうか}に問{と}い合{あ}わせましょうか。
+= O zaman üretici taraf-ı-na mı soru-l-acak? Sözleşme yap-tığ-ımız çiftçi-ler-e sor-alım mı?
++ 生産者|せいさんしゃ|üretici
++ 側|がわ|taraf
++ 確認|かくにん|teyit
++ 契約|けいやく|sözleşme
++ 農家|のうか|çiftçi
++ 問い合わせる|といあわせる|sormak, bilgi almak|問い合わせ
+// 2S
+7 駅前{えきまえ}にあるからか、いつも混{こ}んでてけっこう待{ま}つよ。
+= İstasyon ön-ü-nde ol-duğ-u için mi, hep kalabalık, epey bekl-er-sin.
++ 駅前|えきまえ|istasyon önü
++ 混む|こむ|kalabalık olmak|混ん
++ 待つ|まつ|beklemek
+// 2S1
+8 今{いま}から、切符{きっぷ}を再発行{さいはっこう}したという証明書{しょうめいしょ}をお出{だ}ししますので、なくされた乗車券{じょうしゃけん}が出{で}てきましたら、どちらの駅{えき}でもけっこうですので、証明書{しょうめいしょ}とその乗車券{じょうしゃけん}をご提示{ていじ}ください。
+= Şimdi bilet-in yeniden düzenle-n-diğ-i-ne dair bir belge ver-eceğ-im; kaybet-tiğ-iniz bilet bulun-ur-sa herhangi bir istasyon-da belge-yle o bilet-i göster-in.
++ 今|いま|şimdi
++ 切符|きっぷ|bilet
++ 再発行|さいはっこう|yeniden düzenleme
++ 証明書|しょうめいしょ|belge, sertifika
++ 出す|だす|vermek, çıkarmak|出し
++ 乗車券|じょうしゃけん|yolcu bileti
++ 出る|でる|bulunmak, çıkmak|出
++ 駅|えき|istasyon
++ 提示|ていじ|gösterme, ibraz
+// 2V1
+9 佐藤{さとう}さんは容姿{ようし}も性格{せいかく}もいい。
+= Satō-san-ın hem görünüş-ü hem karakter-i güzel.
++ 佐藤|さとう|Satō (soyadı)
++ 容姿|ようし|dış görünüş
++ 性格|せいかく|karakter
+// 2S1
+10 5分{ふん}くらい目{め}を閉{と}じて何{なに}も考{かんが}えないでぼんやりしてると、頭{あたま}の中{なか}の情報{じょうほう}が整理{せいり}されて記憶{きおく}が定着{ていちゃく}しやすくなるっていう実験{じっけん}結果{けっか}があってね。
+= 5 dakika kadar göz-ler-i-ni kapa-yıp hiçbir şey düşün-me-den dalgın dur-ur-sa-n kafa-n-ın için-deki bilgi-ler düzen-le-n-ir ve hafıza-ya yerleş-me-si kolaylaş-ır diye bir deney sonuc-u var.
++ 閉じる|とじる|kapatmak|閉じ
++ 何|なに|ne, hiçbir şey
++ 頭|あたま|baş, kafa
++ 中|なか|iç
++ 情報|じょうほう|bilgi
++ 整理|せいり|düzenleme
++ 記憶|きおく|hafıza
++ 定着|ていちゃく|yerleşme
++ 実験|じっけん|deney
++ 結果|けっか|sonuç
+// 2S1
+11 すみません。切符{きっぷ}をなくしてしまって。山川{やまかわ}駅{えき}から乗{の}ったんですが。
+= Affedersiniz. Bilet-im-i kaybet-ti-m. Yamakawa istasyon-u-ndan bin-miş-ti-m.
++ 山川|やまかわ|Yamakawa (yer adı)
++ 乗る|のる|binmek|乗っ
+// 2S1
+12 授業{じゅぎょう}を休{やす}むときは、必{かなら}ず前{まえ}の日{ひ}までに連絡{れんらく}してください。
+= Ders-e gel-me-yecek-se-niz mutlaka bir gün önce-si-ne kadar haber ver-in.
++ 授業|じゅぎょう|ders
++ 休む|やすむ|gelmemek, izin almak
++ 必ず|かならず|mutlaka
++ 前|まえ|önce
++ 日|ひ|gün
++ 連絡|れんらく|haber verme
+// 2S
+13 僕{ぼく}自身{じしん}はもう元気{げんき}だから、早{はや}く学校{がっこう}に行{い}きたいんだけどね。まだ咳{せき}が残{のこ}ってるんだ。
+= Ben-im kendi-m artık iyi-y-im, bir an önce okul-a git-mek isti-yor-um ama. Hâlâ öksürüğ-üm geç-me-di.
++ 僕|ぼく|ben (erkek)
++ 自身|じしん|kendisi
++ 元気|げんき|sağlıklı, iyi
++ 早い|はやい|erken|早く
++ 学校|がっこう|okul
++ 咳|せき|öksürük
++ 残る|のこる|kalmak|残っ
+// 2S
+14 このトマトの匂{にお}いをかぐと、子供{こども}のころに畑{はたけ}で採{と}って、その場{ば}でかじった、その様子{ようす}まで思{おも}い出{だ}すんです。
+= Bu domates-in koku-su-nu kokla-yınca çocukluğ-um-da tarla-dan topla-yıp ora-cıkta ısır-dığ-ım o an-ı bile hatırl-ıyor-um.
++ 匂い|におい|koku
++ 子供|こども|çocuk
++ 畑|はたけ|tarla
++ 採る|とる|toplamak|採っ
++ 場|ば|yer
++ 様子|ようす|durum, görüntü
++ 思い出す|おもいだす|hatırlamak
+// 2S1
+15 いずれにしても大切{たいせつ}なことは、ご両親{りょうしん}が子供{こども}の行動{こうどう}を見守{みまも}ることです。
+= Her hâlükârda önemli ol-an, ebeveyn-ler-in çocuğ-un davranış-lar-ı-nı göz-et-me-si-dir.
++ 大切|たいせつ|önemli
++ 両親|りょうしん|anne baba
++ 行動|こうどう|davranış
++ 見守る|みまもる|gözetmek, kollamak
+// 2V
+16 決勝戦{けっしょうせん}で負{ま}けて、準優勝{じゅんゆうしょう}に終{お}わった。
+= Final-de yenil-ip ikinci-lik-le bitir-di-k.
++ 決勝戦|けっしょうせん|final
++ 負ける|まける|yenilmek|負け
++ 準優勝|じゅんゆうしょう|ikincilik
++ 終わる|おわる|bitmek|終わっ
+// 2S
+17 え、どうして？大{おお}きな音{おと}で音楽{おんがく}でも聞{き}いてたの？
+= Ee, neden? Yüksek ses-le müzik fala-n mı dinl-iyor-du-n?
++ 大きな|おおきな|büyük, yüksek
++ 音|おと|ses
++ 音楽|おんがく|müzik
++ 聞く|きく|dinlemek|聞い
+// 2S1
+18 そうしましたら、乗車{じょうしゃ}料金{りょうきん}から払{はら}い戻{もど}しの手数料{てすうりょう}分{ぶん}100円{えん}を差{さ}し引{ひ}いた900円{えん}をご返金{へんきん}しますので。
+= O zaman bilet ücret-i-nden iade masraf-ı ola-n 100 yen-i düş-üp 900 yen-i geri öde-yeceğ-iz.
++ 乗車|じょうしゃ|binme, yolculuk
++ 料金|りょうきん|ücret
++ 払い戻し|はらいもどし|iade, geri ödeme
++ 手数料|てすうりょう|işlem ücreti
++ 分|ぶん|payı, kadarı|分
++ 円|えん|yen
++ 差し引く|さしひく|düşmek, çıkarmak|差し引い
++ 返金|へんきん|para iadesi
+// 2V1
+19 この大学{だいがく}では一般{いっぱん}向{む}けの講座{こうざ}を開{ひら}き、社会{しゃかい}に学習{がくしゅう}の場{ば}を提供{ていきょう}している。
+= Bu üniversite halk-a yönelik kurs-lar aç-ıp topluma öğrenme ortam-ı sağl-ıyor.
++ 大学|だいがく|üniversite
++ 一般|いっぱん|halk, genel
++ 向け|むけ|-e yönelik
++ 講座|こうざ|kurs
++ 開く|ひらく|açmak|開き
++ 社会|しゃかい|toplum
++ 学習|がくしゅう|öğrenme
++ 提供|ていきょう|sağlama, sunma
+// 2S
+20 いや、ドアの音{おと}がね。昨日{きのう}は帰{かえ}りが遅{おそ}くなっちゃったから、注意{ちゅうい}して閉{し}めたつもりだったんだけど。
+= Yok, kapı-nın ses-i. Dün dönüş-üm geç-e kal-mış-tı, dikkat-le kapa-dığ-ım-ı san-ıyor-du-m ama.
++ 帰り|かえり|dönüş
++ 遅い|おそい|geç|遅く
++ 注意|ちゅうい|dikkat
++ 閉める|しめる|kapatmak|閉め

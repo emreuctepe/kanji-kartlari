@@ -35,6 +35,7 @@ Yarıda kesilirse buradan devam et. Her faz bitince işaretle (☑).
 Durum:
 - [x] N3 Faz 1 (471 cümle) → karisik_n3.txt (24 deste)
 - [x] N3 desteler j3d1–j3d24 (hepsi; check.py tamam)
-- [ ] N2 Faz 1
+- [x] N2 Faz 1 (446 cümle; taranmış N2R 問題12 A/B ve 問題14 eklendi) → karisik_n2.txt (seed 20261211, 23 deste)
+- [x] N2 desteler j2d1–j2d23 (hepsi; check.py tamam)
 - [ ] N1 Faz 1
 - [x] app.js alt klasörler (JL_LEVELS, her seviye ayrı CHAINS) + İngilizce çeviri ayarı (prefs.en; tools/en/61–69.txt, build_decks.py uygular). Tarayıcıda denendi.

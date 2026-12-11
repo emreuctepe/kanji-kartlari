@@ -1,0 +1,178 @@
+@ j2d21 N2 · 21
+// 2R
+1 また、充電{じゅうでん}する場所{ばしょ}も限{かぎ}られるために、電気{でんき}自動車{じどうしゃ}に乗{の}る人{ひと}はそれほど多{おお}くない。
+= Ayrıca şarj ed-il-ecek yer-ler de sınırlı ol-duğ-u için elektrikli otomobil kullan-an-lar o kadar çok değil.
++ 充電|じゅうでん|şarj etme
++ 場所|ばしょ|yer
++ 限る|かぎる|sınırlamak|限ら
++ 電気|でんき|elektrik
++ 自動車|じどうしゃ|otomobil
++ 乗る|のる|binmek
++ 人|ひと|kişi
++ 多い|おおい|çok|多く
+// 2R
+2 いつも「ジミック」のプリンターをご愛用{あいよう}いただき、ありがとうございます。
+= "Jimikku" yazıcı-lar-ı-nı her zaman sev-erek kullan-dığ-ınız için teşekkür ed-er-iz.
++ 愛用|あいよう|severek kullanma
+// 2V
+3 待{ま}ち合{あ}わせの時間{じかん}を6時{じ}に変更{へんこう}してもらった。
+= Buluşma saat-i-ni 6'ya değiştir-t-ti-m.
++ 待ち合わせ|まちあわせ|buluşma
++ 時間|じかん|saat
++ 時|じ|saat
++ 変更|へんこう|değişiklik
+// 2R1
+4 有名{ゆうめい}な作家{さっか}の小説{しょうせつ}などが対象{たいしょう}らしい。
+= Ünlü yazar-lar-ın roman-lar-ı gibi kitap-lar kapsam-da-ymış.
++ 有名|ゆうめい|ünlü
++ 作家|さっか|yazar
++ 小説|しょうせつ|roman
++ 対象|たいしょう|kapsam, hedef
+// 2V
+5 この流行{りゅうこう}は長{なが}くは続{つづ}かないだろう。
+= Bu moda uzun sür-me-yecek-tir.
++ 流行|りゅうこう|moda
++ 長い|ながい|uzun|長く
++ 続く|つづく|sürmek|続か
+// 2G
+6 「乗{の}り鉄{てつ}」のほか、写真{しゃしん}を撮{と}るのが好{す}きな「撮{と}り鉄{てつ}」、車両{しゃりょう}や鉄道{てつどう}がある風景{ふうけい}を描{えが}く「描{か}き鉄{てつ}」、鉄道{てつどう}の模型{もけい}が好{す}きな「模型{もけい}鉄{てつ}」などだ。
+= "Nori-tetsu" dışı-nda fotoğraf çek-me-yi sev-en "Tori-tetsu", vagon-lar-ı ve demiryolu ol-an manzara-lar-ı resm-ed-en "Kaki-tetsu", demiryolu maket-ler-i-ni sev-en "Model-tetsu" gibi-ler var.
++ 乗り鉄|のりてつ|trene binmeyi seven demiryolu hayranı
++ 写真|しゃしん|fotoğraf
++ 撮る|とる|(fotoğraf) çekmek
++ 好き|すき|sevilen
++ 撮り鉄|とりてつ|tren fotoğrafçısı hayran
++ 車両|しゃりょう|vagon, araç
++ 鉄道|てつどう|demiryolu
++ 風景|ふうけい|manzara
++ 描く|えがく|resmetmek, çizmek
++ 描き鉄|かきてつ|tren resmi çizen hayran
++ 模型|もけい|maket
++ 鉄|てつ|demir|鉄#6
+// 2V
+7 自分{じぶん}の店{みせ}を持{も}つという夢{ゆめ}が、とうとうかなった。
+= Kendi dükkân-ım-ı aç-ma hayal-im sonunda gerçekleş-ti.
++ 自分|じぶん|kendi
++ 店|みせ|dükkân
++ 持つ|もつ|sahip olmak
++ 夢|ゆめ|hayal
+// 2S1
+8 実{じつ}は、市場{しじょう}に出{で}る前{まえ}でよかったんだけど、一部{いちぶ}の製品{せいひん}の質{しつ}が通常{つうじょう}より悪{わる}いことが分{わ}かってね。
+= Aslında piyasa-ya çık-ma-dan önce ol-ma-sı iyi ol-du ama bazı ürün-ler-in kalite-si-nin normal-den kötü ol-duğ-u anlaşıl-dı.
++ 実は|じつは|aslında|実は
++ 市場|しじょう|piyasa
++ 出る|でる|çıkmak
++ 前|まえ|önce
++ 一部|いちぶ|bir kısım
++ 製品|せいひん|ürün
++ 質|しつ|kalite
++ 通常|つうじょう|normal
++ 悪い|わるい|kötü
++ 分かる|わかる|anlaşılmak|分かっ
+// 2S1
+9 根{ね}っこが枯{か}れてしまっては、取{と}り返{かえ}しがつきません。
+= Kök kuru-r-sa telafi-si ol-maz.
++ 根っこ|ねっこ|kök|根っこ
++ 枯れる|かれる|kurumak|枯れ
++ 取り返し|とりかえし|telafi, geri alma
+// 2V1
+10 それは確{たし}かにやむをえないことだと思{おも}う。
+= O gerçekten kaçınılmaz bir şey bence.
++ 確か|たしか|gerçekten, kesin|確か
++ 思う|おもう|düşünmek
+// 2R
+11 一緒{いっしょ}に行{い}く家族{かぞく}は外国{がいこく}での生活{せいかつ}が初{はじ}めてなので、日本語{にほんご}で対応{たいおう}してもらえて、なるべく楽{らく}なプランを利用{りよう}したいと思{おも}っている。
+= Birlikte gid-ecek aile-si ilk kez yabancı ülke-de yaşa-yacağ-ı için Japonca hizmet ver-il-en, mümkün ol-duğ-u-nca zahmet-siz bir plan-ı kullan-mak isti-yor.
++ 一緒|いっしょ|birlikte
++ 行く|いく|gitmek
++ 家族|かぞく|aile
++ 外国|がいこく|yabancı ülke
++ 生活|せいかつ|yaşam
++ 初めて|はじめて|ilk kez|初めて
++ 日本語|にほんご|Japonca
++ 対応|たいおう|karşılama, hizmet
++ 楽|らく|kolay, rahat
++ 利用|りよう|kullanma
+// 2S1
+12 タイマーをセットすれば、室内{しつない}の電気{でんき}のオンオフが普段{ふだん}と同{おな}じ時間{じかん}にできるので、旅行{りょこう}などで家{いえ}を空{あ}けても、外{そと}から留守{るす}だと分{わ}かりません。
+= Zamanlayıcı-yı kur-ar-sa-nız ev için-deki ışık-lar her zamanki saat-te aç-ıl-ıp kapan-ır; seyahat gibi nedenler-le ev-i boş bırak-sa-nız da dışarı-dan ev-de olmadığ-ınız anlaşıl-maz.
++ 室内|しつない|iç mekân
++ 普段|ふだん|her zamanki
++ 同じ|おなじ|aynı
++ 旅行|りょこう|seyahat
++ 家|いえ|ev
++ 空ける|あける|boş bırakmak|空け
++ 外|そと|dışarı
++ 留守|るす|evde olmama
+// 2G
+13 国民{こくみん}の、政治{せいじ}に対{たい}する信頼{しんらい}があって初{はじ}めて政治家{せいじか}は指導力{しどうりょく}を発揮{はっき}できるのだ。
+= Ancak halk-ın siyaset-e güven-i ol-ur-sa politikacı-lar liderlik-ler-i-ni gösteri-ebil-ir.
++ 国民|こくみん|halk, ulus
++ 政治|せいじ|siyaset
++ 対する|たいする|-e karşı|対する
++ 信頼|しんらい|güven
++ 政治家|せいじか|politikacı
++ 指導力|しどうりょく|liderlik
++ 発揮|はっき|ortaya koyma
+// 2S1
+14 工場{こうじょう}のほうは、気温{きおん}や湿度{しつど}などの管理{かんり}の状況{じょうきょう}を調{しら}べてもらったところ、特{とく}に問題{もんだい}はなかったんだよ。
+= Fabrika taraf-ı-nda sıcaklık ve nem gibi kontrol-ler-in durum-u-nu araştır-t-tık, özel bir sorun çık-ma-dı.
++ 工場|こうじょう|fabrika
++ 気温|きおん|hava sıcaklığı
++ 湿度|しつど|nem
++ 管理|かんり|yönetim, kontrol
++ 状況|じょうきょう|durum
++ 調べる|しらべる|araştırmak|調べ
++ 特に|とくに|özellikle|特に
++ 問題|もんだい|sorun
+// 2S1
+15 次{つぎ}からはご指摘{してき}いただいた点{てん}、気{き}をつけます。
+= Bir dahaki sefer-den itibaren belirt-tiğ-iniz nokta-lar-a dikkat ed-eceğ-im.
++ 次|つぎ|sonraki
++ 指摘|してき|belirtme, işaret etme
++ 点|てん|nokta
++ 気をつける|きをつける|dikkat etmek|気をつけ
+// 2G1
+16 子{こ}どものころ、母{はは}の作{つく}ったハンバーグが大好{だいす}きで、よく作{つく}ってもらった。
+= Çocukluğ-um-da anne-m-in yap-tığ-ı köfte-yi çok sev-er-di-m, sık sık yap-tır-ır-dı-m.
++ 子ども|こども|çocuk|子ども
++ 母|はは|anne
++ 作る|つくる|yapmak|作っ
++ 大好き|だいすき|çok sevilen
+// 2V
+17 この値段{ねだん}で売{う}ったら、店{みせ}の利益{りえき}はほとんどない。
+= Bu fiyat-a sat-ar-sa-k dükkân-ın kâr-ı neredeyse ol-maz.
++ 値段|ねだん|fiyat
++ 売る|うる|satmak|売っ
++ 利益|りえき|kâr
+// 2S
+18 でもね、前{まえ}欲{ほ}しい欲{ほ}しいって言{い}って飼{か}った金魚{きんぎょ}だって、結局{けっきょく}、今{いま}、だれがえさをあげてる？
+= Ama bak, daha önce "isti-yor-um, isti-yor-um" di-ye al-dığ-ımız japon balığ-ı-na sonunda şimdi kim yem ver-iyor?
++ 欲しい|ほしい|istemek
++ 言う|いう|söylemek|言っ
++ 飼う|かう|(hayvan) beslemek|飼っ
++ 金魚|きんぎょ|japon balığı
++ 結局|けっきょく|sonunda
++ 今|いま|şimdi
+// 2S
+19 「あのう、明日{あした}、田中{たなか}先生{せんせい}がいらっしゃるかどうか、分{わ}かりますか。」「お休{やす}みだと伺{うかが}ってます。」
+= "Şey, yarın Tanaka Hoca gel-ecek mi bili-yor mu-sunuz?" "İzin-li ol-duğ-u-nu duy-du-m."
++ 明日|あした|yarın
++ 田中|たなか|Tanaka (soyadı)
++ 先生|せんせい|hoca
++ 休み|やすみ|izin, tatil
++ 伺う|うかがう|duymak (alçakgönüllü)|伺っ
+// 2R1
+20 節電{せつでん}のため、室内{しつない}温度{おんど}は22度{ど}以下{いか}に設定{せってい}するとともに、使用{しよう}していない場所{ばしょ}の暖房{だんぼう}を切{き}ること、退社時{たいしゃじ}の切{き}り忘{わす}れをなくすことなどを徹底{てってい}してください。
+= Elektrik tasarruf-u için iç mekân sıcaklığ-ı-nı 22 derece-nin altı-na ayarla-yın; ayrıca kullan-ıl-ma-yan yer-ler-in ısıtıcı-sı-nı kapat-mak, iş-ten çık-ar-ken kapat-ma-yı unut-ma-mak gibi kural-lar-a tam uy-un.
++ 節電|せつでん|elektrik tasarrufu
++ 温度|おんど|sıcaklık
++ 度|ど|derece
++ 以下|いか|altı
++ 設定|せってい|ayarlama
++ 使用|しよう|kullanım
++ 暖房|だんぼう|ısıtma
++ 切る|きる|kapatmak|切る
++ 退社時|たいしゃじ|işten çıkış saati
++ 切り忘れ|きりわすれ|kapatmayı unutma
++ 徹底|てってい|tam uygulama
