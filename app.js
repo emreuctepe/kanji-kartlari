@@ -500,7 +500,6 @@
     else if (view.name === 'sents') renderSents();
     else if (view.name === 'deck') renderDeck();
     else if (view.name === 'study') renderStudy();
-    else if (view.name === 'review') renderReview();
   }
 
   var settingsOpen = false;
@@ -548,7 +547,7 @@
     var rk = loading ? [] : reviewKeys();
     h += '<ul class="decks"><li><button class="deck" id="rev" style="border-color:var(--bad)"' + (rk.length ? '' : ' disabled') + '>' +
       '<span class="t">Ortak tekrar</span><span class="n tnum">' + rk.length + ' kart</span>' +
-      '<span class="meta">' + (loading ? 'yükleniyor…' : 'Tüm destelerden en az ' + REV_MIN + ' kez kırmızı basılmış ve son cevabı kırmızı olan kelimeler · karışık · cevap kaydedilmez') + '</span></button></li></ul>';
+      '<span class="meta">' + (loading ? 'yükleniyor…' : 'Tüm destelerden en az ' + REV_MIN + ' kez kırmızı basılmış ve son cevabı kırmızı olan kelimeler · karışık · ✓/✗ kaydedilir, ✓ basınca listeden çıkar') + '</span></button></li></ul>';
     var lk = locks();
     h += '<ul class="decks">';
     byRecent(HOME).concat([ALL]).forEach(function (d) { h += deckItemHTML(d, lk, loading); });
@@ -616,12 +615,7 @@
   var GAP_CAP = 90000, DAY_SHIFT = 4 * 3600000, STRIP_DAYS = 14;
   function dayKey(t) { var d = new Date(t - DAY_SHIFT); return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate(); }
   function dayLabel(t) { var d = new Date(t - DAY_SHIFT); return d.toLocaleDateString('tr-TR', { day: 'numeric', month: 'short', weekday: 'short' }); }
-  // Ortak tekrar basışları kart istatistiğine yazılmaz; yalnızca süre için zaman damgası tutulur
-  function pingActivity() {
-    var p = lsGet('kk.ping', []), now = Date.now();
-    p.push(now);
-    lsSet('kk.ping', p.filter(function (t) { return now - t < 400 * 86400000; }));
-  }
+  // kk.ping: eski (salt okunur) Ortak tekrar basışlarının zaman damgaları; yalnızca süre için okunur
   function dailyActivity() {
     var pts = allEvents().map(function (ev) { return { t: ev.t, ms: ev.ms }; });
     lsGet('kk.ping', []).forEach(function (t) { pts.push({ t: t, ms: 15000 }); });
@@ -1040,7 +1034,7 @@
       h += '<div class="hint">Okunuşu ve anlamı düşün, sonra kartı çevir</div>';
     } else {
       h += (tf ? '<div class="reading" lang="ja">' + esc(card.r) + '</div></div><div class="answer">' : '<div class="answer"><div class="reading" lang="ja">' + esc(card.r) + '</div>') + '<div class="meaning">' + esc(card.m) + '</div>' +
-        '<div class="counts">' + countsHTML(card.gk) + '</div></div>';
+        '<div class="counts">' + countsHTML(card.gk) + (d0 === REV ? '<br><span>Deste: ' + esc(WORDS.get(card.gk).decks.map(function (id) { return deckById(id).title; }).join(', ')) + '</span>' : '') + '</div></div>';
     }
     h += '</div>';
     if (v.flipped) {
@@ -1073,71 +1067,20 @@
       document.getElementById('yes').addEventListener('click', function () { answer(true); });
     }
   }
-  // ---------- ortak tekrar (salt okunur) ----------
+  // ---------- ortak tekrar ----------
   var REV_MIN = 5;
   function reviewKeys() {
     var out = [];
     WORDS.forEach(function (w, gk) { var s = stats.get(gk); if (s && s.r >= REV_MIN && status(gk) === 'r') out.push(gk); });
     return out;
   }
+  // Kartlar kelimenin ilk destesindeki kartıdır; ✓/✗ basışları normal kaydedilir (durum kelimeyle ortak)
+  var REV = { id: 'rev', title: 'Ortak tekrar', sents: [], cards: [] };
   function startReview() {
     var ks = shuffle(reviewKeys()).slice(0, ROUND_MAX);
     if (!ks.length) return;
-    go({ name: 'review', queue: ks.map(function (gk) { return CARD.get(WORDS.get(gk).decks[0] + '/' + gk); }), pos: 0, flipped: false, font: takeFont() });
+    go({ name: 'study', deck: REV, queue: ks.map(function (gk) { return CARD.get(WORDS.get(gk).decks[0] + '/' + gk); }), pos: 0, flipped: false, shownAt: Date.now(), hist: [], g: 0, r: 0, font: takeFont(), fk: false });
   }
-  function renderReview() {
-    var v = view, card = v.queue[v.pos], d = card.deck, o = card.occ[0], s = stats.get(card.gk);
-    var homes = WORDS.get(card.gk).decks.map(function (id) { return deckById(id).title; }).join(', ');
-    var h = '<div class="study' + fontAttrs(v) + '">';
-    h += '<div class="studytop"><button class="iconbtn" id="rquit" aria-label="Bölümlere dön">✕</button>' +
-      '<span class="title">Ortak tekrar</span><span class="muted tnum">' + (v.pos + 1) + ' / ' + v.queue.length + '</span>' +
-      '<span class="spacer"></span><span class="tally"><span class="r">✗ ' + (s ? s.r : 0) + '</span></span></div>';
-    h += '<div class="progress"><i style="width:' + (v.pos / v.queue.length * 100) + '%"></i></div>' + fontTag(v);
-    h += '<div class="card' + (v.flipped ? ' revealed' : '') + '" id="rcard"' + (v.flipped ? '' : ' role="button" tabindex="0" aria-label="Cevabı göster"') + '>';
-    var tf = prefs.tate; // 縦書き: kelime, cümle ve okunuş sağdan sola dikey sütunlarda
-    h += '<div class="front">' + (tf ? '<div class="tatebox">' : '') + '<div class="bigword" lang="ja">' + esc(card.w) + '</div>';
-    if (!v.flipped) {
-      if (prefs.ctx) h += '<div class="ctx" lang="ja">' + sentenceHTML(d.sents[o[0]].g, o[1], o[2], false) + '</div>';
-      if (tf) h += '</div>';
-      h += '<div class="hint">Okunuşu ve anlamı düşün, sonra kartı çevir</div>';
-    } else {
-      h += (tf ? '<div class="reading" lang="ja">' + esc(card.r) + '</div></div><div class="answer">' : '<div class="answer"><div class="reading" lang="ja">' + esc(card.r) + '</div>') + '<div class="meaning">' + esc(card.m) + '</div>' +
-        '<div class="counts">' + countsHTML(card.gk) + '<br><span>Deste: ' + esc(homes) + ' · çıkarmak için orada çalış</span></div></div>';
-    }
-    h += '</div>';
-    if (v.flipped) {
-      h += exsHTML(card);
-      var ex = EXTRA[card.gk];
-      if (ex) {
-        h += '<div class="extra"><div class="no"><span>Ek örnek</span>' +
-          '<a href="https://tatoeba.org/tr/sentences/show/' + encodeURIComponent(ex.id) + '" target="_blank" rel="noopener">Tatoeba #' + esc(ex.id) + '</a></div>' +
-          '<p class="ja' + tateC() + '" lang="ja">' + sentenceHTML(ex.g, ex.h[0], ex.h[1], true) + '</p><p class="tr">' + esc(ex.t) + '</p></div>';
-      }
-    }
-    h += '</div>';
-    var last = v.pos + 1 >= v.queue.length;
-    h += '<div class="answerbar one">' + (v.flipped
-      ? '<button class="big reveal" id="rnext">' + (last ? 'Bitir' : 'Sonraki →') + '<small class="kbd">Boşluk</small></button>'
-      : '<button class="big reveal" id="rreveal">Cevabı göster<small class="kbd">Boşluk</small></button>') + '</div>';
-    h += '</div>';
-    app.innerHTML = h;
-    document.getElementById('rquit').addEventListener('click', function () { go({ name: 'home' }); });
-    if (!v.flipped) {
-      document.getElementById('rcard').addEventListener('click', revFlip);
-      document.getElementById('rreveal').addEventListener('click', revFlip);
-      view.rid = view.rid || Math.random(); armReveal('rev#' + view.rid + '#' + view.pos);
-    } else {
-      document.getElementById('rnext').addEventListener('click', revNext);
-    }
-  }
-  function revFlip() { if (view.name !== 'review' || view.flipped || waiting()) return; view.flipped = true; renderReview(); }
-  function revNext() {
-    var v = view; if (v.name !== 'review') return;
-    pingActivity();
-    if (v.pos + 1 >= v.queue.length) { go({ name: 'home' }); toast('Ortak tekrar bitti'); return; }
-    v.pos++; v.flipped = false; renderReview(); window.scrollTo(0, 0);
-  }
-
   // Cevap bekletme: kart her ilk gösterildiğinde "Cevabı göster" prefs.waitSec saniye boyunca kapalı (buton, karta dokunma, Boşluk/Enter)
   var revealAt = 0, revealKey = null, revealTimer = 0;
   function armReveal(key) {
@@ -1178,17 +1121,12 @@
   function endRoundEarly() {
     var v = view;
     if (v.hist.length) endRound(v, true);
+    else if (v.deck === REV) go({ name: 'home' });
     else go({ name: 'deck', deck: v.deck });
   }
 
   document.addEventListener('keydown', function (e) {
     if (e.metaKey || e.ctrlKey || e.altKey) return;
-    if (view.name === 'review') {
-      var rk2 = e.key;
-      if (rk2 === ' ' || rk2 === 'Enter' || rk2 === 'ArrowRight') { e.preventDefault(); if (!view.flipped) revFlip(); else revNext(); }
-      else if (rk2 === 'Escape') go({ name: 'home' });
-      return;
-    }
     if (view.name !== 'study') return;
     var k = e.key;
     if (!view.flipped && (k === ' ' || k === 'Enter')) { e.preventDefault(); flip(); }
