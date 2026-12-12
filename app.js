@@ -197,7 +197,7 @@
   function lsGet(k, def) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : def; } catch (e) { return def; } }
   function lsSet(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; } }
 
-  var prefs = Object.assign({ ctx: true, shuffle: true, lock: false, recent: false, rfont: false, tr: true, en: false, tate: false, fs: 1, sentSort: 'abc', goal: 60, wait: true, waitSec: 3 }, lsGet('kk.prefs', {}));
+  var prefs = Object.assign({ ctx: true, shuffle: true, lock: false, recent: false, rfont: false, tr: true, en: false, tate: false, fs: 1, sentSort: 'abc', goal: 60, wait: true, waitSec: 3, scrollGate: true }, lsGet('kk.prefs', {}));
   if (!(prefs.goal >= 60)) prefs.goal = 60;
   var WAIT_MIN = 1, WAIT_MAX = 30;
   prefs.waitSec = Math.min(WAIT_MAX, Math.max(WAIT_MIN, Math.round(+prefs.waitSec) || 3));
@@ -528,6 +528,7 @@
       '<label class="toggle" title="Kelime anlamları ve cümle çevirileri"><input type="checkbox" id="opt-tr"' + (prefs.tr ? ' checked' : '') + '> Türkçe çeviriler</label>' +
       '<label class="toggle" title="Bütün kartlarda Japonca kelime, okunuş ve cümleler yukarıdan aşağı, sağdan sola yazılır (縦書き)"><input type="checkbox" id="opt-tate"' + (prefs.tate ? ' checked' : '') + '> Dikey yazı <span lang="ja">縦書き</span></label>' +
       '<label class="toggle" title="Cümlelerin İngilizce çevirileri (şimdilik 第61–69回 desteleri)"><input type="checkbox" id="opt-en"' + (prefs.en ? ' checked' : '') + '> İngilizce çeviriler</label>' +
+      '<label class="toggle" title="Kart çevrildikten sonra sayfa sonuna kadar kaydırılmadan Öğrendim/Öğrenemedim basılamaz"><input type="checkbox" id="opt-gate"' + (prefs.scrollGate ? ' checked' : '') + '> Sonuna kadar kaydırmadan cevaplama</label>' +
       '<span class="fsctl" role="group" aria-label="Cevap bekletme"><label class="toggle" title="Kart açıldıktan sonra Cevabı göster seçilen süre boyunca kapalı kalır"><input type="checkbox" id="opt-wait"' + (prefs.wait ? ' checked' : '') + '> Cevabı beklet</label>' +
       '<button class="iconbtn" id="wait-dn" aria-label="Süreyi azalt"' + (prefs.waitSec <= WAIT_MIN ? ' disabled' : '') + '>−</button>' +
       '<b class="tnum" id="wait-val">' + prefs.waitSec + ' sn</b>' +
@@ -573,6 +574,7 @@
     if (prefs.rfont && !nextFont) pickNextFont();
     document.getElementById('opt-shuffle').addEventListener('change', function (e) { prefs.shuffle = e.target.checked; savePrefs(); });
     document.getElementById('opt-ctx').addEventListener('change', function (e) { prefs.ctx = e.target.checked; savePrefs(); });
+    document.getElementById('opt-gate').addEventListener('change', function (e) { prefs.scrollGate = e.target.checked; savePrefs(); });
     document.getElementById('opt-wait').addEventListener('change', function (e) { prefs.wait = e.target.checked; savePrefs(); });
     function setWait(x) {
       prefs.waitSec = Math.min(WAIT_MAX, Math.max(WAIT_MIN, x)); savePrefs();
@@ -1065,6 +1067,7 @@
     } else {
       document.getElementById('no').addEventListener('click', function () { answer(false); });
       document.getElementById('yes').addEventListener('click', function () { answer(true); });
+      checkGate(); setTimeout(checkGate, 300);
     }
   }
   // ---------- ortak tekrar ----------
@@ -1094,13 +1097,27 @@
     revealTimer = setTimeout(function () { b.classList.remove('wait'); b.removeAttribute('aria-disabled'); }, left);
   }
   function waiting() { return prefs.wait && Date.now() < revealAt; }
+  // Kaydırma kilidi: kart çevrilince Öğrendim/Öğrenemedim sayfa sonuna kadar kaydırılana dek kapalı (buton ve 1/2/←/→)
+  function gated() { return prefs.scrollGate && view.name === 'study' && view.flipped && !view.scrolled; }
+  function checkGate() {
+    if (view.name !== 'study' || !view.flipped || view.scrolled) return;
+    var el = document.documentElement;
+    if (!prefs.scrollGate || window.innerHeight + window.scrollY >= el.scrollHeight - 4) view.scrolled = true;
+    document.querySelectorAll('.answerbar .big.good, .answerbar .big.bad').forEach(function (b) {
+      b.classList.toggle('gate', !view.scrolled);
+      if (view.scrolled) b.removeAttribute('aria-disabled'); else b.setAttribute('aria-disabled', 'true');
+    });
+  }
+  window.addEventListener('scroll', checkGate, { passive: true });
+  window.addEventListener('resize', checkGate);
   function flip() {
     if (view.name !== 'study' || view.flipped || waiting()) return;
-    view.flipped = true; view.flippedAt = Date.now(); renderStudy();
+    view.flipped = true; view.flippedAt = Date.now(); view.scrolled = false; renderStudy();
     var yes = document.getElementById('yes'); if (yes) yes.focus({ preventScroll: true });
   }
   function answer(ok) {
     var v = view; if (v.name !== 'study' || !v.flipped) return;
+    if (gated()) { toast('Önce kartı sonuna kadar kaydır'); return; }
     var card = v.queue[v.pos];
     var w = record(card, ok, Date.now() - v.shownAt, v.extraShown);
     v.hist.push({ pos: v.pos, ok: ok });
@@ -1115,7 +1132,7 @@
     var last = v.hist.pop();
     unrecordLast();
     if (last.ok) v.g--; else v.r--;
-    v.pos = last.pos; v.flipped = true; v.shownAt = Date.now();
+    v.pos = last.pos; v.flipped = true; v.scrolled = true; v.shownAt = Date.now();
     renderStudy(); toast('Son cevap geri alındı');
   }
   function endRoundEarly() {

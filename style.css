@@ -236,6 +236,7 @@ ruby { ruby-position: over; } rt { font-size: .55em; color: var(--ruby); letter-
 /* cevap bekletme: buton sönük, altında ince bir çizgi sessizce dolar; süre bitince yumuşakça açılır */
 .big.reveal { position: relative; overflow: hidden; transition: opacity .5s ease; }
 .big.reveal.wait { opacity: .38; cursor: default; }
+.big.gate { opacity: .38; cursor: default; }
 .big.reveal.wait::after { content: ''; position: absolute; left: 0; bottom: 0; height: 2px; width: 100%; background: currentColor; opacity: .5;
   transform-origin: left; transform: scaleX(0); animation: kk-wait var(--wait, 3s) linear forwards; }
 @keyframes kk-wait { to { transform: scaleX(1); } }
