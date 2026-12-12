@@ -1,0 +1,158 @@
+// JLPT N2 resmî örnek sorularından (2011 ve 2018 örnek setleri) tamamlanmış cümleler; dağılım tools/jlpt/karisik_n2.txt.
+// Her cümlenin kaynağı yorum satırında: 2V 文字・語彙, 2G 文法, 2R 読解, 2S 聴解; 1 = "(1)" dosyası.
+@ j2d1 N2 · 1
+// 2R
+1 そのような中{なか}でガソリンではなく電気{でんき}で走{はし}る自動車{じどうしゃ}が登場{とうじょう}したが、まだ値段{ねだん}も高{たか}く長距離{ちょうきょり}を走{はし}ることも難{むずか}しい。
+= Böyle bir ortam-da benzin-le değil elektrik-le çalış-an otomobil-ler ortaya çık-tı, ama fiyat-lar-ı hâlâ yüksek ve uzun mesafe git-mek de zor.
++ 中|なか|iç, ortam
++ 電気|でんき|elektrik
++ 走る|はしる|koşmak; (araç) gitmek
++ 自動車|じどうしゃ|otomobil
++ 登場|とうじょう|ortaya çıkış, sahneye çıkma
++ 値段|ねだん|fiyat
++ 高い|たかい|yüksek, pahalı|高く
++ 長距離|ちょうきょり|uzun mesafe
++ 難しい|むずかしい|zor
+// 2S
+2 まず、金魚{きんぎょ}の世話{せわ}をちゃんとすること。それができたら飼{か}ってもいいよ。
+= Önce japon balığ-ı-na düzgün-ce bak-acak-sın. O-nu yap-abil-ir-sen (köpek) besle-yebil-ir-sin.
++ 金魚|きんぎょ|japon balığı
++ 世話|せわ|bakım, ilgilenme
++ 飼う|かう|(hayvan) beslemek|飼っ
+// 2G1
+3 仮{かり}に一日{いちにち}8時間{じかん}寝{ね}て、80歳{さい}まで生{い}きるとします。
+= Diyelim ki gün-de 8 saat uyu-yor ve 80 yaş-ı-na kadar yaşı-yor-uz.
++ 仮に|かりに|diyelim ki, farz edelim|仮に
++ 一日|いちにち|bir gün; günde
++ 時間|じかん|saat, zaman
++ 寝る|ねる|uyumak|寝
++ 歳|さい|yaş
++ 生きる|いきる|yaşamak|生き
+// 2G1
+4 登{のぼ}っているときはこんなに苦{くる}しいことは二度{にど}としたくないと思{おも}うのに山{やま}を下{お}りて何日{なんにち}かするとなぜかまた登{のぼ}りたくなる。
+= Tırman-ır-ken böyle-sine zor bir şey-i bir daha asla yap-mak iste-me-diğ-im-i düşün-üyor-um, ama dağ-dan in-ip birkaç gün geç-ince nedense yine tırman-mak iste-r ol-uyor-um.
++ 登る|のぼる|tırmanmak|登っ
++ 苦しい|くるしい|zor, acı veren
++ 二度と|にどと|bir daha (asla)|二度と
++ 思う|おもう|düşünmek|思う
++ 山|やま|dağ
++ 下りる|おりる|inmek|下り
++ 何日|なんにち|kaç gün; birkaç gün
+// 2S
+5 あ、そうだ。うっかりしてました。
+= A, doğru. Dikkat-siz-lik et-miş-im (unut-muş-um).
+// 2V
+6 寒{さむ}かったら、エアコンの温度{おんど}を調節{ちょうせつ}してください。
+= Üşü-r-se-niz klima-nın sıcaklığ-ı-nı ayarla-yın.
++ 寒い|さむい|soğuk|寒かっ
++ 温度|おんど|sıcaklık
++ 調節|ちょうせつ|ayarlama
+// 2V
+7 田中{たなか}さんは長{なが}い間{あいだ}ぼんやり窓{まど}の外{そと}を見{み}ていた。
+= Tanaka-san uzun süre dalgın dalgın pencere-den dışarı bak-ıyor-du.
++ 田中|たなか|Tanaka (soyadı)
++ 長い|ながい|uzun
++ 間|あいだ|süre, ara
++ 窓|まど|pencere
++ 外|そと|dış
++ 見る|みる|bakmak, görmek|見
+// 2V
+8 携帯電話{けいたいでんわ}に友達{ともだち}の電話番号{でんわばんごう}を登録{とうろく}した。
+= Cep telefon-u-m-a arkadaş-ım-ın telefon numara-sı-nı kaydet-ti-m.
++ 携帯電話|けいたいでんわ|cep telefonu
++ 友達|ともだち|arkadaş
++ 電話番号|でんわばんごう|telefon numarası
++ 登録|とうろく|kayıt, kaydetme
+// 2R1
+9 最近{さいきん}公立{こうりつ}の図書館{としょかん}では人気{にんき}の高{たか}い本{ほん}を複数{ふくすう}購入{こうにゅう}しているそうだ。
+= Son zaman-lar-da devlet kütüphane-ler-i popüler kitap-lar-dan birden fazla (kopya) satın al-ıyor-muş.
++ 最近|さいきん|son zamanlarda
++ 公立|こうりつ|devlete ait, kamu
++ 図書館|としょかん|kütüphane
++ 人気|にんき|popülerlik, rağbet
++ 本|ほん|kitap
++ 複数|ふくすう|birden fazla, çoğul
++ 購入|こうにゅう|satın alma
+// 2G
+10 一言{ひとこと}で鉄道{てつどう}ファンといってもその趣味{しゅみ}の内容{ないよう}は多種多様{たしゅたよう}だ。
+= Tek kelime-yle "demiryolu hayran-ı" de-sek de hobi-ler-i-nin içeriğ-i çok çeşitli-dir.
++ 一言|ひとこと|tek kelime
++ 鉄道|てつどう|demiryolu
++ 趣味|しゅみ|hobi
++ 内容|ないよう|içerik
++ 多種多様|たしゅたよう|çok çeşitli
+// 2S
+11 一人{ひとり}で本{ほん}でも読{よ}んでるほうが気楽{きらく}なんだ。
+= Tek başı-ma kitap fala-n oku-mak daha rahat geli-yor.
++ 一人|ひとり|bir kişi; tek başına
++ 読む|よむ|okumak|読ん
++ 気楽|きらく|rahat, kaygısız
+// 2G
+12 不調{ふちょう}だった山中{やまなか}選手{せんしゅ}がついにゴールを決{き}めた。彼{かれ}にしたら「もし、またミスをしたら」というプレッシャーは相当{そうとう}あったはずだ。
+= Form-da ol-ma-yan Yamanaka nihayet gol at-tı. O-nun açı-sı-ndan "Ya yine hata yap-ar-sa-m" baskı-sı epey büyük ol-sa gerek.
++ 不調|ふちょう|formsuzluk, kötü durum
++ 山中|やまなか|Yamanaka (soyadı)
++ 選手|せんしゅ|sporcu, oyuncu
++ 決める|きめる|karar vermek; (gol) atmak|決め
++ 彼|かれ|o (erkek)
++ 相当|そうとう|epey, oldukça
+// 2G1
+13 こうして生{う}まれたのが、トイレマークなのだ。
+= İşte böyle doğ-an şey tuvalet işaret-i-dir.
++ 生まれる|うまれる|doğmak|生まれ
+// 2S
+14 でも、値段{ねだん}がちょっと高{たか}めのようですね。
+= Ama fiyat-ı biraz yüksek-çe gibi, değil mi?
++ 高め|たかめ|biraz yüksek|高め
+// 2G
+15 鉄道{てつどう}ファンは単{たん}に「鉄{てつ}」と言{い}われたりもする。
+= Demiryolu hayran-lar-ı-na kısa-ca "Tetsu" da den-ir.
++ 単に|たんに|sadece, kısaca|単に
++ 鉄|てつ|demir
++ 言う|いう|söylemek, demek|言わ
+// 2S1
+16 健康{けんこう}のためには、毎日{まいにち}の運動{うんどう}が必要{ひつよう}だと分{わ}かっていても、なかなか続{つづ}けられない方{かた}も多{おお}いと思{おも}います。
+= Sağlık için her gün egzersiz gerek-tiğ-i-ni bil-se-ler de bir türlü devam ed-e-me-yen-ler-in çok ol-duğ-u-nu düşün-üyor-um.
++ 健康|けんこう|sağlık
++ 毎日|まいにち|her gün
++ 運動|うんどう|egzersiz, spor
++ 必要|ひつよう|gerekli
++ 分かる|わかる|anlamak, bilmek|分かっ
++ 続ける|つづける|devam ettirmek|続け
++ 方|かた|kişi (kibar)
++ 多い|おおい|çok
+// 2S
+17 僕{ぼく}も最初{さいしょ}そう思{おも}ったけど、意外{いがい}と楽{たの}しいんだよね。初{はじ}めての人{ひと}とでもけっこうしゃべれちゃうし。
+= Ben de ilk başta öyle düşün-müş-tü-m ama beklenmedik şekilde eğlenceli. İlk kez gör-düğ-ün insan-lar-la bile epey konuş-abil-iyor-sun.
++ 僕|ぼく|ben (erkek)
++ 最初|さいしょ|ilk, başlangıç
++ 意外|いがい|beklenmedik
++ 楽しい|たのしい|eğlenceli|楽しい
++ 初めて|はじめて|ilk kez|初めて
++ 人|ひと|insan, kişi
+// 2S
+18 最近{さいきん}、面白{おもしろ}い店{みせ}見{み}つけたんだ。駅{えき}の近{ちか}くの食堂{しょくどう}なんだけど。
+= Son-lar-da ilginç bir dükkân bul-du-m. İstasyon-un yakın-ı-nda bir lokanta.
++ 面白い|おもしろい|ilginç, eğlenceli
++ 店|みせ|dükkân
++ 見つける|みつける|bulmak|見つけ
++ 駅|えき|istasyon
++ 近く|ちかく|yakın, civar
++ 食堂|しょくどう|lokanta, yemekhane
+// 2R
+19 会社員{かいしゃいん}の有田{ありた}さんは3ヶ月後{かげつご}に海外{かいがい}支店{してん}に転勤{てんきん}することになった。
+= Şirket çalışan-ı Arita-san 3 ay sonra yurt dışı şube-si-ne tayin ol-acak.
++ 会社員|かいしゃいん|şirket çalışanı
++ 有田|ありた|Arita (soyadı)
++ ヶ月後|かげつご|... ay sonra
++ 海外|かいがい|yurt dışı
++ 支店|してん|şube
++ 転勤|てんきん|tayin, iş yeri değişikliği
+// 2S
+20 店員{てんいん}が無口{むくち}で冷{つめ}たい感{かん}じがするって、嫌{いや}がる人{ひと}もいるみたいだね。
+= Tezgâhtar-ın az konuş-an ve soğuk bir izlenim ver-diğ-i-ni söyle-yip hoşlan-ma-yan-lar da var gibi.
++ 店員|てんいん|tezgâhtar
++ 無口|むくち|az konuşan, suskun
++ 冷たい|つめたい|soğuk|冷たい
++ 感じ|かんじ|his, izlenim
++ 嫌がる|いやがる|hoşlanmamak|嫌がる

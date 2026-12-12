@@ -1,0 +1,170 @@
+@ j2d10 N2 · 10
+// 2S
+1 1番目{ばんめ}はクラシックの曲{きょく}をピアノで演奏{えんそう}したものです。静{しず}かな曲{きょく}が多{おお}いので、私{わたし}は夜{よる}寝{ね}る前{まえ}によく聴{き}いてるんですよ。
+= Birinci-si klasik parça-lar-ın piyano-yla çal-ın-mış hâl-i. Sakin parça-lar çok ol-duğ-u için gece yat-ma-dan önce sık sık dinl-iyor-um.
++ 番目|ばんめ|-inci (sıra)
++ 曲|きょく|parça, beste
++ 演奏|えんそう|çalma, icra
++ 静か|しずか|sakin, sessiz
++ 多い|おおい|çok
++ 私|わたし|ben
++ 夜|よる|gece
++ 寝る|ねる|yatmak, uyumak
++ 前|まえ|önce
++ 聴く|きく|dinlemek|聴い
+// 2S
+2 発音{はつおん}は聞{き}けなくてもいいんですけど、カタカナ語{ご}辞典{じてん}はあったら便利{べんり}ですね。
+= Telaffuz-u dinle-ye-me-se-m de olur ama katakana kelime sözlüğ-ü ol-ur-sa kullanışlı ol-ur.
++ 発音|はつおん|telaffuz
++ 聞く|きく|dinlemek|聞け
++ 語|ご|kelime, dil
++ 辞典|じてん|sözlük
++ 便利|べんり|kullanışlı
+// 2S1
+3 休{やす}んだときは、私{わたし}の研究室{けんきゅうしつ}の前{まえ}の掲示{けいじ}を見{み}て、宿題{しゅくだい}を確認{かくにん}してください。
+= Gel-me-diğ-iniz zaman ben-im oda-m-ın ön-ü-ndeki duyuru-ya bak-ıp ödev-i kontrol ed-in.
++ 休む|やすむ|gelmemek, izin yapmak|休ん
++ 研究室|けんきゅうしつ|araştırma odası, hoca odası
++ 掲示|けいじ|duyuru, ilan
++ 見る|みる|bakmak|見
++ 宿題|しゅくだい|ödev
++ 確認|かくにん|kontrol
+// 2S1
+4 えっ、近{ちか}くで何{なに}か事件{じけん}でもあったの？
+= Ee, yakın-da bir olay mı ol-du?
++ 近く|ちかく|yakın
++ 何|なに|ne
++ 事件|じけん|olay
+// 2V1
+5 勉強会{べんきょうかい}に参加{さんか}した社員{しゃいん}がすべて目上{めうえ}だったので、新人{しんじん}の私{わたし}はとても緊張{きんちょう}した。
+= Çalışma toplantı-sı-na katıl-an çalışan-lar-ın hepsi ben-den kıdemli ol-duğ-u için yeni ol-an ben çok gergin-di-m.
++ 勉強会|べんきょうかい|çalışma toplantısı
++ 参加|さんか|katılma
++ 社員|しゃいん|şirket çalışanı
++ 目上|めうえ|kıdemli, üst
++ 新人|しんじん|yeni gelen
++ 緊張|きんちょう|gerginlik
+// 2S1
+6 ほとんどの食器{しょっき}、海外{かいがい}から取{と}り寄{よ}せたんだ。
+= Tabak-çanak-lar-ın çoğu-nu yurt dışı-ndan getirt-ti-k.
++ 食器|しょっき|tabak çanak
++ 海外|かいがい|yurt dışı
++ 取り寄せる|とりよせる|getirtmek, sipariş etmek|取り寄せ
+// 2V1
+7 私{わたし}はいつも言葉遣{ことばづか}いに気{き}をつけている。
+= Ben her zaman söz seçim-im-e dikkat ed-er-im.
++ 言葉遣い|ことばづかい|söz seçimi, üslup
++ 気をつける|きをつける|dikkat etmek|気をつけ
+// 2V1
+8 今年{ことし}の夏{なつ}は暑{あつ}さが厳{きび}しく、仕事{しごと}から家{いえ}に帰{かえ}ると疲{つか}れてぐったりしてしまう。
+= Bu yaz sıcak çok sert; iş-ten ev-e dön-ünce yorgun-luk-tan bitap düş-üyor-um.
++ 今年|ことし|bu yıl
++ 夏|なつ|yaz
++ 暑さ|あつさ|sıcaklık
++ 厳しい|きびしい|sert, şiddetli|厳しく
++ 仕事|しごと|iş
++ 家|いえ|ev
++ 帰る|かえる|dönmek
++ 疲れる|つかれる|yorulmak|疲れ
+// 2V
+9 シャツがちぢんでしまった。
+= Gömlek çek-ti.
+// 2S1
+10 ただ、毎年{まいとし}休{やす}みの間{あいだ}に、海{うみ}や山{やま}など出掛{でか}けた先{さき}で怪我{けが}をする子供{こども}がいます。
+= Ancak her yıl tatil süre-si-nde deniz, dağ gibi gid-il-en yer-ler-de yaralan-an çocuk-lar ol-uyor.
++ 毎年|まいとし|her yıl
++ 休み|やすみ|tatil
++ 間|あいだ|süre
++ 海|うみ|deniz
++ 山|やま|dağ
++ 出掛ける|でかける|dışarı çıkmak|出掛け
++ 先|さき|gidilen yer
++ 怪我|けが|yaralanma
++ 子供|こども|çocuk
+// 2G
+11 「もう無理{むり}だよ、私{わたし}には5キロなんて走{はし}れないよ。」「まだ500メートルだよ。なんでそうやってすぐ、もうだめとか言{い}うの。」
+= "Artık ol-maz, ben 5 kilometre koş-a-mam." "Daha 500 metre ol-du. Neden hemen böyle 'artık ol-maz' fala-n di-yor-sun?"
++ 無理|むり|olmaz, imkânsız
++ 走る|はしる|koşmak|走れ
++ 言う|いう|söylemek
+// 2S1
+12 売{う}り場{ば}には出{で}ないで商品{しょうひん}を発送{はっそう}する仕事{しごと}になりますが、勤務{きんむ}日数{にっすう}が自由{じゆう}に決{き}められます。
+= Satış alan-ı-na çık-ma-dan ürün gönder-me iş-i ol-acak ama çalışma gün sayı-sı-nı serbest-çe belirle-yebil-ir-siniz.
++ 売り場|うりば|satış alanı, reyon
++ 出る|でる|çıkmak|出
++ 商品|しょうひん|ürün
++ 発送|はっそう|gönderme, sevk
++ 勤務|きんむ|çalışma, mesai
++ 日数|にっすう|gün sayısı
++ 自由|じゆう|serbest
++ 決める|きめる|belirlemek|決め
+// 2S1
+13 「部長{ぶちょう}、社内{しゃない}アンケート、山田{やまだ}さんを除{のぞ}いて全員{ぜんいん}から回答{かいとう}を得{え}ました。」「山田{やまだ}さん、答{こた}えてないの？」
+= "Müdür bey, şirket içi anket-te Yamada-san dışı-nda herkes-ten cevap al-dı-k." "Yamada-san cevap ver-me-di mi?"
++ 部長|ぶちょう|bölüm müdürü
++ 社内|しゃない|şirket içi
++ 山田|やまだ|Yamada (soyadı)
++ 除く|のぞく|hariç tutmak|除い
++ 全員|ぜんいん|herkes
++ 回答|かいとう|cevap
++ 得る|える|elde etmek|得
++ 答える|こたえる|cevap vermek|答え
+// 2S1
+14 うちのお茶{ちゃ}の葉{は}の品質{ひんしつ}管理{かんり}のことで、調{しら}べてほしいことがあって。
+= Bizim çay yaprak-lar-ı-nın kalite kontrol-ü konu-su-nda araştır-ma-n-ı iste-diğ-im bir şey var.
++ 茶|ちゃ|çay
++ 葉|は|yaprak
++ 品質|ひんしつ|kalite
++ 管理|かんり|yönetim, kontrol
++ 調べる|しらべる|araştırmak|調べ
+// 2G1
+15 「はい、山田{やまだ}です。」「受付{うけつけ}の木村{きむら}ですが、Ｘ社{しゃ}の中川様{なかがわさま}がお越{こ}しになりました。」「わかりました。すぐ行{い}きます。」
+= "Evet, Yamada." "Danışma-dan Kimura; X şirket-i-nden Nakagawa Bey gel-di-ler." "Anladım. Hemen gel-iyor-um."
++ 受付|うけつけ|danışma, resepsiyon
++ 木村|きむら|Kimura (soyadı)
++ 社|しゃ|şirket
++ 中川様|なかがわさま|Nakagawa Bey/Hanım
++ お越しになる|おこしになる|gelmek (saygı)|越しになり
++ 行く|いく|gitmek|行き
+// 2S
+16 私{わたし}は、お店{みせ}の人{ひと}とのおしゃべり、好{す}きだな。最近{さいきん}の流行{りゅうこう}の話{はなし}も聞{き}けるし。
+= Ben dükkân-dakiler-le sohbet-i sev-er-im. Son moda hakkı-nda da bilgi al-abil-iyor-sun.
++ 店|みせ|dükkân
++ 人|ひと|insan, kişi
++ 好き|すき|sevilen
++ 最近|さいきん|son zamanlarda
++ 流行|りゅうこう|moda
++ 話|はなし|söz, hikâye
+// 2V
+17 教育{きょういく}に関{かん}する政府{せいふ}の方針{ほうしん}が大{おお}きく変{か}わった。
+= Hükümet-in eğitim-le ilgili politika-sı büyük ölçü-de değiş-ti.
++ 教育|きょういく|eğitim
++ 関する|かんする|ile ilgili
++ 政府|せいふ|hükümet
++ 方針|ほうしん|politika, yön
++ 大きい|おおきい|büyük|大きく
++ 変わる|かわる|değişmek|変わっ
+// 2S
+18 3番目{ばんめ}は、年代別{ねんだいべつ}にはやった歌{うた}を集{あつ}めたCDで、聴{き}いていると、その時代{じだい}を思{おも}い出{だ}しますね。
+= Üçüncü-sü dönem-ler-e göre moda ol-muş şarkı-lar-ı topla-yan bir CD; dinle-dikçe o dönem-i hatırl-ıyor-sun.
++ 年代別|ねんだいべつ|dönemlere göre
++ 歌|うた|şarkı
++ 集める|あつめる|toplamak|集め
++ 時代|じだい|dönem
++ 思い出す|おもいだす|hatırlamak|思い出し
+// 2V1
+19 先生{せんせい}に貴重{きちょう}な資料{しりょう}を見{み}せていただいた。
+= Hoca ban-a değerli belge-ler göster-di.
++ 先生|せんせい|hoca, öğretmen
++ 貴重|きちょう|değerli
++ 資料|しりょう|belge, materyal
++ 見せる|みせる|göstermek|見せ
+// 2V1
+20 列{れつ}に並{なら}んでいたら、私{わたし}の前{まえ}に強引{ごういん}に割{わ}り込{こ}んできた人{ひと}がいて、嫌{いや}な気分{きぶん}になった。
+= Sıra-da bekl-er-ken ön-üm-e zorla kayn-ak yap-an biri ol-du, canım sıkıl-dı.
++ 列|れつ|sıra, kuyruk
++ 並ぶ|ならぶ|sıraya girmek|並ん
++ 強引|ごういん|zorla
++ 割り込む|わりこむ|araya girmek, kaynak yapmak|割り込ん
++ 嫌|いや|hoş olmayan
++ 気分|きぶん|ruh hâli

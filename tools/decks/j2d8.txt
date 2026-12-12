@@ -1,0 +1,170 @@
+@ j2d8 N2 · 8
+// 2S1
+1 でも申請{しんせい}の締{し}め切{き}りって毎月{まいつき}二十日{はつか}だから、今日{きょう}締{し}め切{き}りだよ。
+= Ama başvuru-nun son gün-ü her ay-ın 20'si, yani bugün son gün.
++ 申請|しんせい|başvuru
++ 締め切り|しめきり|son tarih|締め切り
++ 毎月|まいつき|her ay
++ 二十日|はつか|ayın 20'si
++ 今日|きょう|bugün
+// 2G1
+2 そこで、案内板{あんないばん}作成者{さくせいしゃ}たちは、あらゆる国{くに}の選手{せんしゅ}が理解{りかい}できるよう、絵{え}で表{あらわ}すことを考{かんが}えた。
+= Bunun üzerine bilgi panosu hazırlayıcı-lar-ı her ülke-den sporcu-nun anlay-abil-me-si için resim-le göster-me-yi düşün-dü.
++ 案内板|あんないばん|bilgi panosu
++ 作成者|さくせいしゃ|hazırlayan
++ 国|くに|ülke
++ 選手|せんしゅ|sporcu
++ 理解|りかい|anlama
++ 絵|え|resim
++ 表す|あらわす|göstermek, ifade etmek
++ 考える|かんがえる|düşünmek|考え
+// 2G1
+3 人{ひと}は一生{いっしょう}のうちどのくらい寝{ね}ているのでしょうか。
+= İnsan bir ömür boyunca ne kadar uyu-yor acaba?
++ 人|ひと|insan
++ 一生|いっしょう|ömür, hayat boyu
++ 寝る|ねる|uyumak|寝
+// 2G1
+4 世界{せかい}のあちこちで使{つか}われているこのトイレマークが実{じつ}は日本{にほん}で生{う}まれたものだということをご存{ぞん}じだろうか。
+= Dünya-nın dört bir yan-ı-nda kullan-ıl-an bu tuvalet işaret-i-nin aslında Japonya'da doğ-duğ-u-nu bili-yor mu-sunuz?
++ 世界|せかい|dünya
++ 使う|つかう|kullanmak|使わ
++ 実は|じつは|aslında|実は
++ 日本|にほん|Japonya
++ 生まれる|うまれる|doğmak|生まれ
++ ご存じ|ごぞんじ|bilmek (saygı)|ご存じ
+// 2S1
+5 折{お}り紙{がみ}は、千年{せんねん}ほど前{まえ}、和紙{わし}を使{つか}って、贈{おく}り物{もの}を美{うつく}しく包装{ほうそう}するために、折{お}り方{かた}を工夫{くふう}することから始{はじ}まったそうです。
+= Origami, bin yıl kadar önce Japon kâğıd-ı kullan-arak hediye-ler-i güzel-ce paketle-mek için katla-ma biçim-ler-i geliştir-il-me-si-yle başla-mış.
++ 折り紙|おりがみ|origami
++ 千年|せんねん|bin yıl
++ 前|まえ|önce
++ 和紙|わし|Japon kâğıdı
++ 贈り物|おくりもの|hediye
++ 美しい|うつくしい|güzel|美しく
++ 包装|ほうそう|paketleme
++ 折り方|おりかた|katlama biçimi
++ 工夫|くふう|geliştirme, buluş
++ 始まる|はじまる|başlamak|始まっ
+// 2R
+6 お客様{きゃくさま}の状況{じょうきょう}やご希望{きぼう}に合{あ}わせて、最適{さいてき}なプランをお選{えら}びします。
+= Müşteri-ler-in durum ve istek-ler-i-ne göre en uygun plan-ı seç-iyor-uz.
++ お客様|おきゃくさま|müşteri (kibar)|客様
++ 状況|じょうきょう|durum
++ 希望|きぼう|istek
++ 合わせる|あわせる|uydurmak|合わせ
++ 最適|さいてき|en uygun
++ 選ぶ|えらぶ|seçmek|選び
+// 2S
+7 ずっとだっこしてるのは、ちょっとつらいかな。いいや、500円{えん}だし。
+= Hep kucak-ta tut-mak biraz zor ol-ur. Neyse, 500 yen zaten.
++ 円|えん|yen
+// 2S
+8 味{あじ}も雰囲気{ふんいき}もいいしね。できればあの店{みせ}にしたかったんだけど。
+= Tad-ı da ortam-ı da güzel. Mümkün ol-sa o dükkân-ı seç-mek isti-yor-du-m ama.
++ 味|あじ|tat
++ 雰囲気|ふんいき|atmosfer, ortam
++ 店|みせ|dükkân, lokanta
+// 2S
+9 遅{おそ}い時間{じかん}には特{とく}に気{き}をつけてるんだ。テレビの音{おと}だって小{ちい}さめにするようにしてるんだけどな。
+= Geç saat-ler-de özellikle dikkat ed-iyor-um. Televizyon-un ses-i-ni bile kısık tut-ma-ya çalış-ıyor-um aslında.
++ 遅い|おそい|geç
++ 時間|じかん|saat, zaman
++ 特に|とくに|özellikle|特に
++ 気をつける|きをつける|dikkat etmek|気をつけ
++ 音|おと|ses
++ 小さめ|ちいさめ|biraz küçük, kısık
+// 2S
+10 授業{じゅぎょう}のノートはとっとくから心配{しんぱい}しないでいいよ。じゃ、お大事{だいじ}に。
+= Ders not-lar-ı-nı al-ıyor-um, merak et-me. Hadi, geçmiş ol-sun.
++ 授業|じゅぎょう|ders
++ 心配|しんぱい|endişe
++ お大事に|おだいじに|geçmiş olsun|大事に
+// 2S1
+11 飲{の}むカップによって、おいしさが変{か}わってくるなんてことも言{い}われるでしょ。
+= İç-tiğ-in fincan-a göre lezzet-in değiş-tiğ-i de söylen-ir, değil mi?
++ 飲む|のむ|içmek
++ 変わる|かわる|değişmek|変わっ
++ 言う|いう|söylemek|言わ
+// 2S
+12 大体{だいたい}の形{かたち}しか覚{おぼ}えていない漢字{かんじ}でも、簡単{かんたん}に調{しら}べることができるんです。
+= Yalnızca kaba şekl-i-ni hatırla-dığ-ın kanji-ler-i bile kolay-ca ara-yabil-ir-sin.
++ 大体|だいたい|aşağı yukarı, kaba
++ 形|かたち|şekil
++ 覚える|おぼえる|hatırlamak, ezberlemek|覚え
++ 漢字|かんじ|kanji
++ 簡単|かんたん|kolay
++ 調べる|しらべる|araştırmak, aramak
+// 2S1
+13 今日{きょう}は、街{まち}の交通{こうつう}安全{あんぜん}について考{かんが}えたいと思{おも}います。
+= Bugün şehr-in trafik güvenliğ-i hakkı-nda düşün-mek isti-yor-um.
++ 街|まち|şehir, sokak
++ 交通|こうつう|trafik, ulaşım
++ 安全|あんぜん|güvenlik
++ 思う|おもう|düşünmek|思い
+// 2S1
+14 昨今{さっこん}では、産業界{さんぎょうかい}の協力{きょうりょく}を得{え}て、応用{おうよう}技術{ぎじゅつ}の開発{かいはつ}や実用化{じつようか}が比較的{ひかくてき}短{みじか}い期間{きかん}で可能{かのう}になりました。
+= Bu-gün-ler-de sanayi dünya-sı-nın iş birliğ-i-yle uygulamalı teknoloji geliştir-me ve kullanım-a sok-ma nispeten kısa süre-de mümkün ol-du.
++ 昨今|さっこん|bugünlerde
++ 産業界|さんぎょうかい|sanayi dünyası
++ 協力|きょうりょく|iş birliği
++ 得る|える|elde etmek|得
++ 応用|おうよう|uygulama
++ 技術|ぎじゅつ|teknoloji
++ 開発|かいはつ|geliştirme
++ 実用化|じつようか|kullanıma sokma
++ 比較的|ひかくてき|nispeten
++ 短い|みじかい|kısa
++ 期間|きかん|süre
++ 可能|かのう|mümkün
+// 2S
+15 え、私{わたし}のところにはメール届{とど}いてませんけど。
+= Aa, ban-a mail gel-me-di ama.
++ 私|わたし|ben
++ 届く|とどく|ulaşmak|届い
+// 2R
+16 今{いま}や自動車{じどうしゃ}は私{わたし}たちの生活{せいかつ}になくてはならないものになっているが、環境{かんきょう}への意識{いしき}が高{たか}まるにつれ、車{くるま}に対{たい}する人々{ひとびと}の考{かんが}え方{かた}が変化{へんか}してきている。
+= Artık otomobil hayat-ımız-da ol-ma-sa ol-maz bir şey ol-du ama çevre bilinc-i art-tıkça insan-lar-ın araba-ya bakış-ı değiş-iyor.
++ 今や|いまや|artık|今や
++ 自動車|じどうしゃ|otomobil
++ 生活|せいかつ|hayat, yaşam
++ 環境|かんきょう|çevre
++ 意識|いしき|bilinç
++ 高まる|たかまる|artmak, yükselmek
++ 車|くるま|araba
++ 対する|たいする|-e karşı|対する
++ 人々|ひとびと|insanlar
++ 考え方|かんがえかた|düşünce tarzı
++ 変化|へんか|değişim
+// 2S
+17 まずは、先週{せんしゅう}先生{せんせい}が紹介{しょうかい}してくださった論文{ろんぶん}を読{よ}みましょうよ。
+= Önce geçen hafta hoca-nın tanıt-tığ-ı makale-yi oku-yalım.
++ 先週|せんしゅう|geçen hafta
++ 先生|せんせい|hoca
++ 紹介|しょうかい|tanıtma
++ 論文|ろんぶん|makale, tez
++ 読む|よむ|okumak|読み
+// 2R
+18 この機会{きかい}にご利用{りよう}いただければ幸{さいわ}いです。詳{くわ}しくはホームページをご覧{らん}ください。
+= Bu fırsat-ı değerlendir-ir-se-niz mutlu ol-ur-uz. Ayrıntı-lar için web site-mız-e bak-ın.
++ 機会|きかい|fırsat
++ 利用|りよう|kullanma, yararlanma
++ 幸い|さいわい|mutluluk, memnuniyet
++ 詳しい|くわしい|ayrıntılı|詳しく
++ ご覧ください|ごらんください|lütfen bakın|ご覧ください
+// 2V1
+19 少{すこ}し休{やす}んだほうがいいよ。
+= Biraz dinlen-se-n iyi ol-ur.
++ 少し|すこし|biraz
++ 休む|やすむ|dinlenmek|休ん
+// 2S
+20 昨日{きのう}の夜{よる}にはもう熱{ねつ}が下{さ}がったんだけど、まだ二{に}、三日{さんにち}は人{ひと}にうつる可能性{かのうせい}があるって、お医者{いしゃ}さんに言{い}われたんだ。
+= Dün gece ateş-im düş-tü ama doktor daha iki üç gün başka-lar-ı-na bulaş-abil-eceğ-i-ni söyle-di.
++ 昨日|きのう|dün
++ 夜|よる|gece
++ 熱|ねつ|ateş
++ 下がる|さがる|düşmek|下がっ
++ 二|に|iki
++ 三日|さんにち|üç gün
++ 可能性|かのうせい|ihtimal
++ 医者|いしゃ|doktor

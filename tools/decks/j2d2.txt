@@ -1,0 +1,167 @@
+@ j2d2 N2 · 2
+// 2V
+1 ハトは平和{へいわ}の象徴{しょうちょう}だと言{い}われている。
+= Güvercin-in barış-ın simge-si ol-duğ-u söylen-ir.
++ 平和|へいわ|barış
++ 象徴|しょうちょう|simge, sembol
++ 言う|いう|söylemek, demek|言わ
+// 2R1
+2 商品{しょうひん}の詳細{しょうさい}・ご注文{ちゅうもん}方法{ほうほう}につきましては、裏面{りめん}をご覧{らん}ください。
+= Ürün ayrıntı-lar-ı ve sipariş yöntem-i için lütfen arka yüz-e bak-ın.
++ 商品|しょうひん|ürün, mal
++ 詳細|しょうさい|ayrıntı
++ 注文|ちゅうもん|sipariş
++ 方法|ほうほう|yöntem
++ 裏面|りめん|arka yüz
++ ご覧ください|ごらんください|lütfen bakın|ご覧ください
+// 2S
+3 じゃあ、いいかな。転勤{てんきん}にはなるけどね。
+= O zaman ol-ur mu? Gerçi tayin ol-acak ama.
++ 転勤|てんきん|tayin, iş yeri değişikliği
+// 2S1
+4 昨日{きのう}テレビで、ぼんやりすることにはすごい効果{こうか}があるって紹介{しょうかい}してたんだ。
+= Dün televizyon-da dalgın dalgın otur-ma-nın müthiş bir fayda-sı ol-duğ-u-nu anlat-ıyor-lar-dı.
++ 昨日|きのう|dün
++ 効果|こうか|etki, fayda
++ 紹介|しょうかい|tanıtma
+// 2G
+5 「これは地元{じもと}ではよく知{し}られた料理{りょうり}で、このすっぱさがおいしい。ただ残念{ざんねん}なのはすっぱいのが苦手{にがて}だなんていう若者{わかもの}が最近{さいきん}増{ふ}えていることだね。」と田中{たなか}さんは語{かた}る。
+= "Bu, yöre-de iyi bilin-en bir yemek, bu ekşi-liğ-i lezzetli. Yalnız üzücü ol-an, ekşi-yi sev-me-diğ-i-ni söyle-yen genç-ler-in son zaman-lar-da art-ma-sı." di-yor Tanaka-san.
++ 地元|じもと|yöre, memleket
++ 知る|しる|bilmek|知ら
++ 料理|りょうり|yemek
++ 残念|ざんねん|üzücü, yazık
++ 苦手|にがて|sevmeyen, beceremeyen
++ 若者|わかもの|genç
++ 最近|さいきん|son zamanlarda
++ 増える|ふえる|artmak|増え
++ 田中|たなか|Tanaka (soyadı)
++ 語る|かたる|anlatmak
+// 2V
+6 この作業{さぎょう}は十分{じゅうぶん}注意{ちゅうい}してやってください。
+= Bu iş-i yeterince dikkat ed-erek yap-ın.
++ 作業|さぎょう|iş, çalışma
++ 十分|じゅうぶん|yeterince
++ 注意|ちゅうい|dikkat
+// 2R1
+7 同{おな}じ本{ほん}を多{おお}く買{か}うことによってその役割{やくわり}が果{は}たせなくなったら、利用者{りようしゃ}に対{たい}するサービスの低下{ていか}につながるといえる。
+= Aynı kitab-ı çok sayı-da al-ma-k yüzünden o görev yerine getir-il-e-mez ol-ur-sa, bu kullanıcı-lar-a hizmet-in düş-me-si-ne yol aç-ar denebilir.
++ 同じ|おなじ|aynı
++ 本|ほん|kitap
++ 多い|おおい|çok|多く
++ 買う|かう|satın almak
++ 役割|やくわり|rol, görev
++ 果たす|はたす|yerine getirmek|果たせ
++ 利用者|りようしゃ|kullanıcı
++ 対する|たいする|-e karşı, -e yönelik
++ 低下|ていか|düşüş
+// 2S
+8 そのときは、悪{わる}いけど、先{さき}に話{はなし}を進{すす}めといてくれないかな。
+= O durum-da kusura bakma ama konuşma-yı ben-den önce ilerlet-ir mi-sin?
++ 悪い|わるい|kötü; kusura bakma
++ 先|さき|önce, ön
++ 話|はなし|konuşma, konu
++ 進める|すすめる|ilerletmek|進め
+// 2S
+9 最近{さいきん}は、野菜{やさい}独特{どくとく}の匂{にお}いとか味{あじ}が薄{うす}くなっていて、食{た}べやすいと思{おも}う人{ひと}もいるんでしょうけど、私{わたし}にはちょっと物足{ものた}りないんです。
+= Son zaman-lar-da sebze-ler-e özgü koku ve tat hafifle-di; ye-me-si kolay diye düşün-en-ler de var-dır ama ben-ce biraz yetersiz.
++ 野菜|やさい|sebze
++ 独特|どくとく|kendine özgü
++ 匂い|におい|koku|匂い
++ 味|あじ|tat
++ 薄い|うすい|hafif, ince|薄く
++ 食べる|たべる|yemek|食べ
++ 思う|おもう|düşünmek
++ 人|ひと|insan, kişi
++ 私|わたし|ben
++ 物足りない|ものたりない|yetersiz, tatmin etmeyen
+// 2S
+10 先生{せんせい}、最近{さいきん}、目{め}の不調{ふちょう}を訴{うった}える人{ひと}が増{ふ}えているようですが。
+= Doktor bey, son zaman-lar-da göz rahatsızlığ-ı-ndan şikâyet ed-en-ler art-ıyor gibi.
++ 先生|せんせい|öğretmen; doktor
++ 目|め|göz
++ 不調|ふちょう|rahatsızlık, kötü durum
++ 訴える|うったえる|şikâyet etmek|訴える
+// 2S
+11 カラオケでよく上司{じょうし}が歌{うた}ってる昔{むかし}の歌{うた}っていい曲{きょく}多{おお}いんだよね。
+= Karaoke-de amir-in sık söyle-diğ-i eski şarkı-lar-da iyi parça çok, değil mi?
++ 上司|じょうし|amir, üst
++ 歌う|うたう|şarkı söylemek|歌っ
++ 昔|むかし|eski zaman
++ 歌|うた|şarkı|歌#2
++ 曲|きょく|parça, beste
+// 2S1
+12 どうしたの？朝{あさ}からためいきばっかり。だれかとけんかでもしたの？
+= Ne oldu? Sabah-tan beri hep iç çek-iyor-sun. Biri-yle kavga fala-n mı et-ti-n?
++ 朝|あさ|sabah
+// 2S1
+13 近{ちか}くに小学校{しょうがっこう}があり、児童{じどう}が通学{つうがく}で利用{りよう}しています。しかし、歩道{ほどう}が狭{せま}く、安全{あんぜん}を心配{しんぱい}する声{こえ}が上{あ}がっています。
+= Yakın-da bir ilkokul var ve öğrenci-ler okul yol-u ola-rak kullan-ıyor. Ama kaldırım dar ve güvenlik-ten endişe ed-en ses-ler yüksel-iyor.
++ 近く|ちかく|yakın, civar
++ 小学校|しょうがっこう|ilkokul
++ 児童|じどう|(ilkokul) öğrenci, çocuk
++ 通学|つうがく|okula gidip gelme
++ 利用|りよう|kullanma
++ 歩道|ほどう|kaldırım
++ 狭い|せまい|dar|狭く
++ 安全|あんぜん|güvenlik
++ 心配|しんぱい|endişe
++ 声|こえ|ses
++ 上がる|あがる|yükselmek|上がっ
+// 2S1
+14 でも、それに出{で}たら、その店{みせ}でキャンプの道具{どうぐ}を買{か}わされたりしないですか。
+= Ama o-na katıl-ır-sa-m o dükkân-da kamp malzeme-si al-dır-ıl-maz mı-yım?
++ 出る|でる|katılmak; çıkmak|出
++ 店|みせ|dükkân
++ 道具|どうぐ|alet, malzeme
+// 2S1
+15 はい。では、すぐ取{と}りかかります。
+= Tamam. O zaman hemen başlı-yor-um.
++ 取りかかる|とりかかる|başlamak, girişmek|取りかかり
+// 2R
+16 この7、8月中{がつちゅう}に購入{こうにゅう}のお申{もう}し込{こ}みをされたお客様{きゃくさま}には、さらにお得{とく}な特別{とくべつ}割引{わりびき}価格{かかく}でお届{とど}けいたします。
+= Bu Temmuz-Ağustos ay-lar-ı için-de satın alma başvuru-su yap-an müşteri-ler-e daha da avantajlı özel indirim-li fiyat-la teslim ed-eceğ-iz.
++ 月中|がつちゅう|... ayı içinde
++ 購入|こうにゅう|satın alma
++ 申し込み|もうしこみ|başvuru|申し込み
++ お客様|おきゃくさま|müşteri (kibar)|客様
++ 得|とく|kazanç, avantaj
++ 特別|とくべつ|özel
++ 割引|わりびき|indirim
++ 価格|かかく|fiyat
++ 届ける|とどける|teslim etmek|届け
+// 2S
+17 入{はい}れないことはないんだけど、ぎゅうぎゅうになっちゃうから。
+= Gir-e-mez değil ama tıklım tıklım ol-ur.
++ 入る|はいる|girmek|入れ
+// 2G
+18 忘{わす}れられないプレゼントは、小学生{しょうがくせい}のときに両親{りょうしん}が買{か}ってくれた自転車{じてんしゃ}です。
+= Unut-a-ma-dığ-ım hediye, ilkokul öğrenci-si-yken ana-babam-ın ban-a al-dığ-ı bisiklet-tir.
++ 忘れる|わすれる|unutmak|忘れ
++ 小学生|しょうがくせい|ilkokul öğrencisi
++ 両親|りょうしん|anne baba
++ 自転車|じてんしゃ|bisiklet
+// 2S
+19 お席{せき}をお使{つか}いになる場合{ばあい}は、子供{こども}料金{りょうきん}を頂{いただ}いております。
+= Koltuk kullan-ıl-ır-sa çocuk ücret-i alı-yor-uz.
++ 席|せき|koltuk, yer
++ 使う|つかう|kullanmak|使い
++ 場合|ばあい|durum, hâl
++ 子供|こども|çocuk
++ 料金|りょうきん|ücret
++ 頂く|いただく|almak (alçakgönüllü)|頂い
+// 2G1
+20 トイレマークに代表{だいひょう}されるように、東京{とうきょう}オリンピックをきっかけに日本{にほん}で生{う}まれたマークが、言葉{ことば}の壁{かべ}を越{こ}え、今{いま}や新{あら}たなコミュニケーション手段{しゅだん}として、世界{せかい}に広{ひろ}がっている。
+= Tuvalet işaret-i-nin temsil et-tiğ-i gibi, Tokyo Olimpiyat-lar-ı vesile-si-yle Japonya'da doğ-an işaret-ler dil engel-i-ni aş-ıp şimdi yeni bir iletişim araç-ı ola-rak dünya-ya yayıl-ıyor.
++ 代表|だいひょう|temsil
++ 東京|とうきょう|Tokyo
++ 日本|にほん|Japonya
++ 生まれる|うまれる|doğmak|生まれ
++ 言葉|ことば|dil, söz
++ 壁|かべ|duvar, engel
++ 越える|こえる|aşmak|越え
++ 今や|いまや|artık, şimdi|今や
++ 新た|あらた|yeni|新た
++ 手段|しゅだん|araç, yol
++ 世界|せかい|dünya
++ 広がる|ひろがる|yayılmak|広がっ

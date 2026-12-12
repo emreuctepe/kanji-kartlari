@@ -1,0 +1,168 @@
+@ j2d5 N2 · 5
+// 2S
+1 こちらの2番{ばん}は、漢字{かんじ}辞典{じてん}に漢字{かんじ}認識{にんしき}機能{きのう}がついてて、人気{にんき}があります。
+= Bu 2 numara-lı-nın kanji sözlüğ-ü-nde kanji tanı-ma özelliğ-i var, çok rağbet gör-üyor.
++ 番|ばん|numara
++ 漢字|かんじ|kanji
++ 辞典|じてん|sözlük
++ 認識|にんしき|tanıma
++ 機能|きのう|işlev, özellik
++ 人気|にんき|popülerlik, rağbet
+// 2R
+2 しかし、近{ちか}い将来{しょうらい}、それらの問題{もんだい}も技術{ぎじゅつ}の進歩{しんぽ}によって解決{かいけつ}され、やがてはより身近{みぢか}で一般的{いっぱんてき}な乗{の}り物{もの}になっていることが考{かんが}えられる。
+= Ama yakın gelecek-te o sorun-lar da teknoloji-nin ilerleme-si-yle çözül-ecek ve zamanla daha yakın ve yaygın bir taşıt ol-acağ-ı düşün-ül-ebil-ir.
++ 近い|ちかい|yakın
++ 将来|しょうらい|gelecek
++ 問題|もんだい|sorun
++ 技術|ぎじゅつ|teknoloji, teknik
++ 進歩|しんぽ|ilerleme
++ 解決|かいけつ|çözüm
++ 身近|みぢか|yakın, gündelik
++ 一般的|いっぱんてき|genel, yaygın
++ 乗り物|のりもの|taşıt
++ 考える|かんがえる|düşünmek|考え
+// 2G1
+3 「中村{なかむら}くん、毎日{まいにち}ジョギングしてるんだって？」「うん、そうなんだよ。」「実{じつ}は、ぼくもなんだよ。走{はし}るっていいよね。」
+= "Nakamura-kun, her gün koşu yap-ıyor-muş-sun?" "Evet, öyle." "Aslında ben de. Koş-mak güzel, değil mi?"
++ 中村|なかむら|Nakamura (soyadı)
++ 毎日|まいにち|her gün
++ 実は|じつは|aslında|実は
++ 走る|はしる|koşmak
+// 2S1
+4 が、本来{ほんらい}、大学{だいがく}の使命{しめい}というのは基礎{きそ}研究{けんきゅう}にあります。
+= Ama aslında üniversite-nin misyon-u temel araştırma-dır.
++ 本来|ほんらい|aslında, esasen
++ 大学|だいがく|üniversite
++ 使命|しめい|misyon, görev
++ 基礎|きそ|temel
++ 研究|けんきゅう|araştırma
+// 2S1
+5 この前{まえ}、突然{とつぜん}うちに警察官{けいさつかん}が訪{たず}ねてきたんだよ。
+= Geçen-ler-de birden ev-im-e bir polis gel-di.
++ 前|まえ|önce, geçen
++ 突然|とつぜん|birden
++ 警察官|けいさつかん|polis memuru
++ 訪ねる|たずねる|ziyaret etmek|訪ね
+// 2G1
+6 夢{ゆめ}を語{かた}るだけなら誰{だれ}でもできるが、実現{じつげん}させるのは簡単{かんたん}なことではない。
+= Hayal-ler-i anlat-mak-la kal-ır-sa herkes yap-abil-ir ama gerçekleştir-mek kolay değil.
++ 夢|ゆめ|hayal, rüya
++ 語る|かたる|anlatmak
++ 誰|だれ|kim
++ 実現|じつげん|gerçekleştirme
++ 簡単|かんたん|kolay
+// 2G1
+7 トイレマークが生{う}まれたのは、1964年{ねん}の東京{とうきょう}オリンピックがきっかけだ。
+= Tuvalet işaret-i-nin doğ-ma-sı-na 1964 Tokyo Olimpiyat-lar-ı vesile ol-du.
++ 生まれる|うまれる|doğmak|生まれ
++ 年|ねん|yıl
++ 東京|とうきょう|Tokyo
+// 2S
+8 メールで資料{しりょう}が届{とど}いてたけど、特{とく}に変更点{へんこうてん}とかはなかったよね。でも、確認{かくにん}はしといて。
+= Mail-le belge-ler gel-miş-ti ama özel bir değişiklik yok-tu, değil mi? Yine de kontrol et.
++ 資料|しりょう|belge, materyal
++ 届く|とどく|ulaşmak|届い
++ 特に|とくに|özellikle|特に
++ 変更点|へんこうてん|değişiklik noktası
++ 確認|かくにん|kontrol, teyit
+// 2G
+9 留学{りゅうがく}するまで、私{わたし}は自分{じぶん}が見{み}ている世界{せかい}がすべてだと思{おも}っていた。実{じつ}はそれが世界{せかい}のほんの小{ちい}さな一部分{いちぶぶん}でしかないことに気付{きづ}いていなかった。
+= Yurt dışı-na okuma-ya gid-ene kadar gör-düğ-üm dünya-nın her şey ol-duğ-u-nu san-ıyor-du-m. Aslında o-nun dünya-nın küçücük bir parça-sı ol-duğ-u-nun farkı-nda değil-di-m.
++ 留学|りゅうがく|yurt dışında okuma
++ 私|わたし|ben
++ 自分|じぶん|kendi
++ 見る|みる|görmek|見
++ 世界|せかい|dünya
++ 思う|おもう|düşünmek, sanmak|思っ
++ 小さな|ちいさな|küçük
++ 一部分|いちぶぶん|bir kısım, parça
++ 気付く|きづく|fark etmek|気付い
+// 2S
+10 まあ、せっかくのお祝{いわ}いだから、大{おお}きいところで派手{はで}にやったほうがいいよね。
+= Eh, madem kutlama, büyük bir yer-de gösterişli yap-mak daha iyi, değil mi?
++ 祝い|いわい|kutlama
++ 大きい|おおきい|büyük
++ 派手|はで|gösterişli
+// 2S
+11 この間{あいだ}話{はな}した新{あたら}しい店{みせ}のことだけど、実{じつ}は、君{きみ}をそこの店長{てんちょう}にという話{はなし}が出{で}てるんだ。
+= Geçen-ler-de konuş-tuğ-umuz yeni dükkân hakkında; aslında sen-i ora-nın müdür-ü yap-ma fikr-i çık-tı.
++ この間|このあいだ|geçenlerde|この間
++ 話す|はなす|konuşmak|話し
++ 新しい|あたらしい|yeni
++ 店|みせ|dükkân
++ 君|きみ|sen
++ 店長|てんちょう|mağaza müdürü
++ 話|はなし|söz, konu|話が
++ 出る|でる|çıkmak|出
+// 2S1
+12 友達{ともだち}に聞{き}いたりしないで、自分{じぶん}で確{たし}かめてちゃんとやってきてくださいね。
+= Arkadaş-lar-ınız-a sor-ma-dan kendi-niz kontrol ed-ip düzgün-ce yap-ıp gel-in.
++ 友達|ともだち|arkadaş
++ 聞く|きく|sormak|聞い
++ 確かめる|たしかめる|kontrol etmek|確かめ
+// 2S1
+13 「所長{しょちょう}、事務所{じむしょ}の防災{ぼうさい}グッズ確認{かくにん}したら、足{た}りないものだらけです。」「え、足{た}りないもの、そんなにあった？」
+= "Müdür bey, büro-nun afet malzeme-ler-i-ni kontrol et-ti-m, eksik-le dolu." "Ee, o kadar çok eksik var mı-y-dı?"
++ 所長|しょちょう|müdür (büro, ofis)
++ 事務所|じむしょ|büro, ofis
++ 防災|ぼうさい|afete hazırlık
++ 足りる|たりる|yetmek|足り
+// 2V1
+14 この企業{きぎょう}では、さまざまな催{もよお}しを行{おこな}っている。
+= Bu şirket çeşitli etkinlik-ler düzenl-iyor.
++ 企業|きぎょう|şirket, işletme
++ 催し|もよおし|etkinlik
++ 行う|おこなう|yapmak, düzenlemek|行っ
+// 2R1
+15 なお、すでにご案内{あんない}しておりますとおり、定期{ていき}購入{こうにゅう}をされているお客様{きゃくさま}は、その他{た}の全商品{ぜんしょうひん}がいつでも10%割引{わりびき}でお求{もと}めいただけます。
+= Ayrıca daha önce bildir-diğ-imiz gibi, düzenli satın alım yap-an müşteri-ler diğer tüm ürün-ler-i her zaman %10 indirim-le al-abil-ir.
++ 案内|あんない|bilgilendirme, rehberlik
++ 定期|ていき|düzenli, periyodik
++ 購入|こうにゅう|satın alma
++ お客様|おきゃくさま|müşteri (kibar)|客様
++ その他|そのた|diğer|その他
++ 全商品|ぜんしょうひん|tüm ürünler
++ 割引|わりびき|indirim
++ 求める|もとめる|satın almak; istemek|求め
+// 2V1
+16 少{すこ}し長{なが}めの上{のぼ}り坂{ざか}だったがなだらかだったので、それほど疲{つか}れなかった。
+= Biraz uzun-ca bir yokuş-tu ama hafif eğim-li ol-duğ-u için o kadar yorul-ma-dı-m.
++ 少し|すこし|biraz
++ 長め|ながめ|biraz uzun
++ 上り坂|のぼりざか|yokuş (çıkış)
++ 疲れる|つかれる|yorulmak|疲れ
+// 2S1
+17 明日{あした}の会議{かいぎ}で使{つか}うから、今日{きょう}の昼{ひる}までにお願{ねが}いしたいんだけど。
+= Yarın-ki toplantı-da kullan-acağ-ız, bugün öğlen-e kadar rica ed-iyor-um.
++ 明日|あした|yarın
++ 会議|かいぎ|toplantı
++ 使う|つかう|kullanmak
++ 今日|きょう|bugün
++ 昼|ひる|öğle
++ 願う|ねがう|rica etmek, dilemek|願い
+// 2G1
+18 そのマークがあれば、文字{もじ}で「トイレ」と書{か}かれていなくても、そこがトイレであることがわかる。
+= O işaret var-sa yazı-yla "tuvalet" yaz-ıl-ma-sa bile ora-nın tuvalet ol-duğ-u anlaşıl-ır.
++ 文字|もじ|harf, yazı
++ 書く|かく|yazmak|書か
+// 2S1
+19 テレビを見{み}る代{か}わりに近所{きんじょ}を散歩{さんぽ}する、友人{ゆうじん}と喫茶店{きっさてん}で話{はな}す代{か}わりにウインドーショッピングを楽{たの}しむなど、日{ひ}ごろしていることを少{すこ}し見直{みなお}すだけでできそうですよね。
+= Televizyon izle-mek yerine mahalle-de yürüyüş yap-mak, arkadaş-la kafe-de konuş-mak yerine vitrin gez-me-nin tad-ı-nı çıkar-mak gibi, gündelik yap-tık-lar-ımız-ı biraz göz-den geçir-mek-le yap-ıl-abil-ir gibi, değil mi?
++ 代わり|かわり|yerine|代わり
++ 近所|きんじょ|mahalle, komşuluk
++ 散歩|さんぽ|yürüyüş
++ 友人|ゆうじん|arkadaş
++ 喫茶店|きっさてん|kafe
++ 楽しむ|たのしむ|zevk almak, eğlenmek
++ 日ごろ|ひごろ|her zaman, gündelik|日ごろ
++ 見直す|みなおす|gözden geçirmek
+// 2G1
+20 せっかく、夕日{ゆうひ}がきれいなことで有名{ゆうめい}なＡ海岸{かいがん}に来{き}たのに、急{きゅう}に雨{あめ}が降{ふ}り出{だ}した。どうも夕日{ゆうひ}は見{み}られそうにない。
+= Gün batım-ı-nın güzel-liğ-i-yle ünlü A sahil-i-ne zahmet-le gel-miş-ti-k ama birden yağmur yağ-ma-ya başla-dı. Gün batım-ı-nı gör-e-me-yecek gibi-yiz.
++ 夕日|ゆうひ|batan güneş
++ 有名|ゆうめい|ünlü
++ 海岸|かいがん|sahil
++ 来る|くる|gelmek|来
++ 急に|きゅうに|birden|急に
++ 雨|あめ|yağmur
++ 降り出す|ふりだす|yağmaya başlamak|降り出し

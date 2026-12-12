@@ -1,0 +1,547 @@
+// 文章表現 (Yazılı anlatım) 第8・9課: ders belgesindeki örnek cümleler, tamamlanmış alıştırmalar ve yönergeler.
+// Paragraflar cümlelere bölündü; birebir tekrarlanan başlık/yönerge satırları bir kez alındı. Konu sınırlarında en fazla 20 cümlelik alt desteler (ya1–ya9);
+// numaralar bütün belgedeki sıradır. Kelime, bu desteler içinde ilk geçtiği cümlede listelenir.
+@ ya1 第9課 引用・対比 例文 | 1–12. cümle
+1 第{だい}9課{か} 引用{いんよう}・名詞化{めいしか} 文型{ぶんけい}
+= 9. ders: Alıntı ve adlaştırma – kalıp-lar
++ 第|だい|-inci (sıra)
++ 課|か|ders, bölüm
++ 引用|いんよう|alıntı
++ 名詞化|めいしか|adlaştırma
++ 文型|ぶんけい|cümle kalıbı
+2 準備{じゅんび}1 引用{いんよう}と対比{たいひ}
+= Hazırlık 1: alıntı ve karşılaştırma
++ 準備|じゅんび|hazırlık
++ 対比|たいひ|karşılaştırma, karşıtlık
+3 練習{れんしゅう}で使{つか}わなかった文型{ぶんけい}の例文{れいぶん}
+= Alıştırma-da kullan-ıl-ma-yan kalıp-lar-ın örnek cümle-ler-i
++ 練習|れんしゅう|alıştırma
++ 使う|つかう|kullanmak|使わ
++ 例文|れいぶん|örnek cümle
+4 国立{こくりつ}社会{しゃかい}保障{ほしょう}・人口{じんこう}問題{もんだい}研究所{けんきゅうじょ}の資料{しりょう}によれば、2050年{ねん}には高齢{こうれい}人口{じんこう}が36%になる見通{みとお}しだということだ。
+= Ulusal Sosyal Güvenlik ve Nüfus Sorunları Araştırma Enstitüsü-nün veri-ler-i-ne göre 2050'de yaşlı nüfus-un %36 ol-ma-sı bekleniyor-muş.
++ 国立|こくりつ|ulusal, devlet
++ 社会|しゃかい|toplum, sosyal
++ 保障|ほしょう|güvence
++ 人口|じんこう|nüfus
++ 問題|もんだい|sorun
++ 研究所|けんきゅうじょ|araştırma enstitüsü
++ 資料|しりょう|veri, belge, kaynak
++ 年|ねん|yıl
++ 高齢|こうれい|yaşlı, ileri yaş
++ 見通し|みとおし|öngörü, beklenti
+5 資料{しりょう}には、2004年{ねん}の出生率{しゅっしょうりつ}は1.29だったと書{か}いてある。
+= Kaynak-ta 2004'te doğum oran-ı-nın 1,29 ol-duğ-u yaz-ıyor.
++ 出生率|しゅっしょうりつ|doğum oranı
++ 書く|かく|yazmak|書い
+6 厚生{こうせい}労働省{ろうどうしょう}の資料{しりょう}には「出生率{しゅっしょうりつ}は年々{ねんねん}下{さ}がっている」と書{か}いてある。
+= Sağlık, Çalışma ve Refah Bakanlığ-ı-nın kaynağ-ı-nda "doğum oran-ı yıl-dan yıl-a düş-üyor" yaz-ıyor.
++ 厚生|こうせい|halk sağlığı, refah
++ 労働省|ろうどうしょう|Çalışma Bakanlığı
++ 年々|ねんねん|yıldan yıla
++ 下がる|さがる|düşmek|下がっ
+7 ある研究者{けんきゅうしゃ}は少子化{しょうしか}について、子育{こそだ}て支援{しえん}を増{ふ}やすべきだと述{の}べている。
+= Bir araştırmacı doğum oran-ı-nın düş-me-si konu-su-nda çocuk yetiştir-me destek-ler-i-nin artır-ıl-ma-sı gerek-tiğ-i-ni belirt-iyor.
++ 研究者|けんきゅうしゃ|araştırmacı
++ 少子化|しょうしか|doğum oranının düşmesi
++ 子育て|こそだて|çocuk yetiştirme
++ 支援|しえん|destek
++ 増やす|ふやす|artırmak
++ 述べる|のべる|belirtmek, ifade etmek|述べ
+8 ある研究者{けんきゅうしゃ}は少子化{しょうしか}について「社会{しゃかい}全体{ぜんたい}で子育{こそだ}てを支{ささ}える必要{ひつよう}がある」と述{の}べている。
+= Bir araştırmacı doğum oran-ı-nın düş-me-si konu-su-nda "çocuk yetiştir-me-yi toplum-un bütün-ü-yle destekle-mek gerek" di-yor.
++ 全体|ぜんたい|bütün, tümü
++ 支える|ささえる|desteklemek
++ 必要|ひつよう|gerek, gerekli
+9 ある学生{がくせい}は少子化{しょうしか}について、働{はたら}き方{かた}を変{か}えることが大切{たいせつ}だと言{い}っている。
+= Bir öğrenci doğum oran-ı-nın düş-me-si konu-su-nda çalışma biçim-i-ni değiştir-me-nin önemli ol-duğ-u-nu söylü-yor.
++ 学生|がくせい|öğrenci
++ 働き方|はたらきかた|çalışma biçimi
++ 変える|かえる|değiştirmek
++ 大切|たいせつ|önemli
++ 言う|いう|söylemek|言っ
+10 日本{にほん}には「子{こ}は宝{たから}」という言葉{ことば}がある。
+= Japonya'da "Çocuk hazine-dir" diye bir söz var.
++ 日本|にほん|Japonya
++ 子|こ|çocuk
++ 宝|たから|hazine
++ 言葉|ことば|söz, kelime
+11 教育費{きょういくひ}の高{たか}さが少子化{しょうしか}の原因{げんいん}の一{ひと}つだと考{かんが}えられている。
+= Eğitim masraf-lar-ı-nın yüksekliğ-i-nin doğum oran-ı düşüş-ü-nün neden-ler-i-nden biri ol-duğ-u düşün-ül-üyor.
++ 教育費|きょういくひ|eğitim masrafı
++ 高さ|たかさ|yükseklik
++ 原因|げんいん|neden
++ 一つ|ひとつ|bir (tane)
++ 考える|かんがえる|düşünmek|考え
+12 二{ふた}つの新聞{しんぶん}の見出{みだ}しは印象{いんしょう}がちがうが、伝{つた}えている内容{ないよう}には大差{たいさ}はない。
+= İki gazete-nin manşet-ler-i-nin bıraktığ-ı izlenim farklı ama aktar-dık-lar-ı içerik-te büyük bir fark yok.
++ 二つ|ふたつ|iki (tane)
++ 新聞|しんぶん|gazete
++ 見出し|みだし|manşet, başlık
++ 印象|いんしょう|izlenim
++ 伝える|つたえる|aktarmak, iletmek|伝え
++ 内容|ないよう|içerik
++ 大差|たいさ|büyük fark
+@ ya2 第9課 引用・対比 完成文 | 13–22. cümle
+13 練習{れんしゅう}の完成文{かんせいぶん}
+= Alıştırma-lar-ın tamamlanmış cümle-ler-i
++ 完成文|かんせいぶん|tamamlanmış cümle
+14 気象庁{きしょうちょう}の発表{はっぴょう}によれば、6月{がつ}は気温{きおん}が低{ひく}く雨{あめ}の日{ひ}が多{おお}い見込{みこ}みだという。
+= Meteoroloji Ajans-ı-nın açıklama-sı-na göre Haziran-da sıcaklık-lar düşük ve yağmur-lu gün-ler çok ol-acak-mış.
++ 気象庁|きしょうちょう|Meteoroloji Ajansı
++ 発表|はっぴょう|açıklama, duyuru
++ 月|がつ|ay (adı)
++ 気温|きおん|hava sıcaklığı
++ 低い|ひくい|düşük|低く
++ 雨|あめ|yağmur
++ 日|ひ|gün
++ 多い|おおい|çok
++ 見込み|みこみ|beklenti, tahmin
+15 一方{いっぽう}、7～8月{がつ}は暑{あつ}い日{ひ}が多{おお}く、雨{あめ}が少{すく}ないそうだ。
+= Öte yandan Temmuz-Ağustos-ta sıcak gün-ler çok ve yağmur az ol-acak-mış.
++ 一方|いっぽう|öte yandan
++ 暑い|あつい|sıcak (hava)
++ 少ない|すくない|az
+16 ○○新聞{しんぶん}の見出{みだ}しには「賛成{さんせい}多数{たすう}で可決{かけつ}」とある。
+= ○○ gazete-si-nin manşet-i-nde "Oy çokluğ-u-yla kabul edil-di" yaz-ıyor.
++ 賛成|さんせい|lehte oy, onay
++ 多数|たすう|çoğunluk
++ 可決|かけつ|kabul (oylama)
+17 これに対{たい}して、△△新聞{しんぶん}には「わずか5票差{ひょうさ}で可決{かけつ}」とある。
+= Buna karşılık △△ gazete-si-nde "Yalnızca 5 oy fark-la kabul edil-di" yaz-ıyor.
++ 対する|たいする|-e karşı|対し
++ 票差|ひょうさ|oy farkı
+18 同{おな}じ内容{ないよう}を伝{つた}える記事{きじ}でも、見{み}たときの印象{いんしょう}には大{おお}きなちがいがある。
+= Aynı içeriğ-i aktar-an haber-ler-de bile bak-ıl-dığ-ı-nda-ki izlenim-de büyük bir fark var.
++ 同じ|おなじ|aynı
++ 記事|きじ|haber, makale
++ 見る|みる|bakmak, görmek|見
++ 大きな|おおきな|büyük
+19 ある留学生{りゅうがくせい}は、せっかく日本{にほん}に来{き}たのだから、表現{ひょうげん}や文法{ぶんぽう}をたくさん覚{おぼ}えたいと言{い}っている。
+= Bir yabancı öğrenci, madem zahmet edip Japonya'ya gel-di, bir sürü ifade ve dil bilgisi öğren-mek iste-diğ-i-ni söylü-yor.
++ 留学生|りゅうがくせい|yabancı öğrenci
++ 来る|くる|gelmek|来
++ 表現|ひょうげん|ifade
++ 文法|ぶんぽう|dil bilgisi
++ 覚える|おぼえる|öğrenmek, ezberlemek|覚え
+20 一方{いっぽう}、別{べつ}の留学生{りゅうがくせい}は、せっかく日本{にほん}に来{き}たのだから、日本{にほん}の社会{しゃかい}や文化{ぶんか}をいろいろ体験{たいけん}したいと言{い}っている。
+= Öte yandan başka bir yabancı öğrenci, madem Japonya'ya gel-di, Japon toplum-u-nu ve kültür-ü-nü türlü türlü deneyimle-mek iste-diğ-i-ni söylü-yor.
++ 別|べつ|başka
++ 文化|ぶんか|kültür
++ 体験|たいけん|deneyim, yaşama
+21 日本{にほん}には「情{なさ}けは人{ひと}のためならず」ということわざがあり、一般的{いっぱんてき}には人{ひと}に親切{しんせつ}にしていれば、いつかは自分{じぶん}によいこととなって返{かえ}ってくるという意味{いみ}だと言{い}われている。
+= Japonya'da "İyilik başkası için değil-dir" diye bir atasöz-ü var; genel-de, insan-lar-a iyi davran-ır-sa-n bir gün iyi bir şey ola-rak kendi-n-e geri dön-er anlam-ı-na gel-diğ-i söylen-ir.
++ 情け|なさけ|merhamet, iyilik
++ 人|ひと|insan, başkası
++ 一般的|いっぱんてき|genel olarak
++ 親切|しんせつ|nazik, iyiliksever
++ 自分|じぶん|kendi
++ 返る|かえる|geri dönmek|返っ
++ 意味|いみ|anlam
+22 これに対{たい}して、まちがって、人{ひと}に親切{しんせつ}にすると、相手{あいて}はそれに頼{たよ}ってしまうので、相手{あいて}のためにならないという意味{いみ}だと考{かんが}えている人{ひと}もいる。
+= Buna karşılık yanlış ola-rak, insan-lar-a iyi davran-ır-sa-n karşı-daki o-na yaslan-ır, o yüzden karşı-daki-nin yarar-ı-na ol-maz anlam-ı-na gel-diğ-i-ni düşün-en-ler de var.
++ 相手|あいて|karşı taraf
++ 頼る|たよる|dayanmak, bel bağlamak|頼っ
+@ ya3 第9課 名詞化 1 | 23–33. cümle
+23 準備{じゅんび}2 名詞化{めいしか}
+= Hazırlık 2: adlaştırma
+24 調査{ちょうさ}の結果{けっか}から、女性{じょせい}のライフスタイルが変{か}わってきたことがわかる。
+= Araştırma-nın sonuç-lar-ı-ndan kadın-lar-ın yaşam tarz-ı-nın değiş-tiğ-i anlaşıl-ıyor.
++ 調査|ちょうさ|araştırma, anket
++ 結果|けっか|sonuç
++ 女性|じょせい|kadın
++ 変わる|かわる|değişmek|変わっ
+25 調査{ちょうさ}の結果{けっか}から、女性{じょせい}のライフスタイルの変化{へんか}がわかる。
+= Araştırma-nın sonuç-lar-ı-ndan kadın-lar-ın yaşam tarz-ı-ndaki değişim anlaşıl-ıyor.
++ 変化|へんか|değişim
+26 女性{じょせい}100人{にん}にアンケートして、結婚{けっこん}についての考{かんが}え方{かた}の調査{ちょうさ}を行{おこな}った。
+= 100 kadın-a anket yap-ıp evlilik-le ilgili düşünce-ler-i üzerine bir araştırma yap-tı-k.
++ 人|にん|kişi (sayaç)
++ 結婚|けっこん|evlilik
++ 考え方|かんがえかた|düşünce tarzı
++ 行う|おこなう|yapmak, gerçekleştirmek|行っ
+27 日本{にほん}では少子化{しょうしか}が大{おお}きな問題{もんだい}になっている。
+= Japonya'da doğum oran-ı-nın düş-me-si büyük bir sorun ol-uyor.
+28 教育費{きょういくひ}の高{たか}さや子育{こそだ}ての大変{たいへん}さも原因{げんいん}だと考{かんが}えられている。
+= Eğitim masraf-lar-ı-nın yüksekliğ-i ve çocuk yetiştir-me-nin zorluğ-u da neden ola-rak düşün-ül-üyor.
++ 大変さ|たいへんさ|zorluk
+29 結婚{けっこん}しない女性{じょせい}の増加{ぞうか}についての意見{いけん}を述{の}べる。
+= Evlen-me-yen kadın-lar-ın art-ma-sı hakkı-nda görüş-ler-im-i belirt-iyor-um.
++ 増加|ぞうか|artış
++ 意見|いけん|görüş
+30 追加{ついか}例文{れいぶん}（白書{はくしょ}・レポートの文体{ぶんたい}）
+= Ek örnek cümle-ler (beyaz kitap ve rapor üslub-u)
++ 追加|ついか|ek
++ 白書|はくしょ|beyaz kitap (resmî rapor)
++ 文体|ぶんたい|üslup
+31 こと・の
+= -mek/-me (koto, no ile adlaştırma)
+32 出生率{しゅっしょうりつ}が下{さ}がり続{つづ}けていることが、統計{とうけい}から明{あき}らかになった。
+= Doğum oran-ı-nın düş-me-ye devam et-tiğ-i istatistik-ler-den açık-ça ortaya çık-tı.
++ 続ける|つづける|devam etmek|続け
++ 統計|とうけい|istatistik
++ 明らか|あきらか|açık, belli
+33 結婚{けっこん}を希望{きぼう}しない若者{わかもの}が増{ふ}えていることにも注目{ちゅうもく}する必要{ひつよう}がある。
+= Evlen-mek iste-me-yen genç-ler-in art-tığ-ı-na da dikkat et-mek gerek.
++ 希望|きぼう|istek, arzu
++ 若者|わかもの|genç
++ 増える|ふえる|artmak|増え
++ 注目|ちゅうもく|dikkat, ilgi
+@ ya4 第9課 名詞化 2 | 34–48. cümle
+34 動詞{どうし}と同{おな}じ意味{いみ}の名詞{めいし}
+= Fiil-le aynı anlam-da-ki isim-ler
++ 動詞|どうし|fiil
++ 名詞|めいし|isim
+35 未婚率{みこんりつ}の上昇{じょうしょう}が、少子化{しょうしか}の主{おも}な要因{よういん}の一{ひと}つとされている。
+= Evlen-me-miş-ler-in oran-ı-nın yüksel-me-si, doğum oran-ı düşüş-ü-nün başlıca etken-ler-i-nden biri sayıl-ıyor.
++ 未婚率|みこんりつ|bekârlık oranı
++ 上昇|じょうしょう|yükseliş
++ 主な|おもな|başlıca
++ 要因|よういん|etken
+36 生産{せいさん}年齢{ねんれい}人口{じんこう}の減少{げんしょう}は、労働力{ろうどうりょく}不足{ぶそく}につながると懸念{けねん}されている。
+= Çalışma çağ-ı-ndaki nüfus-un azal-ma-sı-nın iş gücü açığ-ı-na yol aç-acağ-ı-ndan endişe edil-iyor.
++ 生産|せいさん|üretim
++ 年齢|ねんれい|yaş
++ 減少|げんしょう|azalma
++ 労働力|ろうどうりょく|iş gücü
++ 不足|ぶそく|yetersizlik, açık
++ 懸念|けねん|endişe
+37 婚姻{こんいん}件数{けんすう}の減少{げんしょう}に伴{ともな}い、出生数{しゅっしょうすう}も減少{げんしょう}している。
+= Evlilik sayı-sı-nın azal-ma-sı-yla birlikte doğum sayı-sı da azal-ıyor.
++ 婚姻|こんいん|evlilik (resmî)
++ 件数|けんすう|vaka sayısı
++ 伴う|ともなう|eşlik etmek, -le birlikte olmak|伴い
++ 出生数|しゅっしょうすう|doğum sayısı
+38 〜化{か}
+= ～-leşme (-ka eki)
++ 化|か|-leşme, -laşma
+39 晩婚化{ばんこんか}・未婚化{みこんか}の進行{しんこう}が、出生数{しゅっしょうすう}の減少{げんしょう}に大{おお}きく影響{えいきょう}している。
+= Geç evlilik ve evlen-me-me eğilim-i-nin ilerle-me-si doğum sayı-sı-nın azal-ma-sı-nı büyük ölçü-de etkil-iyor.
++ 晩婚化|ばんこんか|geç evlenme eğilimi
++ 未婚化|みこんか|evlenmeme eğilimi
++ 進行|しんこう|ilerleme
++ 大きい|おおきい|büyük|大きく
++ 影響|えいきょう|etki
+40 少子{しょうし}高齢化{こうれいか}の進展{しんてん}により、社会{しゃかい}保障{ほしょう}制度{せいど}を支{ささ}える現役{げんえき}世代{せだい}の負担{ふたん}が増{ま}している。
+= Doğum oran-ı-nın düş-me-si ve nüfus-un yaşlan-ma-sı-nın ilerle-me-si-yle sosyal güvenlik sistem-i-ni destekle-yen çalış-an kuşağ-ın yük-ü art-ıyor.
++ 少子|しょうし|az çocuk
++ 高齢化|こうれいか|yaşlanma (nüfus)
++ 進展|しんてん|ilerleme, gelişme
++ 制度|せいど|sistem, düzen
++ 現役|げんえき|faal, çalışan
++ 世代|せだい|kuşak
++ 負担|ふたん|yük
++ 増す|ます|artmak|増し
+41 〜さ
+= ～-lik (-sa eki)
+42 子育{こそだ}てと仕事{しごと}の両立{りょうりつ}の難{むずか}しさを訴{うった}える声{こえ}は多{おお}い。
+= Çocuk yetiştir-me-yle iş-i birlikte yürüt-me-nin zorluğ-u-ndan yakın-an ses-ler çok.
++ 仕事|しごと|iş
++ 両立|りょうりつ|ikisini birlikte yürütme
++ 難しさ|むずかしさ|zorluk
++ 訴える|うったえる|yakınmak, dile getirmek
++ 声|こえ|ses
+43 住宅費{じゅうたくひ}の高{たか}さや通勤{つうきん}時間{じかん}の長{なが}さも、出産{しゅっさん}をためらう理由{りゆう}として挙{あ}げられている。
+= Konut masraf-lar-ı-nın yüksekliğ-i ve iş-e gidiş-geliş süre-si-nin uzunluğ-u da doğum yap-ma-yı tereddüt-le karşıla-ma-nın neden-ler-i ola-rak gösteril-iyor.
++ 住宅費|じゅうたくひ|konut masrafı
++ 通勤|つうきん|işe gidip gelme
++ 時間|じかん|süre, zaman
++ 長さ|ながさ|uzunluk
++ 出産|しゅっさん|doğum (yapma)
++ 理由|りゆう|neden
++ 挙げる|あげる|(örnek) göstermek|挙げ
+44 文{ぶん}の意味{いみ}を1つの名詞{めいし}で
+= Cümle-nin anlam-ı-nı tek bir isim-le
++ 文|ぶん|cümle
+45 出生率{しゅっしょうりつ}が低下{ていか}した背景{はいけい}には、若者{わかもの}の結婚観{けっこんかん}の変化{へんか}がある。
+= Doğum oran-ı-nın düş-me-si-nin arka plan-ı-nda genç-ler-in evlilik anlayış-ı-ndaki değişim var.
++ 低下|ていか|düşüş
++ 背景|はいけい|arka plan
++ 結婚観|けっこんかん|evlilik anlayışı
+46 少子化{しょうしか}の影響{えいきょう}は、経済{けいざい}だけでなく地域{ちいき}社会{しゃかい}にも及{およ}ぶ。
+= Doğum oran-ı düşüş-ü-nün etki-si yalnız ekonomi-ye değil yerel toplum-a da uzan-ır.
++ 経済|けいざい|ekonomi
++ 地域|ちいき|bölge, yerel
++ 及ぶ|およぶ|uzanmak, ulaşmak
+47 少子化{しょうしか}対策{たいさく}の効果{こうか}については、さまざまな見方{みかた}がある。
+= Doğum oran-ı düşüş-ü-ne karşı önlem-ler-in etki-si hakkı-nda çeşitli görüş-ler var.
++ 対策|たいさく|önlem
++ 効果|こうか|etki
++ 見方|みかた|bakış açısı
+48 本{ほん}レポートでは、少子化{しょうしか}の現状{げんじょう}と要因{よういん}を整理{せいり}し、今後{こんご}必要{ひつよう}な対策{たいさく}について考察{こうさつ}する。
+= Bu rapor-da doğum oran-ı düşüş-ü-nün mevcut durum-u-nu ve etken-ler-i-ni derle-yip bundan sonra gerek-en önlem-ler-i incele-yeceğ-iz.
++ 本|ほん|bu (yazı dili)|本レ
++ 現状|げんじょう|mevcut durum
++ 整理|せいり|düzenleme, derleme
++ 今後|こんご|bundan sonra
++ 考察|こうさつ|inceleme, irdeleme
+@ ya5 第8課 順序・定義 | 49–61. cümle
+49 第{だい}8課{か} 順序{じゅんじょ}だてて書{か}く
+= 8. ders: Sıra-ya koy-arak yaz-mak
++ 順序|じゅんじょ|sıra, düzen
+50 準備{じゅんび}1 練習{れんしゅう}1 完成文{かんせいぶん}
+= Hazırlık 1 – alıştırma 1: tamamlanmış metin
+51 以下{いか}では、住民{じゅうみん}自身{じしん}による美{うつく}しい町作{まちづく}りの方法{ほうほう}について紹介{しょうかい}する。
+= Aşağı-da sakin-ler-in kendi-ler-i-nin yap-tığ-ı güzel kent oluştur-ma yöntem-i-ni tanıt-acağ-ım.
++ 以下|いか|aşağıda(ki)
++ 住民|じゅうみん|sakin, oturan
++ 自身|じしん|kendisi
++ 美しい|うつくしい|güzel
++ 町作り|まちづくり|kent oluşturma, mahalle geliştirme
++ 方法|ほうほう|yöntem
++ 紹介|しょうかい|tanıtma
+52 まず、住民{じゅうみん}数人{すうにん}が町{まち}を歩{ある}いて、ゴミのポイ捨{す}てや緑{みどり}の多{おお}さなど環境{かんきょう}の現状{げんじょう}を調{しら}べる。
+= Önce birkaç sakin kent-i dolaş-ıp çöp-ün yer-e atıl-ma-sı ya da yeşil alan-ın çokluğ-u gibi çevre-nin mevcut durum-u-nu araştır-ır.
++ 数人|すうにん|birkaç kişi
++ 町|まち|kent, mahalle
++ 歩く|あるく|yürümek, dolaşmak|歩い
++ ポイ捨て|ポイすて|(çöp) yere atma|ポイ捨て
++ 緑|みどり|yeşil, yeşillik
++ 多さ|おおさ|çokluk
++ 環境|かんきょう|çevre
++ 調べる|しらべる|araştırmak
+53 次{つぎ}に、調{しら}べたことを地図{ちず}に書{か}き込{こ}み、他{ほか}の住民{じゅうみん}に伝{つた}えられるようにする。
+= Sonra araştır-dık-lar-ı-nı harita-ya işle-yip diğer sakin-ler-e aktar-abil-ecek hâl-e getir-ir.
++ 次|つぎ|sonraki
++ 地図|ちず|harita
++ 書き込む|かきこむ|yazıp işlemek|書き込み
++ 他|ほか|diğer
+54 それから、多{おお}くの住民{じゅうみん}を集{あつ}めて、町{まち}の環境{かんきょう}の現状{げんじょう}を伝{つた}える。
+= Ardından birçok sakin-i topla-yıp kent-in çevre-si-nin mevcut durum-u-nu anlat-ır.
++ 多く|おおく|çok
++ 集める|あつめる|toplamak|集め
+55 そして、町{まち}を美{うつく}しくするためにできることを計画{けいかく}する。
+= Ve kent-i güzel-leştir-mek için yap-ıl-abil-ecek-ler-i planla-r.
++ 計画|けいかく|plan
+56 最後{さいご}に、役所{やくしょ}の人{ひと}や学校{がっこう}にも協力{きょうりょく}を呼{よ}びかけて、計画{けいかく}を実行{じっこう}する。
+= Son ola-rak belediye-dekiler-e ve okul-lar-a da iş birliğ-i çağrı-sı yap-ıp plan-ı uygula-r.
++ 最後|さいご|son
++ 役所|やくしょ|belediye, resmî daire
++ 学校|がっこう|okul
++ 協力|きょうりょく|iş birliği
++ 呼びかける|よびかける|çağrıda bulunmak|呼びかけ
++ 実行|じっこう|uygulama
+57 このように、住民{じゅうみん}自身{じしん}によって美{うつく}しい町作{まちづく}りが行{おこな}われる。
+= Böylece güzel kent oluştur-ma sakin-ler-in kendi-ler-i tarafı-ndan gerçekleştir-il-ir.
+58 準備{じゅんび}1 練習{れんしゅう}2 完成文{かんせいぶん}
+= Hazırlık 1 – alıştırma 2: tamamlanmış cümle-ler
+59 再生紙{さいせいし}とは、古新聞{ふるしんぶん}や古雑誌{ふるざっし}などを溶{と}かして作{つく}った紙{かみ}である。
+= Geri dönüştürülmüş kâğıt, eski gazete ve eski dergi gibi şey-ler-in erit-il-ip yap-ıl-dığ-ı kâğıt-tır.
++ 再生紙|さいせいし|geri dönüştürülmüş kâğıt
++ 古新聞|ふるしんぶん|eski gazete
++ 古雑誌|ふるざっし|eski dergi
++ 溶かす|とかす|eritmek, çözmek|溶かし
++ 作る|つくる|yapmak|作っ
++ 紙|かみ|kâğıt
+60 有機{ゆうき}栽培{さいばい}とは、化学{かがく}肥料{ひりょう}や農薬{のうやく}を使{つか}わないで作物{さくもつ}を作{つく}ることである。
+= Organik tarım, kimyasal gübre ve tarım ilac-ı kullan-ma-dan ürün yetiştir-mek-tir.
++ 有機|ゆうき|organik
++ 栽培|さいばい|yetiştirme, tarım
++ 化学|かがく|kimya
++ 肥料|ひりょう|gübre
++ 農薬|のうやく|tarım ilacı
++ 作物|さくもつ|tarım ürünü
+61 リサイクルとは、一度{いちど}使{つか}ったものを資源{しげん}として再{ふたた}び利用{りよう}することである。
+= Geri dönüşüm, bir kez kullan-ıl-mış şey-ler-i kaynak ola-rak yeniden kullan-mak-tır.
++ 一度|いちど|bir kez
++ 資源|しげん|kaynak
++ 再び|ふたたび|yeniden
++ 利用|りよう|kullanma, yararlanma
+@ ya6 第8課 処理の流れ・分類・例示 | 62–80. cümle
+62 準備{じゅんび}1 練習{れんしゅう}3 完成文{かんせいぶん}
+= Hazırlık 1 – alıştırma 3: tamamlanmış metin
+63 次{つぎ}のフローを参考{さんこう}にしながら、【話題{わだい}の提示{ていじ}】【順序{じゅんじょ}】【まとめ】の表現{ひょうげん}を使{つか}って、文{ぶん}を完成{かんせい}させましょう。
+= Aşağı-daki akış şema-sı-ndan yararlan-arak 【konu-yu sun-ma】【sıra】【özet】 ifade-ler-i-ni kullan-ıp cümle-ler-i tamamla-yalım.
++ 参考|さんこう|başvuru, yararlanma
++ 話題|わだい|konu
++ 提示|ていじ|sunma, ortaya koyma
++ 完成|かんせい|tamamlama
+64 以下{いか}では、可燃{かねん}ゴミ処理{しょり}の流{なが}れについて説明{せつめい}する。
+= Aşağı-da yan-abil-en çöp-ler-in işle-n-me süreci-ni açıkla-yacağ-ım.
++ 可燃|かねん|yanabilen
++ 処理|しょり|işleme, bertaraf
++ 流れ|ながれ|akış, süreç
++ 説明|せつめい|açıklama
+65 まず、クレーンでゴミを焼却炉{しょうきゃくろ}に入{い}れる。
+= Önce vinç-le çöp-ler-i yakma fırın-ı-na koy-ar-ız.
++ 焼却炉|しょうきゃくろ|yakma fırını
++ 入れる|いれる|koymak, sokmak
+66 次{つぎ}に、ゴミを850〜1000℃で燃{も}やす。
+= Sonra çöp-ler-i 850–1000 °C-de yak-ar-ız.
++ 燃やす|もやす|yakmak
+67 それから、残{のこ}った灰{はい}を約{やく}1500℃で溶{と}かす。
+= Ardından kal-an kül-ü yaklaşık 1500 °C-de erit-ir-iz.
++ 残る|のこる|kalmak|残っ
++ 灰|はい|kül
++ 約|やく|yaklaşık
+68 そして、水{みず}で急激{きゅうげき}に冷{ひ}やす。
+= Ve su-yla hızla soğut-ur-uz.
++ 水|みず|su
++ 急激|きゅうげき|ani, hızlı
++ 冷やす|ひやす|soğutmak
+69 最後{さいご}に、灰{はい}の量{りょう}は3分{ぶん}の1になり、最終{さいしゅう}処分場{しょぶんじょう}に運{はこ}んで埋{う}め立{た}てる。
+= Son ola-rak kül-ün miktar-ı üç-te bir-e in-er; nihai depolama alan-ı-na taşı-yıp göm-er-iz.
++ 量|りょう|miktar
++ 分|ぶん|-de (kesir)|分の
++ 最終|さいしゅう|nihai, son
++ 処分場|しょぶんじょう|atık depolama alanı
++ 運ぶ|はこぶ|taşımak|運ん
++ 埋め立てる|うめたてる|gömmek, dolgu yapmak
+70 このように、可燃{かねん}ゴミは処理{しょり}される。
+= Böylece yan-abil-en çöp-ler işle-n-ir.
+71 準備{じゅんび}1 練習{れんしゅう}4 完成文{かんせいぶん}
+= Hazırlık 1 – alıştırma 4: tamamlanmış cümle-ler
+72 【分類{ぶんるい}】の表現{ひょうげん}を使{つか}って、文{ぶん}を完成{かんせい}させましょう。
+= 【Sınıflandırma】 ifade-ler-i-ni kullan-arak cümle-ler-i tamamla-yalım.
++ 分類|ぶんるい|sınıflandırma
+73 自然{しぜん}エネルギーには、風力{ふうりょく}、水力{すいりょく}、太陽熱{たいようねつ}などがある。
+= Doğal enerji-ler arası-nda rüzgâr, su gücü, güneş ısı-sı gibi-ler var.
++ 自然|しぜん|doğa, doğal
++ 風力|ふうりょく|rüzgâr gücü
++ 水力|すいりょく|su gücü
++ 太陽熱|たいようねつ|güneş ısısı
+74 ガラスびんは洗{あら}って何度{なんど}も使用{しよう}できるので、環境{かんきょう}にやさしい容器{ようき}の一{ひと}つである。
+= Cam şişe-ler yıka-n-ıp defalarca kullan-ıl-abil-diğ-i için çevre dostu kap-lar-dan biri-dir.
++ 洗う|あらう|yıkamak|洗っ
++ 何度|なんど|kaç kez; defalarca
++ 使用|しよう|kullanım
++ 容器|ようき|kap
+75 準備{じゅんび}1 練習{れんしゅう}5 完成文{かんせいぶん}
+= Hazırlık 1 – alıştırma 5: tamamlanmış cümle-ler
+76 【例示{れいじ}】の表現{ひょうげん}を使{つか}って、文{ぶん}を完成{かんせい}させましょう。
+= 【Örnekleme】 ifade-ler-i-ni kullan-arak cümle-ler-i tamamla-yalım.
++ 例示|れいじ|örnek gösterme
+77 プラスチックはさまざまな商品{しょうひん}に使{つか}われている。
+= Plastik çeşitli ürün-ler-de kullan-ıl-ıyor.
++ 商品|しょうひん|ürün
+78 たとえばペットボトルや食品{しょくひん}の容器{ようき}、おもちゃなどである。
+= Örneğin pet şişe-ler, gıda kap-lar-ı, oyuncak-lar gibi.
++ 食品|しょくひん|gıda
+79 リサイクルできるものは、分別{ぶんべつ}して再利用{さいりよう}する。
+= Geri dönüştürül-ebil-en şey-ler ayrıştır-ıl-ıp yeniden kullan-ıl-ır.
++ 分別|ぶんべつ|ayrıştırma
++ 再利用|さいりよう|yeniden kullanım
+80 たとえば、空{あ}き缶{かん}や古新聞{ふるしんぶん}、ペットボトルなどである。
+= Örneğin boş kutu-lar, eski gazete-ler, pet şişe-ler gibi.
++ 空き缶|あきかん|boş teneke kutu
+@ ya7 第9課 指示文 | 81–94. cümle
+81 問題文{もんだいぶん}（指示文{しじぶん}）
+= Soru metin-ler-i (yönerge-ler)
++ 問題文|もんだいぶん|soru metni
++ 指示文|しじぶん|yönerge
+82 第{だい}9課{か} 引用{いんよう}して、レポートを書{か}く
+= 9. ders: Alıntı yap-arak rapor yaz-mak
+83 準備{じゅんび}1 表現{ひょうげん}の練習{れんしゅう}
+= Hazırlık 1: ifade alıştırma-sı
+84 …の部分{ぶぶん}は普通体{ふつうたい}にする。
+= … kısm-ı-nı düz üslup-la yaz-ın.
++ 部分|ぶぶん|kısım
++ 普通体|ふつうたい|düz üslup (sade biçim)
+85 内容{ないよう}をまとめてもよい。
+= İçeriğ-i özetle-yebil-ir-siniz.
+86 「…」の部分{ぶぶん}はもとの文{ぶん}のままで変{か}えない。
+= 「…」 kısm-ı-nı asıl cümle-de-ki gibi bırak-ıp değiştir-me-yin.
+87 左{ひだり}の情報{じょうほう}を参考{さんこう}にしながら、【引用{いんよう}】と【対比{たいひ}】の表現{ひょうげん}を使{つか}って、次{つぎ}の文{ぶん}を完成{かんせい}させましょう。
+= Sol-daki bilgi-ler-den yararlan-arak 【alıntı】 ve 【karşılaştırma】 ifade-ler-i-ni kullan-ıp aşağı-daki cümle-ler-i tamamla-yalım.
++ 左|ひだり|sol
++ 情報|じょうほう|bilgi
+88 準備{じゅんび}2 語{ご}や文{ぶん}を名詞化{めいしか}する練習{れんしゅう}
+= Hazırlık 2: kelime ve cümle-ler-i adlaştır-ma alıştırma-sı
++ 語|ご|kelime
+89 「こと」や「の」をつける。
+= "koto" ya da "no" ekle-yin.
+90 動詞{どうし}と同{おな}じ意味{いみ}の名詞{めいし}を使{つか}う。
+= Fiil-le aynı anlam-da bir isim kullan-ın.
+91 「〜化{か}」をつける。
+= "～ka" ekle-yin.
+92 形容詞{けいようし}の語尾{ごび}を「さ」に変{か}える。
+= Sıfat-ın son-u-nu "sa"-ya çevir-in.
++ 形容詞|けいようし|sıfat
++ 語尾|ごび|kelime sonu, çekim eki
+93 文{ぶん}の意味{いみ}を1つの名詞{めいし}で表{あらわ}す。
+= Cümle-nin anlam-ı-nı tek bir isim-le ifade ed-in.
++ 表す|あらわす|ifade etmek
+94 次{つぎ}の下線部{かせんぶ}を名詞化{めいしか}して、書{か}き直{なお}しましょう。
+= Aşağı-daki alt-ı çiz-ili kısım-lar-ı adlaştır-ıp yeniden yaz-alım.
++ 下線部|かせんぶ|altı çizili kısım
++ 書き直す|かきなおす|yeniden yazmak|書き直し
+@ ya8 第9課 課題 | 95–105. cümle
+95 課題{かだい} 引用{いんよう}して、レポートを書{か}く
+= Ödev: Alıntı yap-arak rapor yaz-mak
++ 課題|かだい|ödev, görev
+96 p.48の「(1)レポート作成{さくせい}の手順{てじゅん}」を確認{かくにん}し、手順{てじゅん}に従{したが}ってレポートを書{か}きましょう。
+= s. 48-deki "(1) Rapor hazırla-ma adım-lar-ı"-nı kontrol ed-ip adım-lar-a uy-arak rapor yaz-alım.
++ 作成|さくせい|hazırlama, oluşturma
++ 手順|てじゅん|adım, prosedür
++ 確認|かくにん|kontrol
++ 従う|したがう|uymak, izlemek|従っ
+97 まず、テーマを決{き}めます。
+= Önce tema-yı belirl-er-iz.
++ 決める|きめる|belirlemek|決め
+98 今回{こんかい}のテーマは、「日本{にほん}の少子化{しょうしか}問題{もんだい}」とします。
+= Bu sefer-ki tema "Japonya'da doğum oran-ı-nın düş-me-si sorun-u" ol-sun.
++ 今回|こんかい|bu sefer
+99 レポートの大{おお}きな流{なが}れを考{かんが}えます。
+= Rapor-un genel akış-ı-nı düşün-ür-üz.
+100 次{つぎ}のことを考{かんが}え、メモにしてみましょう。
+= Aşağı-daki-ler-i düşün-üp not al-alım.
+101 テーマについての「具体的{ぐたいてき}な疑問点{ぎもんてん}」。
+= Tema-yla ilgili "somut soru nokta-lar-ı".
++ 具体的|ぐたいてき|somut
++ 疑問点|ぎもんてん|soru noktası, merak edilen nokta
+102 「疑問点{ぎもんてん}」に対{たい}する「答{こた}え」を出{だ}すためにはどのような資料{しりょう}が必要{ひつよう}か。
+= "Soru nokta-lar-ı"-na "cevap" bul-mak için ne tür kaynak-lar gerek?
++ 答え|こたえ|cevap
++ 出す|だす|ortaya koymak, çıkarmak
+103 レポートの中心{ちゅうしん}となる「疑問点{ぎもんてん}」とあなたが予想{よそう}する「答{こた}え」から、結論{けつろん}を仮定{かてい}する。
+= Rapor-un merkez-i-ndeki "soru nokta-sı" ve sen-in tahmin et-tiğ-in "cevap"-tan yola çık-arak sonuc-u varsay-ın.
++ 中心|ちゅうしん|merkez
++ 予想|よそう|tahmin
++ 結論|けつろん|sonuç
++ 仮定|かてい|varsayım
+104 結論{けつろん}を導{みちび}くためには何{なに}をどのように述{の}べればよいか。
+= Sonuc-a ulaş-mak için ne-yi nasıl anlat-mak gerek?
++ 導く|みちびく|(sonuca) götürmek, varmak
++ 何|なに|ne
+105 資料{しりょう}を集{あつ}めます。
+= Kaynak-lar-ı topla-r-ız.
+@ ya9 第8課 指示文・課題 | 106–117. cümle
+106 第{だい}8課{か} 順序{じゅんじょ}だてて、レポートを書{か}く
+= 8. ders: Sıra-ya koy-arak rapor yaz-mak
+107 次{つぎ}の7つの文{ぶん}を適当{てきとう}な順{じゅん}に並{なら}べ替{か}えて文章{ぶんしょう}を作{つく}ります。
+= Aşağı-daki 7 cümle-yi uygun sıra-ya diz-ip bir metin oluştur-ur-uz.
++ 適当|てきとう|uygun
++ 順|じゅん|sıra
++ 並べ替える|ならべかえる|yeniden dizmek|並べ替え
++ 文章|ぶんしょう|metin, yazı
+108 （　）に2〜6の数字{すうじ}を入{い}れましょう。
+= ( ) içi-ne 2–6 arası rakam-lar-ı yaz-alım.
++ 数字|すうじ|rakam
+109 【定義{ていぎ}】の表現{ひょうげん}を使{つか}って、文{ぶん}を完成{かんせい}させましょう。
+= 【Tanım】 ifade-ler-i-ni kullan-arak cümle-ler-i tamamla-yalım.
++ 定義|ていぎ|tanım
+110 準備{じゅんび}2 レポートで使{つか}われる表現{ひょうげん}の練習{れんしゅう}
+= Hazırlık 2: rapor-lar-da kullan-ıl-an ifade-ler-in alıştırma-sı
+111 会話{かいわ}とレポートでは、副詞{ふくし}、疑問詞{ぎもんし}、接続{せつぞく}の言葉{ことば}などにもちがいがあります。
+= Konuşma ile rapor arası-nda zarf-lar, soru sözcük-ler-i, bağlaç-lar gibi-ler-de de fark var.
++ 会話|かいわ|konuşma
++ 副詞|ふくし|zarf
++ 疑問詞|ぎもんし|soru sözcüğü
++ 接続|せつぞく|bağlantı
+112 下{した}にあげた表現{ひょうげん}は、よく使{つか}われるものですから注意{ちゅうい}しましょう。
+= Aşağı-da veril-en ifade-ler sık kullan-ıl-dığ-ı için dikkat ed-elim.
++ 下|した|aşağı, alt
++ 注意|ちゅうい|dikkat
+113 下線{かせん}の言葉{ことば}をレポートの表現{ひょうげん}に変{か}えて、（　）に書{か}きましょう。
+= Alt-ı çiz-ili sözcük-ler-i rapor ifade-ler-i-ne çevir-ip ( ) içi-ne yaz-alım.
++ 下線|かせん|alt çizgi
+114 下線部{かせんぶ}をレポートの文体{ぶんたい}・表現{ひょうげん}に変{か}えて、文{ぶん}を書{か}き直{なお}しましょう。
+= Alt-ı çiz-ili kısım-lar-ı rapor üslub-u-na ve ifade-ler-i-ne çevir-ip cümle-ler-i yeniden yaz-alım.
+115 レポートの文体{ぶんたい}・表現{ひょうげん}として正{ただ}しくない部分{ぶぶん}に下線{かせん}を引{ひ}いて、「レポートの文{ぶん}」に書{か}き直{なお}しましょう。
+= Rapor üslub-u ve ifade-si ola-rak doğru ol-ma-yan kısım-lar-ın alt-ı-nı çiz-ip "rapor cümle-si"-ne çevir-erek yeniden yaz-alım.
++ 正しい|ただしい|doğru|正しく
++ 引く|ひく|(çizgi) çekmek|引い
+116 課題{かだい} 順序{じゅんじょ}だてて、レポートを書{か}く
+= Ödev: Sıra-ya koy-arak rapor yaz-mak
+117 今回{こんかい}のテーマは、「バイオマス」とします。
+= Bu sefer-ki tema "biyokütle" ol-sun.

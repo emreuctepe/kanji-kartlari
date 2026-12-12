@@ -1,0 +1,85 @@
+// Japon edebiyatına giriş › 蜘蛛の糸 › Sorular: ○× (doğru/yanlış) okuma soruları, 初級 1–5 · 中級 6–10 · 上級 11–15.
+// Cevap çeviri satırının sonunda (Cevap: ○ / ×).
+@ kumo5 蜘蛛の糸 Sorular | ○× · 初級 1–5 · 中級 6–10 · 上級 11–15
+// 初級
+1 お釈迦様{しゃかさま}は極楽{ごくらく}の池{いけ}の周{まわ}りを歩{ある}いていた。
+= Buda cennet-in gölet-i-nin etraf-ı-nda yürü-yor-du. — Cevap: ○
++ お釈迦様|おしゃかさま|Buda (saygı)|釈迦様
++ 極楽|ごくらく|cennet
++ 池|いけ|gölet
++ 周り|まわり|etraf
++ 歩く|あるく|yürümek|歩い
+2 極楽{ごくらく}の池{いけ}には蓮{はす}の花{はな}が咲{さ}いていた。
+= Cennet-in gölet-i-nde nilüfer çiçek-ler-i açmış-tı. — Cevap: ○
++ 蓮|はす|nilüfer, lotus
++ 花|はな|çiçek
++ 咲く|さく|(çiçek) açmak|咲い
+3 カンダタは、生{い}きているときにいいことばかりした人{ひと}だった。
+= Kandata yaşar-ken hep iyi şey-ler yap-mış biri-y-di. — Cevap: × (öldürdü, ev yaktı, hırsızlık yaptı)
++ 生きる|いきる|yaşamak|生き
++ 人|ひと|insan, kişi
+4 お釈迦様{しゃかさま}は、蜘蛛{くも}の糸{いと}を地獄{じごく}へ下{お}ろした。
+= Buda örümcek ip-i-ni cehennem-e sarkıt-tı. — Cevap: ○
++ 蜘蛛|くも|örümcek
++ 糸|いと|ip
++ 地獄|じごく|cehennem
++ 下ろす|おろす|indirmek, sarkıtmak|下ろし
+5 カンダタは糸{いと}を上{のぼ}って、極楽{ごくらく}に着{つ}いた。
+= Kandata ip-e tırman-ıp cennet-e ulaş-tı. — Cevap: × (ip koptu, yine cehenneme düştü)
++ 上る|のぼる|tırmanmak|上っ
++ 着く|つく|varmak|着い
+// 中級
+6 池{いけ}の水{みず}がとてもきれいなので、お釈迦様{しゃかさま}には地獄{じごく}がよく見{み}えた。
+= Gölet-in su-yu çok berrak ol-duğ-u için Buda cehennem-i iyi-ce gör-ebil-iyor-du. — Cevap: ○
++ 水|みず|su
++ 見える|みえる|görünmek|見え
+7 カンダタは山{やま}の中{なか}で、小{ちい}さな蜘蛛{くも}を踏{ふ}み殺{ころ}した。
+= Kandata dağ-da küçük bir örümceğ-i ez-ip öldür-dü. — Cevap: × (yazık diye öldürmedi)
++ 山|やま|dağ
++ 中|なか|iç
++ 小さな|ちいさな|küçük
++ 踏み殺す|ふみころす|ezip öldürmek|踏み殺し
+8 カンダタが糸{いと}を上{のぼ}っていると、下{した}からたくさんの罪人{ざいにん}が上{のぼ}ってきた。
+= Kandata ip-e tırman-ır-ken aşağı-dan bir sürü günahkâr tırman-ıp gel-di. — Cevap: ○
++ 下|した|aşağı, alt
++ 罪人|ざいにん|günahkâr
+9 疲{つか}れて休{やす}んだとき、カンダタにはまだ血{ち}の池{いけ}がすぐ近{ちか}くに見{み}えた。
+= Yorul-up dinlen-diğ-i-nde Kandata kan gölet-i-ni hâlâ hemen yakın-ın-da gör-üyor-du. — Cevap: × (artık görünmüyordu)
++ 疲れる|つかれる|yorulmak|疲れ
++ 休む|やすむ|dinlenmek|休ん
++ 血|ち|kan
++ 近く|ちかく|yakın
+10 糸{いと}が切{き}れたあと、糸{いと}は全部{ぜんぶ}地獄{じごく}へ落{お}ちていった。
+= İp kop-tuk-tan sonra ip-in hepsi cehennem-e düş-üp git-ti. — Cevap: × (gökyüzünün ortasında kısa bir parça sarkıyordu)
++ 切れる|きれる|kopmak|切れ
++ 全部|ぜんぶ|hepsi
++ 落ちる|おちる|düşmek|落ち
+// 上級
+11 お釈迦様{しゃかさま}がカンダタを助{たす}けようと思{おも}ったのは、カンダタが一度{いちど}、小{ちい}さな命{いのち}を大切{たいせつ}にしたからだ。
+= Buda-nın Kandata-yı kurtar-mak iste-me-si-nin neden-i, Kandata-nın bir kez küçük bir can-ı değerli tut-muş ol-ma-sı-y-dı. — Cevap: ○
++ 助ける|たすける|kurtarmak|助け
++ 思う|おもう|düşünmek|思っ
++ 一度|いちど|bir kez
++ 命|いのち|can, hayat
++ 大切|たいせつ|değerli, önemli
+12 蜘蛛{くも}の糸{いと}は、カンダタ一人{ひとり}でも切{き}れそうなほど細{ほそ}かった。
+= Örümcek ip-i Kandata tek başı-na bile kop-acak-mış gibi ince-y-di. — Cevap: ○
++ 一人|ひとり|bir kişi, tek başına
++ 細い|ほそい|ince|細かっ
+13 糸{いと}が切{き}れたのは、カンダタが「この糸{いと}は私{わたし}のものだ。下{お}りろ」と叫{さけ}んだときだった。
+= İp, Kandata "Bu ip benim. İn-in!" diye bağır-dığ-ı an kop-tu. — Cevap: ○
++ 私|わたし|ben
++ 下りる|おりる|inmek|下りろ
++ 叫ぶ|さけぶ|bağırmak|叫ん
+14 カンダタが落{お}ちていくのを見{み}て、お釈迦様{しゃかさま}は怒{おこ}った顔{かお}をした。
+= Kandata-nın düş-üp git-tiğ-i-ni gör-ünce Buda öfke-li bir yüz ifade-si takın-dı. — Cevap: × (üzgün bir yüz ifadesi)
++ 見る|みる|görmek|見
++ 怒る|おこる|kızmak|怒っ
++ 顔|かお|yüz
+15 この物語{ものがたり}は、自分{じぶん}だけが助{たす}かろうとする心{こころ}のせいで、カンダタがまた地獄{じごく}に落{お}ちたと伝{つた}えている。
+= Bu hikâye, yalnız kendi-si kurtul-mak iste-yen bir kalp yüzünden Kandata-nın yine cehennem-e düş-tüğ-ü-nü anlat-ıyor. — Cevap: ○
++ 物語|ものがたり|hikâye
++ 自分|じぶん|kendi
++ 助かる|たすかる|kurtulmak|助かろ
++ 心|こころ|kalp, gönül
++ 伝える|つたえる|anlatmak, iletmek|伝え

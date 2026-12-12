@@ -1,0 +1,188 @@
+@ j2d12 N2 · 12
+// 2S1
+1 近代{きんだい}になると、幼稚園{ようちえん}などの教育{きょういく}現場{げんば}にも取{と}り入{い}れられ、今{いま}も広{ひろ}く親{した}しまれています。
+= Modern çağ-a gel-ince anaokul-u gibi eğitim alan-lar-ı-na da al-ın-dı ve bugün de yaygın ola-rak sev-il-iyor.
++ 近代|きんだい|modern çağ
++ 幼稚園|ようちえん|anaokulu
++ 教育|きょういく|eğitim
++ 現場|げんば|saha, alan
++ 取り入れる|とりいれる|benimsemek, almak|取り入れ
++ 今|いま|şimdi
++ 広い|ひろい|geniş|広く
++ 親しむ|したしむ|yakınlık duymak, sevmek|親しま
+// 2S
+2 大人{おとな}が1枚{まい}1,000円{えん}、4歳{さい}以上{いじょう}15歳{さい}以下{いか}のお子様{こさま}は大人{おとな}の半額{はんがく}になります。
+= Yetişkin bilet-i 1.000 yen, 4 yaş ve üstü 15 yaş ve altı çocuk-lar yetişkin fiyat-ı-nın yarı-sı.
++ 大人|おとな|yetişkin
++ 枚|まい|adet (yassı şeyler)
++ 円|えん|yen
++ 歳|さい|yaş
++ 以上|いじょう|ve üstü
++ 以下|いか|ve altı
++ お子様|おこさま|çocuk (kibar)|子様
++ 半額|はんがく|yarı fiyat
+// 2S1
+3 午後{ごご}の授業{じゅぎょう}が始{はじ}まるまでまだ時間{じかん}あるから、印刷{いんさつ}して、すぐ提出{ていしゅつ}できる状態{じょうたい}にしておいたら？
+= Öğleden sonra-ki ders başla-yana kadar daha vakit var, yazdır-ıp hemen teslim ed-ebil-ecek hâl-e getir-se-n?
++ 午後|ごご|öğleden sonra
++ 授業|じゅぎょう|ders
++ 始まる|はじまる|başlamak
++ 時間|じかん|zaman
++ 印刷|いんさつ|yazdırma, baskı
++ 提出|ていしゅつ|teslim
++ 状態|じょうたい|durum, hâl
+// 2G1
+4 この東京{とうきょう}オリンピックは、アルファベットを使{つか}わない国{くに}での初{はじ}めての開催{かいさい}であったため、特{とく}に問題{もんだい}になったのが、言葉{ことば}の壁{かべ}だった。
+= Bu Tokyo Olimpiyat-lar-ı alfabe kullan-ma-yan bir ülke-de ilk kez düzenl-en-diğ-i için özellikle sorun ol-an şey dil engel-i-y-di.
++ 東京|とうきょう|Tokyo
++ 使う|つかう|kullanmak|使わ
++ 国|くに|ülke
++ 初めて|はじめて|ilk kez|初めて
++ 開催|かいさい|düzenleme (etkinlik)
++ 特に|とくに|özellikle|特に
++ 問題|もんだい|sorun
++ 言葉|ことば|dil
++ 壁|かべ|duvar, engel
+// 2V1
+5 出席者{しゅっせきしゃ}は皆{みな}会議{かいぎ}に積極的{せっきょくてき}に参加{さんか}し、意見{いけん}を活発{かっぱつ}に交換{こうかん}し合{あ}った。
+= Katılımcı-lar-ın hepsi toplantı-ya etkin bir şekil-de katıl-ıp görüş-ler-i-ni canlı bir şekil-de birbirleri-yle paylaş-tı.
++ 出席者|しゅっせきしゃ|katılımcı
++ 皆|みな|herkes
++ 会議|かいぎ|toplantı
++ 積極的|せっきょくてき|etkin, istekli
++ 参加|さんか|katılma
++ 意見|いけん|görüş
++ 活発|かっぱつ|canlı, hareketli
++ 交換|こうかん|değiş tokuş
++ 合う|あう|karşılıklı yapmak|合っ
+// 2S
+6 ただ、ちょっと酸{す}っぱいんですけど、もし酸{す}っぱいのがお好{す}きじゃなかったら、ジュースにでもしてください。
+= Yalnız biraz ekşi; eğer ekşi sev-mi-yor-sa-nız meyve suyu fala-n yap-ın.
++ 酸っぱい|すっぱい|ekşi
++ 好き|すき|sevilen
+// 2G
+7 「このタレント、最近{さいきん}よくテレビで見{み}るね。」「ほんと。この人{ひと}を見{み}ない日{ひ}はないと言{い}ってもいいぐらいだよね。」
+= "Bu ünlü-yü son-lar-da televizyon-da çok gör-üyor-uz." "Gerçekten. Bu kişi-yi gör-me-diğ-imiz gün yok de-sek yeri var."
++ 最近|さいきん|son zamanlarda
++ 見る|みる|görmek
++ 人|ひと|kişi
++ 日|ひ|gün
++ 言う|いう|söylemek|言っ
+// 2S1
+8 「僕{ぼく}スキーするの、今日{きょう}5年{ねん}ぶりですよ。できるかな。」「5年{ねん}なら体{からだ}が覚{おぼ}えてますよ。」
+= "Bugün 5 yıl sonra ilk kez kayak yap-ıyor-um. Yap-abil-ir mi-yim acaba?" "5 yıl-sa vücud-un hatırl-ar."
++ 僕|ぼく|ben (erkek)
++ 今日|きょう|bugün
++ 年|ねん|yıl
++ 体|からだ|vücut
++ 覚える|おぼえる|hatırlamak|覚え
+// 2R1
+9 また、服装{ふくそう}で調整{ちょうせい}するなど各自{かくじ}で工夫{くふう}し、暖房{だんぼう}に頼{たよ}りすぎないようご協力{きょうりょく}をお願{ねが}いいたします。
+= Ayrıca giysi-yle ayarla-mak gibi herkes kendi-nce önlem al-sın ve ısıtıcı-ya fazla güven-me-mek için iş birliğ-i-niz-i rica ed-er-iz.
++ 服装|ふくそう|giyim
++ 調整|ちょうせい|ayarlama
++ 各自|かくじ|herkes kendi
++ 工夫|くふう|önlem, buluş
++ 暖房|だんぼう|ısıtma
++ 頼る|たよる|güvenmek, dayanmak|頼り
++ 協力|きょうりょく|iş birliği
++ 願う|ねがう|rica etmek|願い
+// 2R1
+10 本{ほん}が複数冊{ふくすうさつ}あれば、同時{どうじ}に多{おお}くの利用者{りようしゃ}に貸{か}し出{だ}せて、予約{よやく}待{ま}ちの期間{きかん}も短{みじか}くできる。
+= Kitap-tan birkaç tane ol-ur-sa aynı anda çok sayı-da kullanıcı-ya ödünç ver-il-ebil-ir ve rezervasyon bekle-me süre-si de kısal-tıl-abil-ir.
++ 本|ほん|kitap
++ 複数冊|ふくすうさつ|birkaç cilt
++ 同時|どうじ|aynı anda
++ 多く|おおく|çok
++ 利用者|りようしゃ|kullanıcı
++ 貸し出す|かしだす|ödünç vermek|貸し出せ
++ 予約|よやく|rezervasyon
++ 待ち|まち|bekleme
++ 期間|きかん|süre
++ 短い|みじかい|kısa|短く
+// 2S
+11 「遅{おく}れてすみません、こちらの場所{ばしょ}は覚{おぼ}えていたつもりだったんですが。」「ここ、分{わ}かりにくいんですよね。」
+= "Geç kal-dığ-ım için özür dilerim, bura-nın yer-i-ni hatırl-ıyor-um san-ıyor-du-m." "Bura-yı bul-mak zor, değil mi?"
++ 遅れる|おくれる|gecikmek|遅れ
++ 場所|ばしょ|yer
++ 分かる|わかる|anlamak, bulmak|分かり
+// 2G1
+12 当時{とうじ}、日本{にほん}国内{こくない}の案内板{あんないばん}は「お手洗{てあら}い」などと日本語{にほんご}で書{か}かれているものがほとんどだった。
+= O zaman-lar Japonya için-deki bilgi pano-lar-ı-nın çoğu "otearai" gibi Japonca yaz-ıl-mış-tı.
++ 当時|とうじ|o zamanlar
++ 日本|にほん|Japonya
++ 国内|こくない|yurt içi
++ 案内板|あんないばん|bilgi panosu
++ お手洗い|おてあらい|tuvalet|手洗い
++ 日本語|にほんご|Japonca
++ 書く|かく|yazmak|書か
+// 2S
+13 楽{たの}しいから、つい時間{じかん}を忘{わす}れてしまうんですよね。
+= Eğlenceli ol-duğ-u için ister istemez zaman-ı unut-uyor-sun.
++ 楽しい|たのしい|eğlenceli
++ 忘れる|わすれる|unutmak|忘れ
+// 2S1
+14 話{はな}すスピードは、今{いま}より速{はや}くすると聞{き}きにくくなっちゃうと思{おも}うから、やっぱり現状{げんじょう}のところを整理{せいり}しよう。
+= Konuşma hız-ı-nı şimdi-kin-den artır-ır-sa-k dinle-mek zorlaş-ır diye düşün-üyor-um; o yüzden mevcut kısm-ı toparla-yalım.
++ 話す|はなす|konuşmak
++ 速い|はやい|hızlı|速く
++ 聞く|きく|dinlemek|聞き
++ 思う|おもう|düşünmek
++ 現状|げんじょう|mevcut durum
++ 整理|せいり|düzenleme
+// 2R1
+15 レストラン「ベルン」では、海{うみ}が見渡{みわた}せる窓際{まどぎわ}の特別席{とくべつせき}をご用意{ようい}しております。
+= "Bern" restoran-ı-nda deniz-i gör-en pencere kenar-ı-nda özel koltuk-lar hazırl-ıyor-uz.
++ 海|うみ|deniz
++ 見渡す|みわたす|göz gezdirmek, seyretmek|見渡せ
++ 窓際|まどぎわ|pencere kenarı
++ 特別席|とくべつせき|özel koltuk
++ 用意|ようい|hazırlık
+// 2G
+16 苦{くる}しい生活{せいかつ}の中{なか}、どんな思{おも}いで買{か}ってくれたのかと思{おも}うとそれだけで涙{なみだ}が出{で}ます。
+= Zor geçim için-de ne duygu-lar-la ban-a al-dık-lar-ı-nı düşün-ünce yalnız bu-yla göz-ler-im yaşar-ır.
++ 苦しい|くるしい|zor, sıkıntılı
++ 生活|せいかつ|hayat, geçim
++ 中|なか|iç, ortam
++ 思い|おもい|duygu, düşünce
++ 買う|かう|satın almak|買っ
++ 涙|なみだ|gözyaşı
++ 出る|でる|çıkmak|出
+// 2S1
+17 駐輪場{ちゅうりんじょう}に張{は}り紙{がみ}がしてあったの見{み}たよ。
+= Bisiklet park yer-i-ne bir ilan asıl-mış-tı, gör-dü-m.
++ 駐輪場|ちゅうりんじょう|bisiklet parkı
++ 張り紙|はりがみ|ilan, afiş
+// 2S1
+18 自転車{じてんしゃ}の通行量{つうこうりょう}が多{おお}く、歩行者{ほこうしゃ}が安心{あんしん}して買{か}い物{もの}できる対策{たいさく}が求{もと}められています。
+= Bisiklet trafiğ-i yoğun; yaya-lar-ın gönül rahatlığ-ı-yla alışveriş yap-abil-eceğ-i önlem-ler isten-iyor.
++ 自転車|じてんしゃ|bisiklet
++ 通行量|つうこうりょう|trafik yoğunluğu
++ 多い|おおい|çok|多く
++ 歩行者|ほこうしゃ|yaya
++ 安心|あんしん|gönül rahatlığı
++ 買い物|かいもの|alışveriş
++ 対策|たいさく|önlem
++ 求める|もとめる|istemek|求め
+// 2R
+19 十年後{じゅうねんご}、二十年後{にじゅうねんご}はガソリン車{しゃ}が姿{すがた}を消{け}し、電気{でんき}をエネルギーとする車{くるま}を数人{すうにん}で一台{いちだい}利用{りよう}している、そんな時代{じだい}が来{く}るかもしれない。
+= On yıl, yirmi yıl sonra benzinli araba-lar ortada-n kaybol-up elektrik-le çalış-an bir araba-yı birkaç kişi-nin birlikte kullan-dığ-ı bir çağ gel-ebil-ir.
++ 十年後|じゅうねんご|on yıl sonra
++ 二十年後|にじゅうねんご|yirmi yıl sonra
++ 車|しゃ|araba, araç|車
++ 姿|すがた|görünüş, sima
++ 消す|けす|yok etmek, silmek|消し
++ 電気|でんき|elektrik
++ 車|くるま|araba|車#2
++ 数人|すうにん|birkaç kişi
++ 一台|いちだい|bir adet (araç)
++ 利用|りよう|kullanma
++ 時代|じだい|çağ
++ 来る|くる|gelmek
+// 2S1
+20 食事{しょくじ}のメニューも充実{じゅうじつ}してるから、オープンしたら、食{た}べに来{き}て。
+= Yemek menü-sü de zengin, açıl-ınca ye-me-ye gel.
++ 食事|しょくじ|yemek
++ 充実|じゅうじつ|zenginlik, doyuruculuk
++ 食べる|たべる|yemek|食べ
++ 来る|くる|gelmek|来

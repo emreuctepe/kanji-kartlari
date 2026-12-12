@@ -1,0 +1,155 @@
+@ j2d13 N2 · 13
+// 2V1
+1 受験生{じゅけんせい}なので、勉強{べんきょう}漬{づ}けの毎日{まいにち}だ。
+= Sınav-a hazırlan-an öğrenci ol-duğ-um için her gün-üm ders çalış-mak-la geç-iyor.
++ 受験生|じゅけんせい|sınava girecek öğrenci
++ 勉強|べんきょう|ders çalışma
++ 漬け|づけ|-e gömülmüş
++ 毎日|まいにち|her gün
+// 2S1
+2 調理{ちょうり}の補助{ほじょ}をまれに頼{たの}まれることもあるそうですが、基本的{きほんてき}には注文{ちゅうもん}を取{と}ったり、料理{りょうり}を出{だ}したりする仕事{しごと}です。
+= Nadir-en yemek hazırlama-da yardım isten-ebil-iyor-muş ama temel ola-rak sipariş al-ıp yemek servis et-me iş-i.
++ 調理|ちょうり|yemek hazırlama
++ 補助|ほじょ|yardım
++ 頼む|たのむ|rica etmek|頼ま
++ 基本的|きほんてき|temel
++ 注文|ちゅうもん|sipariş
++ 取る|とる|almak|取っ
++ 料理|りょうり|yemek
++ 出す|だす|çıkarmak, servis etmek|出し
++ 仕事|しごと|iş
+// 2V1
+3 今回{こんかい}の企画{きかく}では、私{わたし}の準備{じゅんび}不足{ぶそく}で周{まわ}りに迷惑{めいわく}をかけたことをとても反省{はんせい}しています。
+= Bu proje-de hazırlık eksikliğ-im yüzünden çevre-m-e sıkıntı ver-diğ-im için çok pişman-ım.
++ 今回|こんかい|bu sefer
++ 企画|きかく|proje, plan
++ 私|わたし|ben
++ 準備|じゅんび|hazırlık
++ 不足|ふそく|eksiklik
++ 周り|まわり|çevre
++ 迷惑|めいわく|rahatsızlık, sıkıntı
++ 反省|はんせい|pişmanlık, öz eleştiri
+// 2S
+4 昨日{きのう}、アパートの隣{となり}の部屋{へや}の人{ひと}に怒{おこ}られちゃったんだよ。
+= Dün apartman-da yan oda-daki kişi ban-a kız-dı.
++ 昨日|きのう|dün
++ 隣|となり|yan, komşu
++ 部屋|へや|oda
++ 人|ひと|kişi
++ 怒る|おこる|kızmak|怒ら
+// 2V
+5 さまざまなデータを分析{ぶんせき}した結果{けっか}、事故{じこ}の原因{げんいん}が明{あき}らかになった。
+= Çeşitli veri-ler analiz edil-di ve kaza-nın neden-i ortaya çık-tı.
++ 分析|ぶんせき|analiz
++ 結果|けっか|sonuç
++ 事故|じこ|kaza
++ 原因|げんいん|neden
++ 明らか|あきらか|açık, belli
+// 2V1
+6 通路{つうろ}に荷物{にもつ}を置{お}いたら、通{とお}る人{ひと}の邪魔{じゃま}になりますよ。
+= Geçit-e eşya koy-ar-sa-n geç-en-ler-e engel ol-ur.
++ 通路|つうろ|geçit, koridor
++ 荷物|にもつ|eşya
++ 置く|おく|koymak|置い
++ 通る|とおる|geçmek
++ 邪魔|じゃま|engel
+// 2S1
+7 まあ、宣伝{せんでん}も兼{か}ねてるんだろうけど、無理{むり}やりなんてことはないよ。
+= Eh, reklam amac-ı da var-dır herhalde ama zorla bir şey yok.
++ 宣伝|せんでん|reklam
++ 兼ねる|かねる|aynı zamanda ... olmak|兼ね
++ 無理やり|むりやり|zorla|無理やり
+// 2S1
+8 私{わたし}の表情{ひょうじょう}まで見{み}えてましたか。初{はじ}めてにしては、大{たい}したもんだ。落{お}ち着{つ}いてた証拠{しょうこ}だね。
+= Ben-im yüz ifade-m-e kadar gör-ebil-iyor mu-y-du-n? İlk kez için-se harika. Sakin ol-duğ-u-nun kanıt-ı.
++ 表情|ひょうじょう|yüz ifadesi
++ 見える|みえる|görünmek|見え
++ 初めて|はじめて|ilk kez|初めて
++ 大した|たいした|müthiş|大した
++ 落ち着く|おちつく|sakin olmak|落ち着い
++ 証拠|しょうこ|kanıt
+// 2S
+9 あ、それは私{わたし}も一度{いちど}失敗{しっぱい}したことがあるので、今回{こんかい}はばっちりです。
+= A, o konu-da ben de bir kez hata yap-mış-tı-m, bu sefer kusursuz.
++ 一度|いちど|bir kez
++ 失敗|しっぱい|hata, başarısızlık
+// 2S
+10 食{た}べながらだから、リラックスして話{はな}せるのかな。
+= Ye-r-ken ol-duğ-u için mi rahat-ça konuş-abil-iyor-sun acaba?
++ 食べる|たべる|yemek|食べ
++ 話す|はなす|konuşmak|話せ
+// 2R1
+11 購入{こうにゅう}を希望{きぼう}される方{かた}は、10月中{がつちゅう}にご予約{よやく}ください。
+= Satın al-mak iste-yen-ler Ekim ay-ı için-de rezervasyon yap-sın.
++ 購入|こうにゅう|satın alma
++ 希望|きぼう|istek
++ 方|かた|kişi (kibar)
++ 月中|がつちゅう|... ayı içinde
++ 予約|よやく|rezervasyon
+// 2S1
+12 焦{あせ}って開店{かいてん}してサービスの評判{ひょうばん}落{お}とすより、延期{えんき}してでもちゃんと準備{じゅんび}したほうがいいよ。
+= Acele ed-ip dükkân-ı aç-ıp hizmet-in itibar-ı-nı düşür-mek-ten-se ertele-yip de olsa düzgün-ce hazırlan-mak daha iyi.
++ 焦る|あせる|acele etmek, telaşlanmak|焦っ
++ 開店|かいてん|dükkân açma
++ 評判|ひょうばん|itibar, ün
++ 落とす|おとす|düşürmek
++ 延期|えんき|erteleme
+// 2G
+13 そして、電車{でんしゃ}に乗{の}るのが好{す}きな「鉄{てつ}」は「乗{の}り鉄{てつ}」というように、それぞれその内容{ないよう}に対応{たいおう}した呼{よ}び名{な}がある。
+= Ve tren-e bin-me-yi sev-en "Tetsu"-ya "Nori-tetsu" de-n-diğ-i gibi, her birin-in içeriğ-i-ne uy-an bir ad-ı var.
++ 電車|でんしゃ|tren
++ 乗る|のる|binmek
++ 好き|すき|sevilen
++ 鉄|てつ|demir
++ 乗り鉄|のりてつ|trene binmeyi seven demiryolu hayranı
++ 内容|ないよう|içerik
++ 対応|たいおう|karşılık gelme
++ 呼び名|よびな|ad, lakap
+// 2V1
+14 あの人{ひと}は小{ちい}さなことを大{おお}げさに言{い}うので、そのまま信{しん}じないほうがいい。
+= O kişi küçük şey-ler-i abart-arak anlat-ır, olduğu gibi inan-ma-sa-n iyi ol-ur.
++ 小さな|ちいさな|küçük
++ 大げさ|おおげさ|abartılı
++ 言う|いう|söylemek
++ 信じる|しんじる|inanmak|信じ
+// 2S1
+15 ストレス解消{かいしょう}を求{もと}める働{はたら}く女性{じょせい}にアピールしていけば、販売数{はんばいすう}の上昇{じょうしょう}に繋{つな}がるのではないでしょうか。
+= Stres-ten kurtul-mak iste-yen çalış-an kadın-lar-a hitap ed-er-se-k satış sayı-sı-nın art-ma-sı-na yol aç-maz mı?
++ 解消|かいしょう|giderme
++ 求める|もとめる|istemek
++ 働く|はたらく|çalışmak
++ 女性|じょせい|kadın
++ 販売数|はんばいすう|satış sayısı
++ 上昇|じょうしょう|artış, yükseliş
++ 繋がる|つながる|yol açmak|繋がる
+// 2S
+16 えっ、予算{よさん}オーバーしちゃったの？
+= Ee, bütçe-yi aş-tı-n mı?
++ 予算|よさん|bütçe
+// 2S
+17 「こんな高{たか}いパソコン、無理{むり}して買{か}うこともないんじゃない？」「いや、どうしても必要{ひつよう}なんだ。」
+= "Bu kadar pahalı bir bilgisayar-ı zorla-n-arak al-ma-n-a gerek yok, değil mi?" "Hayır, mutlaka lazım."
++ 高い|たかい|pahalı
++ 無理|むり|zorlama
++ 買う|かう|satın almak
++ 必要|ひつよう|gerekli
+// 2S
+18 いや、お店{みせ}の人{ひと}がだいぶ値引{ねび}きしてくれて、予算内{よさんない}になんとか収{おさ}まったんだ。
+= Yok, dükkân-daki-ler epey indirim yap-tı, bütçe için-de bir şekil-de kal-dı.
++ 店|みせ|dükkân
++ 値引き|ねびき|indirim
++ 予算内|よさんない|bütçe içinde
++ 収まる|おさまる|sığmak, içinde kalmak|収まっ
+// 2S
+19 それと、名刺{めいし}は多{おお}めに持{も}っていったほうがいいよ。前{まえ}に足{た}りなくなって、あわてて向{む}こうでコピーしたことがあるから。
+= Bir de kartvizit-i fazla-ca götür-se-n iyi ol-ur. Daha önce yet-me-yip telaş-la ora-da fotokopi çek-tir-miş-ti-m.
++ 名刺|めいし|kartvizit
++ 多め|おおめ|biraz fazla
++ 持つ|もつ|taşımak, götürmek|持っ
++ 前|まえ|önce
++ 足りる|たりる|yetmek|足り
++ 向こう|むこう|ora, karşı taraf
+// 2S
+20 でも、スピーチは5分{ふん}だったよね。
+= Ama konuşma 5 dakika-y-dı, değil mi?
++ 分|ふん|dakika

@@ -1,0 +1,162 @@
+@ j2d18 N2 · 18
+// 2S
+1 あのう、実{じつ}は、最近{さいきん}、母{はは}の体調{たいちょう}がよくないので、あまり遠{とお}く離{はな}れるのは、ちょっと。
+= Şey, aslında son-lar-da anne-m-in sağlığ-ı iyi değil, o yüzden çok uzak-lara git-mek biraz zor.
++ 実は|じつは|aslında|実は
++ 最近|さいきん|son zamanlarda
++ 母|はは|anne
++ 体調|たいちょう|sağlık durumu
++ 遠い|とおい|uzak|遠く
++ 離れる|はなれる|ayrılmak, uzaklaşmak
+// 2V1
+2 私{わたし}はつねに言葉遣{ことばづか}いに気{き}をつけている。
+= Ben daima söz seçim-im-e dikkat ed-er-im.
++ 私|わたし|ben
++ 言葉遣い|ことばづかい|söz seçimi, üslup
++ 気をつける|きをつける|dikkat etmek|気をつけ
+// 2G
+3 鉄道{てつどう}ファンにはいろいろなタイプがあり、楽{たの}しみ方{かた}もさまざまだ。
+= Demiryolu hayran-lar-ı-nın çeşitli tip-ler-i var, keyif al-ma şekil-ler-i de türlü türlü.
++ 鉄道|てつどう|demiryolu
++ 楽しみ方|たのしみかた|keyif alma şekli
+// 2S1
+4 学生証{がくせいしょう}のコピーがいるんだけど、それは、市役所{しやくしょ}でコピーすればいいよ。
+= Öğrenci kart-ı-nın fotokopi-si gerek-iyor ama o-nu belediye-de çek-tir-ir-sin.
++ 学生証|がくせいしょう|öğrenci kartı
++ 市役所|しやくしょ|belediye
+// 2S1
+5 初{はじ}めての人{ひと}対象{たいしょう}で、キャンプのベテランがいろいろ教{おし}えてくれるよ。
+= İlk kez yap-acak-lar-a yönelik; kamp-ta deneyim-li biri çok şey öğret-iyor.
++ 初めて|はじめて|ilk kez|初めて
++ 人|ひと|kişi
++ 対象|たいしょう|hedef kitle
++ 教える|おしえる|öğretmek|教え
+// 2S1
+6 僕{ぼく}も駅前{えきまえ}の駐輪場{ちゅうりんじょう}を借{か}りたいんだけど、どうやって申請{しんせい}するか教{おし}えてくれない？
+= Ben de istasyon ön-ü-ndeki bisiklet park-ı-nı kirala-mak isti-yor-um, nasıl başvur-ul-duğ-u-nu söyl-er mi-sin?
++ 僕|ぼく|ben (erkek)
++ 駅前|えきまえ|istasyon önü
++ 駐輪場|ちゅうりんじょう|bisiklet parkı
++ 借りる|かりる|kiralamak|借り
++ 申請|しんせい|başvuru
+// 2S
+7 会社{かいしゃ}のパンフレット、持{も}った？
+= Şirket broşür-ü-nü al-dı-n mı?
++ 会社|かいしゃ|şirket
++ 持つ|もつ|almak, taşımak|持っ
+// 2S
+8 私{わたし}、最近{さいきん}夜{よる}眠{ねむ}れないのよ。
+= Ben son-lar-da gece uyu-ya-mı-yor-um.
++ 夜|よる|gece
++ 眠る|ねむる|uyumak|眠れ
+// 2S1
+9 まずは全体像{ぜんたいぞう}、そのあとで調査{ちょうさ}の方法{ほうほう}とか結果{けっか}とか、詳細{しょうさい}へと進{すす}めるといいよ。
+= Önce genel tablo, sonra araştırma-nın yöntem-i, sonuç-lar-ı gibi ayrıntı-lar-a geç-er-se-n iyi ol-ur.
++ 全体像|ぜんたいぞう|genel tablo
++ 調査|ちょうさ|araştırma
++ 方法|ほうほう|yöntem
++ 結果|けっか|sonuç
++ 詳細|しょうさい|ayrıntı
++ 進める|すすめる|ilerletmek
+// 2S1
+10 だめに決{き}まってるでしょ。そんなこと言{い}って、本当{ほんとう}は今日{きょう}の試験{しけん}、受{う}けたくないんでしょ。
+= Tabii ki ol-maz. Öyle di-yor-sun ama aslında bugün-kü sınav-a gir-mek iste-mi-yor-sun, değil mi?
++ 決まる|きまる|kararlaşmak; kesin olmak|決まっ
++ 言う|いう|söylemek|言っ
++ 本当|ほんとう|gerçek
++ 今日|きょう|bugün
++ 試験|しけん|sınav
++ 受ける|うける|(sınava) girmek|受け
+// 2G1
+11 すると、睡眠{すいみん}時間{じかん}は約{やく}233600時間{じかん}で、約{やく}27年{ねん}寝{ね}ている計算{けいさん}になります。
+= O zaman uyku süre-si yaklaşık 233.600 saat, yani yaklaşık 27 yıl uyu-muş ol-uyor-uz hesap-ça.
++ 睡眠|すいみん|uyku
++ 時間|じかん|süre, saat
++ 約|やく|yaklaşık
++ 年|ねん|yıl
++ 寝る|ねる|uyumak|寝
++ 計算|けいさん|hesap
+// 2S
+12 「何{なに}落{お}ち込{こ}んでるの。やれるだけのことはやったんでしょ？」「うん、頑張{がんば}ったんだけどね。」
+= "Neden moral-in bozuk? Yap-abil-eceğ-in her şey-i yap-tı-n, değil mi?" "Evet, gayret et-ti-m ama."
++ 何|なに|ne, neden
++ 落ち込む|おちこむ|morali bozulmak|落ち込ん
++ 頑張る|がんばる|gayret etmek|頑張っ
+// 2R
+13 その結果{けっか}、電気{でんき}自動車{じどうしゃ}が、走行時{そうこうじ}に二酸化炭素{にさんかたんそ}を出{だ}さず、騒音{そうおん}も少{すく}ないことから、環境{かんきょう}に優{やさ}しい車{くるま}として注目{ちゅうもく}を集{あつ}め、徐々{じょじょ}に利用者{りようしゃ}も増{ふ}えている。
+= Bu-nun sonuc-u ola-rak elektrikli otomobil sür-üş sırası-nda karbondioksit sal-ma-dığ-ı ve gürültü-sü de az ol-duğ-u için çevre dostu araba ola-rak dikkat çek-iyor ve kullanıcı-lar-ı da yavaş yavaş art-ıyor.
++ 電気|でんき|elektrik
++ 自動車|じどうしゃ|otomobil
++ 走行時|そうこうじ|seyir sırasında
++ 二酸化炭素|にさんかたんそ|karbondioksit
++ 出す|だす|çıkarmak, salmak|出さ
++ 騒音|そうおん|gürültü
++ 少ない|すくない|az
++ 環境|かんきょう|çevre
++ 優しい|やさしい|nazik, dostu
++ 車|くるま|araba
++ 注目|ちゅうもく|dikkat, ilgi
++ 集める|あつめる|toplamak|集め
++ 徐々に|じょじょに|yavaş yavaş|徐々に
++ 利用者|りようしゃ|kullanıcı
++ 増える|ふえる|artmak|増え
+// 2R1
+14 このような図書館{としょかん}の姿勢{しせい}に対{たい}して、予算{よさん}は限{かぎ}られているのだから買{か}える本{ほん}の種類{しゅるい}が少{すく}なくなってしまうのではないかと心配{しんぱい}する声{こえ}もある。
+= Kütüphane-ler-in bu tutum-u-na karşı, bütçe sınırlı ol-duğ-u için al-ın-abil-ecek kitap tür-ü azal-ır mı diye endişe ed-en ses-ler de var.
++ 図書館|としょかん|kütüphane
++ 姿勢|しせい|tutum, duruş
++ 対する|たいする|-e karşı|対し
++ 予算|よさん|bütçe
++ 限る|かぎる|sınırlamak|限ら
++ 買う|かう|satın almak|買え
++ 本|ほん|kitap
++ 種類|しゅるい|tür
++ 心配|しんぱい|endişe
++ 声|こえ|ses
+// 2V
+15 祭{まつ}りの日{ひ}は町{まち}が活気{かっき}にあふれている。
+= Festival gün-ü şehir canlılık-la dolu.
++ 祭り|まつり|festival
++ 日|ひ|gün
++ 町|まち|kasaba, şehir
++ 活気|かっき|canlılık
+// 2V
+16 京都{きょうと}に行{い}くなら、せめて1泊{ぱく}はしたい。
+= Kyoto'ya gid-ecek-se-m hiç değilse bir gece kal-mak isti-yor-um.
++ 京都|きょうと|Kyoto
++ 行く|いく|gitmek
++ 泊|はく|gece konaklama|泊
+// 2S
+17 それって、知{し}らない人{ひと}と向{む}かい合{あ}って食{た}べるってことでしょ？緊張{きんちょう}しない？
+= Bu, tanı-ma-dığ-ın biri-yle karşı karşıya ye-mek demek, değil mi? Gerilmez mi-sin?
++ 知る|しる|bilmek, tanımak|知ら
++ 向かい合う|むかいあう|karşı karşıya gelmek|向かい合っ
++ 食べる|たべる|yemek
++ 緊張|きんちょう|gerginlik
+// 2S1
+18 お客{きゃく}さんと接{せっ}する仕事{しごと}がいいんですが、どんなのがあるか教{おし}えていただけませんか。
+= Müşteri-ler-le ilgilen-en bir iş isti-yor-um, ne tür iş-ler var söyle-yebil-ir mi-siniz?
++ 客|きゃく|müşteri
++ 接する|せっする|temas etmek, ilgilenmek|接する
++ 仕事|しごと|iş
+// 2R1
+19 定期{ていき}購入{こうにゅう}をされているお客様{きゃくさま}には、この商品{しょうひん}を15%割引{わりびき}の特別{とくべつ}価格{かかく}でご提供{ていきょう}いたします。
+= Düzenli satın al-an müşteri-ler-e bu ürün-ü %15 indirim-li özel fiyat-la sun-uyor-uz.
++ 定期|ていき|düzenli
++ 購入|こうにゅう|satın alma
++ お客様|おきゃくさま|müşteri (kibar)|客様
++ 商品|しょうひん|ürün
++ 割引|わりびき|indirim
++ 特別|とくべつ|özel
++ 価格|かかく|fiyat
++ 提供|ていきょう|sunma
+// 2S1
+20 週末{しゅうまつ}、公園{こうえん}の利用者{りようしゃ}の車{くるま}が駐車場{ちゅうしゃじょう}に入{はい}りきらず、通{とお}りに駐車{ちゅうしゃ}するため問題{もんだい}になっています。
+= Hafta sonu park-a gel-en-ler-in araba-lar-ı otopark-a sığ-ma-yıp cadde-ye park ed-il-diğ-i için sorun ol-uyor.
++ 週末|しゅうまつ|hafta sonu
++ 公園|こうえん|park
++ 駐車場|ちゅうしゃじょう|otopark
++ 入る|はいる|girmek|入り
++ 通り|とおり|cadde
++ 駐車|ちゅうしゃ|park etme
++ 問題|もんだい|sorun

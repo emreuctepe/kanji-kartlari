@@ -1,0 +1,86 @@
+// Japon edebiyatına giriş › 鼻 › Sorular: ○× (doğru/yanlış) okuma soruları, 初級 1–5 · 中級 6–10 · 上級 11–15.
+// Cevap çeviri satırının sonunda (Cevap: ○ / ×).
+@ hana5 鼻 Sorular | ○× · 初級 1–5 · 中級 6–10 · 上級 11–15
+// 初級
+1 禅智{ぜんち}の鼻{はな}はとても大{おお}きくて長{なが}かった。
+= Zenchi-nin burn-u çok büyük ve uzun-du. — Cevap: ○
++ 禅智|ぜんち|Zenchi (keşişin adı)
++ 鼻|はな|burun
++ 大きい|おおきい|büyük|大きく
++ 長い|ながい|uzun|長かっ
+2 禅智{ぜんち}は自分{じぶん}の鼻{はな}が大好{だいす}きだった。
+= Zenchi kendi burn-u-nu çok sev-iyor-du. — Cevap: × (hiç sevmiyordu)
++ 自分|じぶん|kendi
++ 大好き|だいすき|çok sevme
+3 食事{しょくじ}のとき、弟子{でし}が板{いた}で禅智{ぜんち}の鼻{はな}を持{も}ち上{あ}げた。
+= Yemek sırası-nda çırak bir tahta-yla Zenchi-nin burn-u-nu kaldır-dı. — Cevap: ○
++ 食事|しょくじ|yemek
++ 弟子|でし|çırak, öğrenci
++ 板|いた|tahta
++ 持ち上げる|もちあげる|kaldırmak|持ち上げ
+4 禅智{ぜんち}は京都{きょうと}の町{まち}の中{なか}に住{す}んでいた。
+= Zenchi Kyōto şehr-i-nin için-de yaşı-yor-du. — Cevap: × (Kyōto yakınındaki Ike-no-o'da)
++ 京都|きょうと|Kyōto
++ 町|まち|şehir, kasaba
++ 中|なか|iç
++ 住む|すむ|yaşamak, oturmak|住ん
+5 鼻{はな}を短{みじか}くする方法{ほうほう}は、鼻{はな}をお湯{ゆ}に入{い}れてから、人{ひと}に踏{ふ}んでもらうことだった。
+= Burn-u kısalt-ma yöntem-i, burn-u sıcak su-ya sok-tuk-tan sonra biri-ne çiğne-t-mek-ti. — Cevap: ○
++ 短い|みじかい|kısa|短く
++ 方法|ほうほう|yöntem
++ お湯|おゆ|sıcak su|湯
++ 入れる|いれる|sokmak, koymak|入れ
++ 人|ひと|insan, kişi
++ 踏む|ふむ|basmak, çiğnemek|踏ん
+// 中級
+6 禅智{ぜんち}が鼻{はな}を嫌{きら}いだった一番{いちばん}大{おお}きい理由{りゆう}は、食事{しょくじ}のときに不便{ふべん}だったからだ。
+= Zenchi-nin burn-u-nu sev-me-me-si-nin en büyük neden-i, yemek-te zahmet-li ol-ma-sı-y-dı. — Cevap: × (insanların bakıp gülmesiydi)
++ 嫌い|きらい|sevmeme
++ 一番|いちばん|en
++ 理由|りゆう|neden
++ 不便|ふべん|zahmetli, kullanışsız
+7 禅智{ぜんち}は本{ほん}の中{なか}で鼻{はな}の長{なが}い人{ひと}の話{はなし}を見{み}つけて、安心{あんしん}した。
+= Zenchi kitap-lar-da burn-u uzun biri-nin hikâye-si-ni bul-up rahatla-dı. — Cevap: × (yalnız kulağı uzun birinin hikâyesi vardı)
++ 本|ほん|kitap
++ 話|はなし|hikâye
++ 見つける|みつける|bulmak|見つけ
++ 安心|あんしん|rahatlama, iç rahatlığı
+8 鼻{はな}を短{みじか}くする方法{ほうほう}は、弟子{でし}が京都{きょうと}の医者{いしゃ}から教{おし}えてもらった。
+= Burn-u kısalt-ma yöntem-i-ni çırak Kyōto-daki bir doktor-dan öğren-di. — Cevap: ○
++ 医者|いしゃ|doktor
++ 教える|おしえる|öğretmek|教え
+9 鼻{はな}を踏{ふ}まれているとき、禅智{ぜんち}は痛{いた}くてがまんできなかった。
+= Burn-u çiğne-n-ir-ken Zenchi acı-dan dayan-a-ma-dı. — Cevap: × (aslında çok hoşuna gidiyordu)
++ 痛い|いたい|acıyan|痛く
+10 鼻{はな}が短{みじか}くなったあと、人々{ひとびと}は前{まえ}ほど禅智{ぜんち}の鼻{はな}を見{み}なくなった。
+= Burn-u kısal-dık-tan sonra insan-lar Zenchi-nin burn-u-na eskisi kadar bak-maz ol-du. — Cevap: × (eskisinden daha çok bakmaya başladılar)
++ 人々|ひとびと|insanlar
++ 前|まえ|önce, eskiden
++ 見る|みる|bakmak|見
+// 上級
+11 弟子{でし}が「してみましょう」と何回{なんかい}も言{い}ったのは、禅智{ぜんち}が本当{ほんとう}はその方法{ほうほう}を試{ため}したがっていると分{わ}かっていたからだ。
+= Çırağ-ın defalarca "Bir deneyelim" de-me-si-nin neden-i, Zenchi-nin aslında o yöntem-i dene-mek iste-diğ-i-ni bil-me-si-y-di. — Cevap: ○
++ 何回|なんかい|kaç kez; defalarca
++ 言う|いう|söylemek|言っ
++ 本当|ほんとう|gerçek, aslında
++ 試す|ためす|denemek|試し
++ 分かる|わかる|anlamak, bilmek|分かっ
+12 禅智{ぜんち}は、人々{ひとびと}が前{まえ}より笑{わら}うようになった理由{りゆう}をはっきり分{わ}かっていた。
+= Zenchi insan-lar-ın eskisi-nden daha çok gül-me-ye başla-ma-sı-nın neden-i-ni açık-ça anlı-yor-du. — Cevap: × (anlamıyordu)
++ 笑う|わらう|gülmek|笑う
+13 人{ひと}は、幸{しあわ}せではなかった人{ひと}が幸{しあわ}せになると、少{すこ}しつまらない気持{きも}ちになることがある、と物語{ものがたり}は言{い}っている。
+= Hikâye-ye göre insan, mutlu ol-ma-yan biri mutlu ol-unca biraz hoşnutsuz ol-abil-ir. — Cevap: ○
++ 幸せ|しあわせ|mutlu
++ 少し|すこし|biraz
++ 気持ち|きもち|duygu, his
++ 物語|ものがたり|hikâye
+14 弟子{でし}は犬{いぬ}を打{う}ちながら「鼻{はな}を打{う}つぞ」と言{い}って、禅智{ぜんち}の鼻{はな}をからかっていた。
+= Çırak köpeğ-i döv-er-ken "Burn-u-nu döv-eceğ-im!" di-ye Zenchi-nin burn-u-yla alay ed-iyor-du. — Cevap: ○
++ 犬|いぬ|köpek
++ 打つ|うつ|vurmak, dövmek|打ち
+15 最後{さいご}に鼻{はな}が元{もと}の長{なが}さに戻{もど}ったとき、禅智{ぜんち}はがっかりした。
+= Son-da burn-u eski uzunluğ-u-na dön-ün-ce Zenchi hayal kırıklığ-ı-na uğra-dı. — Cevap: × (kısaldığı zamanki gibi sevindi)
++ 最後|さいご|son
++ 元|もと|eski hâl, asıl
++ 長さ|ながさ|uzunluk
++ 戻る|もどる|geri dönmek|戻っ

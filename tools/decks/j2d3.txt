@@ -1,0 +1,167 @@
+@ j2d3 N2 · 3
+// 2S
+1 お父{とう}さんは、犬{いぬ}を飼{か}うことには賛成{さんせい}だよ。遊{あそ}び相手{あいて}になってくれるだろうし。
+= Baba-n köpek besle-me-ye razı. Oyun arkadaş-ı da ol-ur herhalde.
++ お父さん|おとうさん|baba|父さん
++ 犬|いぬ|köpek
++ 飼う|かう|(hayvan) beslemek
++ 賛成|さんせい|onaylama, razı olma
++ 遊ぶ|あそぶ|oynamak|遊び
++ 相手|あいて|karşı taraf, eş
+// 2R
+2 むしろ「人間{にんげん}問題{もんだい}」と呼{よ}ぶことで自分{じぶん}の問題{もんだい}としてとらえることになり、未来{みらい}の環境{かんきょう}を変{か}えることができるのではないだろうか。
+= Aksine "insan sorun-u" diye adlandır-ar-ak kendi sorun-umuz ola-rak kavra-mış ol-ur ve gelecek-teki çevre-yi değiştir-ebil-ir-iz, değil mi?
++ 人間|にんげん|insan
++ 問題|もんだい|sorun
++ 呼ぶ|よぶ|çağırmak, adlandırmak
++ 自分|じぶん|kendi
++ 未来|みらい|gelecek
++ 環境|かんきょう|çevre
++ 変える|かえる|değiştirmek
+// 2S
+3 現代{げんだい}は、テレビやパソコン、ゲームのように、目{め}を疲{つか}れさせるものがたくさんありますからね。
+= Günümüz-de televizyon, bilgisayar, oyun gibi göz-ü yor-an çok şey var.
++ 現代|げんだい|günümüz, modern çağ
++ 目|め|göz
++ 疲れる|つかれる|yorulmak|疲れ
+// 2S
+4 「地球{ちきゅう}を守{まも}るためにできること」っていうテーマは面白{おもしろ}いね。
+= "Dünya-yı koru-mak için yap-abil-ecek-ler-imiz" tema-sı ilginç.
++ 地球|ちきゅう|Dünya (gezegen)
++ 守る|まもる|korumak
++ 面白い|おもしろい|ilginç
+// 2V
+5 経済{けいざい}だけでなく、法律{ほうりつ}にも詳{くわ}しいのが彼{かれ}の強{つよ}みだ。
+= Yalnız ekonomi-de değil hukuk-ta da bilgili ol-ma-sı o-nun güçlü yan-ı-dır.
++ 経済|けいざい|ekonomi
++ 法律|ほうりつ|hukuk, yasa
++ 詳しい|くわしい|bilgili, ayrıntılı
++ 彼|かれ|o (erkek)
++ 強み|つよみ|güçlü yan
+// 2S1
+6 説明{せつめい}で似{に}たような内容{ないよう}を繰{く}り返{かえ}しているから、そこをカットするとか。
+= Açıklama-da benzer içerik-i tekrarla-dığ-ın için ora-yı kes-mek gibi.
++ 説明|せつめい|açıklama
++ 似る|にる|benzemek|似
++ 内容|ないよう|içerik
++ 繰り返す|くりかえす|tekrarlamak|繰り返し
+// 2G
+7 あれこれ悩{なや}んだすえに、ABC大学{だいがく}を志望校{しぼうこう}に決{き}めた。
+= Uzun uzun kafa yor-duk-tan sonra ABC Üniversite-si-ni hedef okul-um ola-rak seç-ti-m.
++ 悩む|なやむ|kafa yormak, dertlenmek|悩ん
++ 大学|だいがく|üniversite
++ 志望校|しぼうこう|hedef okul
++ 決める|きめる|karar vermek|決め
+// 2S
+8 風邪{かぜ}の具合{ぐあい}どう？今日{きょう}は授業{じゅぎょう}、出{で}られそう？
+= Soğuk algınlığ-ı-n nasıl? Bugün ders-e gel-ebil-ecek gibi mi-sin?
++ 風邪|かぜ|soğuk algınlığı
++ 具合|ぐあい|durum, hâl
++ 今日|きょう|bugün
++ 授業|じゅぎょう|ders
++ 出る|でる|katılmak; çıkmak|出
+// 2G1
+9 ビジネスで成功{せいこう}できる人{ひと}とできない人{ひと}との違{ちが}いは、どんなに大変{たいへん}な状況{じょうきょう}でもあきらめずに最後{さいご}まで取{と}り組{く}めるかどうかにあると思{おも}う。
+= İş-te başarı-lı ol-abil-en-le ol-a-ma-yan arası-ndaki fark, ne kadar zor bir durum-da ol-sa da vazgeç-me-den son-a kadar uğraş-abil-ip uğraş-a-ma-ma-sı-nda-dır bence.
++ 成功|せいこう|başarı
++ 人|ひと|insan, kişi
++ 違い|ちがい|fark
++ 大変|たいへん|zor, ağır
++ 状況|じょうきょう|durum
++ 最後|さいご|son
++ 取り組む|とりくむ|uğraşmak, ele almak|取り組め
++ 思う|おもう|düşünmek
+// 2S
+10 絞{しぼ}ったものに少{すこ}し蜂蜜{はちみつ}を加{くわ}えるんです。ホットでもおいしいですよ。
+= Sık-ıl-an-a biraz bal ekle-n-iyor. Sıcak da lezzetli.
++ 絞る|しぼる|sıkmak|絞っ
++ 少し|すこし|biraz
++ 蜂蜜|はちみつ|bal
++ 加える|くわえる|eklemek
+// 2S1
+11 親{おや}としては、子供{こども}が毎日{まいにち}登校{とうこう}や下校{げこう}に使{つか}う道路{どうろ}の安全{あんぜん}のほうが心配{しんぱい}じゃない？
+= Ebeveyn ola-rak çocuğ-un her gün okul-a gidiş-geliş-te kullan-dığ-ı yol-un güvenliğ-i daha endişe verici değil mi?
++ 親|おや|ebeveyn
++ 子供|こども|çocuk
++ 毎日|まいにち|her gün
++ 登校|とうこう|okula gitme
++ 下校|げこう|okuldan dönme
++ 使う|つかう|kullanmak
++ 道路|どうろ|yol
++ 安全|あんぜん|güvenlik
++ 心配|しんぱい|endişe
+// 2S1
+12 でも、毎日{まいにち}の過{す}ごし方{かた}を少{すこ}し変{か}えるだけで、軽{かる}いスポーツをするのと同等{どうとう}の効果{こうか}が得{え}られるそうなんです。
+= Ama her gün-kü yaşam biçim-i-ni biraz değiştir-mek-le hafif spor yap-mak-la eşdeğer bir etki elde edil-ebil-iyor-muş.
++ 過ごし方|すごしかた|vakit geçirme biçimi
++ 軽い|かるい|hafif
++ 同等|どうとう|eşdeğer
++ 効果|こうか|etki
++ 得る|える|elde etmek|得
+// 2S
+13 明日{あした}の東{ひがし}事務所{じむしょ}との打{う}ち合{あ}わせのことなんだけど、僕{ぼく}、その前{まえ}に別{べつ}の会議{かいぎ}が入{はい}ってて、少{すこ}し遅{おく}れるかもしれないんだ。
+= Yarın Higashi Büro-su-yla toplantı konu-su-nda; ben-im o-ndan önce başka bir toplantı-m var, biraz gecik-ebil-ir-im.
++ 明日|あした|yarın
++ 東|ひがし|doğu; Higashi
++ 事務所|じむしょ|büro, ofis
++ 打ち合わせ|うちあわせ|toplantı, görüşme
++ 僕|ぼく|ben (erkek)
++ 前|まえ|önce
++ 別|べつ|başka
++ 会議|かいぎ|toplantı
++ 入る|はいる|girmek; (plan) olmak|入っ
++ 遅れる|おくれる|gecikmek|遅れる
+// 2S
+14 友達{ともだち}が来{き}たときなんかも、話{はな}し声{ごえ}が大{おお}きくなりすぎないようにしてるし。
+= Arkadaş-lar gel-diğ-i zaman da konuşma ses-i-nin fazla yüksel-me-me-si-ne dikkat ed-iyor-um.
++ 友達|ともだち|arkadaş
++ 来る|くる|gelmek|来
++ 話し声|はなしごえ|konuşma sesi
++ 大きい|おおきい|büyük; yüksek (ses)|大きく
+// 2S
+15 その点{てん}、このお店{みせ}の野菜{やさい}は昔{むかし}ながらの方法{ほうほう}で作{つく}られているそうで、味{あじ}もいいし安心{あんしん}だし。
+= O bakım-dan bu dükkân-ın sebze-ler-i eski usul yöntem-le yetiştir-il-iyor-muş; tad-ı da iyi, güven de veriyor.
++ 点|てん|nokta, bakım
++ 店|みせ|dükkân
++ 野菜|やさい|sebze
++ 昔ながら|むかしながら|eskisi gibi, geleneksel|昔ながら
++ 方法|ほうほう|yöntem
++ 作る|つくる|yapmak, yetiştirmek|作ら
++ 味|あじ|tat
++ 安心|あんしん|güven, içi rahat
+// 2S1
+16 同{おな}じ切符{きっぷ}を2回{かい}買{か}っていただくことになってしまいますが、そういう規則{きそく}ですので。
+= Aynı bilet-i 2 kez al-ma-nız gerek-ecek ama kural böyle.
++ 同じ|おなじ|aynı
++ 切符|きっぷ|bilet
++ 回|かい|kez
++ 買う|かう|satın almak|買っ
++ 規則|きそく|kural
+// 2S1
+17 聞{き}いている人{ひと}に興味{きょうみ}を持{も}ってもらうために、あれはいい工夫{くふう}だと思{おも}うよ。
+= Dinle-yen-ler-in ilgi-si-ni çek-mek için o iyi bir buluş bence.
++ 聞く|きく|dinlemek|聞い
++ 興味|きょうみ|ilgi
++ 持つ|もつ|sahip olmak, taşımak|持っ
++ 工夫|くふう|buluş, çare, düzen
+// 2V
+18 ずっと好調{こうちょう}だったのに、最後{さいご}の試合{しあい}で敗{やぶ}れてしまった。
+= Hep iyi git-miş-ti ama son maç-ta yenil-di.
++ 好調|こうちょう|iyi gidiş, formda olma
++ 試合|しあい|maç
++ 敗れる|やぶれる|yenilmek|敗れ
+// 2R1
+19 当社{とうしゃ}ではこの冬{ふゆ}、新商品{しんしょうひん}「冬{ふゆ}の味{あじ}わい」を発売{はつばい}します。
+= Şirket-imiz bu kış "Kış-ın Tad-ı" adlı yeni ürün-ü satış-a sun-uyor.
++ 当社|とうしゃ|şirketimiz
++ 冬|ふゆ|kış
++ 新商品|しんしょうひん|yeni ürün
++ 味わい|あじわい|tat, lezzet
++ 発売|はつばい|satışa sunma
+// 2S
+20 じゃあ、よほど早口{はやくち}で話{はな}さないと無理{むり}だよ。やっぱり、長{なが}すぎるな。
+= O zaman çok hızlı konuş-ma-zsa-n ol-maz. Yine de fazla uzun.
++ 早口|はやくち|hızlı konuşma
++ 話す|はなす|konuşmak|話さ
++ 無理|むり|imkânsız, olmaz
++ 長い|ながい|uzun|長

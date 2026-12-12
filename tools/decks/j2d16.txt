@@ -1,0 +1,149 @@
+@ j2d16 N2 · 16
+// 2S1
+1 作業{さぎょう}の詳細{しょうさい}は、林{はやし}さんに電話{でんわ}で確認{かくにん}したほうがいいですか。
+= İş-in ayrıntı-lar-ı-nı Hayashi-san'a telefon-la sor-sa-m iyi ol-ur mu?
++ 作業|さぎょう|iş, çalışma
++ 詳細|しょうさい|ayrıntı
++ 林|はやし|Hayashi (soyadı); koru
++ 電話|でんわ|telefon
++ 確認|かくにん|teyit, kontrol
+// 2R
+2 プラン①は、海外{かいがい}での荷物{にもつ}のお届{とど}けの際{さい}に日本語{にほんご}がわかるスタッフがうかがうので安心{あんしん}です。
+= Plan 1'de yurt dışı-nda eşya teslim edil-ir-ken Japonca bil-en personel gel-diğ-i için iç-iniz rahat ol-ur.
++ 海外|かいがい|yurt dışı
++ 荷物|にもつ|eşya
++ 届け|とどけ|teslim
++ 際|さい|-dığında
++ 日本語|にほんご|Japonca
++ 安心|あんしん|gönül rahatlığı
+// 2G
+3 顔{かお}を洗{あら}うときには、せっけんを使{つか}いすぎずに、さっと洗{あら}うのが肌{はだ}にはよい。
+= Yüz yıka-r-ken sabun-u fazla kullan-ma-dan çabuk-ça yıka-mak cilt için iyi-dir.
++ 顔|かお|yüz
++ 洗う|あらう|yıkamak
++ 使う|つかう|kullanmak|使い
++ 肌|はだ|cilt
+// 2S1
+4 以前{いぜん}よりも、仕事{しごと}を持{も}つ女性{じょせい}のストレスが増{ふ}えているということも分{わ}かりました。
+= Eskisi-nden daha fazla, iş sahibi kadın-lar-ın stres-i-nin art-tığ-ı da anlaşıl-dı.
++ 以前|いぜん|eskiden, önce
++ 仕事|しごと|iş
++ 持つ|もつ|sahip olmak
++ 女性|じょせい|kadın
++ 増える|ふえる|artmak|増え
++ 分かる|わかる|anlaşılmak|分かり
+// 2S
+5 でも、結局{けっきょく}参加者{さんかしゃ}が増{ふ}えて、100人{にん}超{こ}えちゃったんだ。
+= Ama sonunda katılımcı-lar art-tı, 100 kişi-yi geç-ti.
++ 結局|けっきょく|sonunda
++ 参加者|さんかしゃ|katılımcı
++ 人|にん|kişi (sayaç)
++ 超える|こえる|aşmak|超え
+// 2V
+6 今回{こんかい}の大臣{だいじん}の訪問{ほうもん}は非公式{ひこうしき}に行{おこな}われた。
+= Bakan-ın bu sefer-ki ziyaret-i gayri resmî ola-rak gerçekleş-ti.
++ 今回|こんかい|bu sefer
++ 大臣|だいじん|bakan
++ 訪問|ほうもん|ziyaret
++ 非公式|ひこうしき|gayri resmî
++ 行う|おこなう|yapmak|行わ
+// 2G1
+7 そして、その後{ご}のオリンピックでもデザインを変{か}えながら毎回{まいかい}使用{しよう}されている。
+= Ve sonra-ki olimpiyat-lar-da da tasarım-ı değiş-tir-il-erek her sefer-inde kullan-ıl-ıyor.
++ その後|そのご|sonrasında|その後
++ 変える|かえる|değiştirmek|変え
++ 毎回|まいかい|her seferinde
++ 使用|しよう|kullanım
+// 2V
+8 この書類{しょるい}を至急{しきゅう}コピーしてきてください。
+= Bu evrak-ın acil-en fotokopi-si-ni çek-ip gel-in.
++ 書類|しょるい|evrak, belge
++ 至急|しきゅう|acilen
+// 2R
+9 マスコミで毎日{まいにち}のように環境{かんきょう}問題{もんだい}が取{と}り上{あ}げられているが、本当{ほんとう}に「環境{かんきょう}問題{もんだい}」と言{い}っていいのだろうか。
+= Medya-da neredeyse her gün çevre sorun-lar-ı ele alın-ıyor ama gerçekten "çevre sorun-u" de-mek doğru mu?
++ 毎日|まいにち|her gün
++ 環境|かんきょう|çevre
++ 問題|もんだい|sorun
++ 取り上げる|とりあげる|ele almak|取り上げ
++ 本当|ほんとう|gerçek
++ 言う|いう|söylemek|言っ
+// 2S1
+10 そういうわけで、結局{けっきょく}、オープン、1か月{げつ}先{さき}になったんだ。
+= İşte bu yüzden sonunda açılış bir ay ileri-ye kal-dı.
++ 月|げつ|ay (süre)|月
++ 先|さき|ileri, sonra
+// 2S1
+11 「今日{きょう}ちょっと、残{のこ}って仕事{しごと}してってもらえない？」「今日{きょう}ですか。はい、分{わ}かりました。」
+= "Bugün biraz kal-ıp çalış-abil-ir mi-sin?" "Bugün mü? Tamam, anla-dı-m."
++ 今日|きょう|bugün
++ 残る|のこる|kalmak|残っ
+// 2V
+12 コピー機{き}に紙{かみ}がつまって、出{で}てこない。
+= Fotokopi makine-si-ne kâğıt sıkış-tı, çık-mı-yor.
++ 機|き|makine
++ 紙|かみ|kâğıt
++ 出る|でる|çıkmak|出
+// 2V1
+13 学生{がくせい}時代{じだい}の友人{ゆうじん}が私{わたし}の名前{なまえ}を忘{わす}れていたので、とてもショックだった。
+= Öğrenci-lik yıl-lar-ım-dan bir arkadaş-ım ad-ım-ı unut-muş-tu, çok şok ol-du-m.
++ 学生|がくせい|öğrenci
++ 時代|じだい|dönem
++ 友人|ゆうじん|arkadaş
++ 私|わたし|ben
++ 名前|なまえ|ad
++ 忘れる|わすれる|unutmak|忘れ
+// 2G1
+14 看護師{かんごし}の仕事{しごと}は夜勤{やきん}もあって大変{たいへん}だが、自分{じぶん}でこの仕事{しごと}を選{えら}んだ以上{いじょう}、がんばって続{つづ}けたいと思{おも}う。
+= Hemşire-lik iş-i-nde gece nöbet-i de ol-duğ-u için zor ama bu iş-i kendi-m seç-tiğ-im-e göre gayret ed-ip sürdür-mek isti-yor-um.
++ 看護師|かんごし|hemşire
++ 夜勤|やきん|gece nöbeti
++ 大変|たいへん|zor
++ 自分|じぶん|kendi
++ 選ぶ|えらぶ|seçmek|選ん
++ 以上|いじょう|madem, -diğine göre
++ 続ける|つづける|devam ettirmek|続け
++ 思う|おもう|düşünmek
+// 2G
+15 鉄道{てつどう}ファンとは、鉄道{てつどう}が好{す}きで鉄道{てつどう}に関{かん}することを趣味{しゅみ}にしている人{ひと}たちのことだ。
+= Demiryolu hayran-ı, demiryolu-nu sev-en ve demiryolu-yla ilgili şey-ler-i hobi edin-en kişi-ler-dir.
++ 鉄道|てつどう|demiryolu
++ 好き|すき|sevilen
++ 関する|かんする|ile ilgili
++ 趣味|しゅみ|hobi
++ 人|ひと|kişi
+// 2G
+16 また、最近{さいきん}急増{きゅうぞう}している女性{じょせい}ファンには「ママ鉄{てつ}」も多{おお}い。
+= Ayrıca son zaman-lar-da hızla art-an kadın hayran-lar arası-nda "Mama-tetsu" da çok.
++ 最近|さいきん|son zamanlarda
++ 急増|きゅうぞう|hızlı artış
++ 鉄|てつ|demir
++ 多い|おおい|çok
+// 2S1
+17 皆{みな}さん、通信{つうしん}販売{はんばい}を利用{りよう}されたことがありますか。
+= Hepiniz, uzaktan satış-ı (online alışveriş) kullan-dı-nız mı hiç?
++ 皆さん|みなさん|herkes, hepiniz|皆さん
++ 通信|つうしん|iletişim, haberleşme
++ 販売|はんばい|satış
++ 利用|りよう|kullanma
+// 2S1
+18 「佐藤{さとう}さん、日曜{にちよう}のバイト、私{わたし}と時間{じかん}代{か}わってもらうわけにいかない？」「別{べつ}に、かまいませんけど。」
+= "Satō-san, pazar-ki yarı zamanlı iş-te ben-im-le saat değiş-tir-e-mez mi-yiz?" "Olur, sorun değil."
++ 佐藤|さとう|Satō (soyadı)
++ 日曜|にちよう|pazar
++ 時間|じかん|saat, zaman
++ 代わる|かわる|yerine geçmek, değişmek|代わっ
++ 別に|べつに|özellikle değil, sorun yok|別に
+// 2R
+19 また、カーシェアリングといって、一台{いちだい}の車{くるま}を複数{ふくすう}の人{ひと}で使用{しよう}するというシステムも整{ととの}ってきている。
+= Ayrıca "araba paylaşımı" de-n-en, bir araba-yı birden fazla kişi-nin kullan-dığ-ı sistem de oturuyor.
++ 一台|いちだい|bir adet (araç)
++ 車|くるま|araba
++ 複数|ふくすう|birden fazla
++ 整う|ととのう|düzene girmek, hazır olmak|整っ
+// 2S
+20 金魚{きんぎょ}の世話{せわ}ができないのに犬{いぬ}の世話{せわ}ができるはずないからな。
+= Japon balığ-ı-na bak-a-ma-yan biri köpeğ-e hiç bak-a-maz ki.
++ 金魚|きんぎょ|japon balığı
++ 世話|せわ|bakım
++ 犬|いぬ|köpek

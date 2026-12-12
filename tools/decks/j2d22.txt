@@ -1,0 +1,165 @@
+@ j2d22 N2 · 22
+// 2S1
+1 最近{さいきん}の室内{しつない}照明{しょうめい}は、明{あか}るさを細{こま}かく調節{ちょうせつ}できたり、外{そと}の明{あか}るさに応{おう}じて自動的{じどうてき}に電気{でんき}の明{あか}るさを変{か}える機能{きのう}があったりと、省{しょう}エネをアピールしたものが主流{しゅりゅう}です。
+= Son zaman-lar-ın iç mekân aydınlatma-lar-ı-nda parlaklığ-ı ince ayarla-yabil-en ya da dış ışığ-a göre lamba-nın parlaklığ-ı-nı otomatik değiştir-en özellik-ler gibi enerji tasarruf-u-nu öne çıkar-an-lar yaygın.
++ 最近|さいきん|son zamanlarda
++ 室内|しつない|iç mekân
++ 照明|しょうめい|aydınlatma
++ 明るさ|あかるさ|parlaklık
++ 細かい|こまかい|ince, ayrıntılı|細かく
++ 調節|ちょうせつ|ayarlama
++ 外|そと|dış
++ 応じる|おうじる|uymak, göre olmak|応じ
++ 自動的|じどうてき|otomatik
++ 電気|でんき|elektrik, lamba
++ 変える|かえる|değiştirmek
++ 機能|きのう|özellik, işlev
++ 省エネ|しょうエネ|enerji tasarrufu|省
++ 主流|しゅりゅう|ana akım
+// 2S
+2 特{とく}に目{め}につく間違{まちが}いはなかったですね。まあ、少{すこ}し硬{かた}い表現{ひょうげん}もあるけど、このぐらいはいいね。
+= Göz-e bat-an bir hata yok-tu. Eh, biraz katı ifade-ler de var ama bu kadar-ı olur.
++ 特に|とくに|özellikle|特に
++ 目につく|めにつく|göze çarpmak|目につく
++ 間違い|まちがい|hata
++ 少し|すこし|biraz
++ 硬い|かたい|katı, sert
++ 表現|ひょうげん|ifade
+// 2R1
+3 本格的{ほんかくてき}な冬{ふゆ}を迎{むか}え、暖房{だんぼう}の使用{しよう}が増加{ぞうか}しており、12月{がつ}の電気代{でんきだい}は前月{ぜんげつ}に比{くら}べて約{やく}30%増{ぞう}となりました。
+= Tam anlamıyla kış gel-di, ısıtıcı kullanım-ı art-ıyor; Aralık ay-ı-nın elektrik fatura-sı önceki ay-a göre yaklaşık %30 art-tı.
++ 本格的|ほんかくてき|tam anlamıyla
++ 冬|ふゆ|kış
++ 迎える|むかえる|karşılamak|迎え
++ 暖房|だんぼう|ısıtma
++ 使用|しよう|kullanım
++ 増加|ぞうか|artış
++ 月|がつ|ay (adı)
++ 電気代|でんきだい|elektrik faturası
++ 前月|ぜんげつ|önceki ay
++ 比べる|くらべる|karşılaştırmak|比べ
++ 約|やく|yaklaşık
++ 増|ぞう|artış
+// 2V
+4 この作業{さぎょう}は慎重{しんちょう}にやってください。
+= Bu iş-i dikkatli-ce yap-ın.
++ 作業|さぎょう|iş, çalışma
++ 慎重|しんちょう|dikkatli, ihtiyatlı
+// 2S1
+5 かねてから、大学{だいがく}の研究{けんきゅう}はすぐに社会{しゃかい}に役立{やくだ}つものが少{すく}ないと批判{ひはん}を受{う}けることがあります。
+= Öteden beri üniversite araştırma-lar-ı-nın içinde topluma hemen yarar sağla-yan-lar-ın az ol-duğ-u yönünde eleştiri-ler al-ın-ır.
++ 大学|だいがく|üniversite
++ 研究|けんきゅう|araştırma
++ 社会|しゃかい|toplum
++ 役立つ|やくだつ|işe yaramak
++ 少ない|すくない|az
++ 批判|ひはん|eleştiri
++ 受ける|うける|almak|受ける
+// 2V
+6 わが社{しゃ}の今年{ことし}の総売上{そううりあげ}は、昨年{さくねん}を上回{うわまわ}った。
+= Şirket-imiz-in bu yıl-ki toplam satış-lar-ı geçen yıl-ı aş-tı.
++ 社|しゃ|şirket
++ 今年|ことし|bu yıl
++ 総売上|そううりあげ|toplam satış
++ 昨年|さくねん|geçen yıl
++ 上回る|うわまわる|aşmak, geçmek|上回っ
+// 2V
+7 シャツが小{ちい}さくなってしまった。
+= Gömlek küçül-dü.
++ 小さい|ちいさい|küçük|小さく
+// 2S1
+8 パソコンにある共有{きょうゆう}フォルダーに途中{とちゅう}まで作業{さぎょう}したのが入{はい}っていて、見{み}れば分{わ}かるそうだから。
+= Bilgisayar-daki ortak klasör-de yarı-ya kadar yap-ıl-mış iş var, bak-ar-sa-n anla-r-sın diyor.
++ 共有|きょうゆう|ortak kullanım
++ 途中|とちゅう|yarı yol
++ 入る|はいる|içinde olmak|入っ
++ 見る|みる|bakmak|見れ
++ 分かる|わかる|anlamak|分かる
+// 2R
+9 以上{いじょう}の診断{しんだん}結果{けっか}だけではなく、各{かく}プランの詳{くわ}しい内容{ないよう}をご確認{かくにん}のうえ、お申{もう}し込{こ}みください。
+= Yukarıdaki teşhis sonuç-lar-ı-yla yetin-me-yip her plan-ın ayrıntılı içeriğ-i-ni kontrol ed-ip öyle başvur-un.
++ 以上|いじょう|yukarıdaki
++ 診断|しんだん|teşhis, değerlendirme
++ 結果|けっか|sonuç
++ 各|かく|her
++ 詳しい|くわしい|ayrıntılı
++ 内容|ないよう|içerik
++ 確認|かくにん|kontrol
++ 申し込む|もうしこむ|başvurmak|申し込み
+// 2S1
+10 悪{わる}いんだけど、先週{せんしゅう}の会議{かいぎ}の内容{ないよう}を代{か}わりにまとめてもらえない？
+= Kusura bakma ama geçen hafta-ki toplantı-nın içeriğ-i-ni (o-nun) yerine toparla-yabil-ir mi-sin?
++ 悪い|わるい|kötü; kusura bakma
++ 先週|せんしゅう|geçen hafta
++ 会議|かいぎ|toplantı
++ 代わり|かわり|yerine|代わり
+// 2G
+11 電車{でんしゃ}を見{み}たがる子{こ}どもを連{つ}れて電車{でんしゃ}を見{み}に行{い}くうち、自分{じぶん}も鉄道{てつどう}ファンになってしまったという人{ひと}たちだ。
+= Tren gör-mek iste-yen çocuk-lar-ı-nı tren izle-me-ye götür-dük-çe kendi-ler-i de demiryolu hayran-ı ol-uver-en kişi-ler.
++ 電車|でんしゃ|tren
++ 子ども|こども|çocuk|子ども
++ 連れる|つれる|götürmek|連れ
++ 行く|いく|gitmek
++ 自分|じぶん|kendi
++ 鉄道|てつどう|demiryolu
++ 人|ひと|kişi
+// 2S
+12 こんにちは。こちらのお店{みせ}でよく野菜{やさい}を買{か}われるんですか。
+= Merhaba. Bu dükkân-dan sık sık sebze al-ır mı-sınız?
++ 店|みせ|dükkân
++ 野菜|やさい|sebze
++ 買う|かう|satın almak|買わ
+// 2S1
+13 ただ、土日{どにち}を含{ふく}めて週{しゅう}四日{よっか}以上{いじょう}勤務{きんむ}できる人{ひと}が希望{きぼう}だそうです。
+= Yalnız cumartesi-pazar dahil hafta-da dört gün veya daha fazla çalış-abil-ecek biri isten-iyor-muş.
++ 土日|どにち|cumartesi ve pazar
++ 含める|ふくめる|dahil etmek|含め
++ 週|しゅう|hafta
++ 四日|よっか|dört gün
++ 勤務|きんむ|çalışma
++ 希望|きぼう|istek
+// 2S1
+14 じゃ、今{いま}してもらってるほうは、ほかの人{ひと}にお願{ねが}いしましょう。
+= O zaman şu an yap-tığ-ın iş-i başka biri-ne ver-elim.
++ 今|いま|şimdi
++ 願う|ねがう|rica etmek|願い
+// 2S
+15 「ああ、またやっちゃったよ。うっかりしてたな。」「ええっ、何{なに}したの？」
+= "Ah, yine yap-tı-m. Dikkat-siz-mi-şim." "Eee, ne yap-tı-n?"
++ 何|なに|ne
+// 2R
+16 しかし、このような問題{もんだい}を環境{かんきょう}問題{もんだい}と呼{よ}ぶことで、人{ひと}は無意識{むいしき}のうちにその問題{もんだい}から目{め}をそらしているのではないか。
+= Ama böyle sorun-lar-a "çevre sorun-u" de-mek-le insan-lar farkı-nda ol-ma-dan o sorun-dan göz-ler-i-ni kaçır-ıyor ol-ma-sın-lar?
++ 問題|もんだい|sorun
++ 環境|かんきょう|çevre
++ 呼ぶ|よぶ|adlandırmak
++ 無意識|むいしき|bilinçsiz, farkında olmadan
++ 目をそらす|めをそらす|gözünü kaçırmak|目をそらし
+// 2G1
+17 かといって、参加国{さんかこく}すべての国{くに}の言葉{ことば}で書{か}くわけにもいかない。
+= Öte yandan katılan bütün ülke-ler-in dil-ler-i-nde yaz-mak da ol-maz.
++ 参加国|さんかこく|katılımcı ülke
++ 国|くに|ülke
++ 言葉|ことば|dil
++ 書く|かく|yazmak
+// 2S1
+18 「課長{かちょう}、プリンター、修理{しゅうり}に出{だ}したんですが、もう買{か}い替{か}えるしかないって言{い}われました。」「じゃ、新{あたら}しいの買{か}わなきゃね。」
+= "Şef, yazıcı-yı tamir-e ver-di-m ama artık yeni-si-ni al-mak-tan başka çare yok de-di-ler." "O zaman yeni-si-ni al-ma-mız lazım."
++ 課長|かちょう|şef, birim müdürü
++ 修理|しゅうり|tamir
++ 出す|だす|vermek, göndermek|出し
++ 買い替える|かいかえる|yenisini almak|買い替える
++ 言う|いう|söylemek|言わ
++ 新しい|あたらしい|yeni
+// 2S
+19 これまでの仕事{しごと}が高{たか}く評価{ひょうか}されててね。
+= Şimdiye kadar-ki çalışma-ların yüksek takdir gör-üyor.
++ 仕事|しごと|iş
++ 高い|たかい|yüksek|高く
++ 評価|ひょうか|takdir, değerlendirme
+// 2S1
+20 「トムさん、よかったら、今日{きょう}の夕食{ゆうしょく}うちにおいでになりませんか。」「え、伺{うかが}ってもよろしいんですか。」
+= "Tom-san, isterseniz bu akşam yemeğ-e biz-e gel-mez mi-siniz?" "Aa, gel-sem olur mu?"
++ 今日|きょう|bugün
++ 夕食|ゆうしょく|akşam yemeği
++ 伺う|うかがう|ziyaret etmek (alçakgönüllü)|伺っ

@@ -1,0 +1,163 @@
+@ j2d4 N2 · 4
+// 2S1
+1 そう思{おも}って調{しら}べてみたんですけど、情報{じょうほう}が多{おお}すぎてよく分{わ}からなかったんです。
+= Öyle düşün-üp araştır-dı-m ama bilgi çok fazla ol-duğ-u için pek anla-ya-ma-dı-m.
++ 思う|おもう|düşünmek|思っ
++ 調べる|しらべる|araştırmak|調べ
++ 情報|じょうほう|bilgi
++ 多い|おおい|çok|多
++ 分かる|わかる|anlamak|分から
+// 2G
+2 「あれ？あそこにいるの、山田{やまだ}さんかな。」「山田{やまだ}さんは出張中{しゅっちょうちゅう}だよ。今{いま}ここにいるわけないじゃない。」
+= "Aa? Ora-daki Yamada-san mı acaba?" "Yamada-san iş seyahat-i-nde. Şu an bura-da ol-ma-sı imkânsız."
++ 山田|やまだ|Yamada (soyadı)
++ 出張中|しゅっちょうちゅう|iş seyahatinde
++ 今|いま|şimdi
+// 2V
+3 岡田{おかだ}さんを話題{わだい}の映画{えいが}に誘{さそ}った。
+= Okada-san'ı gündem-deki film-e davet et-ti-m.
++ 岡田|おかだ|Okada (soyadı)
++ 話題|わだい|gündem, konu
++ 映画|えいが|film
++ 誘う|さそう|davet etmek|誘っ
+// 2S
+4 「あのう、ここは私{わたし}にごちそうさせていただけませんか。」「いや、そういうわけには。」
+= "Şey, bura-yı ben ısmarla-ya-yım mı?" "Yok, o ol-maz."
++ 私|わたし|ben
+// 2V1
+5 今日{きょう}はとてもついていた。
+= Bugün çok şans-lı-y-dı-m.
++ 今日|きょう|bugün
+// 2R
+6 地球{ちきゅう}温暖化{おんだんか}にしろ、森林{しんりん}破壊{はかい}にしろ、エネルギー資源{しげん}の不足{ふそく}にしろ、これらはどれも人類{じんるい}によって起{お}こされた問題{もんだい}である。
+= İster küresel ısınma, ister orman tahribat-ı, ister enerji kaynak-lar-ı-nın yetersizliğ-i ol-sun, bunlar-ın hepsi insanlık tarafı-ndan yol açıl-mış sorun-lar-dır.
++ 地球|ちきゅう|Dünya (gezegen)
++ 温暖化|おんだんか|ısınma
++ 森林|しんりん|orman
++ 破壊|はかい|tahribat, yıkım
++ 資源|しげん|kaynak
++ 不足|ふそく|yetersizlik, eksiklik
++ 人類|じんるい|insanlık
++ 起こす|おこす|yol açmak|起こさ
++ 問題|もんだい|sorun
+// 2S
+7 最近{さいきん}子供{こども}が生{う}まれたので、子供{こども}に歌{うた}って聴{き}かせたい曲{きょく}ばかりを集{あつ}めて、作{つく}ってみました。
+= Son-lar-da çocuğ-um doğ-duğ-u için çocuğ-um-a söyle-yip dinlet-mek iste-diğ-im şarkı-lar-ı topla-yıp (CD) yap-tı-m.
++ 最近|さいきん|son zamanlarda
++ 子供|こども|çocuk
++ 生まれる|うまれる|doğmak|生まれ
++ 歌う|うたう|şarkı söylemek|歌っ
++ 聴く|きく|dinlemek|聴か
++ 曲|きょく|parça, şarkı
++ 集める|あつめる|toplamak|集め
++ 作る|つくる|yapmak|作っ
+// 2S1
+8 基礎{きそ}研究{けんきゅう}というのは木{き}の根{ね}っこのようなものですね。
+= Temel araştırma ağac-ın kök-ü gibi bir şey-dir.
++ 基礎|きそ|temel
++ 研究|けんきゅう|araştırma
++ 木|き|ağaç
++ 根っこ|ねっこ|kök|根っこ
+// 2V
+9 友達{ともだち}の合格{ごうかく}をみんなで祝{いわ}った。
+= Arkadaş-ım-ın sınav-ı geç-me-si-ni hep birlikte kutla-dı-k.
++ 友達|ともだち|arkadaş
++ 合格|ごうかく|sınavı geçme
++ 祝う|いわう|kutlamak|祝っ
+// 2S1
+10 従業員{じゅうぎょういん}募集{ぼしゅう}してるんだけど、必要{ひつよう}人数{にんずう}に達{たっ}してなくて。
+= Çalışan arı-yor-uz ama gerek-en sayı-ya ulaş-a-ma-dı-k.
++ 従業員|じゅうぎょういん|çalışan, personel
++ 募集|ぼしゅう|alım ilanı, arama
++ 必要|ひつよう|gerekli
++ 人数|にんずう|kişi sayısı
++ 達する|たっする|ulaşmak|達し
+// 2R
+11 さて、弊社{へいしゃ}では、お客様{きゃくさま}がプリンター用{よう}インクを追加{ついか}購入{こうにゅう}なさる際{さい}に、定価{ていか}の5%引{び}きでお求{もと}めいただいております。
+= Şirket-imiz-de müşteri-ler yazıcı mürekkeb-i-ni ek ola-rak satın al-dık-lar-ı-nda liste fiyat-ı-nın %5 indirim-li-si-ne al-abil-iyor-lar.
++ 弊社|へいしゃ|şirketimiz (alçakgönüllü)
++ お客様|おきゃくさま|müşteri (kibar)|客様
++ 用|よう|için, -lik
++ 追加|ついか|ek, ekleme
++ 購入|こうにゅう|satın alma
++ 際|さい|-dığında, sırasında
++ 定価|ていか|liste fiyatı
++ 引き|びき|indirim|引き
++ 求める|もとめる|istemek; satın almak|求め
+// 2R1
+12 図書館{としょかん}に同{おな}じ本{ほん}を複数冊{ふくすうさつ}置{お}くことは、その役割{やくわり}を果{は}たすための一{ひと}つの方法{ほうほう}だといえる。
+= Kütüphane-de aynı kitab-ı birkaç adet bulundur-mak, o görev-i yerine getir-mek için bir yöntem-dir denebilir.
++ 図書館|としょかん|kütüphane
++ 同じ|おなじ|aynı
++ 本|ほん|kitap
++ 複数冊|ふくすうさつ|birkaç cilt
++ 置く|おく|koymak, bulundurmak
++ 役割|やくわり|rol, görev
++ 果たす|はたす|yerine getirmek
++ 一つ|ひとつ|bir (tane)
++ 方法|ほうほう|yöntem
+// 2S1
+13 「この会議室{かいぎしつ}、壁{かべ}の色{いろ}変{か}えたせいか、広{ひろ}く見{み}えるんじゃない？」「ほんと、変{か}えて、正解{せいかい}ですね。」
+= "Bu toplantı oda-sı duvar-ın renk-i-ni değiştir-diğ-imiz için mi, geniş görün-üyor, değil mi?" "Gerçekten, değiştir-mek doğru-ymuş."
++ 会議室|かいぎしつ|toplantı odası
++ 壁|かべ|duvar
++ 色|いろ|renk
++ 変える|かえる|değiştirmek|変え
++ 広い|ひろい|geniş|広く
++ 見える|みえる|görünmek|見える
++ 正解|せいかい|doğru cevap, isabet
+// 2S
+14 あと2時間{じかん}ぐらいはかかりそうです。
+= Daha 2 saat kadar sür-ecek gibi.
++ 時間|じかん|saat, zaman
+// 2S1
+15 じっとしている時間{じかん}を30分{ぷん}減{へ}らす。その程度{ていど}で十分{じゅうぶん}です。
+= Hareketsiz geçir-diğ-in süre-yi 30 dakika azalt. O kadar-ı yeter.
++ 分|ふん|dakika|分
++ 減らす|へらす|azaltmak
++ 程度|ていど|derece, ölçü
++ 十分|じゅうぶん|yeterli
+// 2V
+16 退院{たいいん}しても、しばらくの間{あいだ}、激{はげ}しい運動{うんどう}はしないでください。
+= Taburcu ol-sa-nız da bir süre ağır egzersiz yap-ma-yın.
++ 退院|たいいん|taburcu olma
++ 間|あいだ|süre, ara
++ 激しい|はげしい|şiddetli, ağır
++ 運動|うんどう|egzersiz, spor
+// 2G
+17 プリンターの調子{ちょうし}が悪{わる}くなり、製造{せいぞう}会社{がいしゃ}に電話{でんわ}で問{と}い合{あ}わせたら、向{む}こうの担当者{たんとうしゃ}に、あれこれ質問{しつもん}に答{こた}えさせられたあげく、対応{たいおう}できないと言{い}われた。
+= Yazıcı bozul-du; üretici şirket-e telefon-la sor-du-m, karşı-daki yetkili-ye bir sürü soru-ya cevap ver-dir-il-dik-ten sonra sonunda ilgilen-e-me-yecek-ler-i söylen-di.
++ 調子|ちょうし|durum, işleyiş
++ 悪い|わるい|kötü|悪く
++ 製造|せいぞう|üretim
++ 会社|かいしゃ|şirket|会社
++ 電話|でんわ|telefon
++ 問い合わせる|といあわせる|sormak, bilgi almak|問い合わせ
++ 向こう|むこう|karşı taraf
++ 担当者|たんとうしゃ|sorumlu, yetkili
++ 質問|しつもん|soru
++ 答える|こたえる|cevap vermek|答え
++ 対応|たいおう|ilgilenme, karşılık verme
++ 言う|いう|söylemek|言わ
+// 2S1
+18 後半{こうはん}で見{み}せる写真{しゃしん}を少{すこ}し減{へ}らそうか。
+= İkinci yarı-da göster-eceğ-imiz fotoğraf-lar-ı biraz azalt-alım mı?
++ 後半|こうはん|ikinci yarı
++ 見せる|みせる|göstermek
++ 写真|しゃしん|fotoğraf
++ 少し|すこし|biraz
++ 減らす|へらす|azaltmak|減らそ
+// 2S
+19 「うちの山田{やまだ}君{くん}のプレゼンテーション、なかなかだったよね。」「相当{そうとう}準備{じゅんび}したようですよ。」
+= "Bizim Yamada-kun'un sunum-u epey iyi-y-di, değil mi?" "Bayağı hazırlan-mış gibi."
++ 君|くん|-kun (hitap)
++ 相当|そうとう|epey, bayağı
++ 準備|じゅんび|hazırlık
+// 2V
+20 明日{あした}は広{ひろ}い範囲{はんい}で強{つよ}い雨{あめ}が降{ふ}るでしょう。
+= Yarın geniş bir bölge-de şiddetli yağmur yağ-acak.
++ 明日|あした|yarın
++ 範囲|はんい|alan, kapsam
++ 強い|つよい|güçlü, şiddetli
++ 雨|あめ|yağmur
++ 降る|ふる|yağmak
