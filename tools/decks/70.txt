@@ -1,0 +1,192 @@
+@ 70 第70回
+1 毎年{まいとし}正月{しょうがつ}には400万人{まんにん}近{ちか}くの人{ひと}が明治{めいじ}神宮{じんぐう}に初詣{はつもうで}に行{い}く。
+= Her yıl Yılbaşı-nda 4 milyon-a yakın insan yıl-ın ilk tapınak ziyaret-i için Meiji Tapınağı-na gid-er.
++ 毎年|まいとし|her yıl
++ 正月|しょうがつ|Yılbaşı (Japon yeni yıl bayramı)
++ 万人|まんにん|on bin kişi
++ 近く|ちかく|yakın, -e yakın
++ 人|ひと|insan, kişi
++ 明治神宮|めいじじんぐう|Meiji Tapınağı
++ 初詣|はつもうで|yılın ilk tapınak ziyareti
++ 行く|いく|gitmek|行く
+2 会社{かいしゃ}を辞職{じしょく}する時{とき}は、口頭{こうとう}で上司{じょうし}に知{し}らせ了解{りょうかい}を得{え}た上{うえ}で、正式{せいしき}に辞表{じひょう}を提出{ていしゅつ}します。辞表{じひょう}には会社{かいしゃ}を辞{や}める理由{りゆう}を詳{くわ}しく書{か}く必要{ひつよう}はありません。
+= Şirket-ten istifa ed-er-ken önce amir-in-e sözlü olarak bildir-ip onay-ı-nı al-dık-tan sonra resmî olarak istifa dilekçe-si-ni ver-ir-siniz. Dilekçe-de şirket-ten ayrıl-ma sebeb-i-ni ayrıntılı yaz-ma-nız gerek-mez.
++ 会社|かいしゃ|şirket
++ 辞職|じしょく|istifa
++ 時|とき|zaman, -ken
++ 口頭|こうとう|sözlü
++ 上司|じょうし|amir, üst
++ 知らせる|しらせる|bildirmek|知らせ
++ 了解|りょうかい|onay, anlaşma
++ 得る|える|almak, elde etmek|得
++ 上で|うえで|-dikten sonra|上で
++ 正式|せいしき|resmî
++ 辞表|じひょう|istifa dilekçesi
++ 提出|ていしゅつ|teslim, sunma
++ 辞める|やめる|(işten) ayrılmak|辞める
++ 理由|りゆう|sebep
++ 詳しい|くわしい|ayrıntılı|詳しく
++ 書く|かく|yazmak|書く
++ 必要|ひつよう|gerekli
+3 お世辞{せじ}を言{い}って人{ひと}を喜{よろこ}ばせておいて物{もの}を買{か}わせるというのも、セールスの一{ひと}つのテクニックです。
+= İltifat ed-ip karşı taraf-ı memnun et-tik-ten sonra mal sat-mak da satış-ın bir teknik-i-dir.
++ お世辞|おせじ|iltifat, yağcılık
++ 言う|いう|söylemek|言っ
++ 人|ひと|insan, kişi
++ 喜ばせる|よろこばせる|sevindirmek, memnun etmek|喜ばせ
++ 物|もの|şey, mal
++ 買わせる|かわせる|satın aldırmak|買わせる
++ 一つ|ひとつ|bir (tane)
+4 「は」と「が」の使{つか}い方{かた}が分{わ}からないので文法書{ぶんぽうしょ}を調{しら}べてみたら、説明{せつめい}が多{おお}くて頭{あたま}が混乱{こんらん}してきた。それで、先生{せんせい}に質問{しつもん}した。しかし、先生{せんせい}の説明{せつめい}を聞{き}いたらもっと混乱{こんらん}してきた。
+= "Wa" ile "ga"-nın kullanım-ı-nı anla-ma-dığ-ım için dilbilgisi kitab-ı-na bak-tı-m, açıklama çok ol-unca kafa-m karış-tı. Bu yüzden öğretmen-e sor-du-m. Ama öğretmen-in açıklama-sı-nı dinle-yince daha da karış-tı.
++ 使い方|つかいかた|kullanım şekli
++ 分かる|わかる|anlamak|分から
++ 文法書|ぶんぽうしょ|dilbilgisi kitabı
++ 調べる|しらべる|bakmak, araştırmak|調べ
++ 説明|せつめい|açıklama
++ 多い|おおい|çok|多く
++ 頭|あたま|kafa, baş
++ 混乱|こんらん|karışıklık, kafa karışıklığı
++ 先生|せんせい|öğretmen
++ 質問|しつもん|soru
++ 聞く|きく|dinlemek|聞い
+5 明治{めいじ}8年{ねん}から10年{ねん}にかけて九州{きゅうしゅう}や中国{ちゅうごく}地方{ちほう}の各地{かくち}で新政府{しんせいふ}に対{たい}する反乱{はんらん}が起{お}こったが、できたばかりの新政府{しんせいふ}の軍隊{ぐんたい}によって鎮圧{ちんあつ}された。
+= Meiji 8-den 10. yıl-ı-na kadar Kyūshū ve Chūgoku bölge-si-nin çeşitli yer-ler-i-nde yeni hükümet-e karşı isyan-lar çık-tı ama, yeni kurul-muş hükümet-in ordu-su tarafından bastır-ıl-dı.
++ 明治|めいじ|Meiji dönemi (1868–1912)
++ 年|ねん|yıl
++ 九州|きゅうしゅう|Kyūshū
++ 中国地方|ちゅうごくちほう|Chūgoku bölgesi (Honshū'nun batısı)
++ 各地|かくち|çeşitli yerler
++ 新政府|しんせいふ|yeni hükümet
++ 対する|たいする|-e karşı olmak|対する
++ 反乱|はんらん|isyan, ayaklanma
++ 起こる|おこる|olmak, çıkmak|起こっ
++ 軍隊|ぐんたい|ordu
++ 鎮圧|ちんあつ|bastırma
+6 内乱{ないらん}で多{おお}くの人々{ひとびと}が家{いえ}や家族{かぞく}を失{うしな}った。
+= İç savaş-ta birçok insan ev-i-ni ve aile-si-ni kaybet-ti.
++ 内乱|ないらん|iç savaş, iç karışıklık
++ 多く|おおく|çok, birçok
++ 人々|ひとびと|insanlar
++ 家|いえ|ev
++ 家族|かぞく|aile
++ 失う|うしなう|kaybetmek|失っ
+7 不況{ふきょう}のせいで組合{くみあい}の賃上{ちんあ}げ要求{ようきゅう}は受{う}け入{い}れられなかった。
+= Ekonomik durgunluk yüzünden sendika-nın ücret artış-ı talep-i kabul edil-me-di.
++ 不況|ふきょう|ekonomik durgunluk
++ 組合|くみあい|sendika
++ 賃上げ|ちんあげ|ücret artışı
++ 要求|ようきゅう|talep
++ 受け入れる|うけいれる|kabul etmek|受け入れ
+8 出張{しゅっちょう}から帰{かえ}ったらすぐに、明細書{めいさいしょ}を添{そ}えて出張{しゅっちょう}の経費{けいひ}を会社{かいしゃ}に請求{せいきゅう}してください。
+= İş seyahat-i-nden dön-er dön-mez, ayrıntılı döküm-ü ekle-yip seyahat masraf-lar-ı-nı şirket-ten talep ed-in.
++ 出張|しゅっちょう|iş seyahati
++ 帰る|かえる|dönmek|帰っ
++ 明細書|めいさいしょ|ayrıntılı döküm
++ 添える|そえる|eklemek, iliştirmek|添え
++ 経費|けいひ|masraf
++ 会社|かいしゃ|şirket
++ 請求|せいきゅう|talep, fatura etme
+9 今{いま}は求職者{きゅうしょくしゃ}が多{おお}いが、求人{きゅうじん}はあまりなく、仕事{しごと}を見{み}つけるのが非常{ひじょう}に難{むずか}しくなっている。企業{きぎょう}は若年層{じゃくねんそう}を求{もと}めているため、中高年者{ちゅうこうねんしゃ}の就職{しゅうしょく}はさらに難{むずか}しい。
+= Şimdi iş arayan çok ama, iş ilan-ı pek yok, iş bul-mak son derece zorlaş-tı. Şirket-ler genç-ler-i iste-dik-ler-i için orta yaş ve üstü kişi-ler-in iş bul-ma-sı daha da zor.
++ 今|いま|şimdi
++ 求職者|きゅうしょくしゃ|iş arayan
++ 多い|おおい|çok|多い
++ 求人|きゅうじん|iş ilanı, eleman arama
++ 仕事|しごと|iş
++ 見つける|みつける|bulmak|見つける
++ 非常に|ひじょうに|son derece
++ 難しい|むずかしい|zor|難しく
++ 企業|きぎょう|şirket
++ 若年層|じゃくねんそう|genç kesim
++ 求める|もとめる|aramak, istemek|求め
++ 中高年者|ちゅうこうねんしゃ|orta yaş ve üstü kişi
++ 就職|しゅうしょく|işe girme
+10 昨日{きのう}北{きた}アルプスの立山{たてやま}付近{ふきん}で行方{ゆくえ}不明{ふめい}になった名古屋{なごや}のパーティーを、今朝{けさ}救助{きゅうじょ}に向{む}かった自衛隊{じえいたい}のヘリコプターが発見{はっけん}。パーティーの4人{にん}のメンバーは無事{ぶじ}保護{ほご}され、救急車{きゅうきゅうしゃ}で近{ちか}くの病院{びょういん}に運{はこ}ばれた。この冬{ふゆ}、北{きた}アルプスではすでに6人{にん}の犠牲者{ぎせいしゃ}が出{で}ている。
+= Dün Kuzey Alpler-de Tateyama civar-ı-nda kaybol-an Nagoya-lı dağcı grub-u-nu bu sabah kurtarma-ya gid-en Öz Savunma Kuvvetler-i-nin helikopter-i bul-du. Grub-un 4 üye-si sağ salim kurtarıl-ıp ambulans-la yakın-daki hastane-ye götürül-dü. Bu kış Kuzey Alpler-de şimdiden 6 kişi hayat-ı-nı kaybet-ti.
++ 昨日|きのう|dün
++ 北|きた|kuzey
++ 立山|たてやま|Tateyama (dağ)
++ 付近|ふきん|civar
++ 行方不明|ゆくえふめい|kayıp
++ 名古屋|なごや|Nagoya
++ 今朝|けさ|bu sabah
++ 救助|きゅうじょ|kurtarma
++ 向かう|むかう|-e doğru gitmek|向かっ
++ 自衛隊|じえいたい|Öz Savunma Kuvvetleri
++ 発見|はっけん|bulma, keşif
++ 人|にん|kişi (sayaç)
++ 無事|ぶじ|sağ salim
++ 保護|ほご|koruma altına alma
++ 救急車|きゅうきゅうしゃ|ambulans
++ 近く|ちかく|yakın
++ 病院|びょういん|hastane
++ 運ぶ|はこぶ|taşımak, götürmek|運ば
++ 冬|ふゆ|kış
++ 犠牲者|ぎせいしゃ|kurban, hayatını kaybeden
++ 出る|でる|çıkmak|出
+11 今{いま}環境{かんきょう}汚染{おせん}から地球{ちきゅう}を救{すく}わなければ、我々{われわれ}の子供{こども}や孫{まご}の時代{じだい}には地球{ちきゅう}は生{い}き物{もの}の住{す}めないところになってしまう。
+= Dünya-yı şimdi çevre kirliliğ-i-nden kurtar-ma-zsak, çocuk-lar-ımız-ın ve torun-lar-ımız-ın zaman-ı-nda dünya canlı-lar-ın yaşa-ya-ma-yacağ-ı bir yer-e dönüş-ecek.
++ 今|いま|şimdi
++ 環境汚染|かんきょうおせん|çevre kirliliği
++ 地球|ちきゅう|Dünya, yerküre
++ 救う|すくう|kurtarmak|救わ
++ 我々|われわれ|biz
++ 子供|こども|çocuk
++ 孫|まご|torun
++ 時代|じだい|dönem, çağ
++ 生き物|いきもの|canlı
++ 住む|すむ|yaşamak|住め
+12 今{いま}の東京{とうきょう}ドームは、昔{むかし}は後楽園{こうらくえん}球場{きゅうじょう}と呼{よ}ばれ、普通{ふつう}の野球場{やきゅうじょう}だった。
+= Bugünkü Tokyo Dome eskiden Kōrakuen Stadyum-u diye anıl-ır-dı ve sıradan bir beyzbol saha-sı-ydı.
++ 今|いま|şimdi, bugünkü
++ 東京|とうきょう|Tokyo
++ 昔|むかし|eskiden
++ 後楽園|こうらくえん|Kōrakuen
++ 球場|きゅうじょう|stadyum (beyzbol)
++ 呼ぶ|よぶ|adlandırmak, çağırmak|呼ば
++ 普通|ふつう|sıradan, normal
++ 野球場|やきゅうじょう|beyzbol sahası
+13 今{いま}は電球{でんきゅう}よりも蛍光灯{けいこうとう}の方{ほう}がよく使{つか}われている。
+= Şimdi ampul-den çok floresan lamba kullan-ıl-ıyor.
++ 今|いま|şimdi
++ 電球|でんきゅう|ampul
++ 蛍光灯|けいこうとう|floresan lamba
++ 方|ほう|taraf (〜の方が: -ı daha)
++ 使う|つかう|kullanmak|使わ
+14 挨拶{あいさつ}やお礼{れい}をきちんとしないと礼儀{れいぎ}知{し}らずだと思{おも}われる。また、敬語{けいご}が上手{じょうず}に使{つか}えると、礼儀{れいぎ}正{ただ}しい人{ひと}だと思{おも}われる。
+= Selam ve teşekkür-ü düzgün yap-ma-zsan terbiyesiz san-ıl-ır-sın. Ayrıca saygı dil-i-ni iyi kullan-abil-ir-sen kibar biri san-ıl-ır-sın.
++ 挨拶|あいさつ|selam, selamlaşma
++ お礼|おれい|teşekkür
++ 礼儀知らず|れいぎしらず|terbiyesiz, görgüsüz
++ 思う|おもう|düşünmek (思われる: sanılmak)|思わ
++ 敬語|けいご|saygı dili
++ 上手|じょうず|becerikli, iyi
++ 使う|つかう|kullanmak|使え
++ 礼儀正しい|れいぎただしい|kibar, terbiyeli
++ 人|ひと|insan, kişi
+15 スープを飲{の}む時{とき}に音{おと}をたてるのは行儀{ぎょうぎ}が悪{わる}い。
+= Çorba iç-er-ken ses çıkar-mak görgüsüzlük-tür.
++ 飲む|のむ|içmek|飲む
++ 時|とき|zaman, -ken
++ 音|おと|ses
++ 行儀|ぎょうぎ|görgü, davranış (行儀が悪い: görgüsüz)
++ 悪い|わるい|kötü
+16 古代{こだい}社会{しゃかい}では儀式{ぎしき}が非常{ひじょう}に重要{じゅうよう}な意味{いみ}を持{も}っていたが、現代{げんだい}社会{しゃかい}では儀式{ぎしき}は非常{ひじょう}に形式的{けいしきてき}なものになっている。
+= Antik toplum-lar-da tören-ler son derece önemli bir anlam taşı-r-dı ama, modern toplum-da tören-ler çok biçimsel bir şey-e dönüş-tü.
++ 古代|こだい|antik çağ
++ 社会|しゃかい|toplum
++ 儀式|ぎしき|tören, ayin
++ 非常に|ひじょうに|son derece
++ 重要|じゅうよう|önemli
++ 意味|いみ|anlam
++ 持つ|もつ|taşımak, sahip olmak|持っ
++ 現代|げんだい|modern çağ, günümüz
++ 形式的|けいしきてき|biçimsel, formalite
+17 家族{かぞく}や家庭{かてい}を犠牲{ぎせい}にしてまで会社{かいしゃ}のために働{はたら}くなんてとんでもない。
+= Aile-yi ve ev-i feda ed-ecek kadar şirket için çalış-mak olacak şey değil.
++ 家族|かぞく|aile
++ 家庭|かてい|ev, aile hayatı
++ 犠牲|ぎせい|fedakârlık, kurban (犠牲にする: feda etmek)
++ 会社|かいしゃ|şirket
++ 働く|はたらく|çalışmak|働く

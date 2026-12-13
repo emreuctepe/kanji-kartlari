@@ -1,0 +1,203 @@
+@ 72 第72回
+1 毎年{まいとし}冬{ふゆ}になって猟{りょう}が解禁{かいきん}になると、人{ひと}を動物{どうぶつ}と見誤{みあやま}って撃{う}ってしまうという事故{じこ}が起{お}こる。
+= Her yıl kış gel-ip av yasağ-ı kalk-ınca, insan-ı hayvan sanıp vur-ma kaza-lar-ı ol-ur.
++ 毎年|まいとし|her yıl
++ 冬|ふゆ|kış
++ 猟|りょう|av
++ 解禁|かいきん|yasağın kalkması
++ 人|ひと|insan
++ 動物|どうぶつ|hayvan
++ 見誤る|みあやまる|yanlış görmek, başka bir şeyle karıştırmak|見誤っ
++ 撃つ|うつ|(silahla) vurmak|撃っ
++ 事故|じこ|kaza
++ 起こる|おこる|olmak, meydana gelmek|起こる
+2 彼{かれ}の英語{えいご}は文法的{ぶんぽうてき}な誤{あやま}りが多{おお}いが、彼{かれ}は平気{へいき}でしゃべっている。
+= O-nun İngilizce-si-nde dilbilgisi hata-sı çok ama, o hiç aldırmadan konuş-uyor.
++ 彼|かれ|o (erkek)
++ 英語|えいご|İngilizce
++ 文法的|ぶんぽうてき|dilbilgisel
++ 誤り|あやまり|hata, yanlışlık
++ 多い|おおい|çok
++ 平気|へいき|aldırmaz, rahat
+3 外国語{がいこくご}で話{はな}しているとしばしば誤解{ごかい}が起{お}こる。
+= Yabancı dil-de konuş-ur-ken sık sık yanlış anlaşılma ol-ur.
++ 外国語|がいこくご|yabancı dil
++ 話す|はなす|konuşmak|話し
++ 誤解|ごかい|yanlış anlama
++ 起こる|おこる|olmak|起こる
+4 最近{さいきん}エステティック・サロンの誇大{こだい}広告{こうこく}が問題{もんだい}になっている。
+= Son zaman-lar-da güzellik salon-lar-ı-nın abartılı reklam-lar-ı sorun ol-uyor.
++ 最近|さいきん|son zamanlarda
++ 誇大広告|こだいこうこく|abartılı reklam
++ 問題|もんだい|sorun
+5 「自分{じぶん}の仕事{しごと}に誇{ほこ}りを持{も}て」としばしば言{い}われるが、本当{ほんとう}にどんな仕事{しごと}でも誇{ほこ}りを持{も}つことができるだろうか。
+= "İş-in-le gurur duy" sık sık söylen-ir ama, gerçekten her iş-le gurur duy-ul-abil-ir mi acaba?
++ 自分|じぶん|kendi
++ 仕事|しごと|iş
++ 誇り|ほこり|gurur, onur
++ 持つ|もつ|taşımak (誇りを持つ: gurur duymak)|持て
++ 言う|いう|söylemek|言わ
++ 本当に|ほんとうに|gerçekten
+6 9月{がつ}1日{ついたち}は関東{かんとう}大震災{だいしんさい}が起{お}こった日{ひ}で、各地{かくち}で災害{さいがい}避難{ひなん}訓練{くんれん}が行{おこな}われる。
+= 1 Eylül Büyük Kantō Deprem-i-nin ol-duğ-u gün-dür; çeşitli yer-ler-de afet tahliye tatbikat-lar-ı yap-ıl-ır.
++ 月|がつ|ay (takvim)
++ 日|ついたち|ayın biri|日
++ 関東大震災|かんとうだいしんさい|Büyük Kantō Depremi (1923)
++ 起こる|おこる|olmak|起こっ
++ 日|ひ|gün|日#2
++ 各地|かくち|çeşitli yerler
++ 災害|さいがい|afet
++ 避難|ひなん|tahliye, sığınma
++ 訓練|くんれん|eğitim, tatbikat
++ 行う|おこなう|yapmak|行わ
+7 漢字{かんじ}には、中国語{ちゅうごくご}的{てき}な読{よ}み方{かた}の「音読{おんよ}み」と、漢字{かんじ}に日本語{にほんご}の読{よ}みをあてた「訓読{くんよ}み」があります。
+= Kanji-ler-in Çince-ye benze-yen "on" okunuş-u ve kanji-ye Japonca okunuş uydur-ul-an "kun" okunuş-u var-dır.
++ 漢字|かんじ|kanji
++ 中国語|ちゅうごくご|Çince
++ 的|てき|-sel, -vari
++ 読み方|よみかた|okunuş
++ 音読み|おんよみ|on okunuşu (Çince kökenli)
++ 日本語|にほんご|Japonca
++ 読み|よみ|okunuş|読み#3
++ 訓読み|くんよみ|kun okunuşu (Japonca)
+8 日曜日{にちようび}に近{ちか}くのテニスコートに行{い}ったらとても込{こ}んでいた。コートが一{ひと}つしかないので順番{じゅんばん}にプレイをした。順番{じゅんばん}を待{ま}っている間{あいだ}はベンチに座{すわ}って他{ほか}の人{ひと}のプレイを見{み}ていた。
+= Pazar günü yakın-daki tenis kort-u-na git-ti-m, çok kalabalık-tı. Tek kort ol-duğ-u için sıra-yla oyna-dı-k. Sıra-mı bekle-r-ken bank-ta otur-up başka-lar-ı-nın oyun-u-nu izle-di-m.
++ 日曜日|にちようび|pazar
++ 近く|ちかく|yakın
++ 行く|いく|gitmek|行っ
++ 込む|こむ|kalabalık olmak|込ん
++ 一つ|ひとつ|bir (tane)
++ 順番に|じゅんばんに|sırayla|順番に
++ 順番|じゅんばん|sıra|順番#2
++ 待つ|まつ|beklemek|待っ
++ 間|あいだ|süre, -ken
++ 座る|すわる|oturmak|座っ
++ 他|ほか|başka, diğer
++ 人|ひと|insan, kişi
++ 見る|みる|izlemek|見
+9 仕事{しごと}がたくさんある時{とき}は優先{ゆうせん}順位{じゅんい}を決{き}めて仕事{しごと}をしていきます。
+= İş çok ol-duğ-u zaman öncelik sıra-sı-nı belirle-yip öyle çalış-ır-ım.
++ 仕事|しごと|iş
++ 時|とき|zaman
++ 優先|ゆうせん|öncelik
++ 順位|じゅんい|sıra, derece
++ 決める|きめる|belirlemek|決め
+10 まず留学{りゅうがく}することを決{き}めて、それから何{なに}を勉強{べんきょう}するか考{かんが}えるというのは順序{じゅんじょ}が逆{ぎゃく}です。
+= Önce yurt dışı-nda okuma-ya karar ver-ip sonra ne okuyacağ-ı-nı düşün-mek sıra-yı ters çevir-mek-tir.
++ 留学|りゅうがく|yurt dışında okuma
++ 決める|きめる|karar vermek|決め
++ 何|なに|ne
++ 勉強|べんきょう|okumak, ders çalışma
++ 考える|かんがえる|düşünmek|考える
++ 順序|じゅんじょ|sıra, düzen
++ 逆|ぎゃく|ters
+11 私{わたし}は（パーティーに）少{すこ}し遅{おく}れて行{い}きますので、道順{みちじゅん}を教{おし}えてください。
+= Ben (parti-ye) biraz geç gel-eceğ-im, yol tarif-i-ni ver-ir mi-sin?
++ 私|わたし|ben
++ 少し|すこし|biraz
++ 遅れる|おくれる|gecikmek|遅れ
++ 行く|いく|gitmek|行き
++ 道順|みちじゅん|yol tarifi, güzergâh
++ 教える|おしえる|öğretmek, söylemek|教え
+12 名簿{めいぼ}を作{つく}る時{とき}、日本{にほん}ではあいうえお順{じゅん}、英語{えいご}ではアルファベット順{じゅん}にする。
+= İsim liste-si hazırla-r-ken Japonya-da "aiueo" sıra-sı-na, İngilizce-de alfabe sıra-sı-na göre diz-il-ir.
++ 名簿|めいぼ|isim listesi
++ 作る|つくる|hazırlamak|作る
++ 時|とき|zaman, -ken
++ 日本|にほん|Japonya
++ 順|じゅん|sıra, düzen
++ 英語|えいご|İngilizce
+13 会議{かいぎ}では序列{じょれつ}の順{じゅん}で座{すわ}る。
+= Toplantı-da kıdem sıra-sı-na göre otur-ul-ur.
++ 会議|かいぎ|toplantı
++ 序列|じょれつ|kıdem sırası, hiyerarşi
++ 順|じゅん|sıra
++ 座る|すわる|oturmak|座る
+14 大学{だいがく}時代{じだい}の指導{しどう}教授{きょうじゅ}に（私{わたし}の）本{ほん}の序文{じょぶん}を書{か}いてもらった。
+= Üniversite yıllar-ım-daki danışman hoca-m-a kitab-ım-ın önsöz-ü-nü yaz-dır-dı-m.
++ 大学|だいがく|üniversite
++ 時代|じだい|dönem
++ 指導教授|しどうきょうじゅ|danışman profesör
++ 私|わたし|ben
++ 本|ほん|kitap
++ 序文|じょぶん|önsöz
++ 書く|かく|yazmak|書い
+15 現代{げんだい}社会{しゃかい}は多{おお}くの矛盾{むじゅん}を抱{かか}えている。
+= Modern toplum birçok çelişki-yi barındır-ıyor.
++ 現代社会|げんだいしゃかい|modern toplum
++ 多く|おおく|çok, birçok
++ 矛盾|むじゅん|çelişki
++ 抱える|かかえる|taşımak, barındırmak|抱え
+16 矛盾{むじゅん}した意見{いけん}を平気{へいき}で言{い}う人{ひと}とは議論{ぎろん}したくない。
+= Çelişkili görüş-ler-i hiç çekinmeden söyle-yen biri-yle tartış-mak iste-mi-yor-um.
++ 矛盾|むじゅん|çelişki (矛盾した: çelişkili)
++ 意見|いけん|görüş
++ 平気|へいき|aldırmaz (平気で: hiç çekinmeden)
++ 言う|いう|söylemek|言う
++ 人|ひと|insan, kişi
++ 議論|ぎろん|tartışma
+17 あなたは言{い}っていることとやっていることが矛盾{むじゅん}している。
+= Senin söyle-dik-ler-in-le yap-tık-lar-ın çeliş-iyor.
++ 言う|いう|söylemek|言っ
++ 矛盾|むじゅん|çelişki
+18 昔{むかし}は畳{たたみ}の部屋{へや}はほうきで掃{は}いて掃除{そうじ}したものだが、今{いま}はどんな部屋{へや}でも掃除機{そうじき}で掃除{そうじ}してしまう。
+= Eskiden tatami-li oda-lar süpürge-yle süpür-ül-üp temizle-n-ir-di, şimdi hangi oda ol-ur-sa ol-sun elektrik süpürge-si-yle temizle-n-iyor.
++ 昔|むかし|eskiden
++ 畳|たたみ|tatami
++ 部屋|へや|oda
++ 掃く|はく|süpürmek|掃い
++ 掃除|そうじ|temizlik
++ 今|いま|şimdi
++ 掃除機|そうじき|elektrik süpürgesi
+19 大量{たいりょう}のゴミの中{なか}からビンや缶{かん}などの燃{も}えないゴミを取{と}り除{のぞ}くのは大変{たいへん}な作業{さぎょう}です。
+= Büyük miktarda çöp-ün için-den şişe ve teneke gibi yan-ma-yan çöp-ler-i ayıkla-mak zor bir iş-tir.
++ 大量|たいりょう|büyük miktar
++ 中|なか|iç
++ 缶|かん|teneke kutu
++ 燃える|もえる|yanmak|燃え
++ 取り除く|とりのぞく|ayıklamak, çıkarmak
++ 大変|たいへん|zor, zahmetli
++ 作業|さぎょう|iş, çalışma
+20 彼{かれ}は成績{せいせき}が非常{ひじょう}に優秀{ゆうしゅう}だったので、大学{だいがく}の4年間{ねんかん}授業料{じゅぎょうりょう}を免除{めんじょ}された。
+= O-nun not-lar-ı son derece parlak ol-duğ-u için üniversite-de 4 yıl boyunca okul ücret-i-nden muaf tut-ul-du.
++ 彼|かれ|o (erkek)
++ 成績|せいせき|not, başarı
++ 非常に|ひじょうに|son derece
++ 優秀|ゆうしゅう|üstün, parlak
++ 大学|だいがく|üniversite
++ 年間|ねんかん|yıl boyunca
++ 授業料|じゅぎょうりょう|okul ücreti, harç
++ 免除|めんじょ|muafiyet
+21 昔{むかし}は犬{いぬ}には余{あま}ったご飯{はん}をあげていたが、最近{さいきん}はドッグフードをあげるようになった。最近{さいきん}の犬{いぬ}は偉{えら}くなったようで、人間{にんげん}の余{あま}りでは満足{まんぞく}しなくなったようだ。
+= Eskiden köpek-ler-e art-an yemek ver-il-ir-di, son zaman-lar-da köpek mama-sı ver-il-ir ol-du. Günümüz-ün köpek-ler-i büyüklen-miş gibi, insan-lar-ın artık-lar-ı-yla yetin-mez ol-muş-lar.
++ 昔|むかし|eskiden
++ 犬|いぬ|köpek
++ 余る|あまる|artmak, fazla gelmek|余っ
++ ご飯|ごはん|yemek; pirinç
++ 最近|さいきん|son zamanlarda
++ 偉い|えらい|büyük, önemli (偉くなる: büyüklenmek)|偉く
++ 人間|にんげん|insan
++ 余り|あまり|artık, kalan
++ 満足|まんぞく|memnuniyet, yetinme
+22 親切{しんせつ}もやりすぎると余計{よけい}なお節介{せっかい}になってしまいます。
+= İyilik de fazla-sı ol-unca gereksiz bir burnunu sokma-ya dönüş-ür.
++ 親切|しんせつ|iyilik, nezaket
++ 余計|よけい|gereksiz, fazladan
++ お節介|おせっかい|burnunu sokma, karışma
+23 日本{にほん}の政界{せいかい}では自民党{じみんとう}分裂{ぶんれつ}の余波{よは}がまだ続{つづ}いている。
+= Japon siyaset dünya-sı-nda LDP-nin bölün-me-si-nin artçı etki-ler-i hâlâ sür-üyor.
++ 日本|にほん|Japonya
++ 政界|せいかい|siyaset dünyası
++ 自民党|じみんとう|Liberal Demokrat Parti (LDP)
++ 分裂|ぶんれつ|bölünme
++ 余波|よは|artçı etki
++ 続く|つづく|sürmek|続い
+24 買{か}い物{もの}に行{い}くときはお金{かね}は少{すこ}し余分{よぶん}に持{も}って行{い}った方{ほう}がいい。
+= Alışveriş-e gid-er-ken para-yı biraz fazla-dan götür-mek iyi ol-ur.
++ 買い物|かいもの|alışveriş
++ 行く|いく|gitmek|行く
++ お金|おかね|para
++ 少し|すこし|biraz
++ 余分|よぶん|fazladan, ekstra
++ 持つ|もつ|tutmak (持って行く: götürmek)|持っ
++ 方|ほう|taraf (〜た方がいい: -sa iyi olur)

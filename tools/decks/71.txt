@@ -1,0 +1,146 @@
+@ 71 第71回
+1 昔{むかし}の人{ひと}は人間{にんげん}が月{つき}に行{い}けるようになるなんて想像{そうぞう}もしなかった。
+= Eski-den insan-lar insan-ın Ay-a gid-ebil-eceğ-i-ni hayal bile et-me-miş-ti.
++ 昔|むかし|eski zaman
++ 人|ひと|insan, kişi
++ 人間|にんげん|insan
++ 月|つき|Ay
++ 行く|いく|gitmek|行け
++ 想像|そうぞう|hayal, tahayyül
+2 活字{かつじ}に比{くら}べて、映像{えいぞう}による情報{じょうほう}はインパクトが大{おお}きい。
+= Basılı yazı-ya kıyasla görüntü-yle ver-il-en bilgi-nin etki-si büyük-tür.
++ 活字|かつじ|basılı yazı, matbaa harfi
++ 比べる|くらべる|karşılaştırmak (〜に比べて: -e kıyasla)|比べ
++ 映像|えいぞう|görüntü, görsel
++ 情報|じょうほう|bilgi
++ 大きい|おおきい|büyük
+3 同{おな}じ仏像{ぶつぞう}でも国{くに}や時代{じだい}によって形{かたち}や雰囲気{ふんいき}が違{ちが}う。
+= Aynı Buda heykel-i bile ol-sa ülke-ye ve dönem-e göre biçim-i ve hava-sı farklı-dır.
++ 同じ|おなじ|aynı
++ 仏像|ぶつぞう|Buda heykeli
++ 国|くに|ülke
++ 時代|じだい|dönem, çağ
++ 形|かたち|biçim, şekil
++ 雰囲気|ふんいき|hava, atmosfer
++ 違う|ちがう|farklı olmak
+4 海外{かいがい}に行{い}った時{とき}はいつも免税店{めんぜいてん}でお土産{みやげ}を買{か}う。お酒{さけ}は3本{ぼん}、タバコは200本{ぽん}まで免税{めんぜい}になる。
+= Yurt dışı-na git-tiğ-im-de hep gümrüksüz mağaza-dan hediyelik al-ır-ım. İçki 3 şişe-ye, sigara 200 tane-ye kadar vergi-den muaf-tır.
++ 海外|かいがい|yurt dışı
++ 行く|いく|gitmek|行っ
++ 時|とき|zaman
++ 免税店|めんぜいてん|gümrüksüz mağaza
++ お土産|おみやげ|hediyelik eşya
++ 買う|かう|satın almak|買う
++ お酒|おさけ|içki
++ 本|ほん|(şişe, uzun nesne sayacı)
++ 免税|めんぜい|vergiden muafiyet|免税#2
+5 お城{しろ}のすぐ近{ちか}くには武家{ぶけ}屋敷{やしき}があり、その周{まわ}りに商人{しょうにん}や職人{しょくにん}が住{す}んで城下町{じょうかまち}が形成{けいせい}された。
+= Kale-nin hemen yakın-ı-nda samuray konak-lar-ı var-dı, onlar-ın çevre-si-nde tüccar ve zanaatkâr-lar otur-unca kale kasaba-sı oluş-tu.
++ 城|しろ|kale, şato
++ 近く|ちかく|yakın
++ 武家屋敷|ぶけやしき|samuray konağı
++ 周り|まわり|çevre, etraf
++ 商人|しょうにん|tüccar
++ 職人|しょくにん|zanaatkâr, usta
++ 住む|すむ|oturmak, yaşamak|住ん
++ 城下町|じょうかまち|kale kasabası
++ 形成|けいせい|oluşum
+6 今{いま}の皇居{こうきょ}はその昔{むかし}江戸城{えどじょう}でした。
+= Bugünkü İmparatorluk Saray-ı eskiden Edo Kale-si-ydi.
++ 今|いま|şimdi, bugünkü
++ 皇居|こうきょ|İmparatorluk Sarayı
++ 昔|むかし|eskiden (その昔: bir zamanlar)
++ 江戸城|えどじょう|Edo Kalesi
+7 結婚{けっこん}相手{あいて}には、学歴{がくれき}が高{たか}いとか収入{しゅうにゅう}が多{おお}いとかではなくて、やはり優{やさ}しくて誠実{せいじつ}な人{ひと}がいいと思{おも}います。
+= Evlen-ecek kişi-nin eğitim-i-nin yüksek ya da gelir-i-nin çok ol-ma-sı değil, yine de nazik ve dürüst biri ol-ma-sı-nın iyi ol-duğ-u-nu düşün-üyor-um.
++ 結婚相手|けっこんあいて|evlenilecek kişi, eş adayı
++ 学歴|がくれき|eğitim geçmişi
++ 高い|たかい|yüksek
++ 収入|しゅうにゅう|gelir
++ 多い|おおい|çok
++ 優しい|やさしい|nazik, yumuşak kalpli|優しく
++ 誠実|せいじつ|dürüst, içten
++ 人|ひと|insan, kişi
++ 思う|おもう|düşünmek|思い
+8 いくら品物{しなもの}が良{よ}くても、またいくら詳{くわ}しく説明{せつめい}しても、結局{けっきょく}セールスマンの態度{たいど}に誠意{せいい}がなければ、ものは買{か}ってもらえない。
+= Mal ne kadar iyi ol-ur-sa ol-sun, ne kadar ayrıntılı anlat-ıl-ır-sa anlat-ıl-sın, sonuçta satıcı-nın tavr-ı-nda samimiyet yok-sa kimse bir şey al-maz.
++ 品物|しなもの|mal, ürün
++ 良い|よい|iyi|良く
++ 詳しい|くわしい|ayrıntılı|詳しく
++ 説明|せつめい|açıklama
++ 結局|けっきょく|sonuçta
++ 態度|たいど|tavır
++ 誠意|せいい|samimiyet, içtenlik
++ 買う|かう|satın almak|買っ
+9 大統領{だいとうりょう}選挙{せんきょ}の時{とき}はテレビで候補者{こうほしゃ}たちの公開{こうかい}討論{とうろん}が行{おこな}われ、多{おお}くの人々{ひとびと}がこれを見{み}て、次{つぎ}の大統領{だいとうりょう}に誰{だれ}がいいか思{おも}いをめぐらす。
+= Başkanlık seçim-ler-i-nde televizyon-da aday-lar arasında açık tartışma yap-ıl-ır, birçok insan bun-u izle-yip bir sonraki başkan-ın kim ol-sa iyi ol-ur diye düşün-ür.
++ 大統領選挙|だいとうりょうせんきょ|başkanlık seçimi
++ 時|とき|zaman
++ 候補者|こうほしゃ|aday
++ 公開|こうかい|açık, halka açık
++ 討論|とうろん|tartışma, münazara
++ 行う|おこなう|yapmak, düzenlemek|行わ
++ 多く|おおく|çok, birçok
++ 人々|ひとびと|insanlar
++ 見る|みる|izlemek|見
++ 次|つぎ|sonraki
++ 大統領|だいとうりょう|başkan, cumhurbaşkanı|大統領#2
++ 誰|だれ|kim
++ 思い|おもい|düşünce (思いをめぐらす: uzun uzun düşünmek)
+10 新{あたら}しいコンピュータとしてどの機種{きしゅ}を導入{どうにゅう}するか、現在{げんざい}社内{しゃない}で検討{けんとう}中{ちゅう}です。
+= Yeni bilgisayar olarak hangi model-in al-ın-acağ-ı şu anda şirket için-de değerlendir-il-iyor.
++ 新しい|あたらしい|yeni
++ 機種|きしゅ|model (cihaz)
++ 導入|どうにゅう|getirme, uygulamaya koyma
++ 現在|げんざい|şu anda
++ 社内|しゃない|şirket içi
++ 検討|けんとう|inceleme, değerlendirme
++ 中|ちゅう|-makta, sürecinde
+11 駅前{えきまえ}のレストランは料理{りょうり}を持{も}ってくるのが遅{おそ}くなっても謝{あやま}らないので、評判{ひょうばん}が悪{わる}い。
+= İstasyon önündeki restoran yemek-i geç getir-se bile özür dile-me-diğ-i için ad-ı kötü-ye çık-mış.
++ 駅前|えきまえ|istasyon önü
++ 料理|りょうり|yemek
++ 持つ|もつ|tutmak (持ってくる: getirmek)|持っ
++ 遅い|おそい|geç, yavaş|遅く
++ 謝る|あやまる|özür dilemek|謝ら
++ 評判|ひょうばん|ün, nam
++ 悪い|わるい|kötü
+12 入院{にゅういん}中{ちゅう}は皆{みな}さんにいろいろ親切{しんせつ}にしていただき、感謝{かんしゃ}の気持{きも}ちでいっぱいです。
+= Hastane-de yat-tığ-ım süre-de hepiniz ban-a çok iyi davran-dı-nız, minnet duygu-su-yla dolu-yum.
++ 入院|にゅういん|hastaneye yatma
++ 中|ちゅう|süresince
++ 皆さん|みなさん|herkes, hepiniz
++ 親切|しんせつ|nazik, iyilik
++ 感謝|かんしゃ|teşekkür, minnet
++ 気持ち|きもち|duygu
+13 隣{となり}の奥{おく}さんは近所{きんじょ}でも評判{ひょうばん}の教育{きょういく}ママで、子供{こども}を毎日{まいにち}塾{じゅく}に行{い}かせ、日曜日{にちようび}には家庭{かてい}教師{きょうし}を二人{ふたり}も呼{よ}んでいる。
+= Komşu-nun hanım-ı mahalle-de ün sal-mış hırslı bir anne, çocuğ-u-nu her gün dershane-ye gönder-iyor, pazar günler-i iki özel öğretmen birden çağır-ıyor.
++ 隣|となり|komşu, yan
++ 奥さん|おくさん|(başkasının) karısı, hanım
++ 近所|きんじょ|mahalle, komşuluk
++ 評判|ひょうばん|ün, dillerde dolaşan
++ 教育ママ|きょういくママ|çocuğunun eğitimine aşırı düşkün anne
++ 子供|こども|çocuk
++ 毎日|まいにち|her gün
++ 塾|じゅく|dershane
++ 行かせる|いかせる|göndermek|行かせ
++ 日曜日|にちようび|pazar
++ 家庭教師|かていきょうし|özel öğretmen
++ 二人|ふたり|iki kişi
++ 呼ぶ|よぶ|çağırmak|呼ん
+14 日本{にほん}のカメラは世界的{せかいてき}に非常{ひじょう}に評価{ひょうか}が高{たか}い。
+= Japon fotoğraf makine-ler-i dünya çapında çok yüksek değerlendir-il-ir.
++ 日本|にほん|Japonya
++ 世界的|せかいてき|dünya çapında
++ 非常に|ひじょうに|son derece
++ 評価|ひょうか|değerlendirme, takdir
++ 高い|たかい|yüksek
+15 一生懸命{いっしょうけんめい}仕事{しごと}をしても評価{ひょうか}してもらえないのであれば、みんな適当{てきとう}に仕事{しごと}をするようになる。これが日本{にほん}の雇用{こよう}制度{せいど}の弱点{じゃくてん}である。
+= Canla başla çalış-sa-n da takdir ed-il-mi-yor-san, herkes iş-i baştan savma yap-ma-ya başla-r. Japon istihdam sistem-i-nin zayıf nokta-sı budur.
++ 一生懸命|いっしょうけんめい|canla başla
++ 仕事|しごと|iş
++ 評価|ひょうか|değerlendirme, takdir
++ 適当|てきとう|baştan savma; uygun
++ 日本|にほん|Japonya
++ 雇用制度|こようせいど|istihdam sistemi
++ 弱点|じゃくてん|zayıf nokta

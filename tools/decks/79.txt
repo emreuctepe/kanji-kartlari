@@ -1,0 +1,133 @@
+@ 79 第79回
+1 昔{むかし}は出産{しゅっさん}のために妻{つま}が里帰{さとがえ}りをするという習慣{しゅうかん}があったが、今{いま}は少{すく}なくなっている。
+= Eskiden doğum yap-mak için karı-nın baba ev-i-ne dön-me-si gelenek-i var-dı, şimdi azal-dı.
++ 昔|むかし|eskiden
++ 出産|しゅっさん|doğum
++ 妻|つま|karı, eş
++ 里帰り|さとがえり|baba evine (memlekete) dönme
++ 習慣|しゅうかん|gelenek, alışkanlık
++ 今|いま|şimdi
++ 少ない|すくない|az|少なく
+2 私{わたし}は今{いま}でも童話{どうわ}が好{す}きだ。童話{どうわ}を読{よ}むと童心{どうしん}に返{かえ}ることができるからだ。
+= Ben hâlâ masal-lar-ı sev-er-im. Çünkü masal oku-yunca çocuk ruh-u-na geri dön-ebil-ir-im.
++ 私|わたし|ben
++ 今でも|いまでも|hâlâ
++ 童話|どうわ|masal
++ 好き|すき|sevilen
++ 読む|よむ|okumak|読む
++ 童心|どうしん|çocuk ruhu
++ 返る|かえる|geri dönmek|返る
+3 文{ぶん}を書{か}き慣{な}れていない人{ひと}の文章{ぶんしょう}は非常{ひじょう}に分{わ}かりにくい。
+= Yazı yaz-ma-ya alışık ol-ma-yan birinin metn-i çok zor anlaşıl-ır.
++ 文|ぶん|cümle, yazı
++ 書き慣れる|かきなれる|yazmaya alışmak|書き慣れ
++ 人|ひと|insan, kişi
++ 文章|ぶんしょう|metin, yazı
++ 非常に|ひじょうに|son derece
++ 分かりにくい|わかりにくい|anlaşılması zor
+4 コピー機{き}やファックスが故障{こしょう}すると仕事{しごと}に大変{たいへん}な支障{ししょう}が出{で}る。
+= Fotokopi makine-si ya da faks bozul-ur-sa iş-te büyük aksaklık-lar çık-ar.
++ コピー機|コピーき|fotokopi makinesi
++ 故障|こしょう|arıza
++ 仕事|しごと|iş
++ 大変|たいへん|büyük, ciddi
++ 支障|ししょう|aksaklık, engel
++ 出る|でる|çıkmak|出る
+5 日本{にほん}の流通{りゅうつう}機構{きこう}や日本{にほん}独特{どくとく}の商慣行{しょうかんこう}が外国{がいこく}企業{きぎょう}の日本{にほん}市場{しじょう}参入{さんにゅう}の大{おお}きな障害{しょうがい}になっています。これも広{ひろ}い意味{いみ}での非関税{ひかんぜい}障壁{しょうへき}の一{ひと}つです。
+= Japonya-nın dağıtım sistem-i ve Japonya-ya özgü ticari teamül-ler yabancı şirket-ler-in Japon pazar-ı-na gir-me-si önünde büyük bir engel oluştur-uyor. Bu da geniş anlam-da tarife dışı engel-ler-den biri-dir.
++ 日本|にほん|Japonya
++ 流通機構|りゅうつうきこう|dağıtım sistemi
++ 独特|どくとく|kendine özgü
++ 商慣行|しょうかんこう|ticari teamül
++ 外国企業|がいこくきぎょう|yabancı şirket
++ 市場参入|しじょうさんにゅう|pazara giriş
++ 大きな|おおきな|büyük
++ 障害|しょうがい|engel
++ 広い|ひろい|geniş
++ 意味|いみ|anlam
++ 非関税障壁|ひかんぜいしょうへき|tarife dışı engel
++ 一つ|ひとつ|bir (tane)
+6 身{み}の安全{あんぜん}は保障{ほしょう}できませんが、ぜひ（戦場{せんじょう}を）案内{あんない}してほしいというのであれば、ご案内{あんない}します。
+= Can güvenliğ-in-i garanti ed-e-mem ama, (savaş alanı-nı) mutlaka gez-dir-me-mi isti-yor-san gez-dir-ir-im.
++ 身|み|beden, kişi (身の安全: can güvenliği)
++ 安全|あんぜん|güvenlik
++ 保障|ほしょう|güvence, garanti
++ 戦場|せんじょう|savaş alanı
++ 案内|あんない|rehberlik, yol gösterme
+7 「壁{かべ}に耳{みみ}あり障子{しょうじ}に目{め}あり」と言{い}います。秘密{ひみつ}の話{はなし}をする時{とき}はよく気{き}をつけてください。
+= "Duvar-ın kulağ-ı, kâğıt kapı-nın göz-ü var" de-n-ir. Gizli bir konuşma yap-ar-ken çok dikkat et-in.
++ 壁|かべ|duvar
++ 耳|みみ|kulak
++ 障子|しょうじ|shōji (kâğıt sürgülü kapı)
++ 目|め|göz
++ 言う|いう|demek|言い
++ 秘密|ひみつ|sır, gizli
++ 話|はなし|konuşma
++ 時|とき|zaman, -ken
++ 気をつける|きをつける|dikkat etmek|気をつけ
+8 壁紙{かべがみ}を張{は}り替{か}えたら部屋{へや}の雰囲気{ふんいき}がガラッと変{か}わった。
+= Duvar kâğıd-ı-nı değiştir-ince oda-nın hava-sı bambaşka ol-du.
++ 壁紙|かべがみ|duvar kâğıdı
++ 張り替える|はりかえる|yenisiyle değiştirmek (kaplama)|張り替え
++ 部屋|へや|oda
++ 雰囲気|ふんいき|hava, atmosfer
++ 変わる|かわる|değişmek|変わっ
+9 古代{こだい}の日本{にほん}の壁画{へきが}を見{み}ると中国{ちゅうごく}文化{ぶんか}の影響{えいきょう}が強{つよ}く見{み}られる。
+= Antik Japonya-nın duvar resim-ler-i-ne bak-ınca Çin kültür-ü-nün güçlü etki-si görül-ür.
++ 古代|こだい|antik çağ
++ 日本|にほん|Japonya
++ 壁画|へきが|duvar resmi, fresk
++ 見る|みる|bakmak, görmek|見る
++ 中国文化|ちゅうごくぶんか|Çin kültürü
++ 影響|えいきょう|etki
++ 強い|つよい|güçlü|強く
+10 小{ちい}さい時{とき}は、食卓{しょくたく}に食器{しょっき}やナイフ、フォークなどを並{なら}べるのが僕{ぼく}の仕事{しごと}でした。
+= Küçük-ken sofra-ya tabak çanak, bıçak, çatal gibi şey-ler-i diz-mek ben-im görev-im-di.
++ 小さい|ちいさい|küçük
++ 時|とき|zaman
++ 食卓|しょくたく|yemek masası, sofra
++ 食器|しょっき|tabak çanak
++ 並べる|ならべる|dizmek|並べる
++ 僕|ぼく|ben (erkek dili)
++ 仕事|しごと|iş, görev
+11 最近{さいきん}は電卓{でんたく}がますます小{ちい}さくなって、財布{さいふ}に入{はい}ってしまう名刺{めいし}大{だい}の電卓{でんたく}まで出{で}ました。
+= Son zaman-lar-da hesap makine-ler-i gittikçe küçül-üyor, cüzdan-a sığ-an kartvizit boyut-u-nda hesap makine-si bile çık-tı.
++ 最近|さいきん|son zamanlarda
++ 電卓|でんたく|hesap makinesi
++ 小さい|ちいさい|küçük|小さく
++ 財布|さいふ|cüzdan
++ 入る|はいる|girmek, sığmak|入っ
++ 名刺|めいし|kartvizit
++ 大|だい|boyutunda
++ 出る|でる|çıkmak|出
+12 大学院{だいがくいん}時代{じだい}に著名{ちょめい}な学者{がくしゃ}の著書{ちょしょ}は一通{ひととお}り読{よ}んだので、人類学{じんるいがく}の研究{けんきゅう}方法{ほうほう}の流{なが}れは一応{いちおう}承知{しょうち}しています。
+= Yüksek lisans yıllar-ım-da ünlü bilim insan-lar-ı-nın eser-ler-i-ni baştan sona oku-duğ-um için antropoloji araştırma yöntem-ler-i-nin gelişim-i-ni aşağı yukarı bil-ir-im.
++ 大学院|だいがくいん|yüksek lisans, lisansüstü
++ 時代|じだい|dönem
++ 著名|ちょめい|ünlü, tanınmış
++ 学者|がくしゃ|bilim insanı, akademisyen
++ 著書|ちょしょ|eser, kitap
++ 一通り|ひととおり|baştan sona, genel olarak
++ 読む|よむ|okumak|読ん
++ 人類学|じんるいがく|antropoloji
++ 研究方法|けんきゅうほうほう|araştırma yöntemi
++ 流れ|ながれ|akış, gelişim
++ 一応|いちおう|aşağı yukarı, kabaca
++ 承知|しょうち|bilme, haberdar olma
+13 西田{にしだ}幾多郎{きたろう}の名著{めいちょ}「善{ぜん}の研究{けんきゅう}」は、戦前{せんぜん}の文学{ぶんがく}青年{せいねん}の必読書{ひつどくしょ}だった。
+= Nishida Kitarō-nun ünlü eser-i "İyilik Üzerine Bir İnceleme", savaş öncesi edebiyat meraklı-sı genç-ler-in mutlaka oku-duğ-u kitap-tı.
++ 西田幾多郎|にしだきたろう|Nishida Kitarō (filozof)
++ 名著|めいちょ|ünlü eser, başyapıt
++ 善|ぜん|iyilik
++ 研究|けんきゅう|araştırma, inceleme
++ 戦前|せんぜん|savaş öncesi
++ 文学青年|ぶんがくせいねん|edebiyat meraklısı genç
++ 必読書|ひつどくしょ|mutlaka okunması gereken kitap
+14 スキーに行{い}く時{とき}はたいてい大学{だいがく}時代{じだい}の友達{ともだち}と一緒{いっしょ}に行{い}きます。
+= Kayak-a gid-er-ken çoğunlukla üniversite-den arkadaş-lar-ım-la birlikte gid-er-im.
++ 行く|いく|gitmek|行く
++ 時|とき|zaman, -ken
++ 大学|だいがく|üniversite
++ 時代|じだい|dönem
++ 友達|ともだち|arkadaş
++ 一緒に|いっしょに|birlikte

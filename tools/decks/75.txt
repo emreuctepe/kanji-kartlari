@@ -1,0 +1,233 @@
+@ 75 第75回
+1 紙{かみ}は「1枚{まい}、2枚{まい}、3枚{まい}…」、飲{の}み物{もの}は「1杯{ぱい}、2杯{はい}、3杯{ばい}…」と数{かぞ}えます。
+= Kâğıt "1 mai, 2 mai, 3 mai…", içecek ise "1 pai, 2 hai, 3 bai…" diye say-ıl-ır.
++ 紙|かみ|kâğıt
++ 枚|まい|(yassı nesne sayacı)
++ 飲み物|のみもの|içecek
++ 杯|はい|(bardak, fincan sayacı)
++ 数える|かぞえる|saymak|数え
+2 コピー機{き}を使{つか}う時{とき}は、まず原稿{げんこう}を所定{しょてい}の場所{ばしょ}に置{お}いて、必要{ひつよう}枚数{まいすう}をセットし、そして、スタートボタンを押{お}します。
+= Fotokopi makine-si-ni kullan-ır-ken önce asl-ı-nı belirli yer-e koy-up gerek-en sayfa sayı-sı-nı ayarla-r, sonra başlat düğme-si-ne bas-ar-sınız.
++ コピー機|コピーき|fotokopi makinesi
++ 使う|つかう|kullanmak|使う
++ 時|とき|zaman, -ken
++ 原稿|げんこう|asıl metin, müsvedde
++ 所定|しょてい|belirli, belirlenmiş
++ 場所|ばしょ|yer
++ 置く|おく|koymak|置い
++ 必要|ひつよう|gerekli
++ 枚数|まいすう|(kâğıt) sayısı
++ 押す|おす|basmak|押し
+3 研究{けんきゅう}のためのデータは集{あつ}めましたが、分析{ぶんせき}はこれからです。
+= Araştırma için veri-ler-i topla-dı-m ama analiz henüz yap-ıl-ma-dı.
++ 研究|けんきゅう|araştırma
++ 集める|あつめる|toplamak|集め
++ 分析|ぶんせき|analiz
+4 「皆様{みなさま}の健康{けんこう}とますますのご発展{はってん}をお祈{いの}りして、乾杯{かんぱい}！」
+= "Hepiniz-in sağlığ-ı ve daha da ilerle-me-niz dileğ-i-yle, şerefe!"
++ 皆様|みなさま|herkes, hepiniz (kibar)
++ 健康|けんこう|sağlık
++ 発展|はってん|gelişme, ilerleme
++ 祈る|いのる|dua etmek, dilemek|祈り
++ 乾杯|かんぱい|şerefe
+5 駅{えき}の改札{かいさつ}の自動化{じどうか}が進{すす}み、今{いま}ではほとんどの駅{えき}で自動{じどう}改札機{かいさつき}が使{つか}われている。時{とき}には辺{あた}りに駅員{えきいん}が誰{だれ}もいない改札口{かいさつぐち}もある。
+= İstasyon bilet kontrol-ü-nün otomatikleş-me-si ilerle-di, şimdi neredeyse her istasyon-da otomatik turnike-ler kullan-ıl-ıyor. Bazen etraf-ta hiç görevli-nin ol-ma-dığ-ı giriş-ler bile var.
++ 駅|えき|istasyon
++ 改札|かいさつ|bilet kontrolü
++ 自動化|じどうか|otomasyon
++ 進む|すすむ|ilerlemek|進み
++ 今|いま|şimdi
++ 自動改札機|じどうかいさつき|otomatik turnike
++ 使う|つかう|kullanmak|使わ
++ 時|とき|zaman (時には: bazen)
++ 辺り|あたり|etraf
++ 駅員|えきいん|istasyon görevlisi
++ 誰|だれ|kim (誰も: hiç kimse)
++ 改札口|かいさつぐち|bilet kontrol girişi
+6 A：お酒{さけ}は強{つよ}い方{ほう}ですか。B：ビールなら何杯{なんばい}飲{の}んでも酔{よ}っ払{ぱら}いませんが、ウィスキーや日本酒{にほんしゅ}は2、3杯{ばい}が限度{げんど}ですね。
+= A: İçki-ye dayanıklı mı-sınız? B: Bira ol-ur-sa kaç bardak iç-er-sem iç-eyim sarhoş ol-mam ama, viski ya da sake-de iki üç kadeh sınır-ım.
++ お酒|おさけ|içki
++ 強い|つよい|güçlü, dayanıklı
++ 方|ほう|taraf, tür
++ 何杯|なんばい|kaç bardak
++ 飲む|のむ|içmek|飲ん
++ 酔っ払う|よっぱらう|sarhoş olmak|酔っ払い
++ 日本酒|にほんしゅ|sake
++ 杯|はい|(bardak, kadeh sayacı)|杯#2
++ 限度|げんど|sınır
+7 核{かく}戦争{せんそう}が起{お}こると、あらゆる都市{とし}が破壊{はかい}され、地球{ちきゅう}は生{い}き物{もの}の住{す}めない星{ほし}になってしまうだろう。
+= Nükleer savaş çık-ar-sa bütün şehir-ler yıkıl-ır ve Dünya canlı-lar-ın yaşa-ya-ma-yacağ-ı bir gezegen-e dönüş-ür herhalde.
++ 核戦争|かくせんそう|nükleer savaş
++ 起こる|おこる|çıkmak, olmak|起こる
++ 都市|とし|şehir
++ 破壊|はかい|yıkım
++ 地球|ちきゅう|Dünya
++ 生き物|いきもの|canlı
++ 住む|すむ|yaşamak|住め
++ 星|ほし|yıldız, gezegen
+8 核兵器{かくへいき}の全廃{ぜんぱい}は我々{われわれ}市民{しみん}みんなの願{ねが}いです。また、核兵器{かくへいき}だけでなく核{かく}エネルギーの平和{へいわ}利用{りよう}にも疑問{ぎもん}を投{な}げかけている人{ひと}がいます。その理由{りゆう}は、核燃料{かくねんりょう}や原子力{げんしりょく}発電所{はつでんしょ}は利用{りよう}するにはあまりにも危険{きけん}だということ、それから核{かく}廃棄物{はいきぶつ}をどう処理{しょり}するかという問題{もんだい}もあります。
+= Nükleer silah-lar-ın tamamen kaldırıl-ma-sı biz yurttaş-lar-ın hepsi-nin dileğ-i-dir. Ayrıca yalnız nükleer silah-lar-ı değil, nükleer enerji-nin barışçıl kullanım-ı-nı da sorgula-yan-lar var. Sebeb-i, nükleer yakıt ve nükleer santral-ler-in kullan-ıl-a-mayacak kadar tehlikeli ol-ma-sı; bir de nükleer atık-lar-ın nasıl işlen-eceğ-i sorun-u var.
++ 核兵器|かくへいき|nükleer silah
++ 全廃|ぜんぱい|tamamen kaldırma
++ 我々|われわれ|biz
++ 市民|しみん|yurttaş
++ 願い|ねがい|dilek
++ 核|かく|nükleer, çekirdek|核#3
++ 平和利用|へいわりよう|barışçıl kullanım
++ 疑問|ぎもん|soru, şüphe
++ 投げかける|なげかける|yöneltmek, ortaya atmak|投げかけ
++ 人|ひと|insan, kişi
++ 理由|りゆう|sebep
++ 核燃料|かくねんりょう|nükleer yakıt
++ 原子力発電所|げんしりょくはつでんしょ|nükleer santral
++ 利用|りよう|kullanım|利用#2
++ 危険|きけん|tehlikeli
++ 廃棄物|はいきぶつ|atık
++ 処理|しょり|işleme, bertaraf
++ 問題|もんだい|sorun
+9 都会{とかい}では夫婦{ふうふ}と子供{こども}だけの核家族{かくかぞく}が今{いま}では常識{じょうしき}になっていますが、子供{こども}の心{こころ}の健康{けんこう}や発達{はったつ}の面{めん}で核家族{かくかぞく}にはいろいろと問題{もんだい}があります。
+= Şehir-ler-de yalnızca karı koca ve çocuk-lar-dan oluş-an çekirdek aile artık olağan ol-du ama, çocuğ-un ruh sağlığ-ı ve gelişim-i açısından çekirdek aile-nin çeşitli sorun-lar-ı var.
++ 都会|とかい|büyük şehir
++ 夫婦|ふうふ|karı koca
++ 子供|こども|çocuk
++ 核家族|かくかぞく|çekirdek aile
++ 今|いま|şimdi
++ 常識|じょうしき|sağduyu; olağan şey
++ 心|こころ|ruh, iç dünya
++ 健康|けんこう|sağlık
++ 発達|はったつ|gelişim
++ 面|めん|yön, açı
++ 問題|もんだい|sorun
+10 今{いま}は住宅{じゅうたく}環境{かんきょう}や栄養{えいよう}状態{じょうたい}も良{よ}くなったので、結核{けっかく}になる人{ひと}は非常{ひじょう}に少{すく}なくなった。
+= Şimdi konut koşul-lar-ı ve beslenme durum-u da iyileş-tiğ-i için verem-e yakalan-an insan çok azal-dı.
++ 今|いま|şimdi
++ 住宅環境|じゅうたくかんきょう|konut koşulları
++ 栄養状態|えいようじょうたい|beslenme durumu
++ 良い|よい|iyi|良く
++ 結核|けっかく|verem, tüberküloz
++ 人|ひと|insan, kişi
++ 非常に|ひじょうに|son derece
++ 少ない|すくない|az|少なく
+11 会社{かいしゃ}の会議室{かいぎしつ}などではホワイトボードを使{つか}っていることが多{おお}いが、学校{がっこう}の教室{きょうしつ}では今{いま}でも黒板{こくばん}を使{つか}っている。
+= Şirket-ler-in toplantı oda-lar-ı-nda çoğunlukla beyaz tahta kullan-ıl-ır ama, okul sınıf-lar-ı-nda hâlâ kara tahta kullan-ıl-ıyor.
++ 会社|かいしゃ|şirket
++ 会議室|かいぎしつ|toplantı odası
++ 使う|つかう|kullanmak|使っ
++ 多い|おおい|çok
++ 学校|がっこう|okul
++ 教室|きょうしつ|sınıf
++ 今でも|いまでも|hâlâ
++ 黒板|こくばん|kara tahta
+12 物{もの}を置{お}く場所{ばしょ}がなくなってきたので、近所{きんじょ}のスーパーで板{いた}を買{か}ってきて棚{たな}を作{つく}った。
+= Eşya koy-acak yer kal-ma-dığ-ı için yakın-daki süpermarket-ten tahta al-ıp raf yap-tı-m.
++ 物|もの|eşya, şey
++ 置く|おく|koymak|置く
++ 場所|ばしょ|yer
++ 近所|きんじょ|yakın çevre
++ 板|いた|tahta
++ 買う|かう|satın almak|買っ
++ 棚|たな|raf
++ 作る|つくる|yapmak|作っ
+13 子供{こども}の時{とき}は鉄棒{てつぼう}がうまかったのに、今{いま}はもう逆上{さかあ}がりもできない。
+= Çocuk-ken barfiks-te iyi-ydi-m ama, şimdi artık barfiks-te ters dönüş bile yap-a-mı-yor-um.
++ 子供|こども|çocuk
++ 時|とき|zaman
++ 鉄棒|てつぼう|barfiks, demir bar
++ 今|いま|şimdi
++ 逆上がり|さかあがり|barda ters dönüş
+14 チンパンジーは非常{ひじょう}に知能{ちのう}が発達{はったつ}していて、棒{ぼう}を道具{どうぐ}として使{つか}うことができる。
+= Şempanze-ler-in zekâ-sı son derece gelişmiş-tir, sopa-yı alet olarak kullan-abil-ir-ler.
++ 非常に|ひじょうに|son derece
++ 知能|ちのう|zekâ
++ 発達|はったつ|gelişim
++ 棒|ぼう|sopa, çubuk
++ 道具|どうぐ|alet
++ 使う|つかう|kullanmak|使う
+15 うちの課長{かちょう}は自分{じぶん}ではおしゃれのつもりらしいが、時々{ときどき}ひどくセンスの悪{わる}い柄{がら}のネクタイをしてくる。
+= Bizim şef kendi-ni şık sanıyor galiba ama, ara sıra çok zevksiz desen-li kravat-lar tak-ıp gel-iyor.
++ 課長|かちょう|şef, bölüm müdürü
++ 自分|じぶん|kendi
++ 時々|ときどき|ara sıra
++ 悪い|わるい|kötü
++ 柄|がら|desen
+16 話{はな}し方{かた}や人{ひと}に接{せっ}する時{とき}の態度{たいど}にその人{ひと}の人柄{ひとがら}が表{あらわ}れる。
+= Konuşma biçim-i-nde ve insan-lar-la ilişki kur-ar-ken-ki tavr-ı-nda o kişi-nin karakter-i belli ol-ur.
++ 話し方|はなしかた|konuşma biçimi
++ 人|ひと|insan, kişi
++ 接する|せっする|ilişki kurmak, muamele etmek|接する
++ 時|とき|zaman, -ken
++ 態度|たいど|tavır
++ 人柄|ひとがら|karakter, kişilik
++ 表れる|あらわれる|ortaya çıkmak, belli olmak|表れる
+17 昔{むかし}は父親{ちちおや}は一家{いっか}の大黒柱{だいこくばしら}だなどと言{い}われたが、大黒柱{だいこくばしら}のある家{いえ}が少{すく}なくなるとともに父親{ちちおや}の権威{けんい}も落{お}ちていった。
+= Eskiden baba-ya aile-nin direğ-i de-n-ir-di ama, ana direk-li ev-ler azal-dıkça baba-nın otorite-si de düş-tü.
++ 昔|むかし|eskiden
++ 父親|ちちおや|baba
++ 一家|いっか|aile, hane
++ 大黒柱|だいこくばしら|ana direk; ailenin direği
++ 言う|いう|söylemek|言わ
++ 家|いえ|ev
++ 少ない|すくない|az|少なく
++ 権威|けんい|otorite
++ 落ちる|おちる|düşmek|落ち
+18 昔{むかし}のドライバーは車{くるま}の基本的{きほんてき}な構造{こうぞう}くらいはたいてい知{し}っていたが、今{いま}はそんなことを何{なに}も知{し}らないで車{くるま}を運転{うんてん}している人{ひと}も多{おお}い。
+= Eskiden sürücü-ler araba-nın temel yapı-sı-nı çoğunlukla bil-ir-di, şimdi bu tür şey-ler-den hiç haberi ol-ma-dan araba kullan-an çok insan var.
++ 昔|むかし|eskiden
++ 車|くるま|araba
++ 基本的|きほんてき|temel
++ 構造|こうぞう|yapı
++ 知る|しる|bilmek|知っ
++ 今|いま|şimdi
++ 何も|なにも|hiçbir şey
++ 運転|うんてん|araba kullanma
++ 人|ひと|insan, kişi
++ 多い|おおい|çok
+19 小説{しょうせつ}の構想{こうそう}が浮{う}かばなくなったら、作家{さっか}としての生命{せいめい}は終{お}わりだ。
+= Roman için kurgu akl-a gel-mez ol-ur-sa, yazar olarak hayat-ı bit-miş demek-tir.
++ 小説|しょうせつ|roman
++ 構想|こうそう|kurgu, tasarı
++ 浮かぶ|うかぶ|(akla) gelmek|浮かば
++ 作家|さっか|yazar
++ 生命|せいめい|hayat, ömür
++ 終わり|おわり|son
+20 大学{だいがく}の機構{きこう}改革{かいかく}で教養部{きょうようぶ}が廃止{はいし}され、その結果{けっか}大規模{だいきぼ}な人事{じんじ}異動{いどう}が行{おこな}われた。
+= Üniversite-nin örgüt reform-u-yla genel eğitim bölüm-ü kaldırıl-dı, bunun sonuc-u-nda büyük çaplı personel değişiklik-ler-i yap-ıl-dı.
++ 大学|だいがく|üniversite
++ 機構改革|きこうかいかく|örgütsel reform
++ 教養部|きょうようぶ|genel eğitim bölümü
++ 廃止|はいし|kaldırma, lağvetme
++ 結果|けっか|sonuç
++ 大規模|だいきぼ|büyük çaplı
++ 人事異動|じんじいどう|personel değişikliği, atama
++ 行う|おこなう|yapmak|行わ
+21 去年{きょねん}息子{むすこ}夫婦{ふうふ}に子供{こども}が生{う}まれましたが、私{わたし}の目{め}から見{み}ると、息子{むすこ}も嫁{よめ}もまだ親{おや}としての心構{こころがま}えが全然{ぜんぜん}できていないので、心配{しんぱい}でなりません。
+= Geçen yıl oğl-um-la gelin-im-in bir çocuğ-u ol-du ama, ben-im göz-üm-le bak-ınca oğl-um da gelin-im de anne baba ol-ma-ya hiç hazır değil, çok endişelen-iyor-um.
++ 去年|きょねん|geçen yıl
++ 息子|むすこ|oğul
++ 夫婦|ふうふ|karı koca
++ 子供|こども|çocuk
++ 生まれる|うまれる|doğmak|生まれ
++ 私|わたし|ben
++ 目|め|göz
++ 見る|みる|bakmak|見る
++ 嫁|よめ|gelin
++ 親|おや|ebeveyn
++ 心構え|こころがまえ|ruhsal hazırlık
++ 全然|ぜんぜん|hiç
++ 心配|しんぱい|endişe
+22 5年{ねん}前{まえ}に家{いえ}で小{ちい}さなケーキ屋{や}を始{はじ}め、今年{ことし}ようやく駅前{えきまえ}に店{みせ}を構{かま}えることができた。
+= 5 yıl önce ev-de küçük bir pastane aç-tı-m, bu yıl nihayet istasyon önü-nde dükkân aç-abil-di-m.
++ 年|ねん|yıl
++ 前|まえ|önce
++ 家|いえ|ev
++ 小さな|ちいさな|küçük
++ ケーキ屋|ケーキや|pastane
++ 始める|はじめる|başlamak|始め
++ 今年|ことし|bu yıl
++ 駅前|えきまえ|istasyon önü
++ 店|みせ|dükkân
++ 構える|かまえる|(dükkân) açmak, kurmak|構える
+23 すぐに失礼{しつれい}しますので、どうぞお構{かま}いなく。
+= Hemen kalk-acağ-ım, lütfen zahmet et-me-yin.
++ 失礼|しつれい|ayrılma (失礼する: izin istemek, gitmek)
++ お構いなく|おかまいなく|zahmet etmeyin

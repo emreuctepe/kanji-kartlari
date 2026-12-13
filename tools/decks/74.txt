@@ -1,0 +1,218 @@
+@ 74 第74回
+1 晩{ばん}ご飯{はん}を食{た}べた後{あと}、辺{あた}りの小枝{こえだ}を集{あつ}めてキャンプファイヤーをした。
+= Akşam yemeğ-i-ni ye-dik-ten sonra etraf-taki çalı çırpı-yı topla-yıp kamp ateş-i yak-tı-k.
++ 晩ご飯|ばんごはん|akşam yemeği
++ 食べる|たべる|yemek|食べ
++ 後|あと|sonra
++ 辺り|あたり|etraf, civar
++ 小枝|こえだ|ince dal, çırpı
++ 集める|あつめる|toplamak|集め
+2 （議論{ぎろん}する時{とき}に）枝葉{えだは}の部分{ぶぶん}にこだわっていると、大切{たいせつ}な部分{ぶぶん}を見失{みうしな}ってしまう。
+= (Tartış-ır-ken) ayrıntı-lar-a takıl-ır-san önemli kısm-ı gözden kaçır-ır-sın.
++ 議論|ぎろん|tartışma
++ 時|とき|zaman, -ken
++ 枝葉|えだは|dal budak; ayrıntı, teferruat
++ 部分|ぶぶん|kısım
++ 大切|たいせつ|önemli
++ 見失う|みうしなう|gözden kaçırmak|見失っ
+3 この間{あいだ}山{やま}に行{い}った時{とき}は、下{お}りる途中{とちゅう}で切{き}り株{かぶ}につまずいて転{ころ}んでけがをしてしまった。
+= Geçen-ler-de dağ-a git-tiğ-im-de, in-er-ken bir ağaç kütüğ-ü-ne takıl-ıp düş-tü-m ve yaralan-dı-m.
++ この間|このあいだ|geçenlerde
++ 山|やま|dağ
++ 行く|いく|gitmek|行っ
++ 時|とき|zaman
++ 下りる|おりる|inmek|下りる
++ 途中|とちゅう|yarı yolda, sırasında
++ 切り株|きりかぶ|ağaç kütüğü
++ 転ぶ|ころぶ|düşmek|転ん
+4 バブル経済{けいざい}の時{とき}は株{かぶ}で大{おお}いにもうけたが、最近{さいきん}はもうけるどころか、損{そん}ばかりしている。
+= Balon ekonomi-si zaman-ı-nda hisse senet-ler-i-nden çok kazan-dı-m ama, son zaman-lar-da kazan-mak şöyle dursun, hep zarar ed-iyor-um.
++ 経済|けいざい|ekonomi
++ 時|とき|zaman
++ 株|かぶ|hisse senedi
++ 大いに|おおいに|epeyce, çokça
++ 最近|さいきん|son zamanlarda
++ 損|そん|zarar
+5 女性{じょせい}の社会{しゃかい}進出{しんしゅつ}が進{すす}んだとはいえ、日本{にほん}では「男性{だんせい}は仕事{しごと}をし、女性{じょせい}は家庭{かてい}を守{まも}る」という考{かんが}え方{かた}が今{いま}でも根強{ねづよ}く残{のこ}っている。
+= Kadın-lar-ın toplum-a katılım-ı art-mış ol-sa da, Japonya-da "erkek çalış-ır, kadın ev-i koru-r" anlayış-ı hâlâ köklü bir şekilde sür-üyor.
++ 女性|じょせい|kadın
++ 社会進出|しゃかいしんしゅつ|topluma (iş hayatına) katılım
++ 進む|すすむ|ilerlemek|進ん
++ 日本|にほん|Japonya
++ 男性|だんせい|erkek
++ 仕事|しごと|iş
++ 家庭|かてい|ev, aile
++ 守る|まもる|korumak|守る
++ 考え方|かんがえかた|düşünce biçimi
++ 今でも|いまでも|hâlâ
++ 根強い|ねづよい|köklü, derin|根強く
++ 残る|のこる|kalmak|残っ
+6 いい大根{だいこん}は醤油{しょうゆ}とだしで煮{に}るだけで本当{ほんとう}においしい。
+= İyi bir daikon turp-u-nu sadece soya sos-u ve et suyu-yla haşla-mak bile gerçekten lezzetli ol-ur.
++ 大根|だいこん|daikon turpu
++ 醤油|しょうゆ|soya sosu
++ 煮る|にる|haşlamak, pişirmek|煮る
++ 本当に|ほんとうに|gerçekten
+7 関税{かんぜい}を引{ひ}き下{さ}げたり輸入{ゆにゅう}手続{てつづ}きを簡素化{かんそか}したりするだけでは、貿易{ぼうえき}問題{もんだい}の根本的{こんぽんてき}な解決{かいけつ}にはならない。
+= Gümrük vergi-ler-i-ni düşür-mek ya da ithalat işlem-ler-i-ni basitleştir-mek, ticaret sorun-u-nun köklü çözüm-ü ol-maz.
++ 関税|かんぜい|gümrük vergisi
++ 引き下げる|ひきさげる|düşürmek, indirmek|引き下げ
++ 輸入|ゆにゅう|ithalat
++ 手続き|てつづき|işlem, prosedür
++ 簡素化|かんそか|sadeleştirme
++ 貿易問題|ぼうえきもんだい|ticaret sorunu
++ 根本的|こんぽんてき|köklü, temelden
++ 解決|かいけつ|çözüm
+8 毎日{まいにち}毎日{まいにち}根気{こんき}よく勉強{べんきょう}を続{つづ}ければ、千{せん}や二千{にせん}の漢字{かんじ}はすぐに覚{おぼ}えられます。
+= Her gün sabırla çalış-ma-yı sürdür-ür-sen bin, iki bin kanji-yi hemen öğren-ebil-ir-sin.
++ 毎日|まいにち|her gün
++ 根気|こんき|sabır, sebat (根気よく: sabırla)
++ 勉強|べんきょう|ders çalışma
++ 続ける|つづける|sürdürmek|続けれ
++ 千|せん|bin
++ 二千|にせん|iki bin
++ 漢字|かんじ|kanji
++ 覚える|おぼえる|öğrenmek, ezberlemek|覚え
+9 お酒{さけ}を飲{の}むなとは言{い}わないけれど、お酒{さけ}を飲{の}むのにも限度{げんど}というものがあるでしょ。そんなに毎日{まいにち}毎日{まいにち}自分{じぶん}で家{いえ}に帰{かえ}れなくなるほど飲{の}んでいると、体{からだ}を壊{こわ}してしまいますよ。
+= İçki içme demi-yor-um ama, içki iç-me-nin de bir sınır-ı var, değil mi? Öyle her gün kendi başı-na ev-e dön-e-me-yecek kadar iç-er-sen sağlığ-ın-ı bozar-sın.
++ お酒|おさけ|içki
++ 飲む|のむ|içmek|飲む
++ 言う|いう|söylemek|言わ
++ 限度|げんど|sınır, had
++ 毎日|まいにち|her gün
++ 自分|じぶん|kendi
++ 家|いえ|ev
++ 帰る|かえる|dönmek|帰れ
++ 体|からだ|vücut, sağlık
++ 壊す|こわす|bozmak (体を壊す: sağlığını bozmak)|壊し
+10 少{すこ}しくらいの冗談{じょうだん}はいいが、冗談{じょうだん}も限度{げんど}を超{こ}えると周{まわ}りの人{ひと}に馬鹿{ばか}だと思{おも}われる。
+= Biraz şaka iyi-dir ama, şaka da had-di-ni aş-ınca çevre-n-deki-ler aptal ol-duğ-un-u düşün-ür.
++ 少し|すこし|biraz
++ 冗談|じょうだん|şaka
++ 限度|げんど|sınır, had
++ 超える|こえる|aşmak|超える
++ 周り|まわり|çevre
++ 人|ひと|insan, kişi
++ 馬鹿|ばか|aptal
++ 思う|おもう|düşünmek (思われる: sanılmak)|思わ
+11 小{ちい}さい時{とき}からピアニストになりたくて一生懸命{いっしょうけんめい}やってきましたが、大学{だいがく}時代{じだい}に自分{じぶん}の才能{さいのう}の限界{げんかい}を感{かん}じて、ピアニストになることをあきらめました。今{いま}は高校{こうこう}で音楽{おんがく}の先生{せんせい}をしています。
+= Küçüklüğ-üm-den beri piyanist ol-mak iste-yip canla başla çalış-tı-m ama, üniversite yıllar-ım-da yetenek-im-in sınır-ı-nı hisset-ip piyanist ol-maktan vazgeç-ti-m. Şimdi lise-de müzik öğretmen-i-yim.
++ 小さい|ちいさい|küçük
++ 時|とき|zaman
++ 一生懸命|いっしょうけんめい|canla başla
++ 大学|だいがく|üniversite
++ 時代|じだい|dönem
++ 自分|じぶん|kendi
++ 才能|さいのう|yetenek
++ 限界|げんかい|sınır, limit
++ 感じる|かんじる|hissetmek|感じ
++ 今|いま|şimdi
++ 高校|こうこう|lise
++ 音楽|おんがく|müzik
++ 先生|せんせい|öğretmen
+12 贈収賄{ぞうしゅうわい}事件{じけん}の場合{ばあい}、お金{かね}の授受{じゅじゅ}だけでなく、職務{しょくむ}権限{けんげん}の有無{うむ}も問題{もんだい}となる。政治家{せいじか}がお金{かね}をもらっても、職務{しょくむ}権限{けんげん}がなければ贈収賄{ぞうしゅうわい}事件{じけん}として成立{せいりつ}しない。
+= Rüşvet dava-lar-ı-nda yalnızca para alışveriş-i değil, görev yetki-si-nin olup olmadığ-ı da önemli-dir. Politikacı para al-sa bile görev yetki-si yok-sa rüşvet suç-u oluş-maz.
++ 贈収賄|ぞうしゅうわい|rüşvet verme ve alma
++ 事件|じけん|olay, dava
++ 場合|ばあい|durum
++ お金|おかね|para
++ 授受|じゅじゅ|alıp verme
++ 職務|しょくむ|görev
++ 権限|けんげん|yetki
++ 有無|うむ|olup olmaması
++ 問題|もんだい|mesele, sorun
++ 政治家|せいじか|politikacı
++ 成立|せいりつ|oluşma, gerçekleşme
+13 子供{こども}たちはみんな無限{むげん}の可能性{かのうせい}を持{も}っている。
+= Bütün çocuk-lar sonsuz bir potansiyel-e sahip-tir.
++ 子供|こども|çocuk
++ 無限|むげん|sonsuz, sınırsız
++ 可能性|かのうせい|olasılık, potansiyel
++ 持つ|もつ|sahip olmak|持っ
+14 地球{ちきゅう}の資源{しげん}は無限{むげん}にあるものではなく、限{かぎ}られたものです。資源{しげん}を大切{たいせつ}に使{つか}いましょう。
+= Dünya-nın kaynak-lar-ı sonsuz değil, sınırlı-dır. Kaynak-lar-ı özenle kullan-alım.
++ 地球|ちきゅう|Dünya
++ 資源|しげん|kaynak
++ 無限|むげん|sonsuz (無限に: sınırsızca)
++ 限る|かぎる|sınırlamak (限られた: sınırlı)|限られ
++ 大切|たいせつ|özenli, önemli
++ 使う|つかう|kullanmak|使い
+15 今回{こんかい}の在日{ざいにち}外国人{がいこくじん}の意識{いしき}調査{ちょうさ}の主眼{しゅがん}は、日本{にほん}の会社{かいしゃ}で働{はたら}いている外国人{がいこくじん}が会社{かいしゃ}の中{なか}の人間{にんげん}関係{かんけい}や仕事{しごと}の進{すす}め方{かた}についてどのように考{かんが}えているかを明{あき}らかにすることです。
+= Japonya-da yaşa-yan yabancı-lar üzerine yap-ıl-an bu tutum araştırma-sı-nın ana amac-ı, Japon şirket-ler-i-nde çalış-an yabancı-lar-ın şirket içi insan ilişki-ler-i ve iş yürütme biçim-i hakkında ne düşün-düğ-ü-nü ortaya çıkar-mak-tır.
++ 今回|こんかい|bu sefer, bu
++ 在日|ざいにち|Japonya'da yaşayan
++ 外国人|がいこくじん|yabancı
++ 意識調査|いしきちょうさ|tutum araştırması, anket
++ 主眼|しゅがん|ana amaç, odak
++ 日本|にほん|Japonya
++ 会社|かいしゃ|şirket
++ 働く|はたらく|çalışmak|働い
++ 中|なか|iç
++ 人間関係|にんげんかんけい|insan ilişkileri
++ 仕事|しごと|iş
++ 進め方|すすめかた|yürütme biçimi
++ 考える|かんがえる|düşünmek|考え
++ 明らか|あきらか|açık, belli (明らかにする: ortaya çıkarmak)
+16 私{わたし}は午後{ごご}の授業{じゅぎょう}ではいつも居眠{いねむ}りをしてしまいます。昨日{きのう}も授業{じゅぎょう}が始{はじ}まるとすぐに眠{ねむ}くなってきて、居眠{いねむ}りを始{はじ}めました。熟睡{じゅくすい}してしまったようで、先生{せんせい}に名前{なまえ}を呼{よ}ばれても全然{ぜんぜん}気{き}がつきませんでした。
+= Ben öğleden sonraki ders-ler-de hep uyuklar-ım. Dün de ders başla-r başla-maz uyku-m gel-di ve uyukla-ma-ya başla-dı-m. Derin uyku-ya dal-mış-ım galiba, öğretmen ad-ım-ı çağır-dığ-ı halde hiç fark et-me-di-m.
++ 私|わたし|ben
++ 午後|ごご|öğleden sonra
++ 授業|じゅぎょう|ders
++ 居眠り|いねむり|uyuklama
++ 昨日|きのう|dün
++ 始まる|はじまる|başlamak|始まる
++ 眠い|ねむい|uykulu|眠く
++ 始める|はじめる|başlamak|始め
++ 熟睡|じゅくすい|derin uyku
++ 先生|せんせい|öğretmen
++ 名前|なまえ|ad, isim
++ 呼ぶ|よぶ|çağırmak|呼ば
++ 全然|ぜんぜん|hiç
++ 気がつく|きがつく|fark etmek|気がつき
+17 夜{よる}眠{ねむ}れないときは無理{むり}に寝{ね}ようとしないで本{ほん}を読{よ}みます。そうすればすぐに寝{ね}られます。
+= Gece uyu-ya-ma-dığ-ım zaman zorla uyu-ma-ya çalış-ma-yıp kitap oku-r-um. Öyle yap-ınca hemen uyu-yabil-ir-im.
++ 夜|よる|gece
++ 眠る|ねむる|uyumak|眠れ
++ 無理|むり|zor, zorla (無理に: zorla)
++ 寝る|ねる|uyumak, yatmak|寝
++ 本|ほん|kitap
++ 読む|よむ|okumak|読み
+18 昨日{きのう}の清原{きよはら}のホームランはすごかった。打{う}った瞬間{しゅんかん}にホームランだと分{わ}かった。
+= Dün Kiyohara-nın home run-ı müthiş-ti. Vur-duğ-u an home run ol-duğ-u anlaşıl-dı.
++ 昨日|きのう|dün
++ 清原|きよはら|Kiyohara (beyzbolcu)
++ 打つ|うつ|vurmak|打っ
++ 瞬間|しゅんかん|an
++ 分かる|わかる|anlamak|分かっ
+19 ワープロの検索{けんさく}機能{きのう}はとても便利{べんり}です。探{さが}している言葉{ことば}を入力{にゅうりょく}して検索{けんさく}キーを押{お}すと、瞬時{しゅんじ}に見{み}つけてくれます。
+= Kelime işlemci-nin arama özelliğ-i çok kullanışlı-dır. Ara-dığ-ın kelime-yi gir-ip arama tuş-u-na bas-ınca anında bul-ur.
++ 検索|けんさく|arama
++ 機能|きのう|işlev, özellik
++ 便利|べんり|kullanışlı
++ 探す|さがす|aramak|探し
++ 言葉|ことば|kelime
++ 入力|にゅうりょく|girdi, giriş (yazma)
++ 押す|おす|basmak|押す
++ 瞬時|しゅんじ|an (瞬時に: anında)
++ 見つける|みつける|bulmak|見つけ
+20 今{いま}のアパートに入{はい}って3カ月{げつ}になりますが、隣{となり}の人{ひと}の顔{かお}を一度{いちど}も見{み}たことがありません。
+= Şimdiki apartman-a taşın-alı 3 ay ol-du ama, komşu-m-un yüz-ü-nü bir kez bile gör-me-di-m.
++ 今|いま|şimdi
++ 入る|はいる|girmek, taşınmak|入っ
++ 月|げつ|ay (süre)
++ 隣|となり|komşu, yan
++ 人|ひと|insan, kişi
++ 顔|かお|yüz
++ 一度|いちど|bir kez
++ 見る|みる|görmek|見
+21 「あなたの隣人{りんじん}を愛{あい}しなさい。」（聖書{せいしょ}）
+= "Komşu-n-u sev." (Kutsal Kitap)
++ 隣人|りんじん|komşu
++ 愛する|あいする|sevmek|愛し
++ 聖書|せいしょ|Kutsal Kitap, İncil
+22 「暑中{しょちゅう}お見舞{みま}い申{もう}し上{あ}げます。」（手紙{てがみ}）
+= "Yaz sıcak-lar-ı-nda hatır-ınız-ı sor-ar-ım." (mektup)
++ 暑中|しょちゅう|yaz sıcakları
++ お見舞い|おみまい|hatır sorma, ziyaret
++ 申し上げる|もうしあげる|söylemek (alçakgönüllü dil)|申し上げ
++ 手紙|てがみ|mektup

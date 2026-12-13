@@ -1,0 +1,165 @@
+@ 78 第78回
+1 日本{にほん}では風邪{かぜ}をひいただけでも注射{ちゅうしゃ}をするが、欧米{おうべい}では今{いま}はあまり注射{ちゅうしゃ}をしないそうだ。
+= Japonya-da sadece nezle ol-sa-n bile iğne yap-ıl-ır ama, Batı-da artık pek iğne yap-ıl-ma-dığ-ı söylen-iyor.
++ 日本|にほん|Japonya
++ 風邪|かぜ|soğuk algınlığı, nezle (風邪をひく: nezle olmak)
++ 注射|ちゅうしゃ|iğne, enjeksiyon
++ 欧米|おうべい|Avrupa ve Amerika, Batı
++ 今|いま|şimdi
+2 雪山{ゆきやま}では光{ひかり}の反射{はんしゃ}が強{つよ}いので必{かなら}ずサングラスを持{も}って行{い}きます。
+= Karlı dağ-lar-da ışığ-ın yansıma-sı güçlü ol-duğ-u için mutlaka güneş gözlüğ-ü götür-ür-üm.
++ 雪山|ゆきやま|karlı dağ
++ 光|ひかり|ışık
++ 反射|はんしゃ|yansıma
++ 強い|つよい|güçlü
++ 必ず|かならず|mutlaka
++ 持つ|もつ|tutmak (持って行く: götürmek)|持っ
++ 行く|いく|gitmek|行き
+3 アメリカ軍{ぐん}による日本{にほん}の占領{せんりょう}は1945年{ねん}の終戦{しゅうせん}から1952年{ねん}のサンフランシスコ講和{こうわ}条約{じょうやく}締結{ていけつ}までの7年間{ねんかん}続{つづ}いた。
+= Amerikan ordu-su-nun Japonya-yı işgal-i 1945-teki savaş-ın bitiş-i-nden 1952-deki San Francisco Barış Antlaşma-sı-nın imzalan-ma-sı-na kadar 7 yıl sür-dü.
++ 軍|ぐん|ordu
++ 日本|にほん|Japonya
++ 占領|せんりょう|işgal
++ 年|ねん|yıl
++ 終戦|しゅうせん|savaşın bitişi
++ 講和条約|こうわじょうやく|barış antlaşması
++ 締結|ていけつ|(antlaşma) imzalama
++ 年間|ねんかん|yıl boyunca
++ 続く|つづく|sürmek|続い
+4 終戦{しゅうせん}後{ご}1950年{ねん}頃{ごろ}までは農業{のうぎょう}人口{じんこう}は就業{しゅうぎょう}人口{じんこう}全体{ぜんたい}の40％以上{いじょう}を占{し}めていた。それが、今{いま}では10％以下{いか}になっている。
+= Savaş-ın bitiş-i-nden sonra 1950 civar-ı-na kadar tarım nüfus-u toplam çalışan nüfus-un %40-ından fazla-sı-nı oluştur-uyor-du. Şimdi bu %10-un altı-na düş-tü.
++ 終戦|しゅうせん|savaşın bitişi
++ 後|ご|sonra
++ 年|ねん|yıl
++ 頃|ごろ|civarı
++ 農業人口|のうぎょうじんこう|tarım nüfusu
++ 就業人口|しゅうぎょうじんこう|çalışan nüfus
++ 全体|ぜんたい|bütün, toplam
++ 以上|いじょう|-den fazla
++ 占める|しめる|oluşturmak, kaplamak|占め
++ 今|いま|şimdi
++ 以下|いか|-den az, altı
+5 80年代{ねんだい}後半{こうはん}は企業{きぎょう}が土地{とち}や株券{かぶけん}の投機的{とうきてき}な売買{ばいばい}を活発{かっぱつ}に行{おこな}い、一種{いっしゅ}の好況{こうきょう}が続{つづ}いた。いわゆるバブル経済{けいざい}である。しかし、90年代{ねんだい}に入{はい}るとバブル経済{けいざい}は崩壊{ほうかい}し、不況{ふきょう}が訪{おとず}れた。現在{げんざい}各{かく}企業{きぎょう}はこのような状況{じょうきょう}の変化{へんか}に対応{たいおう}するために四苦八苦{しくはっく}している。
+= 80-ler-in ikinci yarı-sı-nda şirket-ler arazi ve hisse senet-ler-i-nde yoğun spekülatif alım satım yap-tı, bir tür refah dönem-i sür-dü. Sözde balon ekonomi-si. Ama 90-lar-a gir-ince balon ekonomi-si çök-tü ve durgunluk gel-di. Şu anda her şirket böyle bir durum değişikliğ-i-ne uyum sağla-mak için büyük sıkıntı çek-iyor.
++ 年代|ねんだい|-li yıllar
++ 後半|こうはん|ikinci yarı
++ 企業|きぎょう|şirket
++ 土地|とち|arazi
++ 株券|かぶけん|hisse senedi
++ 投機的|とうきてき|spekülatif
++ 売買|ばいばい|alım satım
++ 活発|かっぱつ|canlı, yoğun
++ 行う|おこなう|yapmak|行い
++ 一種|いっしゅ|bir tür
++ 好況|こうきょう|refah, ekonomik canlılık
++ 続く|つづく|sürmek|続い
++ 経済|けいざい|ekonomi
++ 入る|はいる|girmek|入る
++ 崩壊|ほうかい|çöküş
++ 不況|ふきょう|ekonomik durgunluk
++ 訪れる|おとずれる|gelmek, ziyaret etmek|訪れ
++ 現在|げんざい|şu anda
++ 各|かく|her
++ 状況|じょうきょう|durum
++ 変化|へんか|değişim
++ 対応|たいおう|uyum sağlama, karşılık verme
++ 四苦八苦|しくはっく|büyük sıkıntı çekme
+6 友人{ゆうじん}の結婚{けっこん}のお祝{いわ}いにディナーセットを贈{おく}った。また、結婚式{けっこんしき}には残念{ざんねん}ながら出席{しゅっせき}できなかったので、祝電{しゅくでん}を打{う}った。
+= Arkadaş-ım-ın düğün hediye-si olarak yemek takım-ı gönder-di-m. Ayrıca ne yazık ki düğün-e katıl-a-ma-dığ-ım için tebrik telgraf-ı çek-ti-m.
++ 友人|ゆうじん|arkadaş
++ 結婚|けっこん|evlilik
++ お祝い|おいわい|kutlama; hediye
++ 贈る|おくる|hediye etmek, göndermek|贈っ
++ 結婚式|けっこんしき|düğün
++ 残念|ざんねん|ne yazık (残念ながら: maalesef)
++ 出席|しゅっせき|katılma
++ 祝電|しゅくでん|tebrik telgrafı
++ 打つ|うつ|(telgraf) çekmek|打っ
+7 あまり覚{おぼ}えていない教{おし}え子{ご}の結婚式{けっこんしき}に招待{しょうたい}され、その上{うえ}祝辞{しゅくじ}まで頼{たの}まれて、とても困{こま}った。
+= Pek hatırla-ma-dığ-ım eski bir öğrenci-m-in düğün-ü-ne davet ed-il-di-m, üstüne bir de tebrik konuşma-sı rica ed-il-ince çok zor durum-da kal-dı-m.
++ 覚える|おぼえる|hatırlamak|覚え
++ 教え子|おしえご|(eski) öğrenci
++ 結婚式|けっこんしき|düğün
++ 招待|しょうたい|davet
++ その上|そのうえ|üstelik
++ 祝辞|しゅくじ|tebrik konuşması
++ 頼む|たのむ|rica etmek|頼ま
++ 困る|こまる|zor durumda kalmak|困っ
+8 銀行{ぎんこう}は土曜日{どようび}と日曜{にちよう}・祝日{しゅくじつ}は休{やす}みです。
+= Banka-lar cumartesi, pazar ve resmî tatil-ler-de kapalı-dır.
++ 銀行|ぎんこう|banka
++ 土曜日|どようび|cumartesi
++ 日曜|にちよう|pazar
++ 祝日|しゅくじつ|resmî tatil
++ 休み|やすみ|tatil
+9 日本{にほん}の市場{しじょう}は競争{きょうそう}が非常{ひじょう}に厳{きび}しい。
+= Japon piyasa-sı-nda rekabet son derece sert-tir.
++ 日本|にほん|Japonya
++ 市場|しじょう|piyasa
++ 競争|きょうそう|rekabet
++ 非常に|ひじょうに|son derece
++ 厳しい|きびしい|sert, çetin
+10 自由{じゆう}経済{けいざい}では競争力{きょうそうりょく}の弱{よわ}い会社{かいしゃ}は消{き}えていく。
+= Serbest ekonomi-de rekabet güc-ü zayıf ol-an şirket-ler yok ol-up gid-er.
++ 自由経済|じゆうけいざい|serbest ekonomi
++ 競争力|きょうそうりょく|rekabet gücü
++ 弱い|よわい|zayıf
++ 会社|かいしゃ|şirket
++ 消える|きえる|yok olmak|消え
+11 小学生{しょうがくせい}の頃{ころ}はよく友達{ともだち}と学校{がっこう}まで競走{きょうそう}したものだ。
+= İlkokul-dayken arkadaş-lar-ım-la okul-a kadar sık sık koşu yarış-ı yap-ar-dı-k.
++ 小学生|しょうがくせい|ilkokul öğrencisi
++ 頃|ころ|zaman, sıralar
++ 友達|ともだち|arkadaş
++ 学校|がっこう|okul
++ 競走|きょうそう|koşu yarışı
+12 交通{こうつう}事故{じこ}現場{げんば}の生々{なまなま}しい光景{こうけい}は、一度{いちど}見{み}ると忘{わす}れられない。
+= Trafik kaza-sı yer-i-nin canlı manzara-sı bir kez gör-ül-ünce unut-ul-maz.
++ 交通事故|こうつうじこ|trafik kazası
++ 現場|げんば|olay yeri
++ 生々しい|なまなましい|canlı, çarpıcı
++ 光景|こうけい|manzara, sahne
++ 一度|いちど|bir kez
++ 見る|みる|görmek|見る
++ 忘れる|わすれる|unutmak|忘れ
+13 競馬{けいば}はもともとイギリスで始{はじ}まった。
+= At yarış-ı aslında İngiltere-de başla-dı.
++ 競馬|けいば|at yarışı
++ 始まる|はじまる|başlamak|始まっ
+14 この部屋{へや}は景色{けしき}がよくて、気持{きも}ちがいい。
+= Bu oda-nın manzara-sı güzel, insan-ın iç-i-ni açı-yor.
++ 部屋|へや|oda
++ 景色|けしき|manzara
++ 気持ち|きもち|his (気持ちがいい: hoş, ferahlatıcı)
+15 「三歩{さんぽ}さがって師{し}の影{かげ}を踏{ふ}まず」（ことわざ）
+= "Üç adım geri-de dur, hoca-n-ın gölge-si-ne bile bas-ma" (atasöz-ü)
++ 三歩|さんぽ|üç adım
++ 師|し|usta, hoca
++ 影|かげ|gölge
++ 踏む|ふむ|basmak, çiğnemek|踏ま
+16 学会誌{がっかいし}に掲載{けいさい}された友人{ゆうじん}の論文{ろんぶん}が大{おお}きな反響{はんきょう}を呼{よ}んだ。
+= Akademik dergi-de yayımlan-an arkadaş-ım-ın makale-si büyük yankı uyandır-dı.
++ 学会誌|がっかいし|akademik dergi
++ 掲載|けいさい|yayımlama
++ 友人|ゆうじん|arkadaş
++ 論文|ろんぶん|makale
++ 大きな|おおきな|büyük
++ 反響|はんきょう|yankı, tepki
++ 呼ぶ|よぶ|uyandırmak, çağırmak|呼ん
+17 このホールは音響{おんきょう}効果{こうか}が素晴{すば}らしい。音{おと}がよく響{ひび}くが、うるさくはならない。
+= Bu salon-un akustiğ-i harika. Ses iyi yankılan-ır ama gürültülü ol-maz.
++ 音響効果|おんきょうこうか|akustik
++ 素晴らしい|すばらしい|harika
++ 音|おと|ses|音#2
++ 響く|ひびく|yankılanmak, çınlamak
+18 最近{さいきん}、都会{とかい}での仕事{しごと}や生活{せいかつ}が嫌{いや}になって故郷{こきょう}に帰{かえ}る人{ひと}が増{ふ}えている。
+= Son zaman-lar-da büyük şehir-deki iş-ten ve hayat-tan bık-ıp memleket-i-ne dön-en-ler art-ıyor.
++ 最近|さいきん|son zamanlarda
++ 都会|とかい|büyük şehir
++ 仕事|しごと|iş
++ 生活|せいかつ|hayat
++ 嫌|いや|bıkkınlık veren, hoş olmayan
++ 故郷|こきょう|memleket
++ 帰る|かえる|dönmek|帰る
++ 人|ひと|insan, kişi
++ 増える|ふえる|artmak|増え

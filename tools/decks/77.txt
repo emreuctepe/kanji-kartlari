@@ -1,0 +1,161 @@
+@ 77 第77回
+1 「ビッグアップル」は、巨大{きょだい}都市{とし}ニューヨークの愛称{あいしょう}です。
+= "Big Apple", dev şehir New York-un takma ad-ı-dır.
++ 巨大|きょだい|dev, devasa
++ 都市|とし|şehir
++ 愛称|あいしょう|takma ad, sevgi adı
+2 成田{なりた}空港{くうこう}問題{もんだい}では今{いま}でも数人{すうにん}の住民{じゅうみん}が立{た}ち退{の}きを拒否{きょひ}して抵抗{ていこう}を続{つづ}けている。
+= Narita Havalimanı sorun-u-nda hâlâ birkaç sakin taşın-ma-yı reddet-ip direniş-i sürdür-üyor.
++ 成田空港|なりたくうこう|Narita Havalimanı
++ 問題|もんだい|sorun
++ 今でも|いまでも|hâlâ
++ 数人|すうにん|birkaç kişi
++ 住民|じゅうみん|sakin, yerli halk
++ 立ち退き|たちのき|tahliye, taşınma
++ 拒否|きょひ|reddetme
++ 抵抗|ていこう|direniş
++ 続ける|つづける|sürdürmek|続け
+3 業界{ぎょうかい}と自民党{じみんとう}との深{ふか}い関係{かんけい}は今{いま}や誰{だれ}も否定{ひてい}できない事実{じじつ}である。
+= İş dünya-sı ile LDP arasındaki derin ilişki artık kimse-nin inkâr ed-e-me-yeceğ-i bir gerçek-tir.
++ 業界|ぎょうかい|iş dünyası, sektör
++ 自民党|じみんとう|Liberal Demokrat Parti (LDP)
++ 深い|ふかい|derin
++ 関係|かんけい|ilişki
++ 今や|いまや|artık
++ 誰|だれ|kim (誰も: hiç kimse)
++ 否定|ひてい|inkâr, reddetme
++ 事実|じじつ|gerçek, olgu
+4 憲法{けんぽう}の改正{かいせい}については国民{こくみん}の間{あいだ}でも賛否{さんぴ}両論{りょうろん}がある。
+= Anayasa değişikliğ-i konusunda halk arasında da lehte ve aleyhte görüş-ler var.
++ 憲法|けんぽう|anayasa
++ 改正|かいせい|değişiklik, düzeltme
++ 国民|こくみん|halk, ulus
++ 間|あいだ|ara, arasında
++ 賛否|さんぴ|lehte ve aleyhte
++ 両論|りょうろん|iki görüş
+5 過疎{かそ}の村{むら}では子供{こども}たちは何{なん}キロもの距離{きょり}を歩{ある}いて学校{がっこう}に通{かよ}っている。
+= Nüfus-u azal-mış köy-ler-de çocuk-lar kilometre-ler-ce yol yürü-yerek okul-a gid-iyor.
++ 過疎|かそ|nüfus azlığı
++ 村|むら|köy
++ 子供|こども|çocuk
++ 何|なん|kaç (何キロも: kilometrelerce)
++ 距離|きょり|mesafe
++ 歩く|あるく|yürümek|歩い
++ 学校|がっこう|okul
++ 通う|かよう|gidip gelmek|通っ
+6 前{まえ}の夫{おっと}とは2年{ねん}前{まえ}に離婚{りこん}しました。それ以来{いらい}ずっと一人{ひとり}で暮{く}らしています。
+= Eski koca-m-dan 2 yıl önce boşan-dı-m. O zaman-dan beri hep tek başıma yaşı-yor-um.
++ 前|まえ|önceki; önce
++ 夫|おっと|koca
++ 年|ねん|yıl
++ 離婚|りこん|boşanma
++ 以来|いらい|-den beri
++ 一人|ひとり|bir kişi (一人で: tek başına)
++ 暮らす|くらす|yaşamak|暮らし
+7 船{ふね}が汽笛{きてき}を鳴{な}らして岸壁{がんぺき}から離{はな}れて行{い}った。みんな手{て}を振{ふ}って別{わか}れを惜{お}しんでいる。
+= Gemi düdüğ-ü-nü çal-arak rıhtım-dan uzaklaş-tı. Herkes el sallayarak ayrılığ-ın hüzn-ü-nü yaşı-yor.
++ 船|ふね|gemi
++ 汽笛|きてき|(gemi, tren) düdük
++ 鳴らす|ならす|çalmak, öttürmek|鳴らし
++ 岸壁|がんぺき|rıhtım
++ 離れる|はなれる|ayrılmak, uzaklaşmak|離れ
++ 行く|いく|gitmek|行っ
++ 手|て|el
++ 振る|ふる|sallamak|振っ
++ 別れ|わかれ|ayrılık, veda
++ 惜しむ|おしむ|hayıflanmak, kıyamamak|惜しん
+8 弟{おとうと}とは7つも年{とし}が離{はな}れているので、全然{ぜんぜん}話{はなし}が合{あ}いません。
+= Erkek kardeş-im-le aramızda tam 7 yaş fark var, hiç anlaş-a-mı-yor-uz.
++ 弟|おとうと|erkek kardeş (küçük)
++ 年|とし|yaş
++ 離れる|はなれる|ayrı olmak, (yaş) farkı olmak|離れ
++ 全然|ぜんぜん|hiç
++ 話が合う|はなしがあう|anlaşmak, konuşacak ortak şey bulmak|話が合い
+9 現在{げんざい}では政治{せいじ}問題{もんだい}と経済{けいざい}問題{もんだい}を切{き}り離{はな}して考{かんが}えることはできない。
+= Bugün siyasi sorun-lar-ı ekonomik sorun-lar-dan ayrı düşün-mek mümkün değil.
++ 現在|げんざい|bugün
++ 政治問題|せいじもんだい|siyasi sorun
++ 経済問題|けいざいもんだい|ekonomik sorun
++ 切り離す|きりはなす|ayırmak|切り離し
++ 考える|かんがえる|düşünmek|考える
+10 アガサ・クリスティーの推理{すいり}小説{しょうせつ}では、名探偵{めいたんてい}ポアロが事件{じけん}を推理{すいり}し、次々{つぎつぎ}に謎{なぞ}を解{と}いていく。
+= Agatha Christie-nin polisiye roman-lar-ı-nda ünlü dedektif Poirot olay-lar-ı akıl yürüterek çöz-er ve bilmece-ler-i birbiri ardınca çöz-er.
++ 推理小説|すいりしょうせつ|polisiye roman
++ 名探偵|めいたんてい|ünlü dedektif
++ 事件|じけん|olay, vaka
++ 推理|すいり|akıl yürütme|推理#2
++ 次々|つぎつぎ|birbiri ardınca
++ 謎|なぞ|bilmece, sır
++ 解く|とく|çözmek|解い
+11 コンピュータは思考{しこう}はできないが高度{こうど}な推論{すいろん}ができる。
+= Bilgisayar düşün-e-mez ama ileri düzey-de çıkarım yap-abil-ir.
++ 思考|しこう|düşünme
++ 高度|こうど|ileri düzey
++ 推論|すいろん|çıkarım
+12 文章{ぶんしょう}を読{よ}む時{とき}、我々{われわれ}は無意識的{むいしきてき}に次{つぎ}に述{の}べられる内容{ないよう}を推測{すいそく}しながら読{よ}んでいる。
+= Metin oku-r-ken biz bilinçsizce sonra söylen-ecek içeriğ-i tahmin ed-erek oku-ruz.
++ 文章|ぶんしょう|metin, yazı
++ 読む|よむ|okumak|読む
++ 時|とき|zaman, -ken
++ 我々|われわれ|biz
++ 無意識的|むいしきてき|bilinçsiz
++ 次|つぎ|sonraki
++ 述べる|のべる|belirtmek, söylemek|述べ
++ 内容|ないよう|içerik
++ 推測|すいそく|tahmin
+13 幕末{ばくまつ}の江戸{えど}の人口{じんこう}は約{やく}100万人{まんにん}と推定{すいてい}されており、当時{とうじ}すでに世界{せかい}有数{ゆうすう}の大都市{だいとし}であった。
+= Şogunluğ-un son yıllar-ı-nda Edo-nun nüfus-u-nun yaklaşık 1 milyon ol-duğ-u tahmin ed-il-iyor; o zaman bile dünya-nın sayılı büyük şehir-ler-i-nden biri-ydi.
++ 幕末|ばくまつ|Tokugawa şogunluğunun son yılları
++ 江戸|えど|Edo (eski Tokyo)
++ 人口|じんこう|nüfus
++ 約|やく|yaklaşık
++ 万人|まんにん|on bin kişi
++ 推定|すいてい|tahmin
++ 当時|とうじ|o zaman
++ 世界|せかい|dünya
++ 有数|ゆうすう|sayılı, önde gelen
++ 大都市|だいとし|büyük şehir
+14 文章{ぶんしょう}を読{よ}んでいる時{とき}に知{し}らない単語{たんご}が出{で}てきても、すぐには辞書{じしょ}を引{ひ}かないで、コンテクストから単語{たんご}の意味{いみ}を類推{るいすい}してみてください。
+= Metin oku-r-ken bil-me-diğ-iniz bir kelime çık-sa bile hemen sözlük-e bak-ma-dan, kelime-nin anlam-ı-nı bağlam-dan çıkar-ma-ya çalış-ın.
++ 文章|ぶんしょう|metin
++ 読む|よむ|okumak|読ん
++ 時|とき|zaman, -ken
++ 知る|しる|bilmek|知ら
++ 単語|たんご|kelime
++ 出る|でる|çıkmak|出
++ 辞書|じしょ|sözlük
++ 引く|ひく|(sözlüğe) bakmak|引か
++ 意味|いみ|anlam
++ 類推|るいすい|benzetme yoluyla çıkarım
+15 国際{こくさい}交流{こうりゅう}を推進{すいしん}している自治体{じちたい}は多{おお}いが、国際{こくさい}交流{こうりゅう}の哲学{てつがく}が今{いま}一{ひと}つはっきりしない。
+= Uluslararası değişim-i destekle-yen yerel yönetim çok ama, uluslararası değişim-in felsefe-si pek net değil.
++ 国際交流|こくさいこうりゅう|uluslararası değişim
++ 推進|すいしん|ilerletme, destekleme
++ 自治体|じちたい|yerel yönetim
++ 多い|おおい|çok
++ 哲学|てつがく|felsefe
++ 今一つ|いまひとつ|pek … değil, biraz eksik
+16 近{ちか}くの大学{だいがく}の掲示板{けいじばん}にアルバイト募集{ぼしゅう}の掲示{けいじ}を出{だ}したら、すぐに反応{はんのう}があった。
+= Yakın-daki üniversite-nin ilan panosu-na yarı zamanlı eleman ilan-ı as-ınca hemen tepki gel-di.
++ 近く|ちかく|yakın
++ 大学|だいがく|üniversite
++ 掲示板|けいじばん|ilan panosu
++ 募集|ぼしゅう|eleman arama, alım
++ 掲示|けいじ|ilan, duyuru|掲示#2
++ 出す|だす|asmak, vermek|出し
++ 反応|はんのう|tepki
+17 誕生日{たんじょうび}に友達{ともだち}から小包{こづつみ}が届{とど}いた。小包{こづつみ}を開{あ}けると、箱{はこ}がデパートの包{つつ}み紙{がみ}で包{つつ}まれていた。それを開{あ}けると今度{こんど}はメーカーの包装紙{ほうそうし}で包{つつ}まれていた。それを開{あ}けるとやっと箱{はこ}が出{で}てきた。ちょっと包{つつ}み過{す}ぎだと思{おも}う。
+= Doğum gün-üm-de arkadaş-ım-dan bir paket gel-di. Paket-i aç-ınca kutu mağaza-nın ambalaj kâğıd-ı-na sar-ıl-mış-tı. Onu aç-ınca bu sefer üretici-nin ambalaj kâğıd-ı-na sar-ıl-mış-tı. Onu da aç-ınca nihayet kutu çık-tı. Biraz fazla ambalaj bence.
++ 誕生日|たんじょうび|doğum günü
++ 友達|ともだち|arkadaş
++ 小包|こづつみ|paket, koli
++ 届く|とどく|ulaşmak, gelmek|届い
++ 開ける|あける|açmak|開け
++ 箱|はこ|kutu
++ 包み紙|つつみがみ|ambalaj kâğıdı
++ 包む|つつむ|sarmak, paketlemek|包まれ
++ 今度|こんど|bu sefer
++ 包装紙|ほうそうし|ambalaj kâğıdı
++ 出る|でる|çıkmak|出
++ 包み過ぎ|つつみすぎ|aşırı paketleme
++ 思う|おもう|düşünmek|思う
