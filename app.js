@@ -209,7 +209,7 @@
   function lsGet(k, def) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : def; } catch (e) { return def; } }
   function lsSet(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; } }
 
-  var prefs = Object.assign({ ctx: true, shuffle: true, lock: false, recent: false, rfont: false, tr: true, en: false, tate: false, fs: 1, sentSort: 'abc', goal: 60, wait: true, waitSec: 3, scrollGate: true }, lsGet('kk.prefs', {}));
+  var prefs = Object.assign({ ctx: true, shuffle: true, lock: false, recent: false, rfont: false, tr: true, en: false, tate: false, fs: 1, sentSort: 'abc', goal: 60, wait: true, waitSec: 3, scrollGate: true, tapRed: true }, lsGet('kk.prefs', {}));
   if (!(prefs.goal >= 60)) prefs.goal = 60;
   var WAIT_MIN = 1, WAIT_MAX = 30;
   prefs.waitSec = Math.min(WAIT_MAX, Math.max(WAIT_MIN, Math.round(+prefs.waitSec) || 3));
@@ -475,9 +475,11 @@
     recompute(); markDirty(); rotateIfNeeded();
     return w;
   }
-  function unrecordLast() {
-    if (!cur.e.length) return false;
-    cur.e.pop(); recompute(); markDirty(); return true;
+  // belirli bir basışı siler (geri al ve ön yüzde kelimeye ikinci dokunuş); oturum dönmüşse bulunamaz, bir şey yapılmaz
+  function unrecord(ev) {
+    var i = cur.e.lastIndexOf(ev);
+    if (i < 0) return false;
+    cur.e.splice(i, 1); recompute(); markDirty(); return true;
   }
 
   // ---------- rendering helpers ----------
@@ -500,6 +502,48 @@
       }
     });
     return out.replace(/<\/mark><mark>/g, '');
+  }
+  // ön yüzdeki cümle, ayar açıksa: cümlede geçen diğer kartların kelimeleri dokunulabilir düğme olur (dokununca ✗,
+  // tekrar dokununca geri). Furigana yok; çakışan aralıklarda uzun kelime öncelikli, kartın kendi kelimesi <mark>.
+  function ctxHTML(card, o, taps) {
+    var d = card.deck, g = d.sents[o[0]].g;
+    if (!prefs.tapRed) return sentenceHTML(g, o[1], o[2], false);
+    var txt = g.map(function (seg) { return typeof seg === 'string' ? seg : seg[0]; }).join('');
+    var own = new Array(txt.length).fill(null), MARK = {};
+    for (var i = o[1]; i < o[2]; i++) own[i] = MARK;
+    var rs = [];
+    d.cards.forEach(function (c) {
+      if (c.gk === card.gk) return;
+      c.occ.forEach(function (oc) { if (oc[0] === o[0]) rs.push({ c: c, a: oc[1], b: oc[2] }); });
+    });
+    rs.sort(function (x, y) { return (y.b - y.a) - (x.b - x.a) || x.a - y.a; });
+    rs.forEach(function (r) {
+      for (var j = r.a; j < r.b; j++) if (own[j]) return;
+      for (j = r.a; j < r.b; j++) own[j] = r;
+    });
+    var out = '', k = 0;
+    while (k < txt.length) {
+      var w = own[k], e = k + 1;
+      while (e < txt.length && own[e] === w) e++;
+      var part = esc(txt.slice(k, e));
+      if (w === MARK) out += '<mark>' + part + '</mark>';
+      else if (w) out += '<button type="button" class="tw' + (taps[w.c.gk] ? ' on' : '') + '" data-ck="' + esc(w.c.ck) + '" aria-pressed="' + !!taps[w.c.gk] + '" title="Bilmiyorsan dokun: ✗ eklenir, tekrar dokununca geri alınır">' + part + '</button>';
+      else out += part;
+      k = e;
+    }
+    return out;
+  }
+  // ön yüzdeki cümlede kelimeye dokunma: kart başına kelime başına bir ✗; ikinci dokunuş o basışı siler. Yalnızca istatistik.
+  function tapWord(btn) {
+    var v = view; if (v.name !== 'study' || v.flipped) return;
+    var c = CARD.get(btn.dataset.ck); if (!c) return;
+    var taps = v.taps || (v.taps = {});
+    if (taps[c.gk]) { unrecord(taps[c.gk]); delete taps[c.gk]; }
+    else { record(c, false, 0, false); taps[c.gk] = cur.e[cur.e.length - 1]; }
+    var on = !!taps[c.gk];
+    app.querySelectorAll('.ctx .tw').forEach(function (b) {
+      if (CARD.get(b.dataset.ck).gk === c.gk) { b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); }
+    });
   }
   function countsHTML(gk) {
     var s = stats.get(gk);
@@ -553,6 +597,7 @@
       '<label class="toggle" title="Bütün kartlarda Japonca kelime, okunuş ve cümleler yukarıdan aşağı, sağdan sola yazılır (縦書き)"><input type="checkbox" id="opt-tate"' + (prefs.tate ? ' checked' : '') + '> Dikey yazı <span lang="ja">縦書き</span></label>' +
       '<label class="toggle" title="Cümlelerin İngilizce çevirileri (şimdilik 第61–69回 desteleri)"><input type="checkbox" id="opt-en"' + (prefs.en ? ' checked' : '') + '> İngilizce çeviriler</label>' +
       '<label class="toggle" title="Kart çevrildikten sonra sayfa sonuna kadar kaydırılmadan Öğrendim/Öğrenemedim basılamaz"><input type="checkbox" id="opt-gate"' + (prefs.scrollGate ? ' checked' : '') + '> Sonuna kadar kaydırmadan cevaplama</label>' +
+      '<label class="toggle" title="Kart çevrilmeden önce ön yüzdeki cümlede bilmediğin kelimeye dokun: o kelimeye bir ✗ eklenir, tekrar dokununca geri alınır"><input type="checkbox" id="opt-tapred"' + (prefs.tapRed ? ' checked' : '') + '> Cümledeki kelimeye dokununca ✗</label>' +
       '<span class="fsctl" role="group" aria-label="Cevap bekletme"><label class="toggle" title="Kart açıldıktan sonra Cevabı göster seçilen süre boyunca kapalı kalır"><input type="checkbox" id="opt-wait"' + (prefs.wait ? ' checked' : '') + '> Cevabı beklet</label>' +
       '<button class="iconbtn" id="wait-dn" aria-label="Süreyi azalt"' + (prefs.waitSec <= WAIT_MIN ? ' disabled' : '') + '>−</button>' +
       '<b class="tnum" id="wait-val">' + prefs.waitSec + ' sn</b>' +
@@ -605,6 +650,7 @@
     if (prefs.rfont && !nextFont) pickNextFont();
     document.getElementById('opt-shuffle').addEventListener('change', function (e) { prefs.shuffle = e.target.checked; savePrefs(); });
     document.getElementById('opt-ctx').addEventListener('change', function (e) { prefs.ctx = e.target.checked; savePrefs(); });
+    document.getElementById('opt-tapred').addEventListener('change', function (e) { prefs.tapRed = e.target.checked; savePrefs(); });
     document.getElementById('opt-gate').addEventListener('change', function (e) { prefs.scrollGate = e.target.checked; savePrefs(); });
     document.getElementById('opt-wait').addEventListener('change', function (e) { prefs.wait = e.target.checked; savePrefs(); });
     function setWait(x) {
@@ -1077,7 +1123,7 @@
     var tf = prefs.tate; // 縦書き: kelime, cümle ve okunuş sağdan sola dikey sütunlarda
     h += '<div class="front">' + (tf ? '<div class="tatebox">' : '') + '<div class="bigword" lang="ja">' + esc(card.w) + '</div>';
     if (!v.flipped) {
-      if (prefs.ctx) h += '<div class="ctx" lang="ja">' + sentenceHTML(d.sents[o[0]].g, o[1], o[2], false) + '</div>';
+      if (prefs.ctx) h += '<div class="ctx" lang="ja">' + ctxHTML(card, o, v.taps || {}) + '</div>';
       if (tf) h += '</div>';
       h += '<div class="hint">Okunuşu ve anlamı düşün, sonra kartı çevir</div>';
     } else {
@@ -1107,7 +1153,11 @@
     document.getElementById('quit').addEventListener('click', endRoundEarly);
     document.getElementById('undo').addEventListener('click', undo);
     if (!v.flipped) {
-      document.getElementById('card').addEventListener('click', flip);
+      document.getElementById('card').addEventListener('click', function (e) {
+        var tw = e.target.closest('.tw');
+        if (tw) { e.stopPropagation(); tapWord(tw); return; }
+        flip();
+      });
       document.getElementById('reveal').addEventListener('click', flip);
       armReveal(v.queue[v.pos].ck + '#' + v.pos + '@' + v.shownAt);
     } else {
@@ -1166,7 +1216,8 @@
     if (gated()) { toast('Önce kartı sonuna kadar kaydır'); return; }
     var card = v.queue[v.pos];
     var w = record(card, ok, Date.now() - v.shownAt, v.extraShown);
-    v.hist.push({ pos: v.pos, ok: ok });
+    v.hist.push({ pos: v.pos, ok: ok, ev: cur.e[cur.e.length - 1] });
+    v.taps = {};
     if (ok) v.g++; else v.r++;
     v.pos++; v.flipped = false; v.shownAt = Date.now();
     if (v.pos >= v.queue.length) { endRound(v, false, w); return; }
@@ -1176,7 +1227,8 @@
   function undo() {
     var v = view; if (v.name !== 'study' || !v.hist.length) return;
     var last = v.hist.pop();
-    unrecordLast();
+    unrecord(last.ev);
+    v.taps = {};
     if (last.ok) v.g--; else v.r--;
     v.pos = last.pos; v.flipped = true; v.scrolled = true; v.shownAt = Date.now();
     renderStudy(); toast('Son cevap geri alındı');
@@ -1192,6 +1244,7 @@
     if (e.metaKey || e.ctrlKey || e.altKey) return;
     if (view.name !== 'study') return;
     var k = e.key;
+    if ((k === ' ' || k === 'Enter') && e.target.closest && e.target.closest('.tw')) return; // kelime düğmesi kendi tıklamasını yapar
     if (!view.flipped && (k === ' ' || k === 'Enter')) { e.preventDefault(); flip(); }
     else if (view.flipped && (k === '1' || k === 'ArrowLeft')) { e.preventDefault(); answer(true); }
     else if (view.flipped && (k === '2' || k === 'ArrowRight')) { e.preventDefault(); answer(false); }
