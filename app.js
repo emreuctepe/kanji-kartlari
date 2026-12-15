@@ -689,6 +689,8 @@
     ul.addEventListener('change', function () { if (ul.files[0]) importFile(ul.files[0]); ul.value = ''; });
   }
   // ---------- günlük çalışma (streak) ----------
+  // Kutular hedefin yüzdesine göre renklenir (kırmızı → turuncu → amber → açık yeşil → yeşil) ve süre oranında
+  // aşağıdan dolar; hiç çalışılmayan geçmiş gün kırmızı kesikli çerçeve ve ✕ ile gösterilir.
   // Aktif süre basışlardan ölçülür: ardışık iki basış arası en fazla GAP_CAP sayılır, daha uzun boşluk mola demektir
   // (o zaman yalnızca kartın ekranda kaldığı süre, yine en fazla GAP_CAP). Gün 04:00'te başlar.
   var GAP_CAP = 90000, DAY_SHIFT = 4 * 3600000, STRIP_DAYS = 14;
@@ -712,6 +714,8 @@
     if (!store.ready) return '';
     var goal = prefs.goal * 60000, days = dailyActivity(), now = Date.now();
     function at(i) { return days[dayKey(now - i * 86400000)] || { ms: 0, n: 0 }; }
+    // seviye hedefin yüzdesine göre: 0 = <1 dk, 1 = <%25, 2 = <%50, 3 = <%75, 4 = <%100, 5 = hedef tamam
+    function level(ms) { if (ms < 60000) return 0; var p = ms / goal; return p >= 1 ? 5 : p >= .75 ? 4 : p >= .5 ? 3 : p >= .25 ? 2 : 1; }
     var today = at(0), streak = today.ms >= goal ? 1 : 0;
     for (var i = 1; at(i).ms >= goal; i++) streak++;
     var min = Math.floor(today.ms / 60000), pct = Math.min(100, today.ms / goal * 100);
@@ -729,13 +733,24 @@
       }).join('') + '</select></label>' +
       '<span class="streak-mini muted tnum">' + mini + '</span>' +
       '<button class="iconbtn streak-tog" id="streak-tog" aria-expanded="' + !prefs.smin + '" aria-label="' + (prefs.smin ? 'Genişlet' : 'Daralt') + '" title="' + (prefs.smin ? 'Genişlet' : 'Daralt') + '">' + (prefs.smin ? '▾' : '▴') + '</button></div>';
-    h += '<div class="bar streak-bar"><i class="bg" style="width:' + pct + '%"></i></div><div class="days">';
+    h += '<div class="bar streak-bar"><i class="l' + level(today.ms) + '" style="width:' + pct + '%"></i></div><div class="days">';
+    var hits = 0, sum = 0, miss = 0, low = 0;
     for (var j = STRIP_DAYS - 1; j >= 0; j--) {
-      var d = at(j), t = now - j * 86400000, cls = d.ms >= goal ? 'full' : d.ms >= 60000 ? 'part' : '';
+      var d = at(j), t = now - j * 86400000, lv = level(d.ms), past = j > 0;
+      if (d.ms >= goal) hits++;
+      if (past) { sum += d.ms; if (lv === 0) miss++; else if (lv < 3) low++; }
       var epic = allTasksDone(t), info = dayLabel(t) + ' · ' + Math.round(d.ms / 60000) + ' dk · ' + d.n + ' basış' + (epic ? ' · 🇯🇵 bütün görevler tamam' : '');
-      h += '<button class="day ' + cls + (epic ? ' epic' : '') + (j === 0 ? ' today' : '') + '" data-info="' + esc(info) + '" aria-label="' + esc(info) + '">' + (epic ? '<span>🇯🇵</span>' : '') + '</button>';
+      var cls = epic ? 'l5 epic' : lv === 0 ? (past ? 'miss' : '') : 'l' + lv;
+      var fill = epic ? 100 : lv ? Math.max(15, Math.min(100, d.ms / goal * 100)) : 0;
+      h += '<button class="day ' + cls + (j === 0 ? ' today' : '') + '" data-info="' + esc(info) + '" aria-label="' + esc(info) + '">' +
+        (fill ? '<i style="height:' + fill.toFixed(0) + '%"></i>' : '') + (epic ? '<span>🇯🇵</span>' : '') + '</button>';
     }
-    h += '</div>' + tripHTML() + tasksHTML() + '</div>';
+    var avg = Math.round(sum / (STRIP_DAYS - 1) / 60000);
+    h += '</div><p class="streak-sum muted tnum">Son ' + STRIP_DAYS + ' gün: <b class="' + (hits * 2 < STRIP_DAYS ? 'neg' : 'pos') + '">' + hits + ' / ' + STRIP_DAYS + '</b> hedef' +
+      ' · ort. <b class="' + (avg < prefs.goal ? 'neg' : 'pos') + '">' + avg + ' dk</b>/gün' +
+      ' · <b class="' + (miss ? 'neg' : '') + '">' + miss + '</b> kayıp gün' +
+      ' · <b class="' + (low ? 'neg' : '') + '">' + low + '</b> gün yarı altı</p>';
+    h += tripHTML() + tasksHTML() + '</div>';
     return h;
   }
   // ---------- günlük görevler ----------
