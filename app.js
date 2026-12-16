@@ -27,9 +27,9 @@
     DECKS = DECKS.concat([TATO]);
   })();
   // 専門用語: alana özel terim desteleri (alanN); kelimeler sonra eklenecek, boşken de listede görünür
-  var FIELD_DECKS = [['alan1', 'Savunma Sanayi ve Teknolojileri'], ['alan2', 'Siber Güvenlik'],
-    ['alan3', 'Afet ve Acil Durumlar'], ['alan4', 'Tıbbi Durumlar']].map(function (x) {
-    return DECKS.filter(function (d) { return d.id === x[0]; })[0] || { id: x[0], title: x[1], sents: [], words: [] };
+  var FIELD_DECKS = [['alan1', '防衛産業・防衛技術', 'Savunma Sanayi ve Teknolojileri'], ['alan2', 'サイバーセキュリティ', 'Siber Güvenlik'],
+    ['alan3', '災害・緊急事態', 'Afet ve Acil Durumlar'], ['alan4', '医療・病気', 'Tıbbi Durumlar']].map(function (x) {
+    return DECKS.filter(function (d) { return d.id === x[0]; })[0] || { id: x[0], title: x[1], p: x[2], sents: [], words: [] };
   });
   DECKS = DECKS.filter(function (d) { return !/^alan\d+$/.test(d.id); }).concat(FIELD_DECKS);
   // kilide girmeyen, her zaman açık desteler
