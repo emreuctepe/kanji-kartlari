@@ -218,9 +218,10 @@
       d.cards.forEach(function (c) { c.occ.forEach(function (o) { if (gks[o[0]].indexOf(c.gk) < 0) gks[o[0]].push(c.gk); }); });
       d.sents.forEach(function (s, i) {
         var p = plainOf(s.g), e = byText.get(p);
-        if (!e) { e = { i: SENTS.length, g: s.g, t: s.t, e: s.e, p: p, src: [], gks: [] }; byText.set(p, e); SENTS.push(e); }
+        if (!e) { e = { i: SENTS.length, g: s.g, t: s.t, e: s.e, p: p, src: [], ids: [], gks: [] }; byText.set(p, e); SENTS.push(e); }
         else if (s.e && !e.e) e.e = s.e;
         e.src.push(d.title + ' · ' + s.n + '. cümle');
+        if (e.ids.indexOf(d.id) < 0) e.ids.push(d.id);
         gks[i].forEach(function (gk) { if (e.gks.indexOf(gk) < 0) e.gks.push(gk); });
       });
     });
@@ -1063,7 +1064,24 @@
       return '<li><div class="sent' + (open ? ' open' : '') + '" role="button" tabindex="0" aria-expanded="' + open + '" data-i="' + e.i + '">' + sentInner(e, open) + '</div></li>';
     }).join('') : '<li class="empty">Bu aramayla cümle yok.</li>';
   }
-  // rastgele 10 cümle, furiganasız düz metin, alt alta (arama varsa bulunanlardan); Yenile yeni 10 cümle çeker
+  // rastgele 10 cümle, furiganasız düz metin, alt alta (arama varsa bulunanlardan); Yenile yeni 10 cümle çeker.
+  // Dağılım: 1 JLPT N3, 1 JLPT N2, 1 第1–70回, 3 2年文法, kalan 4'ü herhangi bir desteden; bir grupta cümle yoksa
+  // (ör. aramadan dolayı) eksik kalan yer rastgele cümleyle dolar. Sonuç karıştırılır.
+  var RAND_MIX = [
+    [1, function (id) { return /^j3d\d+$/.test(id); }],
+    [1, function (id) { return /^j2d\d+$/.test(id); }],
+    [1, function (id) { return /^\d+$/.test(id) && +id >= 1 && +id <= 70; }],
+    [3, function (id) { return /^gp\d+$/.test(id); }]
+  ];
+  function pickMix(pool, n) {
+    var used = new Set(), out = [];
+    RAND_MIX.forEach(function (m) {
+      shuffle(pool.filter(function (e) { return !used.has(e) && e.ids.some(m[1]); })).slice(0, m[0])
+        .forEach(function (e) { used.add(e); out.push(e); });
+    });
+    shuffle(pool.filter(function (e) { return !used.has(e); })).slice(0, n - out.length).forEach(function (e) { out.push(e); });
+    return shuffle(out);
+  }
   function showRandomSents() {
     var terms = norm(view.q || '').split(/\s+/).filter(Boolean);
     var pool = terms.length ? SENTS.filter(function (e) { return terms.every(function (t) { return e.hay.indexOf(t) >= 0; }); }) : SENTS;
@@ -1073,7 +1091,7 @@
     el.innerHTML = '<div class="panel" role="dialog" aria-label="Rastgele 10 cümle"><strong>Rastgele 10 cümle</strong><textarea id="rand-text" class="ja-plain" lang="ja" readonly></textarea><div class="actions" style="margin:0"><button class="btn primary" id="rand-copy">Kopyala</button><button class="btn" id="rand-new">Yenile</button><button class="btn" id="rand-close">Kapat</button></div></div>';
     document.body.appendChild(el);
     var ta = el.querySelector('#rand-text');
-    function fill() { ta.value = shuffle(pool.slice()).slice(0, 10).map(function (e) { return e.p; }).join('\n'); ta.scrollTop = 0; }
+    function fill() { ta.value = pickMix(pool, 10).map(function (e) { return e.p; }).join('\n'); ta.scrollTop = 0; }
     fill();
     el.querySelector('#rand-new').addEventListener('click', fill);
     el.querySelector('#rand-close').addEventListener('click', function () { el.remove(); });
