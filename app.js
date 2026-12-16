@@ -26,8 +26,14 @@
     });
     DECKS = DECKS.concat([TATO]);
   })();
+  // 専門用語: alana özel terim desteleri (alanN); kelimeler sonra eklenecek, boşken de listede görünür
+  var FIELD_DECKS = [['alan1', 'Savunma Sanayi ve Teknolojileri'], ['alan2', 'Siber Güvenlik'],
+    ['alan3', 'Afet ve Acil Durumlar'], ['alan4', 'Tıbbi Durumlar']].map(function (x) {
+    return DECKS.filter(function (d) { return d.id === x[0]; })[0] || { id: x[0], title: x[1], sents: [], words: [] };
+  });
+  DECKS = DECKS.filter(function (d) { return !/^alan\d+$/.test(d.id); }).concat(FIELD_DECKS);
   // kilide girmeyen, her zaman açık desteler
-  var FREE = ['tato', 'ono', 'kotw', 'kany'];
+  var FREE = ['tato', 'ono', 'kotw', 'kany'].concat(FIELD_DECKS.map(function (d) { return d.id; }));
 
   // ---------- model ----------
   var WORDS = new Map(); // "word|reading" -> {w, r, m, decks:[]}
@@ -176,6 +182,7 @@
   // Arşiv: bitmiş/ara sıra bakılan desteler tek klasörde, ana listenin sonunda; kilit zincirine girmez (hep açık)
   var ARCHIVE = makeFolder('arsiv', 'アーカイブ', ['keigo', 'wiki', 'y67', 'g2d', 'tato', 'ono', 'kotw', 'kany']
     .map(function (id) { return DECKS.filter(function (d) { return d.id === id; })[0]; }).filter(Boolean).concat(WAKAKO ? [WAKAKO] : []));
+  var FIELD = makeFolder('alanf', '専門用語', FIELD_DECKS);
   var SONGS = USER_DECKS.length ? makeFolder('songs', '歌', USER_DECKS) : null;
   var GU = makeFolder('guf', '文法演習', GU_WEEK_FOLDERS.map(function (x) { return makeFolder('guw' + x.w, x.w + '. hafta · ' + x.t, x.kids); }));
   var HOME = [GU].concat(JLPT ? [JLPT] : []);
@@ -192,11 +199,12 @@
     }
     else HOME.push(d);
   });
+  HOME.push(FIELD);
   if (SONGS) HOME.push(SONGS);
   if (ARCHIVE.decks.length) HOME.push(ARCHIVE);
   // kilit sırası: ana listede yukarıdan aşağı, klasörün içindekiler kendi sırasıyla; JLPT kendi zinciri (ana listeyi kilitlemez)
   var ORDER = [];
-  HOME.forEach(function (x) { if (FREE.indexOf(x.id) < 0 && x !== JLPT && x !== WAKAKO && x !== ARCHIVE && x !== GU && x !== SONGS) ORDER = ORDER.concat(leaves(x)); });
+  HOME.forEach(function (x) { if (FREE.indexOf(x.id) < 0 && x !== JLPT && x !== WAKAKO && x !== ARCHIVE && x !== GU && x !== SONGS && x !== FIELD) ORDER = ORDER.concat(leaves(x)); });
   var CHAINS = [ORDER].concat(JL_LEVELS.map(leaves));
 
   // tüm cümleler: aynı metin birden çok destede geçiyorsa tek satır; gks = cümlede geçen kartların kelimeleri
