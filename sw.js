@@ -1,10 +1,10 @@
 // Çevrimdışı çalışma: uygulama dosyaları ilk açılışta önbelleğe alınır, sonraki açılışlarda önbellekten
 // gelir ve arka planda yenilenir (yeni sürüm bir sonraki açılışta görünür). FILES değişirse CACHE'i artır.
-var CACHE = 'kk-v28';
+var CACHE = 'kk-v29';
 var FONT_CACHE = 'kk-fonts-v1';
 var FILES = [
   './', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest',
-  'data/decks.js', 'data/extra.js', 'data/progress.js',
+  'data/decks.js', 'data/extra.js', 'data/progress.js', 'data/exam.js',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png', 'icons/favicon-32.png'
 ];
 

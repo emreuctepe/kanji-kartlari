@@ -1,0 +1,2772 @@
+{
+ "A": {
+  "baslik": "A seti — Ders 12–23",
+  "kelimeler": [
+   {
+    "kelime": "苦笑",
+    "okunus": "くしょう",
+    "anlam": "acı gülümseme"
+   },
+   {
+    "kelime": "押さえて",
+    "okunus": "おさえて",
+    "anlam": "bastırıp tutarak"
+   },
+   {
+    "kelime": "飛んで",
+    "okunus": "とんで",
+    "anlam": "uçup"
+   },
+   {
+    "kelime": "引いて",
+    "okunus": "ひいて",
+    "anlam": "(sözlüğe) bakın"
+   },
+   {
+    "kelime": "長引いて",
+    "okunus": "ながびいて",
+    "anlam": "uzayıp"
+   },
+   {
+    "kelime": "引力",
+    "okunus": "いんりょく",
+    "anlam": "yerçekimi"
+   },
+   {
+    "kelime": "引用",
+    "okunus": "いんよう",
+    "anlam": "alıntı"
+   },
+   {
+    "kelime": "引退",
+    "okunus": "いんたい",
+    "anlam": "emekliye ayrılma"
+   },
+   {
+    "kelime": "取引",
+    "okunus": "とりひき",
+    "anlam": "ticari işlem, pazarlık"
+   },
+   {
+    "kelime": "強引な",
+    "okunus": "ごういんな",
+    "anlam": "zorla, dayatmacı"
+   },
+   {
+    "kelime": "死人",
+    "okunus": "しにん",
+    "anlam": "ölü (kişi)"
+   },
+   {
+    "kelime": "死者",
+    "okunus": "ししゃ",
+    "anlam": "hayatını kaybeden"
+   },
+   {
+    "kelime": "急用",
+    "okunus": "きゅうよう",
+    "anlam": "acil iş"
+   },
+   {
+    "kelime": "返り咲いた",
+    "okunus": "かえりざいた",
+    "anlam": "(eski konumuna) geri döndü"
+   },
+   {
+    "kelime": "物置",
+    "okunus": "ものおき",
+    "anlam": "depo, sundurma"
+   },
+   {
+    "kelime": "置物",
+    "okunus": "おきもの",
+    "anlam": "süs eşyası"
+   },
+   {
+    "kelime": "置いて",
+    "okunus": "おいて",
+    "anlam": "koyup"
+   },
+   {
+    "kelime": "勝者",
+    "okunus": "しょうしゃ",
+    "anlam": "kazanan"
+   },
+   {
+    "kelime": "連勝",
+    "okunus": "れんしょう",
+    "anlam": "art arda galibiyet"
+   },
+   {
+    "kelime": "勝利",
+    "okunus": "しょうり",
+    "anlam": "zafer"
+   },
+   {
+    "kelime": "選出",
+    "okunus": "せんしゅつ",
+    "anlam": "seçilme"
+   },
+   {
+    "kelime": "急に",
+    "okunus": "きゅうに",
+    "anlam": "aniden"
+   },
+   {
+    "kelime": "飛び出して",
+    "okunus": "とびだして",
+    "anlam": "fırlayıp"
+   },
+   {
+    "kelime": "飛行場",
+    "okunus": "ひこうじょう",
+    "anlam": "havaalanı"
+   },
+   {
+    "kelime": "前進",
+    "okunus": "ぜんしん",
+    "anlam": "ilerleme"
+   },
+   {
+    "kelime": "強盗",
+    "okunus": "ごうとう",
+    "anlam": "soygun, soyguncu"
+   },
+   {
+    "kelime": "引き受け",
+    "okunus": "ひきうけ",
+    "anlam": "üstlenip"
+   },
+   {
+    "kelime": "受け取る",
+    "okunus": "うけとる",
+    "anlam": "teslim almak"
+   },
+   {
+    "kelime": "受け取って",
+    "okunus": "うけとって",
+    "anlam": "alıp"
+   },
+   {
+    "kelime": "受かった",
+    "okunus": "うかった",
+    "anlam": "(sınavı) kazandı"
+   },
+   {
+    "kelime": "授受",
+    "okunus": "じゅじゅ",
+    "anlam": "alıp verme"
+   },
+   {
+    "kelime": "取り出し",
+    "okunus": "とりだし",
+    "anlam": "çıkarıp"
+   },
+   {
+    "kelime": "話し合い",
+    "okunus": "はなしあい",
+    "anlam": "görüşme"
+   },
+   {
+    "kelime": "取り入れて",
+    "okunus": "とりいれて",
+    "anlam": "benimseyip"
+   },
+   {
+    "kelime": "合わせて",
+    "okunus": "あわせて",
+    "anlam": "toplamda"
+   },
+   {
+    "kelime": "お見合い",
+    "okunus": "おみあい",
+    "anlam": "görücü usulü tanışma"
+   },
+   {
+    "kelime": "会合",
+    "okunus": "かいごう",
+    "anlam": "toplantı"
+   },
+   {
+    "kelime": "合意",
+    "okunus": "ごうい",
+    "anlam": "uzlaşma"
+   },
+   {
+    "kelime": "話し合う",
+    "okunus": "はなしあう",
+    "anlam": "görüşmek"
+   },
+   {
+    "kelime": "吸い取って",
+    "okunus": "すいとって",
+    "anlam": "emip"
+   },
+   {
+    "kelime": "呼吸",
+    "okunus": "こきゅう",
+    "anlam": "solunum"
+   },
+   {
+    "kelime": "気疲れ",
+    "okunus": "きづかれ",
+    "anlam": "zihinsel yorgunluk"
+   },
+   {
+    "kelime": "比重",
+    "okunus": "ひじゅう",
+    "anlam": "ağırlık, pay"
+   },
+   {
+    "kelime": "見比べて",
+    "okunus": "みくらべて",
+    "anlam": "karşılaştırıp"
+   },
+   {
+    "kelime": "決定",
+    "okunus": "けってい",
+    "anlam": "karar"
+   },
+   {
+    "kelime": "進む",
+    "okunus": "すすむ",
+    "anlam": "ilerlemek"
+   },
+   {
+    "kelime": "決心",
+    "okunus": "けっしん",
+    "anlam": "kararlılık"
+   },
+   {
+    "kelime": "手伝い",
+    "okunus": "てつだい",
+    "anlam": "yardım"
+   },
+   {
+    "kelime": "流行",
+    "okunus": "りゅうこう",
+    "anlam": "moda, yaygınlaşma"
+   },
+   {
+    "kelime": "落ち着かない",
+    "okunus": "おちつかない",
+    "anlam": "huzursuz"
+   },
+   {
+    "kelime": "投手",
+    "okunus": "とうしゅ",
+    "anlam": "atıcı (beyzbol)"
+   },
+   {
+    "kelime": "逃げ出した",
+    "okunus": "にげだした",
+    "anlam": "kaçtı"
+   },
+   {
+    "kelime": "逃走",
+    "okunus": "とうそう",
+    "anlam": "firar"
+   },
+   {
+    "kelime": "用意",
+    "okunus": "ようい",
+    "anlam": "hazırlık"
+   },
+   {
+    "kelime": "逃げて",
+    "okunus": "にげて",
+    "anlam": "kaçıp"
+   },
+   {
+    "kelime": "見逃して",
+    "okunus": "みのがして",
+    "anlam": "göz yumup, kaçırıp"
+   },
+   {
+    "kelime": "過ごし",
+    "okunus": "すごし",
+    "anlam": "geçirip"
+   },
+   {
+    "kelime": "通過",
+    "okunus": "つうか",
+    "anlam": "geçme"
+   },
+   {
+    "kelime": "通り過ぎた",
+    "okunus": "とおりすぎた",
+    "anlam": "geçip gitti"
+   },
+   {
+    "kelime": "見捨てて",
+    "okunus": "みすてて",
+    "anlam": "yüzüstü bırakıp"
+   },
+   {
+    "kelime": "捨てないで",
+    "okunus": "すてないで",
+    "anlam": "atmadan"
+   },
+   {
+    "kelime": "四捨五入",
+    "okunus": "ししゃごにゅう",
+    "anlam": "yuvarlama"
+   },
+   {
+    "kelime": "発明",
+    "okunus": "はつめい",
+    "anlam": "icat"
+   },
+   {
+    "kelime": "発見",
+    "okunus": "はっけん",
+    "anlam": "keşif"
+   },
+   {
+    "kelime": "家計",
+    "okunus": "かけい",
+    "anlam": "ev bütçesi"
+   },
+   {
+    "kelime": "合計",
+    "okunus": "ごうけい",
+    "anlam": "toplam"
+   },
+   {
+    "kelime": "意思決定",
+    "okunus": "いしけってい",
+    "anlam": "karar alma"
+   },
+   {
+    "kelime": "安定",
+    "okunus": "あんてい",
+    "anlam": "istikrar"
+   },
+   {
+    "kelime": "注文",
+    "okunus": "ちゅうもん",
+    "anlam": "sipariş"
+   },
+   {
+    "kelime": "発注",
+    "okunus": "はっちゅう",
+    "anlam": "sipariş verme"
+   },
+   {
+    "kelime": "意外な",
+    "okunus": "いがいな",
+    "anlam": "beklenmedik"
+   },
+   {
+    "kelime": "好意",
+    "okunus": "こうい",
+    "anlam": "iyi niyet, sempati"
+   },
+   {
+    "kelime": "説教",
+    "okunus": "せっきょう",
+    "anlam": "azar, vaaz"
+   },
+   {
+    "kelime": "解けて",
+    "okunus": "とけて",
+    "anlam": "çözülüp"
+   },
+   {
+    "kelime": "見解",
+    "okunus": "けんかい",
+    "anlam": "görüş"
+   },
+   {
+    "kelime": "お参り",
+    "okunus": "おまいり",
+    "anlam": "tapınak ziyareti"
+   },
+   {
+    "kelime": "持参",
+    "okunus": "じさん",
+    "anlam": "yanında getirme"
+   },
+   {
+    "kelime": "加入",
+    "okunus": "かにゅう",
+    "anlam": "üyelik, katılım"
+   },
+   {
+    "kelime": "加える",
+    "okunus": "くわえる",
+    "anlam": "eklemek"
+   },
+   {
+    "kelime": "洗練された",
+    "okunus": "せんれんされた",
+    "anlam": "zarif, incelmiş"
+   },
+   {
+    "kelime": "終結",
+    "okunus": "しゅうけつ",
+    "anlam": "sona erme"
+   },
+   {
+    "kelime": "結婚",
+    "okunus": "けっこん",
+    "anlam": "evlilik"
+   },
+   {
+    "kelime": "新婚旅行",
+    "okunus": "しんこんりょこう",
+    "anlam": "balayı"
+   },
+   {
+    "kelime": "運動",
+    "okunus": "うんどう",
+    "anlam": "egzersiz, hareket"
+   },
+   {
+    "kelime": "運",
+    "okunus": "うん",
+    "anlam": "şans"
+   },
+   {
+    "kelime": "案",
+    "okunus": "あん",
+    "anlam": "fikir, öneri"
+   },
+   {
+    "kelime": "名案",
+    "okunus": "めいあん",
+    "anlam": "harika fikir"
+   },
+   {
+    "kelime": "案外",
+    "okunus": "あんがい",
+    "anlam": "beklenenin aksine"
+   },
+   {
+    "kelime": "大卒",
+    "okunus": "だいそつ",
+    "anlam": "üniversite mezunu"
+   },
+   {
+    "kelime": "新卒者",
+    "okunus": "しんそつしゃ",
+    "anlam": "yeni mezun"
+   },
+   {
+    "kelime": "休業",
+    "okunus": "きゅうぎょう",
+    "anlam": "(iş yeri) kapalı"
+   },
+   {
+    "kelime": "事業",
+    "okunus": "じぎょう",
+    "anlam": "iş, girişim"
+   },
+   {
+    "kelime": "利用",
+    "okunus": "りよう",
+    "anlam": "faydalanma"
+   },
+   {
+    "kelime": "使用",
+    "okunus": "しよう",
+    "anlam": "kullanma"
+   },
+   {
+    "kelime": "用事",
+    "okunus": "ようじ",
+    "anlam": "yapılacak iş"
+   },
+   {
+    "kelime": "立ち去った",
+    "okunus": "たちさった",
+    "anlam": "çekip gitti"
+   },
+   {
+    "kelime": "用語",
+    "okunus": "ようご",
+    "anlam": "terim"
+   },
+   {
+    "kelime": "通用",
+    "okunus": "つうよう",
+    "anlam": "geçerli olma"
+   },
+   {
+    "kelime": "用心",
+    "okunus": "ようじん",
+    "anlam": "tedbir"
+   },
+   {
+    "kelime": "趣味",
+    "okunus": "しゅみ",
+    "anlam": "hobi"
+   },
+   {
+    "kelime": "味",
+    "okunus": "あじ",
+    "anlam": "tat"
+   },
+   {
+    "kelime": "調味料",
+    "okunus": "ちょうみりょう",
+    "anlam": "çeşni, baharat"
+   },
+   {
+    "kelime": "名物",
+    "okunus": "めいぶつ",
+    "anlam": "yöresel ünlü şey"
+   },
+   {
+    "kelime": "味わう",
+    "okunus": "あじわう",
+    "anlam": "tadına varmak"
+   },
+   {
+    "kelime": "歩道橋",
+    "okunus": "ほどうきょう",
+    "anlam": "yaya üst geçidi"
+   },
+   {
+    "kelime": "色っぽい",
+    "okunus": "いろっぽい",
+    "anlam": "çekici, seksi"
+   },
+   {
+    "kelime": "文語",
+    "okunus": "ぶんご",
+    "anlam": "yazı dili"
+   },
+   {
+    "kelime": "文体",
+    "okunus": "ぶんたい",
+    "anlam": "üslup"
+   },
+   {
+    "kelime": "食べ物",
+    "okunus": "たべもの",
+    "anlam": "yiyecek"
+   },
+   {
+    "kelime": "飲み物",
+    "okunus": "のみもの",
+    "anlam": "içecek"
+   },
+   {
+    "kelime": "物",
+    "okunus": "もの",
+    "anlam": "şey, eşya"
+   },
+   {
+    "kelime": "家族",
+    "okunus": "かぞく",
+    "anlam": "aile"
+   },
+   {
+    "kelime": "下宿",
+    "okunus": "げしゅく",
+    "anlam": "pansiyon, kiralık oda"
+   },
+   {
+    "kelime": "宿",
+    "okunus": "やど",
+    "anlam": "konaklama yeri"
+   },
+   {
+    "kelime": "雨宿り",
+    "okunus": "あまやどり",
+    "anlam": "yağmurdan sığınma"
+   },
+   {
+    "kelime": "題名",
+    "okunus": "だいめい",
+    "anlam": "başlık"
+   },
+   {
+    "kelime": "出題",
+    "okunus": "しゅつだい",
+    "anlam": "soru hazırlama"
+   },
+   {
+    "kelime": "話題",
+    "okunus": "わだい",
+    "anlam": "konu, gündem"
+   },
+   {
+    "kelime": "図",
+    "okunus": "ず",
+    "anlam": "şekil, çizim"
+   },
+   {
+    "kelime": "合図",
+    "okunus": "あいず",
+    "anlam": "işaret"
+   },
+   {
+    "kelime": "意図",
+    "okunus": "いと",
+    "anlam": "niyet"
+   },
+   {
+    "kelime": "旅館",
+    "okunus": "りょかん",
+    "anlam": "Japon tarzı otel"
+   },
+   {
+    "kelime": "座席",
+    "okunus": "ざせき",
+    "anlam": "koltuk"
+   },
+   {
+    "kelime": "今度",
+    "okunus": "こんど",
+    "anlam": "bu sefer / gelecek sefer"
+   },
+   {
+    "kelime": "二度",
+    "okunus": "にど",
+    "anlam": "iki kez"
+   },
+   {
+    "kelime": "毎度",
+    "okunus": "まいど",
+    "anlam": "her seferinde"
+   },
+   {
+    "kelime": "度々",
+    "okunus": "たびたび",
+    "anlam": "sık sık"
+   },
+   {
+    "kelime": "場所",
+    "okunus": "ばしょ",
+    "anlam": "yer"
+   },
+   {
+    "kelime": "場合",
+    "okunus": "ばあい",
+    "anlam": "durum"
+   },
+   {
+    "kelime": "場",
+    "okunus": "ば",
+    "anlam": "ortam, yer"
+   },
+   {
+    "kelime": "都合",
+    "okunus": "つごう",
+    "anlam": "uygunluk, durum"
+   },
+   {
+    "kelime": "暖かい",
+    "okunus": "あたたかい",
+    "anlam": "sıcak, ılık"
+   },
+   {
+    "kelime": "暖まる",
+    "okunus": "あたたまる",
+    "anlam": "ısınmak"
+   },
+   {
+    "kelime": "涼しい",
+    "okunus": "すずしい",
+    "anlam": "serin"
+   },
+   {
+    "kelime": "悲しい",
+    "okunus": "かなしい",
+    "anlam": "üzücü"
+   },
+   {
+    "kelime": "苦しめる",
+    "okunus": "くるしめる",
+    "anlam": "eziyet etmek"
+   },
+   {
+    "kelime": "苦心",
+    "okunus": "くしん",
+    "anlam": "emek, çaba"
+   },
+   {
+    "kelime": "苦い",
+    "okunus": "にがい",
+    "anlam": "acı (tat)"
+   },
+   {
+    "kelime": "苦しみ",
+    "okunus": "くるしみ",
+    "anlam": "ıstırap"
+   },
+   {
+    "kelime": "安楽死",
+    "okunus": "あんらくし",
+    "anlam": "ötanazi"
+   },
+   {
+    "kelime": "痛かった",
+    "okunus": "いたかった",
+    "anlam": "acıdı"
+   },
+   {
+    "kelime": "痛み",
+    "okunus": "いたみ",
+    "anlam": "ağrı"
+   },
+   {
+    "kelime": "理屈",
+    "okunus": "りくつ",
+    "anlam": "mantık, gerekçe"
+   },
+   {
+    "kelime": "同じ",
+    "okunus": "おなじ",
+    "anlam": "aynı"
+   },
+   {
+    "kelime": "同意",
+    "okunus": "どうい",
+    "anlam": "onay"
+   },
+   {
+    "kelime": "同時に",
+    "okunus": "どうじに",
+    "anlam": "aynı anda"
+   },
+   {
+    "kelime": "同一人物",
+    "okunus": "どういつじんぶつ",
+    "anlam": "aynı kişi"
+   },
+   {
+    "kelime": "戦争",
+    "okunus": "せんそう",
+    "anlam": "savaş"
+   },
+   {
+    "kelime": "平和",
+    "okunus": "へいわ",
+    "anlam": "barış"
+   },
+   {
+    "kelime": "平気な",
+    "okunus": "へいきな",
+    "anlam": "umursamaz, rahat"
+   },
+   {
+    "kelime": "和",
+    "okunus": "わ",
+    "anlam": "uyum"
+   },
+   {
+    "kelime": "和文",
+    "okunus": "わぶん",
+    "anlam": "Japonca metin"
+   },
+   {
+    "kelime": "簡単",
+    "okunus": "かんたん",
+    "anlam": "kolay"
+   },
+   {
+    "kelime": "平等",
+    "okunus": "びょうどう",
+    "anlam": "eşitlik"
+   },
+   {
+    "kelime": "同等の",
+    "okunus": "どうとうの",
+    "anlam": "eşdeğer"
+   },
+   {
+    "kelime": "等分",
+    "okunus": "とうぶん",
+    "anlam": "eşit bölme"
+   },
+   {
+    "kelime": "第一に",
+    "okunus": "だいいちに",
+    "anlam": "ilk olarak"
+   },
+   {
+    "kelime": "第一人者",
+    "okunus": "だいいちにんしゃ",
+    "anlam": "alanın önde gelen ismi"
+   },
+   {
+    "kelime": "第三者",
+    "okunus": "だいさんしゃ",
+    "anlam": "üçüncü şahıs"
+   },
+   {
+    "kelime": "万年筆",
+    "okunus": "まんねんひつ",
+    "anlam": "dolma kalem"
+   },
+   {
+    "kelime": "筆",
+    "okunus": "ふで",
+    "anlam": "fırça kalem"
+   },
+   {
+    "kelime": "計算",
+    "okunus": "けいさん",
+    "anlam": "hesap"
+   },
+   {
+    "kelime": "暗算",
+    "okunus": "あんざん",
+    "anlam": "zihinden hesap"
+   },
+   {
+    "kelime": "単なる",
+    "okunus": "たんなる",
+    "anlam": "sadece, basit"
+   },
+   {
+    "kelime": "書簡",
+    "okunus": "しょかん",
+    "anlam": "mektup"
+   },
+   {
+    "kelime": "単語",
+    "okunus": "たんご",
+    "anlam": "kelime"
+   },
+   {
+    "kelime": "休戦",
+    "okunus": "きゅうせん",
+    "anlam": "ateşkes"
+   },
+   {
+    "kelime": "和平",
+    "okunus": "わへい",
+    "anlam": "barış"
+   },
+   {
+    "kelime": "内戦",
+    "okunus": "ないせん",
+    "anlam": "iç savaş"
+   },
+   {
+    "kelime": "戦前",
+    "okunus": "せんぜん",
+    "anlam": "savaş öncesi"
+   },
+   {
+    "kelime": "戦後",
+    "okunus": "せんご",
+    "anlam": "savaş sonrası"
+   },
+   {
+    "kelime": "戦って",
+    "okunus": "たたかって",
+    "anlam": "savaşıp"
+   },
+   {
+    "kelime": "言い争い",
+    "okunus": "いいあらそい",
+    "anlam": "ağız kavgası"
+   },
+   {
+    "kelime": "反発",
+    "okunus": "はんぱつ",
+    "anlam": "tepki"
+   },
+   {
+    "kelime": "対立",
+    "okunus": "たいりつ",
+    "anlam": "çatışma"
+   },
+   {
+    "kelime": "対話",
+    "okunus": "たいわ",
+    "anlam": "diyalog"
+   },
+   {
+    "kelime": "村",
+    "okunus": "むら",
+    "anlam": "köy"
+   },
+   {
+    "kelime": "村長",
+    "okunus": "そんちょう",
+    "anlam": "köy muhtarı"
+   },
+   {
+    "kelime": "付いて",
+    "okunus": "ついて",
+    "anlam": "yapışık, ekli"
+   },
+   {
+    "kelime": "日付",
+    "okunus": "ひづけ",
+    "anlam": "tarih"
+   },
+   {
+    "kelime": "付けて",
+    "okunus": "つけて",
+    "anlam": "takıp"
+   },
+   {
+    "kelime": "付近",
+    "okunus": "ふきん",
+    "anlam": "civar"
+   },
+   {
+    "kelime": "集団",
+    "okunus": "しゅうだん",
+    "anlam": "grup"
+   },
+   {
+    "kelime": "団結",
+    "okunus": "だんけつ",
+    "anlam": "birlik"
+   },
+   {
+    "kelime": "一寸",
+    "okunus": "いっすん",
+    "anlam": "bir sun (≈3 cm)"
+   },
+   {
+    "kelime": "支持",
+    "okunus": "しじ",
+    "anlam": "destek"
+   },
+   {
+    "kelime": "支えて",
+    "okunus": "ささえて",
+    "anlam": "destekleyip"
+   },
+   {
+    "kelime": "手術",
+    "okunus": "しゅじゅつ",
+    "anlam": "ameliyat"
+   },
+   {
+    "kelime": "学術用語",
+    "okunus": "がくじゅつようご",
+    "anlam": "akademik terim"
+   },
+   {
+    "kelime": "街",
+    "okunus": "まち",
+    "anlam": "şehir, sokak"
+   },
+   {
+    "kelime": "地下街",
+    "okunus": "ちかがい",
+    "anlam": "yeraltı çarşısı"
+   },
+   {
+    "kelime": "開封",
+    "okunus": "かいふう",
+    "anlam": "zarfı açma"
+   },
+   {
+    "kelime": "竹",
+    "okunus": "たけ",
+    "anlam": "bambu"
+   },
+   {
+    "kelime": "両替",
+    "okunus": "りょうがえ",
+    "anlam": "para bozdurma"
+   },
+   {
+    "kelime": "替える",
+    "okunus": "かえる",
+    "anlam": "değiştirmek"
+   },
+   {
+    "kelime": "着替えられる",
+    "okunus": "きがえられる",
+    "anlam": "üstünü değiştirebilir"
+   },
+   {
+    "kelime": "着替え",
+    "okunus": "きがえ",
+    "anlam": "yedek kıyafet"
+   },
+   {
+    "kelime": "成長",
+    "okunus": "せいちょう",
+    "anlam": "büyüme"
+   },
+   {
+    "kelime": "成立",
+    "okunus": "せいりつ",
+    "anlam": "kurulma, gerçekleşme"
+   },
+   {
+    "kelime": "成り立たない",
+    "okunus": "なりたたない",
+    "anlam": "ayakta durmaz"
+   },
+   {
+    "kelime": "成功",
+    "okunus": "せいこう",
+    "anlam": "başarı"
+   },
+   {
+    "kelime": "工場",
+    "okunus": "こうば",
+    "anlam": "atölye, küçük fabrika"
+   },
+   {
+    "kelime": "電子工学",
+    "okunus": "でんしこうがく",
+    "anlam": "elektronik mühendisliği"
+   },
+   {
+    "kelime": "目的",
+    "okunus": "もくてき",
+    "anlam": "amaç"
+   },
+   {
+    "kelime": "技術的に",
+    "okunus": "ぎじゅつてきに",
+    "anlam": "teknik olarak"
+   },
+   {
+    "kelime": "的",
+    "okunus": "まと",
+    "anlam": "hedef"
+   },
+   {
+    "kelime": "公約",
+    "okunus": "こうやく",
+    "anlam": "seçim vaadi"
+   },
+   {
+    "kelime": "先約",
+    "okunus": "せんやく",
+    "anlam": "önceden verilmiş söz"
+   },
+   {
+    "kelime": "約",
+    "okunus": "やく",
+    "anlam": "yaklaşık"
+   },
+   {
+    "kelime": "結束",
+    "okunus": "けっそく",
+    "anlam": "dayanışma"
+   },
+   {
+    "kelime": "速い",
+    "okunus": "はやい",
+    "anlam": "hızlı"
+   },
+   {
+    "kelime": "速度",
+    "okunus": "そくど",
+    "anlam": "hız"
+   },
+   {
+    "kelime": "友達",
+    "okunus": "ともだち",
+    "anlam": "arkadaş"
+   },
+   {
+    "kelime": "早速",
+    "okunus": "さっそく",
+    "anlam": "hemen"
+   },
+   {
+    "kelime": "上達",
+    "okunus": "じょうたつ",
+    "anlam": "ilerleme (beceride)"
+   },
+   {
+    "kelime": "発達",
+    "okunus": "はったつ",
+    "anlam": "gelişme"
+   },
+   {
+    "kelime": "人工的に",
+    "okunus": "じんこうてきに",
+    "anlam": "yapay olarak"
+   },
+   {
+    "kelime": "間違えて",
+    "okunus": "まちがえて",
+    "anlam": "yanlışlıkla"
+   },
+   {
+    "kelime": "間違って",
+    "okunus": "まちがって",
+    "anlam": "yanlış olup"
+   },
+   {
+    "kelime": "違う",
+    "okunus": "ちがう",
+    "anlam": "farklı olmak"
+   },
+   {
+    "kelime": "違反",
+    "okunus": "いはん",
+    "anlam": "ihlal"
+   },
+   {
+    "kelime": "逆の",
+    "okunus": "ぎゃくの",
+    "anlam": "ters"
+   },
+   {
+    "kelime": "逆説",
+    "okunus": "ぎゃくせつ",
+    "anlam": "paradoks"
+   },
+   {
+    "kelime": "逆らう",
+    "okunus": "さからう",
+    "anlam": "karşı gelmek"
+   },
+   {
+    "kelime": "整理",
+    "okunus": "せいり",
+    "anlam": "düzenleme"
+   },
+   {
+    "kelime": "事務",
+    "okunus": "じむ",
+    "anlam": "büro işi"
+   },
+   {
+    "kelime": "調整",
+    "okunus": "ちょうせい",
+    "anlam": "ayarlama"
+   },
+   {
+    "kelime": "省エネルギー",
+    "okunus": "しょうエネルギー",
+    "anlam": "enerji tasarrufu"
+   },
+   {
+    "kelime": "反省",
+    "okunus": "はんせい",
+    "anlam": "öz eleştiri"
+   },
+   {
+    "kelime": "会談",
+    "okunus": "かいだん",
+    "anlam": "resmî görüşme"
+   },
+   {
+    "kelime": "首相",
+    "okunus": "しゅしょう",
+    "anlam": "başbakan"
+   },
+   {
+    "kelime": "談話",
+    "okunus": "だんわ",
+    "anlam": "demeç"
+   },
+   {
+    "kelime": "対談",
+    "okunus": "たいだん",
+    "anlam": "karşılıklı söyleşi"
+   },
+   {
+    "kelime": "相変わらず",
+    "okunus": "あいかわらず",
+    "anlam": "her zamanki gibi"
+   },
+   {
+    "kelime": "連想",
+    "okunus": "れんそう",
+    "anlam": "çağrışım"
+   },
+   {
+    "kelime": "発想",
+    "okunus": "はっそう",
+    "anlam": "fikir üretme"
+   },
+   {
+    "kelime": "国家元首",
+    "okunus": "こっかげんしゅ",
+    "anlam": "devlet başkanı"
+   },
+   {
+    "kelime": "首",
+    "okunus": "くび",
+    "anlam": "boyun"
+   },
+   {
+    "kelime": "手首",
+    "okunus": "てくび",
+    "anlam": "bilek"
+   },
+   {
+    "kelime": "出身",
+    "okunus": "しゅっしん",
+    "anlam": "memleket, mezun olunan yer"
+   },
+   {
+    "kelime": "身分",
+    "okunus": "みぶん",
+    "anlam": "sosyal statü"
+   },
+   {
+    "kelime": "中身",
+    "okunus": "なかみ",
+    "anlam": "içerik"
+   },
+   {
+    "kelime": "当分",
+    "okunus": "とうぶん",
+    "anlam": "bir süreliğine"
+   },
+   {
+    "kelime": "社員",
+    "okunus": "しゃいん",
+    "anlam": "şirket çalışanı"
+   },
+   {
+    "kelime": "全員",
+    "okunus": "ぜんいん",
+    "anlam": "herkes"
+   },
+   {
+    "kelime": "会員",
+    "okunus": "かいいん",
+    "anlam": "üye"
+   },
+   {
+    "kelime": "無料",
+    "okunus": "むりょう",
+    "anlam": "ücretsiz"
+   },
+   {
+    "kelime": "当時",
+    "okunus": "とうじ",
+    "anlam": "o zamanlar"
+   },
+   {
+    "kelime": "別人",
+    "okunus": "べつじん",
+    "anlam": "bambaşka biri"
+   },
+   {
+    "kelime": "特別な",
+    "okunus": "とくべつな",
+    "anlam": "özel"
+   },
+   {
+    "kelime": "特色",
+    "okunus": "とくしょく",
+    "anlam": "ayırt edici özellik"
+   },
+   {
+    "kelime": "特有の",
+    "okunus": "とくゆうの",
+    "anlam": "kendine özgü"
+   },
+   {
+    "kelime": "特に",
+    "okunus": "とくに",
+    "anlam": "özellikle"
+   },
+   {
+    "kelime": "点火",
+    "okunus": "てんか",
+    "anlam": "ateşleme"
+   },
+   {
+    "kelime": "無い",
+    "okunus": "ない",
+    "anlam": "yok"
+   },
+   {
+    "kelime": "無理",
+    "okunus": "むり",
+    "anlam": "imkânsız, zor"
+   },
+   {
+    "kelime": "無事",
+    "okunus": "ぶじ",
+    "anlam": "sağ salim"
+   },
+   {
+    "kelime": "点",
+    "okunus": "てん",
+    "anlam": "puan, nokta"
+   },
+   {
+    "kelime": "当然",
+    "okunus": "とうぜん",
+    "anlam": "doğal olarak"
+   },
+   {
+    "kelime": "当たり前",
+    "okunus": "あたりまえ",
+    "anlam": "olağan, normal"
+   },
+   {
+    "kelime": "百点",
+    "okunus": "ひゃくてん",
+    "anlam": "yüz puan"
+   },
+   {
+    "kelime": "全然",
+    "okunus": "ぜんぜん",
+    "anlam": "hiç"
+   },
+   {
+    "kelime": "当たらない",
+    "okunus": "あたらない",
+    "anlam": "isabet etmez"
+   },
+   {
+    "kelime": "本当の",
+    "okunus": "ほんとうの",
+    "anlam": "gerçek"
+   },
+   {
+    "kelime": "予定",
+    "okunus": "よてい",
+    "anlam": "plan"
+   },
+   {
+    "kelime": "予約",
+    "okunus": "よやく",
+    "anlam": "rezervasyon"
+   },
+   {
+    "kelime": "分野",
+    "okunus": "ぶんや",
+    "anlam": "alan"
+   },
+   {
+    "kelime": "野原",
+    "okunus": "のはら",
+    "anlam": "çayır"
+   }
+  ]
+ },
+ "B": {
+  "baslik": "B seti — Ders 63–74",
+  "kelimeler": [
+   {
+    "kelime": "厚かましい",
+    "okunus": "あつかましい",
+    "anlam": "yüzsüz, arsız"
+   },
+   {
+    "kelime": "厚生省",
+    "okunus": "こうせいしょう",
+    "anlam": "Sağlık Bakanlığı"
+   },
+   {
+    "kelime": "本格的に",
+    "okunus": "ほんかくてきに",
+    "anlam": "ciddi şekilde"
+   },
+   {
+    "kelime": "宴会",
+    "okunus": "えんかい",
+    "anlam": "ziyafet"
+   },
+   {
+    "kelime": "独立宣言",
+    "okunus": "どくりつせんげん",
+    "anlam": "bağımsızlık bildirgesi"
+   },
+   {
+    "kelime": "宣伝",
+    "okunus": "せんでん",
+    "anlam": "reklam, propaganda"
+   },
+   {
+    "kelime": "世界各国",
+    "okunus": "せかいかっこく",
+    "anlam": "dünya ülkeleri"
+   },
+   {
+    "kelime": "各種の",
+    "okunus": "かくしゅの",
+    "anlam": "çeşitli"
+   },
+   {
+    "kelime": "各自",
+    "okunus": "かくじ",
+    "anlam": "her biri"
+   },
+   {
+    "kelime": "性格",
+    "okunus": "せいかく",
+    "anlam": "karakter"
+   },
+   {
+    "kelime": "価格",
+    "okunus": "かかく",
+    "anlam": "fiyat"
+   },
+   {
+    "kelime": "合格",
+    "okunus": "ごうかく",
+    "anlam": "sınavı geçme"
+   },
+   {
+    "kelime": "人格",
+    "okunus": "じんかく",
+    "anlam": "kişilik"
+   },
+   {
+    "kelime": "同格の",
+    "okunus": "どうかくの",
+    "anlam": "aynı seviyede"
+   },
+   {
+    "kelime": "資源",
+    "okunus": "しげん",
+    "anlam": "kaynak"
+   },
+   {
+    "kelime": "資本",
+    "okunus": "しほん",
+    "anlam": "sermaye"
+   },
+   {
+    "kelime": "資金",
+    "okunus": "しきん",
+    "anlam": "fon"
+   },
+   {
+    "kelime": "物資",
+    "okunus": "ぶっし",
+    "anlam": "malzeme, erzak"
+   },
+   {
+    "kelime": "財源",
+    "okunus": "ざいげん",
+    "anlam": "mali kaynak"
+   },
+   {
+    "kelime": "貴重品",
+    "okunus": "きちょうひん",
+    "anlam": "değerli eşya"
+   },
+   {
+    "kelime": "賃金",
+    "okunus": "ちんぎん",
+    "anlam": "ücret, maaş"
+   },
+   {
+    "kelime": "賃上げ",
+    "okunus": "ちんあげ",
+    "anlam": "maaş zammı"
+   },
+   {
+    "kelime": "通貨",
+    "okunus": "つうか",
+    "anlam": "para birimi"
+   },
+   {
+    "kelime": "外貨",
+    "okunus": "がいか",
+    "anlam": "döviz"
+   },
+   {
+    "kelime": "経費",
+    "okunus": "けいひ",
+    "anlam": "masraf"
+   },
+   {
+    "kelime": "貧乏な",
+    "okunus": "びんぼうな",
+    "anlam": "yoksul"
+   },
+   {
+    "kelime": "貧しく",
+    "okunus": "まずしく",
+    "anlam": "fakir olarak"
+   },
+   {
+    "kelime": "欠乏",
+    "okunus": "けつぼう",
+    "anlam": "eksiklik"
+   },
+   {
+    "kelime": "額",
+    "okunus": "がく",
+    "anlam": "miktar"
+   },
+   {
+    "kelime": "金額",
+    "okunus": "きんがく",
+    "anlam": "para miktarı"
+   },
+   {
+    "kelime": "差額",
+    "okunus": "さがく",
+    "anlam": "fark (tutar)"
+   },
+   {
+    "kelime": "お願い",
+    "okunus": "おねがい",
+    "anlam": "rica"
+   },
+   {
+    "kelime": "願って",
+    "okunus": "ねがって",
+    "anlam": "dileyip"
+   },
+   {
+    "kelime": "成熟",
+    "okunus": "せいじゅく",
+    "anlam": "olgunluk"
+   },
+   {
+    "kelime": "未熟",
+    "okunus": "みじゅく",
+    "anlam": "olgunlaşmamış"
+   },
+   {
+    "kelime": "熟して",
+    "okunus": "じゅくして",
+    "anlam": "olgunlaşıp"
+   },
+   {
+    "kelime": "大勢",
+    "okunus": "たいせい",
+    "anlam": "genel eğilim"
+   },
+   {
+    "kelime": "国勢調査",
+    "okunus": "こくせいちょうさ",
+    "anlam": "nüfus sayımı"
+   },
+   {
+    "kelime": "照り",
+    "okunus": "てり",
+    "anlam": "güneşin parlaması"
+   },
+   {
+    "kelime": "熱",
+    "okunus": "ねつ",
+    "anlam": "ateş, ısı"
+   },
+   {
+    "kelime": "燃える",
+    "okunus": "もえる",
+    "anlam": "yanmak"
+   },
+   {
+    "kelime": "熱く",
+    "okunus": "あつく",
+    "anlam": "sıcak olarak"
+   },
+   {
+    "kelime": "高熱",
+    "okunus": "こうねつ",
+    "anlam": "yüksek ateş"
+   },
+   {
+    "kelime": "熱湯",
+    "okunus": "ねっとう",
+    "anlam": "kaynar su"
+   },
+   {
+    "kelime": "熱中",
+    "okunus": "ねっちゅう",
+    "anlam": "kendini kaptırma"
+   },
+   {
+    "kelime": "昭和",
+    "okunus": "しょうわ",
+    "anlam": "Shōwa dönemi"
+   },
+   {
+    "kelime": "対照的で",
+    "okunus": "たいしょうてきで",
+    "anlam": "zıt olup"
+   },
+   {
+    "kelime": "参照",
+    "okunus": "さんしょう",
+    "anlam": "başvurma, bakma"
+   },
+   {
+    "kelime": "照明",
+    "okunus": "しょうめい",
+    "anlam": "aydınlatma"
+   },
+   {
+    "kelime": "照れて",
+    "okunus": "てれて",
+    "anlam": "utanıp"
+   },
+   {
+    "kelime": "黙って",
+    "okunus": "だまって",
+    "anlam": "susup"
+   },
+   {
+    "kelime": "黙認",
+    "okunus": "もくにん",
+    "anlam": "göz yumma"
+   },
+   {
+    "kelime": "燃え",
+    "okunus": "もえ",
+    "anlam": "yanıp"
+   },
+   {
+    "kelime": "畑",
+    "okunus": "はたけ",
+    "anlam": "tarla"
+   },
+   {
+    "kelime": "田畑",
+    "okunus": "たはた",
+    "anlam": "tarlalar"
+   },
+   {
+    "kelime": "災難",
+    "okunus": "さいなん",
+    "anlam": "felaket"
+   },
+   {
+    "kelime": "天災",
+    "okunus": "てんさい",
+    "anlam": "doğal afet"
+   },
+   {
+    "kelime": "火災",
+    "okunus": "かさい",
+    "anlam": "yangın"
+   },
+   {
+    "kelime": "関東大震災",
+    "okunus": "かんとうだいしんさい",
+    "anlam": "Büyük Kantō Depremi"
+   },
+   {
+    "kelime": "火山灰",
+    "okunus": "かざんばい",
+    "anlam": "volkanik kül"
+   },
+   {
+    "kelime": "灰色",
+    "okunus": "はいいろ",
+    "anlam": "gri"
+   },
+   {
+    "kelime": "石炭",
+    "okunus": "せきたん",
+    "anlam": "kömür"
+   },
+   {
+    "kelime": "体育",
+    "okunus": "たいいく",
+    "anlam": "beden eğitimi"
+   },
+   {
+    "kelime": "発育",
+    "okunus": "はついく",
+    "anlam": "gelişim"
+   },
+   {
+    "kelime": "育てて",
+    "okunus": "そだてて",
+    "anlam": "yetiştirip"
+   },
+   {
+    "kelime": "生育",
+    "okunus": "せいいく",
+    "anlam": "büyüme"
+   },
+   {
+    "kelime": "育ち",
+    "okunus": "そだち",
+    "anlam": "yetişme tarzı"
+   },
+   {
+    "kelime": "絹",
+    "okunus": "きぬ",
+    "anlam": "ipek"
+   },
+   {
+    "kelime": "木綿",
+    "okunus": "もめん",
+    "anlam": "pamuk (kumaş)"
+   },
+   {
+    "kelime": "綿",
+    "okunus": "わた",
+    "anlam": "pamuk"
+   },
+   {
+    "kelime": "組織",
+    "okunus": "そしき",
+    "anlam": "örgüt"
+   },
+   {
+    "kelime": "編集",
+    "okunus": "へんしゅう",
+    "anlam": "editörlük"
+   },
+   {
+    "kelime": "編集長",
+    "okunus": "へんしゅうちょう",
+    "anlam": "genel yayın yönetmeni"
+   },
+   {
+    "kelime": "縮む",
+    "okunus": "ちぢむ",
+    "anlam": "çekmek, küçülmek"
+   },
+   {
+    "kelime": "布",
+    "okunus": "ぬの",
+    "anlam": "kumaş"
+   },
+   {
+    "kelime": "縮めて",
+    "okunus": "ちぢめて",
+    "anlam": "kısaltıp"
+   },
+   {
+    "kelime": "縮図",
+    "okunus": "しゅくず",
+    "anlam": "minyatür, küçük resim"
+   },
+   {
+    "kelime": "成績",
+    "okunus": "せいせき",
+    "anlam": "not, başarı"
+   },
+   {
+    "kelime": "積極的に",
+    "okunus": "せっきょくてきに",
+    "anlam": "aktif olarak"
+   },
+   {
+    "kelime": "実績",
+    "okunus": "じっせき",
+    "anlam": "somut başarı"
+   },
+   {
+    "kelime": "業績",
+    "okunus": "ぎょうせき",
+    "anlam": "iş performansı"
+   },
+   {
+    "kelime": "成績表",
+    "okunus": "せいせきひょう",
+    "anlam": "karne"
+   },
+   {
+    "kelime": "毛布",
+    "okunus": "もうふ",
+    "anlam": "battaniye"
+   },
+   {
+    "kelime": "分布",
+    "okunus": "ぶんぷ",
+    "anlam": "dağılım"
+   },
+   {
+    "kelime": "公布",
+    "okunus": "こうふ",
+    "anlam": "ilan, yürürlüğe koyma"
+   },
+   {
+    "kelime": "希望",
+    "okunus": "きぼう",
+    "anlam": "umut, istek"
+   },
+   {
+    "kelime": "希少価値",
+    "okunus": "きしょうかち",
+    "anlam": "nadirlik değeri"
+   },
+   {
+    "kelime": "衣食住",
+    "okunus": "いしょくじゅう",
+    "anlam": "giyim, yiyecek ve barınma"
+   },
+   {
+    "kelime": "衣類",
+    "okunus": "いるい",
+    "anlam": "giysiler"
+   },
+   {
+    "kelime": "依存",
+    "okunus": "いぞん",
+    "anlam": "bağımlılık"
+   },
+   {
+    "kelime": "依頼",
+    "okunus": "いらい",
+    "anlam": "rica, talep"
+   },
+   {
+    "kelime": "電報",
+    "okunus": "でんぽう",
+    "anlam": "telgraf"
+   },
+   {
+    "kelime": "報道",
+    "okunus": "ほうどう",
+    "anlam": "haber"
+   },
+   {
+    "kelime": "報道機関",
+    "okunus": "ほうどうきかん",
+    "anlam": "basın kuruluşu"
+   },
+   {
+    "kelime": "吉日",
+    "okunus": "きちじつ",
+    "anlam": "uğurlu gün"
+   },
+   {
+    "kelime": "幸せ",
+    "okunus": "しあわせ",
+    "anlam": "mutluluk"
+   },
+   {
+    "kelime": "幸",
+    "okunus": "さち",
+    "anlam": "mutluluk, bereket"
+   },
+   {
+    "kelime": "祝福",
+    "okunus": "しゅくふく",
+    "anlam": "kutsama"
+   },
+   {
+    "kelime": "副業",
+    "okunus": "ふくぎょう",
+    "anlam": "yan iş"
+   },
+   {
+    "kelime": "断って",
+    "okunus": "ことわって",
+    "anlam": "reddedip"
+   },
+   {
+    "kelime": "公判",
+    "okunus": "こうはん",
+    "anlam": "duruşma"
+   },
+   {
+    "kelime": "判決",
+    "okunus": "はんけつ",
+    "anlam": "karar (mahkeme)"
+   },
+   {
+    "kelime": "判断",
+    "okunus": "はんだん",
+    "anlam": "yargı, karar"
+   },
+   {
+    "kelime": "判子",
+    "okunus": "はんこ",
+    "anlam": "mühür"
+   },
+   {
+    "kelime": "横断",
+    "okunus": "おうだん",
+    "anlam": "karşıdan karşıya geçme"
+   },
+   {
+    "kelime": "横断歩道",
+    "okunus": "おうだんほどう",
+    "anlam": "yaya geçidi"
+   },
+   {
+    "kelime": "断定",
+    "okunus": "だんてい",
+    "anlam": "kesin hüküm"
+   },
+   {
+    "kelime": "決断",
+    "okunus": "けつだん",
+    "anlam": "kesin karar"
+   },
+   {
+    "kelime": "油断",
+    "okunus": "ゆだん",
+    "anlam": "dikkatsizlik"
+   },
+   {
+    "kelime": "継続",
+    "okunus": "けいぞく",
+    "anlam": "devam"
+   },
+   {
+    "kelime": "衛星中継",
+    "okunus": "えいせいちゅうけい",
+    "anlam": "uydu yayını"
+   },
+   {
+    "kelime": "継ぐ",
+    "okunus": "つぐ",
+    "anlam": "devralmak"
+   },
+   {
+    "kelime": "受け継ぐ",
+    "okunus": "うけつぐ",
+    "anlam": "miras almak"
+   },
+   {
+    "kelime": "繰り返し",
+    "okunus": "くりかえし",
+    "anlam": "tekrar"
+   },
+   {
+    "kelime": "乾燥",
+    "okunus": "かんそう",
+    "anlam": "kuruluk"
+   },
+   {
+    "kelime": "乾電池",
+    "okunus": "かんでんち",
+    "anlam": "kuru pil"
+   },
+   {
+    "kelime": "乾いて",
+    "okunus": "かわいて",
+    "anlam": "kuruyup"
+   },
+   {
+    "kelime": "江戸",
+    "okunus": "えど",
+    "anlam": "Edo"
+   },
+   {
+    "kelime": "入り江",
+    "okunus": "いりえ",
+    "anlam": "koy"
+   },
+   {
+    "kelime": "漁業",
+    "okunus": "ぎょぎょう",
+    "anlam": "balıkçılık"
+   },
+   {
+    "kelime": "東京湾",
+    "okunus": "とうきょうわん",
+    "anlam": "Tokyo Körfezi"
+   },
+   {
+    "kelime": "汚染",
+    "okunus": "おせん",
+    "anlam": "kirlilik"
+   },
+   {
+    "kelime": "大気汚染",
+    "okunus": "たいきおせん",
+    "anlam": "hava kirliliği"
+   },
+   {
+    "kelime": "汚さない",
+    "okunus": "よごさない",
+    "anlam": "kirletmeden"
+   },
+   {
+    "kelime": "汚く",
+    "okunus": "きたなく",
+    "anlam": "kirli olarak"
+   },
+   {
+    "kelime": "感染",
+    "okunus": "かんせん",
+    "anlam": "enfeksiyon"
+   },
+   {
+    "kelime": "染み",
+    "okunus": "しみ",
+    "anlam": "leke"
+   },
+   {
+    "kelime": "染みる",
+    "okunus": "しみる",
+    "anlam": "sızmak, işlemek"
+   },
+   {
+    "kelime": "空港",
+    "okunus": "くうこう",
+    "anlam": "havalimanı"
+   },
+   {
+    "kelime": "漁村",
+    "okunus": "ぎょそん",
+    "anlam": "balıkçı köyü"
+   },
+   {
+    "kelime": "沖",
+    "okunus": "おき",
+    "anlam": "açık deniz"
+   },
+   {
+    "kelime": "漁",
+    "okunus": "りょう",
+    "anlam": "balık avı"
+   },
+   {
+    "kelime": "漁船",
+    "okunus": "ぎょせん",
+    "anlam": "balıkçı teknesi"
+   },
+   {
+    "kelime": "漁場",
+    "okunus": "ぎょじょう",
+    "anlam": "av sahası"
+   },
+   {
+    "kelime": "湾",
+    "okunus": "わん",
+    "anlam": "körfez"
+   },
+   {
+    "kelime": "港",
+    "okunus": "みなと",
+    "anlam": "liman"
+   },
+   {
+    "kelime": "鯨",
+    "okunus": "くじら",
+    "anlam": "balina"
+   },
+   {
+    "kelime": "漁民",
+    "okunus": "ぎょみん",
+    "anlam": "balıkçılar"
+   },
+   {
+    "kelime": "鮮魚",
+    "okunus": "せんぎょ",
+    "anlam": "taze balık"
+   },
+   {
+    "kelime": "鮮度",
+    "okunus": "せんど",
+    "anlam": "tazelik"
+   },
+   {
+    "kelime": "卸値",
+    "okunus": "おろしね",
+    "anlam": "toptan fiyat"
+   },
+   {
+    "kelime": "利益",
+    "okunus": "りえき",
+    "anlam": "kâr"
+   },
+   {
+    "kelime": "卸して",
+    "okunus": "おろして",
+    "anlam": "toptan satıp"
+   },
+   {
+    "kelime": "御飯",
+    "okunus": "ごはん",
+    "anlam": "pilav, yemek"
+   },
+   {
+    "kelime": "収益",
+    "okunus": "しゅうえき",
+    "anlam": "gelir, kazanç"
+   },
+   {
+    "kelime": "同盟国",
+    "okunus": "どうめいこく",
+    "anlam": "müttefik ülke"
+   },
+   {
+    "kelime": "国際連盟",
+    "okunus": "こくさいれんめい",
+    "anlam": "Milletler Cemiyeti"
+   },
+   {
+    "kelime": "食塩",
+    "okunus": "しょくえん",
+    "anlam": "sofra tuzu"
+   },
+   {
+    "kelime": "塩",
+    "okunus": "しお",
+    "anlam": "tuz"
+   },
+   {
+    "kelime": "塩分",
+    "okunus": "えんぶん",
+    "anlam": "tuz oranı"
+   },
+   {
+    "kelime": "塩水",
+    "okunus": "しおみず",
+    "anlam": "tuzlu su"
+   },
+   {
+    "kelime": "監視",
+    "okunus": "かんし",
+    "anlam": "gözetim"
+   },
+   {
+    "kelime": "血",
+    "okunus": "ち",
+    "anlam": "kan"
+   },
+   {
+    "kelime": "皿洗い",
+    "okunus": "さらあらい",
+    "anlam": "bulaşık yıkama"
+   },
+   {
+    "kelime": "輸血",
+    "okunus": "ゆけつ",
+    "anlam": "kan nakli"
+   },
+   {
+    "kelime": "血液",
+    "okunus": "けつえき",
+    "anlam": "kan"
+   },
+   {
+    "kelime": "明治神宮",
+    "okunus": "めいじじんぐう",
+    "anlam": "Meiji Tapınağı"
+   },
+   {
+    "kelime": "辞職",
+    "okunus": "じしょく",
+    "anlam": "istifa"
+   },
+   {
+    "kelime": "辞表",
+    "okunus": "じひょう",
+    "anlam": "istifa dilekçesi"
+   },
+   {
+    "kelime": "辞める",
+    "okunus": "やめる",
+    "anlam": "bırakmak (işi)"
+   },
+   {
+    "kelime": "お世辞",
+    "okunus": "おせじ",
+    "anlam": "iltifat, dalkavukluk"
+   },
+   {
+    "kelime": "混乱",
+    "okunus": "こんらん",
+    "anlam": "karışıklık"
+   },
+   {
+    "kelime": "反乱",
+    "okunus": "はんらん",
+    "anlam": "isyan"
+   },
+   {
+    "kelime": "内乱",
+    "okunus": "ないらん",
+    "anlam": "iç isyan"
+   },
+   {
+    "kelime": "要求",
+    "okunus": "ようきゅう",
+    "anlam": "talep"
+   },
+   {
+    "kelime": "請求",
+    "okunus": "せいきゅう",
+    "anlam": "fatura etme, talep"
+   },
+   {
+    "kelime": "求職",
+    "okunus": "きゅうしょく",
+    "anlam": "iş arama"
+   },
+   {
+    "kelime": "求人",
+    "okunus": "きゅうじん",
+    "anlam": "iş ilanı"
+   },
+   {
+    "kelime": "求めて",
+    "okunus": "もとめて",
+    "anlam": "arayıp"
+   },
+   {
+    "kelime": "救助",
+    "okunus": "きゅうじょ",
+    "anlam": "kurtarma"
+   },
+   {
+    "kelime": "救急車",
+    "okunus": "きゅうきゅうしゃ",
+    "anlam": "ambulans"
+   },
+   {
+    "kelime": "犠牲者",
+    "okunus": "ぎせいしゃ",
+    "anlam": "kurban"
+   },
+   {
+    "kelime": "地球",
+    "okunus": "ちきゅう",
+    "anlam": "dünya"
+   },
+   {
+    "kelime": "救わなければ",
+    "okunus": "すくわなければ",
+    "anlam": "kurtarmazsak"
+   },
+   {
+    "kelime": "球場",
+    "okunus": "きゅうじょう",
+    "anlam": "beyzbol stadı"
+   },
+   {
+    "kelime": "野球場",
+    "okunus": "やきゅうじょう",
+    "anlam": "beyzbol sahası"
+   },
+   {
+    "kelime": "電球",
+    "okunus": "でんきゅう",
+    "anlam": "ampul"
+   },
+   {
+    "kelime": "礼儀",
+    "okunus": "れいぎ",
+    "anlam": "nezaket"
+   },
+   {
+    "kelime": "礼儀正しい",
+    "okunus": "れいぎただしい",
+    "anlam": "kibar"
+   },
+   {
+    "kelime": "行儀",
+    "okunus": "ぎょうぎ",
+    "anlam": "görgü"
+   },
+   {
+    "kelime": "儀式",
+    "okunus": "ぎしき",
+    "anlam": "tören"
+   },
+   {
+    "kelime": "犠牲",
+    "okunus": "ぎせい",
+    "anlam": "fedakârlık"
+   },
+   {
+    "kelime": "想像",
+    "okunus": "そうぞう",
+    "anlam": "hayal"
+   },
+   {
+    "kelime": "映像",
+    "okunus": "えいぞう",
+    "anlam": "görüntü"
+   },
+   {
+    "kelime": "仏像",
+    "okunus": "ぶつぞう",
+    "anlam": "Buda heykeli"
+   },
+   {
+    "kelime": "免税店",
+    "okunus": "めんぜいてん",
+    "anlam": "gümrüksüz mağaza"
+   },
+   {
+    "kelime": "免税",
+    "okunus": "めんぜい",
+    "anlam": "vergiden muaf"
+   },
+   {
+    "kelime": "城",
+    "okunus": "しろ",
+    "anlam": "kale, şato"
+   },
+   {
+    "kelime": "城下町",
+    "okunus": "じょうかまち",
+    "anlam": "kale kasabası"
+   },
+   {
+    "kelime": "江戸城",
+    "okunus": "えどじょう",
+    "anlam": "Edo Kalesi"
+   },
+   {
+    "kelime": "誠実な",
+    "okunus": "せいじつな",
+    "anlam": "dürüst, samimi"
+   },
+   {
+    "kelime": "詳しく",
+    "okunus": "くわしく",
+    "anlam": "ayrıntılı"
+   },
+   {
+    "kelime": "誠意",
+    "okunus": "せいい",
+    "anlam": "içtenlik"
+   },
+   {
+    "kelime": "討論",
+    "okunus": "とうろん",
+    "anlam": "münazara"
+   },
+   {
+    "kelime": "検討",
+    "okunus": "けんとう",
+    "anlam": "inceleme"
+   },
+   {
+    "kelime": "謝らない",
+    "okunus": "あやまらない",
+    "anlam": "özür dilemeyen"
+   },
+   {
+    "kelime": "評判",
+    "okunus": "ひょうばん",
+    "anlam": "ün, itibar"
+   },
+   {
+    "kelime": "感謝",
+    "okunus": "かんしゃ",
+    "anlam": "teşekkür"
+   },
+   {
+    "kelime": "評価",
+    "okunus": "ひょうか",
+    "anlam": "değerlendirme"
+   },
+   {
+    "kelime": "見誤って",
+    "okunus": "みあやまって",
+    "anlam": "yanlış görüp"
+   },
+   {
+    "kelime": "誤り",
+    "okunus": "あやまり",
+    "anlam": "hata"
+   },
+   {
+    "kelime": "誤解",
+    "okunus": "ごかい",
+    "anlam": "yanlış anlama"
+   },
+   {
+    "kelime": "誇大広告",
+    "okunus": "こだいこうこく",
+    "anlam": "abartılı reklam"
+   },
+   {
+    "kelime": "誇り",
+    "okunus": "ほこり",
+    "anlam": "gurur"
+   },
+   {
+    "kelime": "訓練",
+    "okunus": "くんれん",
+    "anlam": "eğitim, tatbikat"
+   },
+   {
+    "kelime": "訓読み",
+    "okunus": "くんよみ",
+    "anlam": "kun okunuşu"
+   },
+   {
+    "kelime": "順番に",
+    "okunus": "じゅんばんに",
+    "anlam": "sırayla"
+   },
+   {
+    "kelime": "順番",
+    "okunus": "じゅんばん",
+    "anlam": "sıra"
+   },
+   {
+    "kelime": "順位",
+    "okunus": "じゅんい",
+    "anlam": "sıralama"
+   },
+   {
+    "kelime": "順序",
+    "okunus": "じゅんじょ",
+    "anlam": "düzen, sıra"
+   },
+   {
+    "kelime": "道順",
+    "okunus": "みちじゅん",
+    "anlam": "güzergâh"
+   },
+   {
+    "kelime": "順",
+    "okunus": "じゅん",
+    "anlam": "sıra"
+   },
+   {
+    "kelime": "序列",
+    "okunus": "じょれつ",
+    "anlam": "hiyerarşi"
+   },
+   {
+    "kelime": "序文",
+    "okunus": "じょぶん",
+    "anlam": "önsöz"
+   },
+   {
+    "kelime": "矛盾",
+    "okunus": "むじゅん",
+    "anlam": "çelişki"
+   },
+   {
+    "kelime": "矛盾した",
+    "okunus": "むじゅんした",
+    "anlam": "çelişkili"
+   },
+   {
+    "kelime": "矛盾している",
+    "okunus": "むじゅんしている",
+    "anlam": "çelişiyor"
+   },
+   {
+    "kelime": "掃いて",
+    "okunus": "はいて",
+    "anlam": "süpürüp"
+   },
+   {
+    "kelime": "掃除",
+    "okunus": "そうじ",
+    "anlam": "temizlik"
+   },
+   {
+    "kelime": "取り除く",
+    "okunus": "とりのぞく",
+    "anlam": "ortadan kaldırmak"
+   },
+   {
+    "kelime": "免除",
+    "okunus": "めんじょ",
+    "anlam": "muafiyet"
+   },
+   {
+    "kelime": "余った",
+    "okunus": "あまった",
+    "anlam": "arttı, fazla kaldı"
+   },
+   {
+    "kelime": "余り",
+    "okunus": "あまり",
+    "anlam": "artık, kalan"
+   },
+   {
+    "kelime": "余計な",
+    "okunus": "よけいな",
+    "anlam": "gereksiz"
+   },
+   {
+    "kelime": "余波",
+    "okunus": "よは",
+    "anlam": "artçı etki"
+   },
+   {
+    "kelime": "余分に",
+    "okunus": "よぶんに",
+    "anlam": "fazladan"
+   },
+   {
+    "kelime": "途中",
+    "okunus": "とちゅう",
+    "anlam": "yolda, yarıda"
+   },
+   {
+    "kelime": "前途",
+    "okunus": "ぜんと",
+    "anlam": "gelecek"
+   },
+   {
+    "kelime": "払い込み",
+    "okunus": "はらいこみ",
+    "anlam": "ödeme yatırma"
+   },
+   {
+    "kelime": "見込み",
+    "okunus": "みこみ",
+    "anlam": "beklenti, umut"
+   },
+   {
+    "kelime": "この辺り",
+    "okunus": "このあたり",
+    "anlam": "bu civar"
+   },
+   {
+    "kelime": "近辺",
+    "okunus": "きんぺん",
+    "anlam": "yakın çevre"
+   },
+   {
+    "kelime": "周辺",
+    "okunus": "しゅうへん",
+    "anlam": "çevre"
+   },
+   {
+    "kelime": "この辺",
+    "okunus": "このへん",
+    "anlam": "bu civar"
+   },
+   {
+    "kelime": "底辺",
+    "okunus": "ていへん",
+    "anlam": "taban, alt kesim"
+   },
+   {
+    "kelime": "記述",
+    "okunus": "きじゅつ",
+    "anlam": "betimleme"
+   },
+   {
+    "kelime": "迫る",
+    "okunus": "せまる",
+    "anlam": "yaklaşmak, sıkıştırmak"
+   },
+   {
+    "kelime": "迫って",
+    "okunus": "せまって",
+    "anlam": "zorlayıp"
+   },
+   {
+    "kelime": "迫力",
+    "okunus": "はくりょく",
+    "anlam": "etkileyicilik"
+   },
+   {
+    "kelime": "迫害",
+    "okunus": "はくがい",
+    "anlam": "zulüm"
+   },
+   {
+    "kelime": "製造",
+    "okunus": "せいぞう",
+    "anlam": "üretim"
+   },
+   {
+    "kelime": "製造業",
+    "okunus": "せいぞうぎょう",
+    "anlam": "imalat sektörü"
+   },
+   {
+    "kelime": "木造の",
+    "okunus": "もくぞうの",
+    "anlam": "ahşap"
+   },
+   {
+    "kelime": "人造湖",
+    "okunus": "じんぞうこ",
+    "anlam": "yapay göl"
+   },
+   {
+    "kelime": "造って",
+    "okunus": "つくって",
+    "anlam": "yapıp, inşa edip"
+   },
+   {
+    "kelime": "追いかけた",
+    "okunus": "おいかけた",
+    "anlam": "kovaladı"
+   },
+   {
+    "kelime": "追いつけなかった",
+    "okunus": "おいつけなかった",
+    "anlam": "yetişemedi"
+   },
+   {
+    "kelime": "追いつけ",
+    "okunus": "おいつけ",
+    "anlam": "yetiş"
+   },
+   {
+    "kelime": "追い風",
+    "okunus": "おいかぜ",
+    "anlam": "arkadan esen rüzgâr"
+   },
+   {
+    "kelime": "追放",
+    "okunus": "ついほう",
+    "anlam": "sürgün, ihraç"
+   },
+   {
+    "kelime": "教師",
+    "okunus": "きょうし",
+    "anlam": "öğretmen"
+   },
+   {
+    "kelime": "家庭教師",
+    "okunus": "かていきょうし",
+    "anlam": "özel ders öğretmeni"
+   },
+   {
+    "kelime": "梅園",
+    "okunus": "ばいえん",
+    "anlam": "erik bahçesi"
+   },
+   {
+    "kelime": "梅雨",
+    "okunus": "つゆ",
+    "anlam": "yağmur mevsimi"
+   },
+   {
+    "kelime": "梅雨前線",
+    "okunus": "ばいうぜんせん",
+    "anlam": "yağmur mevsimi cephesi"
+   },
+   {
+    "kelime": "松林",
+    "okunus": "まつばやし",
+    "anlam": "çam ormanı"
+   },
+   {
+    "kelime": "松",
+    "okunus": "まつ",
+    "anlam": "çam"
+   },
+   {
+    "kelime": "梅",
+    "okunus": "うめ",
+    "anlam": "Japon eriği"
+   },
+   {
+    "kelime": "桃色",
+    "okunus": "ももいろ",
+    "anlam": "pembe"
+   },
+   {
+    "kelime": "桃",
+    "okunus": "もも",
+    "anlam": "şeftali"
+   },
+   {
+    "kelime": "小枝",
+    "okunus": "こえだ",
+    "anlam": "ince dal"
+   },
+   {
+    "kelime": "枝葉",
+    "okunus": "えだは",
+    "anlam": "teferruat"
+   },
+   {
+    "kelime": "切り株",
+    "okunus": "きりかぶ",
+    "anlam": "kütük"
+   },
+   {
+    "kelime": "株",
+    "okunus": "かぶ",
+    "anlam": "hisse senedi"
+   },
+   {
+    "kelime": "根強く",
+    "okunus": "ねづよく",
+    "anlam": "köklü biçimde"
+   },
+   {
+    "kelime": "大根",
+    "okunus": "だいこん",
+    "anlam": "daikon turpu"
+   },
+   {
+    "kelime": "根本的な",
+    "okunus": "こんぽんてきな",
+    "anlam": "köklü, temel"
+   },
+   {
+    "kelime": "根気",
+    "okunus": "こんき",
+    "anlam": "sabır, azim"
+   },
+   {
+    "kelime": "限度",
+    "okunus": "げんど",
+    "anlam": "sınır"
+   },
+   {
+    "kelime": "限界",
+    "okunus": "げんかい",
+    "anlam": "limit"
+   },
+   {
+    "kelime": "権限",
+    "okunus": "けんげん",
+    "anlam": "yetki"
+   },
+   {
+    "kelime": "無限の",
+    "okunus": "むげんの",
+    "anlam": "sonsuz"
+   },
+   {
+    "kelime": "無限に",
+    "okunus": "むげんに",
+    "anlam": "sonsuzca"
+   },
+   {
+    "kelime": "限られた",
+    "okunus": "かぎられた",
+    "anlam": "sınırlı"
+   },
+   {
+    "kelime": "主眼",
+    "okunus": "しゅがん",
+    "anlam": "asıl amaç"
+   },
+   {
+    "kelime": "居眠り",
+    "okunus": "いねむり",
+    "anlam": "uyuklama"
+   },
+   {
+    "kelime": "眠く",
+    "okunus": "ねむく",
+    "anlam": "uykulu"
+   },
+   {
+    "kelime": "熟睡",
+    "okunus": "じゅくすい",
+    "anlam": "derin uyku"
+   },
+   {
+    "kelime": "眠れない",
+    "okunus": "ねむれない",
+    "anlam": "uyuyamamak"
+   },
+   {
+    "kelime": "瞬間",
+    "okunus": "しゅんかん",
+    "anlam": "an"
+   },
+   {
+    "kelime": "瞬時に",
+    "okunus": "しゅんじに",
+    "anlam": "anında"
+   },
+   {
+    "kelime": "隣の",
+    "okunus": "となりの",
+    "anlam": "yandaki"
+   },
+   {
+    "kelime": "隣人",
+    "okunus": "りんじん",
+    "anlam": "komşu"
+   },
+   {
+    "kelime": "お見舞い",
+    "okunus": "おみまい",
+    "anlam": "hasta ziyareti, hal hatır"
+   }
+  ]
+ }
+}

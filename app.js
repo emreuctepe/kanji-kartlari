@@ -43,6 +43,18 @@
     });
   });
 
+  // Sınav modu (ayar: Sınav kelimeleri): data/exam.js'teki destelerde (第12–23回, 第63–74回) yalnızca sınav listesindeki
+  // kelimelerin kartları kalır. Kayıtlar silinmez; ayar kapanınca bütün kartlar geri gelir. Ayar değişince sayfa yenilenir.
+  if (lsGet('kk.prefs', {}).exam) {
+    var EXAM = window.EXAM_DATA || {};
+    DECKS.forEach(function (d) {
+      if (!EXAM[d.id]) return;
+      var keep = new Set(EXAM[d.id]);
+      d.cards = d.cards.filter(function (c) { return keep.has(c.gk); });
+      d.exam = true;
+    });
+  }
+
   // tüm kelimeler: her kelime bir kez, kendi (ilk) destesindeki kartıyla
   var ALL = { id: 'all', title: 'すべての単語', sents: [], cards: [] };
   WORDS.forEach(function (w, gk) { ALL.cards.push(CARD.get(w.decks[0] + '/' + gk)); });
@@ -209,7 +221,7 @@
   function lsGet(k, def) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : def; } catch (e) { return def; } }
   function lsSet(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; } }
 
-  var prefs = Object.assign({ ctx: true, shuffle: true, lock: false, recent: false, rfont: false, tr: true, en: false, tate: false, fs: 1, sentSort: 'abc', goal: 60, wait: true, waitSec: 3, scrollGate: true, tapRed: true }, lsGet('kk.prefs', {}));
+  var prefs = Object.assign({ ctx: true, shuffle: true, lock: false, recent: false, rfont: false, tr: true, en: false, tate: false, fs: 1, sentSort: 'abc', goal: 60, wait: true, waitSec: 3, scrollGate: true, tapRed: true, exam: false }, lsGet('kk.prefs', {}));
   if (!(prefs.goal >= 60)) prefs.goal = 60;
   var WAIT_MIN = 1, WAIT_MAX = 30;
   prefs.waitSec = Math.min(WAIT_MAX, Math.max(WAIT_MIN, Math.round(+prefs.waitSec) || 3));
@@ -598,6 +610,7 @@
       '<label class="toggle" title="Cümlelerin İngilizce çevirileri (şimdilik 第61–69回 desteleri)"><input type="checkbox" id="opt-en"' + (prefs.en ? ' checked' : '') + '> İngilizce çeviriler</label>' +
       '<label class="toggle" title="Kart çevrildikten sonra sayfa sonuna kadar kaydırılmadan Öğrendim/Öğrenemedim basılamaz"><input type="checkbox" id="opt-gate"' + (prefs.scrollGate ? ' checked' : '') + '> Sonuna kadar kaydırmadan cevaplama</label>' +
       '<label class="toggle" title="Kart çevrilmeden önce ön yüzdeki cümlede bilmediğin kelimeye dokun: o kelimeye bir ✗ eklenir, tekrar dokununca geri alınır"><input type="checkbox" id="opt-tapred"' + (prefs.tapRed ? ' checked' : '') + '> Cümledeki kelimeye dokununca ✗</label>' +
+      '<label class="toggle" title="第12–23回 ve 第63–74回 destelerinde yalnızca sınavda sorumlu olunan kelimelerin kartları gösterilir"><input type="checkbox" id="opt-exam"' + (prefs.exam ? ' checked' : '') + '> Sınav kelimeleri</label>' +
       '<span class="fsctl" role="group" aria-label="Cevap bekletme"><label class="toggle" title="Kart açıldıktan sonra Cevabı göster seçilen süre boyunca kapalı kalır"><input type="checkbox" id="opt-wait"' + (prefs.wait ? ' checked' : '') + '> Cevabı beklet</label>' +
       '<button class="iconbtn" id="wait-dn" aria-label="Süreyi azalt"' + (prefs.waitSec <= WAIT_MIN ? ' disabled' : '') + '>−</button>' +
       '<b class="tnum" id="wait-val">' + prefs.waitSec + ' sn</b>' +
@@ -650,6 +663,7 @@
     if (prefs.rfont && !nextFont) pickNextFont();
     document.getElementById('opt-shuffle').addEventListener('change', function (e) { prefs.shuffle = e.target.checked; savePrefs(); });
     document.getElementById('opt-ctx').addEventListener('change', function (e) { prefs.ctx = e.target.checked; savePrefs(); });
+    document.getElementById('opt-exam').addEventListener('change', function (e) { prefs.exam = e.target.checked; savePrefs(); location.reload(); });
     document.getElementById('opt-tapred').addEventListener('change', function (e) { prefs.tapRed = e.target.checked; savePrefs(); });
     document.getElementById('opt-gate').addEventListener('change', function (e) { prefs.scrollGate = e.target.checked; savePrefs(); });
     document.getElementById('opt-wait').addEventListener('change', function (e) { prefs.wait = e.target.checked; savePrefs(); });
@@ -887,7 +901,7 @@
     return '<li><button class="deck' + (d.folder ? ' folder' : '') + (locked ? ' locked' : '') + '" data-deck="' + d.id + '"' + (locked ? ' aria-disabled="true"' : '') + '>' +
       '<span class="t">' + esc(d.title) + '</span>' +
       '<span class="n tnum">' + (d.folder ? leaves(d).length + ' deste ›' : total + ' kart') + '</span>' +
-      (d.p ? '<span class="pat">' + esc(d.p) + '</span>' : '') + barHTML(c, total) +
+      (d.p ? '<span class="pat">' + esc(d.p) + '</span>' : '') + (d.exam ? '<span class="pat">Sınav kelimeleri</span>' : '') + barHTML(c, total) +
       '<span class="meta tnum">' + meta + '</span></button></li>';
   }
   function bindDecks() {
@@ -931,7 +945,7 @@
     var seen = d.cards.filter(function (card) { return status(card.gk) !== 'n'; });
     var h = '<div class="wrap">';
     h += '<button class="back" id="back">← ' + (inFolder ? esc(inFolder.title) : 'Bölümler') + '</button>';
-    h += '<div class="deckhead"><h1>' + esc(d.title) + '</h1><span class="muted tnum">' + d.cards.length + ' kart · ' + (d.id === 'all' ? DECKS.length + ' desteden' : d.union ? d.ids.length + ' desteden' : d.sents.length + ' cümle') + '</span>' + (d.p ? '<span class="pat">' + esc(d.p) + '</span>' : '') + '</div>';
+    h += '<div class="deckhead"><h1>' + esc(d.title) + '</h1><span class="muted tnum">' + d.cards.length + ' kart · ' + (d.id === 'all' ? DECKS.length + ' desteden' : d.union ? d.ids.length + ' desteden' : d.sents.length + ' cümle') + '</span>' + (d.p ? '<span class="pat">' + esc(d.p) + '</span>' : '') + (d.exam ? '<span class="pat">Sınav kelimeleri</span>' : '') + '</div>';
     h += '<div style="margin-top:.8rem">' + barHTML(c, d.cards.length) + '</div>';
     h += '<p class="sub tnum" style="margin-top:.4rem">' + c.g + ' öğrendim · ' + c.y + ' kısmen · ' + c.r + ' öğrenemedim · ' + c.n + ' yeni · ' + (d.union ? 'bu klasörde ' : 'bu destede ') + c.pg + ' yeşil, ' + c.pr + ' kırmızı basış</p>';
     h += '<div class="actions">' +
