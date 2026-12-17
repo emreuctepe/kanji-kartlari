@@ -169,11 +169,12 @@
   // Edebiyat bilimine giriş: 15 cümlelik mini desteler (edebNN) tek klasörde
   var EDEB = makeFolder('edebf', '文学研究入門', DECKS.filter(function (d) { return /^edeb\d+$/.test(d.id); })
     .sort(function (a, b) { return +a.id.slice(4) - +b.id.slice(4); }));
-  // Japon edebiyatına giriş: 日本文学の流れ dönem desteleri (jedebN) + hikâye alt klasörleri (蜘蛛の糸: kumoN, 鼻: hanaN)
+  // Japon edebiyatına giriş: 日本文学の流れ dönem desteleri (jedebN) + hikâye alt klasörleri (蜘蛛の糸: kumoN, 鼻: hanaN, 羅生門: rashoN)
   function byNum(re, n) {
     return DECKS.filter(function (d) { return re.test(d.id); }).sort(function (a, b) { return +a.id.slice(n) - +b.id.slice(n); });
   }
-  var STORIES = [['kumof', '蜘蛛の糸', byNum(/^kumo\d+$/, 4)], ['hanaf', '鼻', byNum(/^hana\d+$/, 4)]]
+  var STORIES = [['kumof', '蜘蛛の糸', byNum(/^kumo\d+$/, 4)], ['hanaf', '鼻', byNum(/^hana\d+$/, 4)],
+    ['rashof', '羅生門', byNum(/^rasho\d+$/, 5)]]
     .filter(function (x) { return x[2].length; }).map(function (x) { return makeFolder(x[0], x[1], x[2]); });
   var JEDEB = makeFolder('jedebf', '日本文学入門', byNum(/^jedeb\d+$/, 5).concat(STORIES));
   // 文章表現 8・9: konu sınırlarında en fazla 20 cümlelik alt desteler (yaN)

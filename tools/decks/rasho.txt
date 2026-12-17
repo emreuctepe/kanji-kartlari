@@ -1,0 +1,832 @@
+// Japon edebiyatına giriş › 羅生門 (芥川龍之介; 羅生門・鼻, 新潮文庫). Özgün metin, kısaltılmamış; bütün cümleler alındı.
+// Kaynaktaki furigana korundu, furiganasız kanjilere okunuş eklendi. Birden çok cümlelik konuşmalar cümle cümle bölündü,
+// her parça 「」 içinde. Kaynakta 「夕闇は次第を低くして」 (dizgi hatası) 「次第に空を低くして」 olarak düzeltildi.
+// Numaralar metindeki cümle sırasıdır (15 cümlelik desteler).
+@ rasho1 羅生門 1 | 芥川龍之介 · 1–15. cümle
+1 或日{あるひ}の暮方{くれがた}の事{こと}である。
+= Bir gün-ün akşam üst-ü-ydü.
++ 或日|あるひ|bir gün
++ 暮方|くれがた|akşam üstü, alacakaranlık
+2 一人{ひとり}の下人{げにん}が、羅生門{らしょうもん}の下{した}で雨{あま}やみを待{ま}っていた。
+= Bir uşak, Rashōmon-un alt-ı-nda yağmur-un dinme-si-ni bekli-yor-du.
++ 下人|げにん|uşak, hizmetkâr (alt tabakadan)
++ 羅生門|らしょうもん|Rashōmon (Heian başkentinin ana kapısı)
++ 雨やみ|あまやみ|yağmurun dinmesi|雨やみ
+3 広{ひろ}い門{もん}の下{した}には、この男{おとこ}の外{ほか}に誰{だれ}もいない。
+= Geniş kapı-nın alt-ı-nda bu adam-dan başka kimse yok.
++ 外|ほか|başka, dışında
+4 唯{ただ}、所々{ところどころ}丹塗{にぬり}の剥{は}げた、大{おお}きな円柱{まるばしら}に、蟋蟀{きりぎりす}が一匹{いっぴき}とまっている。
+= Yalnızca, yer yer kırmızı boya-sı dökül-müş büyük bir yuvarlak sütun-a bir cırcır böceğ-i kon-muş duru-yor.
++ 唯|ただ|yalnızca, sadece
++ 所々|ところどころ|yer yer
++ 丹塗|にぬり|kırmızı (zincifre) boya
++ 剥げる|はげる|(boya) dökülmek, soyulmak|剥げ
++ 円柱|まるばしら|yuvarlak sütun
++ 蟋蟀|きりぎりす|cırcır böceği (eski dilde)
+5 羅生門{らしょうもん}が、朱雀大路{すざくおおじ}にある以上{いじょう}は、この男{おとこ}の外{ほか}にも、雨{あま}やみをする市女笠{いちめがさ}や揉烏帽子{もみえぼし}が、もう二三人{にさんにん}はありそうなものである。
+= Rashōmon Suzaku Caddesi üzerinde ol-duğ-u-na göre, bu adam-dan başka da yağmur-un dinme-si-ni bekle-yen hasır şapka-lı kadın-lar-dan, başlık-lı adam-lar-dan iki üç kişi daha ol-ma-sı beklen-ir-di.
++ 朱雀大路|すざくおおじ|Suzaku Caddesi (Heian başkentinin ana caddesi)
++ 以上は|いじょうは|…olduğuna göre, madem|以上は
++ 市女笠|いちめがさ|ichimegasa (kadınların geniş hasır şapkası)
++ 揉烏帽子|もみえぼし|momi-eboshi (erkeklerin yumuşak başlığı)
+6 それが、この男{おとこ}の外{ほか}には誰{だれ}もいない。
+= Oysa bu adam-dan başka kimse yok.
++ 誰も|だれも|hiç kimse (olumsuzla)|誰も
+7 何故{なぜ}かと云{い}うと、この二三年{にさんねん}、京都{きょうと}には、地震{じしん}とか辻風{つじかぜ}とか火事{かじ}とか饑饉{ききん}とか云{い}う災{わざわい}がつづいて起{おこ}った。
+= Neden diye sor-ar-san-ız, son iki üç yıl-dır Kyōto-da deprem, kasırga, yangın, kıtlık gibi felaket-ler ardı ardına ol-du.
++ 何故|なぜ|neden
++ 云う|いう|demek (eski yazım: 言う)|云う
++ 地震|じしん|deprem
++ 辻風|つじかぜ|kasırga, hortum
++ 饑饉|ききん|kıtlık (bugün: 飢饉)
++ 災|わざわい|felaket, bela
+8 そこで洛中{らくちゅう}のさびれ方{かた}は一通{ひととお}りではない。
+= Bu yüzden başkent-in harap ol-uş-u sıradan değil-di.
++ 洛中|らくちゅう|başkentin içi (Kyōto)
++ さびれる|さびれる|ıssızlaşmak, sönükleşmek|さびれ
++ 一通りではない|ひととおりではない|sıradan değil, olağanüstü|一通りではない
+9 旧記{きゅうき}によると、仏像{ぶつぞう}や仏具{ぶつぐ}を打砕{うちくだ}いて、その丹{に}がついたり、金銀{きんぎん}の箔{はく}がついたりした木{き}を、路{みち}ばたにつみ重{かさ}ねて、薪{たきぎ}の料{しろ}に売{う}っていたと云{い}う事{こと}である。
+= Eski kayıt-lar-a göre, Buda heykel-ler-i-ni ve tapınak eşya-lar-ı-nı kır-ıp, kırmızı boya-lı ya da altın gümüş varak-lı tahta-lar-ı yol kenar-ı-na yığ-ar, yakacak odun diye sat-ar-lar-mış.
++ 旧記|きゅうき|eski kayıtlar, kronik
++ 仏像|ぶつぞう|Buda heykeli
++ 仏具|ぶつぐ|Budist tapınak eşyası
++ 打砕く|うちくだく|kırıp parçalamak|打砕い
++ 箔|はく|varak (altın, gümüş)
++ 路ばた|みちばた|yol kenarı|路ばた
++ つみ重ねる|つみかさねる|üst üste yığmak|つみ重ね
++ 薪|たきぎ|yakacak odun
++ 料|しろ|… için malzeme, karşılık
+10 洛中{らくちゅう}がその始末{しまつ}であるから、羅生門{らしょうもん}の修理{しゅり}などは、元{もと}より誰{だれ}も捨{す}てて顧{かえりみ}る者{もの}がなかった。
+= Başkent bu hâl-de ol-duğ-u için Rashōmon-un onarım-ı-nı zaten kimse dert et-mi-yor, dönüp bak-an bile ol-mu-yor-du.
++ 始末|しまつ|(kötü) durum, hâl
++ 修理|しゅり|onarım
++ 元より|もとより|zaten, baştan beri|元より
++ 顧る|かえりみる|dönüp bakmak, ilgilenmek|顧る
+11 するとその荒{あ}れ果{は}てたのをよい事{こと}にして、狐狸{こり}が棲{す}む。
+= Bunun üzerine bu harap-lığ-ı fırsat bil-en tilki-ler ve tanuki-ler yuva kur-du.
++ 荒れ果てる|あれはてる|tamamen harap olmak|荒れ果て
++ よい事にする|よいことにする|fırsat bilmek|よい事にし
++ 狐狸|こり|tilki ve tanuki
++ 棲む|すむ|(hayvan) yuva kurmak, yaşamak|棲む
+12 盗人{ぬすびと}が棲{す}む。
+= Hırsız-lar yerleş-ti.
++ 盗人|ぬすびと|hırsız
++ 棲む|すむ|(hayvan) yuva kurmak, yaşamak|棲む
+13 とうとうしまいには、引取{ひきと}り手{て}のない死人{しにん}を、この門{もん}へ持{も}って来{き}て、棄{す}てて行{い}くと云{い}う習慣{しゅうかん}さえ出来{でき}た。
+= Sonunda, sahip çık-an-ı ol-ma-yan ölü-ler-i bu kapı-ya getir-ip bırak-ıp git-me âdet-i bile ortaya çık-tı.
++ しまい|しまい|son|しまい
++ 引取り手|ひきとりて|sahiplenen, alıp götüren kişi
++ 死人|しにん|ölü
++ 棄てる|すてる|atmak, terk etmek|棄て
++ 習慣|しゅうかん|âdet, alışkanlık
+14 そこで、日{ひ}の目{め}が見{み}えなくなると、誰{だれ}でも気味{きみ}を悪{わ}るがって、この門{もん}の近所{きんじょ}へは足{あし}ぶみをしない事{こと}になってしまったのである。
+= Böylece güneş bat-ınca herkes ürk-er, bu kapı-nın yakın-ı-na ayak bas-maz ol-du.
++ 日の目|ひのめ|güneş ışığı
++ 気味を悪るがる|きみをわるがる|ürkmek, tedirgin olmak|気味を悪るがっ
++ 近所|きんじょ|yakın çevre
++ 足ぶみ|あしぶみ|ayak basma|足ぶみ
+15 その代{かわ}り又{また}鴉{からす}が何処{どこ}からか、たくさん集{あつま}って来{き}た。
+= Onun yerine bir yer-ler-den çok sayı-da karga topla-n-ıp gel-di.
++ 代り|かわり|yerine
++ 鴉|からす|karga
++ 何処|どこ|nere
++ 集る|あつまる|toplanmak|集っ
+@ rasho2 羅生門 2 | 芥川龍之介 · 16–30. cümle
+16 昼間{ひるま}見{み}ると、その鴉{からす}が、何羽{なんば}となく輪{わ}を描{えが}いて、高{たか}い鴟尾{しび}のまわりを啼{な}きながら、飛{と}びまわっている。
+= Gündüz bak-ınca, o karga-lar sayısız-ca daire çiz-erek yüksek çatı süs-ü-nün çevre-si-nde bağır-a bağır-a uçuş-ur.
++ 鴉|からす|karga
++ 何羽となく|なんばとなく|sayısızca (kuş)|何羽となく
++ 輪を描く|わをえがく|daire çizmek|輪を描い
++ 鴟尾|しび|shibi (çatı uçlarındaki süs)
++ 啼く|なく|(kuş) ötmek, bağırmak|啼き
+17 殊{こと}に門{もん}の上{うえ}の空{そら}が、夕焼{ゆうや}けであかくなる時{とき}には、それが胡麻{ごま}をまいたように、はっきり見{み}えた。
+= Özellikle kapı-nın üst-ü-ndeki gök akşam kızıllığ-ı-yla kızar-dığ-ı zaman, onlar susam serp-il-miş gibi net görün-ür-dü.
++ 殊に|ことに|özellikle|殊に
++ 夕焼け|ゆうやけ|akşam kızıllığı
++ 胡麻|ごま|susam
+18 鴉{からす}は、勿論{もちろん}、門{もん}の上{うえ}にある死人{しにん}の肉{にく}を、啄{ついば}みに来{く}るのである。
+= Karga-lar elbette kapı-nın üst-ü-ndeki ölü-ler-in et-i-ni gagala-ma-ya gel-ir-di.
++ 勿論|もちろん|elbette
++ 啄む|ついばむ|gagalamak|啄み
+19 ——尤{もっと}も今日{きょう}は、刻限{こくげん}が遅{おそ}いせいか、一羽{いちわ}も見{み}えない。
+= — Gerçi bugün, saat geç ol-duğ-u için mi-dir, bir tane bile görün-mü-yor.
++ 尤も|もっとも|gerçi, ama
++ 刻限|こくげん|saat, belirli vakit
++ せい|せい|yüzünden|せい
+20 唯{ただ}、所々{ところどころ}、崩{くず}れかかった、そうしてその崩{くず}れ目{め}に長{なが}い草{くさ}のはえた石段{いしだん}の上{うえ}に、鴉{からす}の糞{くそ}が、点々{てんてん}と白{しろ}くこびりついているのが見{み}える。
+= Yalnızca, yer yer çök-mek üzere ol-an ve çatlak-lar-ı-nda uzun ot-lar bit-miş taş basamak-lar-ın üst-ü-nde karga pislik-ler-i-nin beyaz beyaz yapış-ıp kal-dığ-ı görün-üyor.
++ 崩れかかる|くずれかかる|yıkılmak üzere olmak|崩れかかっ
++ 崩れ目|くずれめ|çökük yer, yarık
++ 石段|いしだん|taş basamaklar
++ 糞|くそ|dışkı, pislik
++ 点々|てんてん|nokta nokta, yer yer
++ こびりつく|こびりつく|yapışıp kalmak|こびりつい
+21 下人{げにん}は七段{しちだん}ある石段{いしだん}の一番{いちばん}上{うえ}の段{だん}に、洗{あら}いざらした紺{こん}の襖{あお}の尻{しり}を据{す}えて、右{みぎ}の頬{ほお}に出来{でき}た、大{おお}きな面皰{にきび}を気{き}にしながら、ぼんやり、雨{あめ}のふるのを眺{なが}めていた。
+= Uşak yedi basamak-lı taş merdiven-in en üst basamağ-ı-na, yıkan-a yıkan-a sol-muş lacivert ceket-i-yle otur-muş, sağ yanağ-ı-nda çık-an büyük sivilce-yi kurcala-yarak dalgın dalgın yağmur-un yağ-ış-ı-nı seyred-iyor-du.
++ 洗いざらす|あらいざらす|yıka yıka soldurmak|洗いざらし
++ 紺|こん|lacivert
++ 襖|あお|ao (astarlı üst giysi)
++ 据える|すえる|yerleştirmek, oturtmak|据え
++ 頬|ほお|yanak
++ 面皰|にきび|sivilce
++ 気にする|きにする|kafaya takmak, kurcalamak|気にし
++ 眺める|ながめる|seyretmek|眺め
+22 作者{さくしゃ}はさっき、「下人{げにん}が雨{あま}やみを待{ま}っていた」と書{か}いた。
+= Yazar az önce "uşak yağmur-un dinme-si-ni bekli-yor-du" diye yaz-dı.
++ 作者|さくしゃ|yazar
+23 しかし、下人{げにん}は雨{あめ}がやんでも、格別{かくべつ}どうしようと云{い}う当{あ}てはない。
+= Ama uşağ-ın, yağmur din-se bile, ne yap-acağ-ı-na dair özel bir plan-ı yok-tu.
++ 格別|かくべつ|özellikle
++ 当て|あて|plan, umut, beklenti
+24 ふだんなら、勿論{もちろん}、主人{しゅじん}の家{いえ}へ帰{かえ}る可{べ}き筈{はず}である。
+= Normal-de elbette efendi-si-nin ev-i-ne dön-me-si gerek-ir-di.
++ 主人|しゅじん|efendi, ev sahibi
++ 可き|べき|-meli, gereken|可き
++ 筈|はず|-mesi beklenir
+25 ところがその主人{しゅじん}からは、四五日{しごにち}前{まえ}に暇{ひま}を出{だ}された。
+= Ama o efendi-si onu dört beş gün önce iş-ten çıkar-mış-tı.
++ 暇を出す|ひまをだす|işten çıkarmak|暇を出さ
+26 前{まえ}にも書{か}いたように、当時{とうじ}京都{きょうと}の町{まち}は一通{ひととお}りならず衰微{すいび}していた。
+= Daha önce de yaz-dığ-ım gibi, o zaman Kyōto şehr-i olağanüstü derece-de çök-müş-tü.
++ 当時|とうじ|o zamanlar
++ 一通りならず|ひととおりならず|olağanüstü derecede|一通りならず
++ 衰微|すいび|çöküş, gerileme
+27 今{いま}この下人{げにん}が、永年{ながねん}、使{つか}われていた主人{しゅじん}から、暇{ひま}を出{だ}されたのも、実{じつ}はこの衰微{すいび}の小{ちい}さな余波{よは}に外{ほか}ならない。
+= Şimdi bu uşağ-ın uzun yıl-lar hizmet et-tiğ-i efendi-si tarafından kovul-ma-sı da aslında bu çöküş-ün küçük bir yan etki-si-nden başka bir şey değil.
++ 永年|ながねん|uzun yıllar
++ 余波|よは|artçı etki, yan etki
++ 外ならない|ほかならない|…dan başka bir şey değil|外ならない
+28 だから「下人{げにん}が雨{あま}やみを待{ま}っていた」と云{い}うよりも「雨{あめ}にふりこめられた下人{げにん}が、行{い}き所{どころ}がなくて、途方{とほう}にくれていた」と云{い}う方{ほう}が、適当{てきとう}である。
+= Bu yüzden "uşak yağmur-un dinme-si-ni bekli-yor-du" de-mek-ten-se "yağmur-da mahsur kal-an uşak, gid-ecek yer-i ol-ma-dığ-ı için ne yap-acağ-ı-nı bil-mi-yor-du" de-mek daha uygun-dur.
++ ふりこめる|ふりこめる|(yağmur) birini mahsur bırakmak|ふりこめられ
++ 行き所|いきどころ|gidecek yer
++ 途方にくれる|とほうにくれる|ne yapacağını bilememek|途方にくれ
++ 適当|てきとう|uygun
+29 その上{うえ}、今日{きょう}の空模様{そらもよう}も少{すくな}からず、この平安朝{へいあんちょう}の下人{げにん}の Sentimentalisme に影響{えいきょう}した。
+= Üstelik bugün-kü hava durum-u da bu Heian dönem-i uşağ-ı-nın duygusallığ-ı-nı az buz değil etkile-di.
++ 空模様|そらもよう|hava durumu
++ 少からず|すくなからず|az değil, epeyce|少からず
++ 平安朝|へいあんちょう|Heian dönemi
++ 影響|えいきょう|etki
+30 申{さる}の刻{こく}下{さが}りからふり出{だ}した雨{あめ}は、未{いまだ}に上{あが}るけしきがない。
+= Maymun saat-i-nin son-u-nda (öğleden sonra dört-ten sonra) başla-yan yağmur hâlâ din-ecek gibi değil.
++ 申の刻下り|さるのこくさがり|maymun saatinin sonu (16.00 sonrası)|申の刻下り
++ 未に|いまだに|hâlâ|未に
++ 上る|あがる|(yağmur) dinmek|上る
++ けしき|けしき|belirti, emare|けしき
+@ rasho3 羅生門 3 | 芥川龍之介 · 31–45. cümle
+31 そこで、下人{げにん}は、何{なに}を措{お}いても差当{さしあた}り明日{あす}の暮{くら}しをどうにかしようとして——云{い}わばどうにもならない事{こと}を、どうにかしようとして、とりとめもない考{かんが}えをたどりながら、さっきから朱雀大路{すざくおおじ}にふる雨{あめ}の音{おと}を、聞{き}くともなく聞{き}いていたのである。
+= Bu yüzden uşak, her şey-den önce yarın-ki geçim-i-ni bir yol-la hallet-mek için — yani hallol-a-ma-yacak bir şey-i hallet-mek için — dağınık düşünce-ler-in peşi-nden gid-erek, demin-den beri Suzaku Caddesi-ne yağ-an yağmur-un ses-i-ni dalgın dalgın dinli-yor-du.
++ 何を措いても|なにをおいても|her şeyden önce|何を措いても
++ 差当り|さしあたり|şimdilik
++ 暮し|くらし|geçim, yaşam
++ 云わば|いわば|yani, bir bakıma|云わば
++ とりとめもない|とりとめもない|dağınık, tutarsız|とりとめもない
++ 聞くともなく|きくともなく|kulak kabartmadan, dalgın dalgın|聞くともなく
+32 雨{あめ}は、羅生門{らしょうもん}をつつんで、遠{とお}くから、ざあっと云{い}う音{おと}をあつめて来{く}る。
+= Yağmur Rashōmon-u sar-ıp uzak-lar-dan şarıl şarıl ses-ler-i topla-yıp geli-yor.
++ つつむ|つつむ|sarmak, kuşatmak|つつん
+33 夕闇{ゆうやみ}は次第{しだい}に空{そら}を低{ひく}くして、見上{みあ}げると、門{もん}の屋根{やね}が、斜{ななめ}につき出{だ}した甍{いらか}の先{さき}に、重{おも}たくうす暗{ぐら}い雲{くも}を支{ささ}えている。
+= Akşam karanlığ-ı gök-ü giderek alçalt-ıyor; yukarı bak-ınca kapı-nın çatı-sı, eğri uzan-an kiremit-ler-i-nin uc-u-nda ağır, loş bulut-lar-ı taşı-yor gibi.
++ 夕闇|ゆうやみ|akşam karanlığı
++ 次第に|しだいに|giderek|次第に
++ 屋根|やね|çatı
++ 斜|ななめ|eğik, çapraz
++ 甍|いらか|çatı kiremidi
++ 支える|ささえる|taşımak, desteklemek|支え
+34 どうにもならない事{こと}を、どうにかする為{ため}には、手段{しゅだん}を選{えら}んでいる遑{いとま}はない。
+= Hallol-a-ma-yacak bir şey-i hallet-mek için yol yöntem seç-me-ye vakit yok.
++ 為|ため|için
++ 手段|しゅだん|araç, yol, yöntem
++ 遑|いとま|vakit, boş zaman
+35 選{えら}んでいれば、築土{ついじ}の下{した}か、道{みち}ばたの土{つち}の上{うえ}で、饑死{うえじに}をするばかりである。
+= Seç-er-se, ya bir duvar dib-i-nde ya da yol kenar-ı-ndaki toprak üst-ü-nde açlık-tan öl-ür, o kadar.
++ 築土|ついじ|toprak duvar
++ 饑死|うえじに|açlıktan ölme
++ ばかり|ばかり|yalnızca, (o kadar)|ばかり
+36 そうして、この門{もん}の上{うえ}へ持{も}って来{き}て、犬{いぬ}のように棄{す}てられてしまうばかりである。
+= Sonra da bu kapı-nın üst-ü-ne getir-il-ip köpek gibi atıl-ır, o kadar.
++ 棄てる|すてる|atmak, terk etmek|棄てられ
+37 選{えら}ばないとすれば——下人{げにん}の考{かんが}えは、何度{なんど}も同{おな}じ道{みち}を低徊{ていかい}した揚句{あげく}に、やっとこの局所{きょくしょ}へ逢着{ほうちゃく}した。
+= Seç-me-z-se — uşağ-ın düşünce-si defalarca aynı yol-da dolan-dık-tan sonra nihayet bu nokta-ya var-dı.
++ 低徊|ていかい|bir yerde oyalanıp dolaşma
++ 揚句|あげく|sonunda (…dan sonra)
++ 局所|きょくしょ|nokta, yer
++ 逢着|ほうちゃく|varmak, karşılaşmak
+38 しかしこの「すれば」は、何時{いつ}までたっても、結局{けっきょく}「すれば」であった。
+= Ama bu "-ırsa", ne kadar zaman geç-se de sonuç-ta "-ırsa" ol-arak kal-dı.
++ 何時|いつ|ne zaman
++ 結局|けっきょく|sonuçta
+39 下人{げにん}は、手段{しゅだん}を選{えら}ばないという事{こと}を肯定{こうてい}しながらも、この「すれば」のかたをつける為{ため}に、当然{とうぜん}、その後{のち}に来{く}る可{べ}き「盗人{ぬすびと}になるより外{ほか}に仕方{しかた}がない」と云{い}う事{こと}を、積極的{せっきょくてき}に肯定{こうてい}するだけの、勇気{ゆうき}が出{で}ずにいたのである。
+= Uşak, yol yöntem seç-me-me-yi kabul et-se de, bu "-ırsa"-yı sonuçlandır-mak için doğal ol-arak ardı-ndan gel-me-si gereken "hırsız ol-mak-tan başka çare yok" düşünce-si-ni açık-ça kabul ed-ecek cesaret-i bul-a-mı-yor-du.
++ 肯定|こうてい|onaylama, kabul
++ かたをつける|かたをつける|bir işi bitirmek, sonuçlandırmak|かたをつける
++ 当然|とうぜん|doğal olarak
++ 仕方がない|しかたがない|çaresi yok|仕方がない
++ 積極的|せっきょくてき|etkin, kararlı|積極的
++ 勇気|ゆうき|cesaret
+40 下人{げにん}は、大{おお}きな嚏{くさめ}をして、それから、大儀{たいぎ}そうに立上{たちあが}った。
+= Uşak büyük bir hapşır-dı, sonra da üşen-ir gibi ayağ-a kalk-tı.
++ 嚏|くさめ|hapşırık
++ 大儀|たいぎ|zahmetli, üşengeç
++ 立上る|たちあがる|ayağa kalkmak|立上っ
+41 夕冷{ゆうび}えのする京都{きょうと}は、もう火桶{ひおけ}が欲{ほ}しい程{ほど}の寒{さむ}さである。
+= Akşam serinliğ-i bas-an Kyōto, artık bir mangal iste-te-cek kadar soğuk.
++ 夕冷え|ゆうびえ|akşam serinliği
++ 火桶|ひおけ|ahşap mangal
++ 程|ほど|kadar
+42 風{かぜ}は門{もん}の柱{はしら}と柱{はしら}との間{あいだ}を、夕闇{ゆうやみ}と共{とも}に遠慮{えんりょ}なく、吹{ふ}きぬける。
+= Rüzgâr kapı-nın sütun-lar-ı ara-sı-ndan akşam karanlığ-ı-yla birlikte çekin-me-den es-ip geç-iyor.
++ 柱|はしら|sütun, direk
++ 共に|ともに|birlikte|共に
++ 遠慮なく|えんりょなく|çekinmeden|遠慮なく
++ 吹きぬける|ふきぬける|esip geçmek|吹きぬける
+43 丹塗{にぬり}の柱{はしら}にとまっていた蟋蟀{きりぎりす}も、もうどこかへ行{い}ってしまった。
+= Kırmızı boya-lı sütun-a kon-muş ol-an cırcır böceğ-i de artık bir yer-e git-miş-ti.
++ 丹塗|にぬり|kırmızı (zincifre) boya
++ 蟋蟀|きりぎりす|cırcır böceği (eski dilde)
+44 下人{げにん}は、頸{くび}をちぢめながら、山吹{やまぶき}の汗袗{かざみ}に重{かさ}ねた、紺{こん}の襖{あお}の肩{かた}を高{たか}くして、門{もん}のまわりを見{み}まわした。
+= Uşak boyn-u-nu büz-er-ek, sarı iç giysi-si-nin üst-ü-ne giy-diğ-i lacivert ceket-i-nin omuz-lar-ı-nı kaldır-ıp kapı-nın çevre-si-ne bak-ın-dı.
++ 頸|くび|boyun
++ ちぢめる|ちぢめる|büzmek, kısmak|ちぢめ
++ 山吹|やまぶき|sarı (kerria çiçeği rengi)
++ 汗袗|かざみ|kazami (ince iç giysi)
++ 襖|あお|ao (astarlı üst giysi)
++ 見まわす|みまわす|çevresine bakınmak|見まわし
+45 雨風{あめかぜ}の患{うれえ}のない、人目{ひとめ}にかかる惧{おそれ}のない、一晩{ひとばん}楽{らく}にねられそうな所{ところ}があれば、そこでともかくも、夜{よ}を明{あ}かそうと思{おも}ったからである。
+= Çünkü yağmur ve rüzgâr derd-i ol-ma-yan, göz-e görün-me korku-su ol-ma-yan, bir gece rahat-ça uyu-n-abil-ecek bir yer ol-ur-sa, her hâlükârda orada sabahla-mak iste-di.
++ 雨風|あめかぜ|yağmur ve rüzgâr
++ 患|うれえ|dert, endişe
++ 人目|ひとめ|el göz, başkalarının gözü
++ 惧|おそれ|korku, tehlike
++ ともかくも|ともかくも|her hâlükârda|ともかくも
++ 夜を明かす|よをあかす|sabahlamak|夜を明かそ
+@ rasho4 羅生門 4 | 芥川龍之介 · 46–60. cümle
+46 すると、幸{さいわい}門{もん}の上{うえ}の楼{ろう}へ上{のぼ}る、幅{はば}の広{ひろ}い、これも丹{に}を塗{ぬ}った梯子{はしご}が眼{め}についた。
+= Derken, şans-a, kapı-nın üst-ü-ndeki kule-ye çık-an, geniş, bu da kırmızı-ya boya-n-mış bir merdiven göz-ü-ne çarp-tı.
++ 幸|さいわい|şans eseri
++ 楼|ろう|kule, üst kat
++ 幅|はば|genişlik
++ 梯子|はしご|merdiven (seyyar)
++ 眼につく|めにつく|göze çarpmak|眼につい
+47 上{うえ}なら、人{ひと}がいたにしても、どうせ死人{しにん}ばかりである。
+= Yukarı-da biri ol-sa bile, nasılsa ölü-ler-den başka-sı değil-dir.
++ どうせ|どうせ|nasılsa, zaten
++ 死人|しにん|ölü
+48 下人{げにん}はそこで、腰{こし}にさげた聖柄{ひじりづか}の太刀{たち}が鞘走{さやばし}らないように気{き}をつけながら、藁草履{わらぞうり}をはいた足{あし}を、その梯子{はしご}の一番{いちばん}下{した}の段{だん}へふみかけた。
+= Uşak bunun üzerine, bel-i-ne as-tığ-ı süs-süz kabza-lı kılıc-ı-nın kın-ı-ndan kay-ma-ma-sı-na dikkat ed-erek, hasır sandalet giy-miş ayağ-ı-nı merdiven-in en alt basamağ-ı-na bas-tı.
++ 腰|こし|bel
++ 聖柄|ひじりづか|süssüz ahşap kabza
++ 太刀|たち|uzun kılıç
++ 鞘走る|さやばしる|(kılıç) kınından kaymak|鞘走ら
++ 藁草履|わらぞうり|hasır sandalet
++ ふみかける|ふみかける|ayak basmak|ふみかけ
+49 それから、何分{なんぷん}かの後{のち}である。
+= Ondan birkaç dakika sonra-ydı.
++ 後|のち|sonra
+50 羅生門{らしょうもん}の楼{ろう}の上{うえ}へ出{で}る、幅{はば}の広{ひろ}い梯子{はしご}の中段{ちゅうだん}に、一人{ひとり}の男{おとこ}が、猫{ねこ}のように身{み}をちぢめて、息{いき}を殺{ころ}しながら、上{うえ}の容子{ようす}を窺{うかが}っていた。
+= Rashōmon kule-si-ne çık-an geniş merdiven-in orta-sı-nda bir adam, kedi gibi büzül-üp nefes-i-ni tut-arak yukarı-nın durum-u-nu gözetli-yor-du.
++ 中段|ちゅうだん|orta basamak
++ 身をちぢめる|みをちぢめる|büzülmek|身をちぢめ
++ 息を殺す|いきをころす|nefesini tutmak|息を殺し
++ 容子|ようす|durum, hâl (bugün: 様子)
++ 窺う|うかがう|gizlice gözetlemek|窺っ
+51 楼{ろう}の上{うえ}からさす火{ひ}の光{ひかり}が、かすかに、その男{おとこ}の右{みぎ}の頬{ほお}をぬらしている。
+= Kule-nin üst-ü-nden vur-an ateş ışığ-ı adam-ın sağ yanağ-ı-nı belli belirsiz ıslat-ıyor (aydınlat-ıyor).
++ さす|さす|(ışık) vurmak|さす
++ かすか|かすか|belli belirsiz, hafif|かすかに
++ 頬|ほお|yanak
+52 短{みじか}い鬚{ひげ}の中{なか}に、赤{あか}く膿{うみ}を持{も}った面皰{にきび}のある頬{ほお}である。
+= Kısa sakal-lar-ın ara-sı-nda kırmızı, irin-li bir sivilce-si ol-an bir yanak.
++ 鬚|ひげ|sakal
++ 膿|うみ|irin
++ 面皰|にきび|sivilce
+53 下人{げにん}は、始{はじ}めから、この上{うえ}にいる者{もの}は、死人{しにん}ばかりだと高{たか}を括{くく}っていた。
+= Uşak baştan beri yukarı-da ol-an-lar-ın yalnızca ölü-ler ol-duğ-u-nu düşün-üp iş-i hafife al-mış-tı.
++ 高を括る|たかをくくる|hafife almak|高を括っ
+54 それが、梯子{はしご}を二三段{にさんだん}上{あが}って見{み}ると、上{うえ}では誰{だれ}か火{ひ}をとぼして、しかもその火{ひ}を其処此処{そこここ}と、動{うご}かしているらしい。
+= Oysa merdiven-den iki üç basamak çık-ınca, yukarı-da biri-nin ateş yak-tığ-ı, üstelik o ateş-i ora-ya bura-ya gezdir-diğ-i anlaşıl-ıyor-du.
++ とぼす|とぼす|(ışık) yakmak|とぼし
++ 其処此処|そこここ|orada burada
+55 これは、その濁{にご}った、黄{き}いろい光{ひかり}が、隅々{すみずみ}に蜘蛛{くも}の巣{す}をかけた天井裏{てんじょううら}に、揺{ゆ}れながら映{うつ}ったので、すぐにそれと知{し}れたのである。
+= Bu, o bulanık, sarı-mtırak ışığ-ın köşe-ler-i-nde örümcek ağ-lar-ı ol-an tavan-a titre-yerek yansı-ma-sı-ndan hemen anlaşıl-dı.
++ 濁る|にごる|bulanmak|濁っ
++ 隅々|すみずみ|her köşe
++ 蜘蛛の巣|くものす|örümcek ağı
++ 天井裏|てんじょううら|tavan arası
++ 揺れる|ゆれる|sallanmak, titremek|揺れ
++ 映る|うつる|yansımak|映っ
+56 この雨{あめ}の夜{よ}に、この羅生門{らしょうもん}の上{うえ}で、火{ひ}をともしているからは、どうせ唯{ただ}の者{もの}ではない。
+= Bu yağmur-lu gece-de Rashōmon-un üst-ü-nde ateş yak-tığ-ı-na göre, nasılsa sıradan biri değil-di.
++ ともす|ともす|(ışık) yakmak|ともし
++ 唯の|ただの|sıradan|唯の
+57 下人{げにん}は、守宮{やもり}のように足音{あしおと}をぬすんで、やっと急{きゅう}な梯子{はしご}を、一番{いちばん}上{うえ}の段{だん}まで這{は}うようにして上{のぼ}りつめた。
+= Uşak keler gibi ayak ses-i çıkar-ma-dan, dik merdiven-i en üst basamağ-a kadar sürün-ür gibi tırman-dı.
++ 守宮|やもり|ev keleri
++ 足音をぬすむ|あしおとをぬすむ|ses çıkarmadan yürümek|足音をぬすん
++ 急|きゅう|dik
++ 這う|はう|sürünmek|這う
++ 上りつめる|のぼりつめる|en üste çıkmak|上りつめ
+58 そうして体{からだ}を出来{でき}るだけ、平{たいら}にしながら、頸{くび}を出来{でき}るだけ、前{まえ}へ出{だ}して、恐{おそ}る恐{おそ}る、楼{ろう}の内{うち}を覗{のぞ}いて見{み}た。
+= Sonra vücud-u-nu olabildiğince yassı-laştır-ıp boyn-u-nu olabildiğince öne uzat-arak korka korka kule-nin iç-i-ne bak-tı.
++ 平|たいら|düz, yassı
++ 頸|くび|boyun
++ 恐る恐る|おそるおそる|korka korka
++ 覗く|のぞく|gözetlemek, içine bakmak|覗い
+59 見{み}ると、楼{ろう}の内{うち}には、噂{うわさ}に聞{き}いた通{とお}り、幾{いく}つかの屍骸{しがい}が、無造作{むぞうさ}に棄{す}ててあるが、火{ひ}の光{ひかり}の及{およ}ぶ範囲{はんい}が、思{おも}ったより狭{せま}いので、数{かず}は幾{いく}つともわからない。
+= Bak-ınca, kule-nin iç-i-nde söylenti-ler-de duy-duğ-u gibi birkaç ceset gelişigüzel atıl-mış; ama ateş ışığ-ı-nın ulaş-tığ-ı alan düşün-düğ-ün-den dar ol-duğ-u için kaç tane ol-duk-lar-ı belli değil.
++ 噂|うわさ|söylenti
++ 屍骸|しがい|ceset
++ 無造作|むぞうさ|gelişigüzel|無造作に
++ 及ぶ|およぶ|ulaşmak|及ぶ
++ 範囲|はんい|alan, kapsam
+60 唯{ただ}、おぼろげながら、知{し}れるのは、その中{なか}に裸{はだか}の屍骸{しがい}と、着物{きもの}を着{き}た屍骸{しがい}とがあると云{い}う事{こと}である。
+= Yalnızca, belli belirsiz de olsa anlaşıl-an, ara-lar-ı-nda çıplak ceset-ler ile kimono giy-miş ceset-ler ol-duğ-u-dur.
++ おぼろげ|おぼろげ|belirsiz, bulanık|おぼろげ
++ 裸|はだか|çıplak
+@ rasho5 羅生門 5 | 芥川龍之介 · 61–75. cümle
+61 勿論{もちろん}、中{なか}には女{おんな}も男{おとこ}もまじっているらしい。
+= Elbette ara-lar-ı-nda kadın da erkek de var gibi.
++ まじる|まじる|karışmak|まじっ
+62 そうして、その屍骸{しがい}は皆{みな}、それが、嘗{かつて}、生{い}きていた人間{にんげん}だと云{い}う事実{じじつ}さえ疑{うたが}われる程{ほど}、土{つち}を捏{こ}ねて造{つく}った人形{にんぎょう}のように、口{くち}を開{あ}いたり手{て}を延{の}ばしたりして、ごろごろ床{ゆか}の上{うえ}にころがっていた。
+= Ve o ceset-ler-in hepsi, bir zaman-lar yaşa-mış insan ol-duk-lar-ı bile şüpheli gel-ecek kadar, çamur-dan yoğrul-up yapıl-mış bebek-ler gibi ağız-lar-ı açık, el-ler-i uzan-mış hâlde yer-de gelişigüzel yat-ıyor-du.
++ 屍骸|しがい|ceset
++ 嘗|かつて|bir zamanlar
++ 事実|じじつ|gerçek, olgu
++ 疑う|うたがう|şüphelenmek|疑われ
++ 捏ねる|こねる|yoğurmak|捏ね
++ 人形|にんぎょう|bebek, kukla
++ 延ばす|のばす|uzatmak|延ばし
++ 床|ゆか|zemin, döşeme
++ ころがる|ころがる|yuvarlanmak, serili yatmak|ころがっ
+63 しかも、肩{かた}とか胸{むね}とかの高{たか}くなっている部分{ぶぶん}に、ぼんやりした火{ひ}の光{ひかり}をうけて、低{ひく}くなっている部分{ぶぶん}の影{かげ}を一層{いっそう}暗{くら}くしながら、永久{えいきゅう}に唖{おし}の如{ごと}く黙{だま}っていた。
+= Üstelik omuz, göğüs gibi yüksek kısım-lar-ı-na loş ateş ışığ-ı-nı al-ıp, alçak kısım-lar-ın gölge-si-ni daha da koyulaştır-arak, sonsuza dek dilsiz gibi sus-uyor-lar-dı.
++ 部分|ぶぶん|kısım
++ 影|かげ|gölge
++ 一層|いっそう|daha da
++ 永久|えいきゅう|sonsuza dek
++ 唖|おし|dilsiz
++ 如く|ごとく|gibi|如く
++ 黙る|だまる|susmak|黙っ
+64 下人{げにん}は、それらの屍骸{しがい}の腐爛{ふらん}した臭気{しゅうき}に思{おも}わず、鼻{はな}を掩{おお}った。
+= Uşak o ceset-ler-in çürü-müş koku-su yüzün-den elinde olmadan burn-u-nu kapat-tı.
++ 腐爛|ふらん|çürüme
++ 臭気|しゅうき|kötü koku
++ 思わず|おもわず|elinde olmadan
++ 掩う|おおう|örtmek, kapatmak|掩っ
+65 しかし、その手{て}は、次{つぎ}の瞬間{しゅんかん}には、もう鼻{はな}を掩{おお}う事{こと}を忘{わす}れていた。
+= Ama o el, bir sonraki an-da burn-u kapat-ma-yı çoktan unut-muş-tu.
++ 瞬間|しゅんかん|an
+66 或{あ}る強{つよ}い感情{かんじょう}が、殆{ほとんど}悉{ことごとく}この男{おとこ}の嗅覚{きゅうかく}を奪{うば}ってしまったからである。
+= Çünkü güçlü bir duygu, bu adam-ın koku alma duyu-su-nu neredeyse tamamen elinden al-mış-tı.
++ 或る|ある|bir (belirsiz)
++ 感情|かんじょう|duygu
++ 殆|ほとんど|neredeyse
++ 悉|ことごとく|tamamen
++ 嗅覚|きゅうかく|koku alma duyusu
++ 奪う|うばう|elinden almak|奪っ
+67 下人{げにん}の眼{め}は、その時{とき}、はじめて、その屍骸{しがい}の中{なか}に蹲{うずくま}っている人間{にんげん}を見{み}た。
+= Uşağ-ın göz-ler-i o an ilk kez ceset-ler-in ara-sı-nda çömel-miş bir insan gör-dü.
++ 蹲る|うずくまる|çömelmek|蹲っ
+68 檜皮色{ひわだいろ}の着物{きもの}を着{き}た、背{せ}の低{ひく}い、痩{や}せた、白髪頭{しらがあたま}の、猿{さる}のような老婆{ろうば}である。
+= Koyu kızıl kahve bir kimono giy-miş, kısa boy-lu, zayıf, ak saç-lı, maymun-a benze-yen bir yaşlı kadın-dı.
++ 檜皮色|ひわだいろ|koyu kızıl kahve
++ 痩せる|やせる|zayıflamak|痩せ
++ 白髪頭|しらがあたま|ak saçlı baş
++ 猿|さる|maymun
++ 老婆|ろうば|yaşlı kadın
+69 その老婆{ろうば}は、右{みぎ}の手{て}に火{ひ}をともした松{まつ}の木片{きぎれ}を持{も}って、その屍骸{しがい}の一{ひと}つの顔{かお}を覗{のぞ}きこむように眺{なが}めていた。
+= O yaşlı kadın sağ el-i-nde yak-ıl-mış bir çam parça-sı tut-arak ceset-ler-den bir-i-nin yüz-ü-ne eğil-ip bak-ar gibi seyred-iyor-du.
++ 松|まつ|çam
++ 木片|きぎれ|tahta parçası
++ 覗きこむ|のぞきこむ|eğilip içine bakmak|覗きこむ
+70 髪{かみ}の毛{け}の長{なが}い所{ところ}を見{み}ると、多分{たぶん}女{おんな}の屍骸{しがい}であろう。
+= Saç-lar-ı-nın uzun-luğ-u-na bak-ıl-ırsa, muhtemelen bir kadın ceset-i-ydi.
++ 髪の毛|かみのけ|saç
++ 多分|たぶん|muhtemelen
+71 下人{げにん}は、六分{ろくぶ}の恐怖{きょうふ}と四分{しぶ}の好奇心{こうきしん}とに動{うご}かされて、暫時{ざんじ}は呼吸{いき}をするのさえ忘{わす}れていた。
+= Uşak, onda altı korku ve onda dört merak-la sarsıl-ıp bir süre nefes al-ma-yı bile unut-muş-tu.
++ 六分|ろくぶ|onda altı (%60)
++ 恐怖|きょうふ|korku
++ 好奇心|こうきしん|merak
++ 暫時|ざんじ|bir süre
++ 呼吸|いき|nefes (burada いき okunur)
+72 旧記{きゅうき}の記者{きしゃ}の語{ご}を借{か}りれば、「頭身{とうしん}の毛{け}も太{ふと}る」ように感{かん}じたのである。
+= Eski kayıt-lar-ın yazar-ı-nın söz-ü-nü ödünç al-ır-sa-k, "baş-ı-ndaki ve vücud-u-ndaki tüy-ler bile kalınlaş-tı" gibi hisset-ti (tüy-ler-i diken diken ol-du).
++ 旧記|きゅうき|eski kayıtlar, kronik
++ 記者|きしゃ|yazıcı, kaydeden
++ 語|ご|söz
++ 借りる|かりる|ödünç almak|借りれ
++ 頭身の毛も太る|とうしんのけもふとる|tüyleri diken diken olmak|頭身の毛も太る
+73 すると、老婆{ろうば}は、松{まつ}の木片{きぎれ}を、床板{ゆかいた}の間{あいだ}に挿{さ}して、それから、今{いま}まで眺{なが}めていた屍骸{しがい}の首{くび}に両手{りょうて}をかけると、丁度{ちょうど}、猿{さる}の親{おや}が猿{さる}の子{こ}の虱{しらみ}をとるように、その長{なが}い髪{かみ}の毛{け}を一本{いっぽん}ずつ抜{ぬ}きはじめた。
+= Derken yaşlı kadın çam parça-sı-nı döşeme tahta-lar-ı-nın ara-sı-na sapla-dı, sonra demin-den beri bak-tığ-ı ceset-in baş-ı-na iki el-i-ni koy-up, tıpkı anne maymun-un yavru-su-nun bit-ler-i-ni ayıkla-ma-sı gibi, o uzun saç-lar-ı tek tek yol-ma-ya başla-dı.
++ 床板|ゆかいた|döşeme tahtası
++ 挿す|さす|saplamak, sokmak|挿し
++ 丁度|ちょうど|tıpkı
++ 虱|しらみ|bit
++ 抜く|ぬく|yolmak, çekip çıkarmak|抜き
+74 髪{かみ}は手{て}に従{したが}って抜{ぬ}けるらしい。
+= Saç-lar el-i-ni izle-yerek kolay-ca çık-ıyor gibi-ydi.
++ 従う|したがう|izlemek, uymak|従っ
++ 抜ける|ぬける|çıkmak, dökülmek|抜ける
+75 その髪{かみ}の毛{け}が、一本{いっぽん}ずつ抜{ぬ}けるのに従{したが}って、下人{げにん}の心{こころ}からは、恐怖{きょうふ}が少{すこ}しずつ消{き}えて行{い}った。
+= O saç-lar tek tek çık-tık-ça, uşağ-ın kalb-i-nden korku azar azar silin-ip git-ti.
++ 消える|きえる|kaybolmak|消え
+@ rasho6 羅生門 6 | 芥川龍之介 · 76–90. cümle
+76 そうして、それと同時{どうじ}に、この老婆{ろうば}に対{たい}するはげしい憎悪{ぞうお}が、少{すこ}しずつ動{うご}いて来{き}た。
+= Ve bununla aynı anda, bu yaşlı kadın-a karşı şiddetli bir nefret azar azar kıpırda-ma-ya başla-dı.
++ 同時に|どうじに|aynı anda|同時に
++ 対する|たいする|-e karşı|対する
++ はげしい|はげしい|şiddetli|はげしい
++ 憎悪|ぞうお|nefret
+77 ——いや、この老婆{ろうば}に対{たい}すると云{い}っては、語弊{ごへい}があるかも知{し}れない。
+= — Hayır, "bu yaşlı kadın-a karşı" de-mek yanlış anlaşıl-abilir.
++ 語弊|ごへい|yanlış anlaşılabilecek ifade
+78 寧{むしろ}、あらゆる悪{あく}に対{たい}する反感{はんかん}が、一分{いっぷん}毎{ごと}に強{つよ}さを増{ま}して来{き}たのである。
+= Daha doğru-su, her türlü kötülüğ-e karşı tepki dakika-lar geç-tik-çe güçlen-iyor-du.
++ 寧|むしろ|daha doğrusu, aksine
++ あらゆる|あらゆる|her türlü|あらゆる
++ 悪|あく|kötülük
++ 反感|はんかん|tepki, antipati
++ 毎に|ごとに|her … de|毎に
++ 増す|ます|artmak|増し
+79 この時{とき}、誰{だれ}かがこの下人{げにん}に、さっき門{もん}の下{した}でこの男{おとこ}が考{かんが}えていた、饑死{うえじに}をするか盗人{ぬすびと}になるかと云{い}う問題{もんだい}を、改{あらた}めて持出{もちだ}したら、恐{おそ}らく下人{げにん}は、何{なん}の未練{みれん}もなく、饑死{うえじに}を選{えら}んだ事{こと}であろう。
+= Bu an-da biri bu uşağ-a, demin kapı-nın alt-ı-nda düşün-düğ-ü "açlık-tan öl-mek mi, hırsız ol-mak mı" soru-su-nu yeniden sor-sa-ydı, uşak büyük ihtimal-le hiç tereddüt et-me-den açlık-tan ölüm-ü seç-er-di.
++ 改めて|あらためて|yeniden|改めて
++ 持出す|もちだす|ortaya atmak|持出し
++ 恐らく|おそらく|büyük ihtimalle|恐らく
++ 未練|みれん|tereddüt, bağlılık
++ 饑死|うえじに|açlıktan ölme
+80 それほど、この男{おとこ}の悪{あく}を憎{にく}む心{こころ}は、老婆{ろうば}の床{ゆか}に挿{さ}した松{まつ}の木片{きぎれ}のように、勢{いきおい}よく燃{も}え上{あが}り出{だ}していたのである。
+= Bu adam-ın kötülüğ-e duy-duğ-u nefret o kadar, yaşlı kadın-ın döşeme-ye sapla-dığ-ı çam parça-sı gibi gür-ce alevlen-me-ye başla-mış-tı.
++ 憎む|にくむ|nefret etmek|憎む
++ 勢よく|いきおいよく|gürce, hızla|勢よく
++ 燃え上る|もえあがる|alevlenmek|燃え上り
+81 下人{げにん}には、勿論{もちろん}、何故{なぜ}老婆{ろうば}が死人{しにん}の髪{かみ}の毛{け}を抜{ぬ}くかわからなかった。
+= Uşak elbette yaşlı kadın-ın ölü-ler-in saç-ı-nı neden yol-duğ-u-nu anla-ya-mı-yor-du.
++ 何故|なぜ|neden
++ 抜く|ぬく|yolmak, çekip çıkarmak|抜く
+82 従{したが}って、合理的{ごうりてき}には、それを善悪{ぜんあく}の何{いず}れに片{かた}づけてよいか知{し}らなかった。
+= Dolayısıyla, mantık-la bakıl-ır-sa, bu-nu iyi-ye mi kötü-ye mi koy-acağ-ı-nı bil-mi-yor-du.
++ 従って|したがって|dolayısıyla|従って
++ 合理的|ごうりてき|mantıklı, akılcı|合理的
++ 善悪|ぜんあく|iyi ve kötü
++ 何れ|いずれ|hangisi
++ 片づける|かたづける|bir yere koymak, sınıflandırmak|片づけ
+83 しかし下人{げにん}にとっては、この雨{あめ}の夜{よ}に、この羅生門{らしょうもん}の上{うえ}で、死人{しにん}の髪{かみ}の毛{け}を抜{ぬ}くと云{い}う事{こと}が、それだけで既{すで}に許{ゆる}す可{べか}らざる悪{あく}であった。
+= Ama uşak için, bu yağmur-lu gece-de bu Rashōmon-un üst-ü-nde ölü-ler-in saç-ı-nı yol-mak, tek başı-na bile affedil-e-mez bir kötülük-tü.
++ 既に|すでに|çoktan, zaten|既に
++ 許す|ゆるす|affetmek|許す
++ 可らざる|べからざる|-ilemez, olmamalı|可らざる
+84 勿論{もちろん}、下人{げにん}は、さっきまで、自分{じぶん}が、盗人{ぬすびと}になる気{き}でいた事{こと}なぞは、とうに忘{わす}れているのである。
+= Elbette uşak, demin-e kadar kendi-si-nin hırsız ol-ma-ya niyet-li ol-duğ-u-nu çoktan unut-muş-tu.
++ 気でいる|きでいる|niyetinde olmak|気でい
++ なぞ|なぞ|gibi (など)|なぞ
++ とうに|とうに|çoktan|とうに
+85 そこで、下人{げにん}は、両足{りょうあし}に力{ちから}を入{い}れて、いきなり、梯子{はしご}から上{うえ}へ飛{と}び上{あが}った。
+= Bunun üzerine uşak iki bacağ-ı-na güç ver-ip birden merdiven-den yukarı sıçra-dı.
++ 両足|りょうあし|iki bacak
++ いきなり|いきなり|birdenbire
++ 飛び上る|とびあがる|sıçramak|飛び上っ
+86 そうして聖柄{ひじりづか}の太刀{たち}に手{て}をかけながら、大股{おおまた}に老婆{ろうば}の前{まえ}へ歩{あゆ}みよった。
+= Sonra süs-süz kabza-lı kılıc-ı-na el-i-ni at-arak büyük adım-lar-la yaşlı kadın-ın önü-ne yürü-dü.
++ 聖柄|ひじりづか|süssüz ahşap kabza
++ 太刀|たち|uzun kılıç
++ 大股|おおまた|büyük adım
++ 歩みよる|あゆみよる|yaklaşmak, yürüyüp gelmek|歩みよっ
+87 老婆{ろうば}が驚{おどろ}いたのは云{い}うまでもない。
+= Yaşlı kadın-ın şaşır-dığ-ı-nı söyle-me-ye gerek yok.
++ 云うまでもない|いうまでもない|söylemeye gerek yok|云うまでもない
+88 老婆{ろうば}は、一目{ひとめ}下人{げにん}を見{み}ると、まるで弩{いしゆみ}にでも弾{はじ}かれたように、飛{と}び上{あが}った。
+= Yaşlı kadın uşağ-ı bir bak-ış-ta gör-ünce, sanki mancınık-tan fırlatıl-mış gibi sıçra-dı.
++ 一目|ひとめ|bir bakışta
++ 弩|いしゆみ|tatar yayı, mancınık
++ 弾く|はじく|fırlatmak, sektirmek|弾か
+89 「おのれ、どこへ行{い}く」
+= "Seni alçak, nere-ye gid-iyor-sun!"
++ おのれ|おのれ|seni alçak (hakaret)|おのれ
+90 下人{げにん}は、老婆{ろうば}が屍骸{しがい}につまずきながら、慌{あわ}てふためいて逃{に}げようとする行手{ゆくて}を塞{ふさ}いで、こう罵{ののし}った。
+= Uşak, yaşlı kadın-ın ceset-ler-e takıl-arak panik-le kaç-ma-ya çalış-tığ-ı yol-u kes-ip böyle bağır-dı.
++ 屍骸|しがい|ceset
++ つまずく|つまずく|takılmak, sürçmek|つまずき
++ 慌てふためく|あわてふためく|paniğe kapılmak|慌てふためい
++ 行手|ゆくて|gidilecek yön, önü
++ 塞ぐ|ふさぐ|kapamak|塞い
++ 罵る|ののしる|bağırıp çağırmak, sövmek|罵っ
+@ rasho7 羅生門 7 | 芥川龍之介 · 91–105. cümle
+91 老婆{ろうば}は、それでも下人{げにん}をつきのけて行{い}こうとする。
+= Yaşlı kadın yine de uşağ-ı it-ip geç-me-ye çalış-ıyor.
++ 老婆|ろうば|yaşlı kadın
++ つきのける|つきのける|itip kenara atmak|つきのけ
+92 下人{げにん}は又{また}、それを行{い}かすまいとして、押{お}しもどす。
+= Uşak da onu bırak-ma-mak için geri it-iyor.
++ 行かすまい|いかすまい|gitmesine izin vermemek|行かすまい
++ 押しもどす|おしもどす|geri itmek|押しもどす
+93 二人{ふたり}は屍骸{しがい}の中{なか}で、暫{しばらく}、無言{むごん}のまま、つかみ合{あ}った。
+= İki-si ceset-ler-in ara-sı-nda bir süre hiç konuş-ma-dan boğuş-tu.
++ 屍骸|しがい|ceset
++ 暫|しばらく|bir süre
++ 無言|むごん|sessiz, söz söylemeden
++ つかみ合う|つかみあう|boğuşmak|つかみ合っ
+94 しかし勝敗{しょうはい}は、はじめから、わかっている。
+= Ama sonuç baştan belli.
++ 勝敗|しょうはい|galibiyet ya da yenilgi, sonuç
+95 下人{げにん}はとうとう、老婆{ろうば}の腕{うで}をつかんで、無理{むり}にそこへ扭{ね}じ倒{たお}した。
+= Uşak sonunda yaşlı kadın-ın kol-u-nu yakala-yıp zorla ora-ya bük-üp yık-tı.
++ 腕|うで|kol
++ 無理に|むりに|zorla|無理に
++ 扭じ倒す|ねじたおす|bükerek yere yıkmak|扭じ倒し
+96 丁度{ちょうど}、鶏{とり}の脚{あし}のような、骨{ほね}と皮{かわ}ばかりの腕{うで}である。
+= Tıpkı tavuk ayağ-ı gibi, deri bir kemik bir kol-du.
++ 丁度|ちょうど|tıpkı
++ 鶏|とり|tavuk
++ 脚|あし|bacak, ayak
++ 骨と皮|ほねとかわ|deri bir kemik
+97 「何{なに}をしていた。云{い}え。云{い}わぬと、これだぞよ」
+= "Ne yap-ıyor-du-n? Söyle! Söyle-mez-se-n, işte bu-nu gör-ür-sün!"
++ 云え|いえ|söyle! (emir)|云え
++ 云わぬ|いわぬ|söylemezsen (eski olumsuz)|云わぬ
+98 下人{げにん}は、老婆{ろうば}をつき放{はな}すと、いきなり、太刀{たち}の鞘{さや}を払{はら}って、白{しろ}い鋼{はがね}の色{いろ}を、その眼{め}の前{まえ}へつきつけた。
+= Uşak yaşlı kadın-ı it-ip bırak-ınca birden kılıc-ı-nı kın-ı-ndan çek-ip beyaz çelik-in renk-i-ni onun göz-ler-i-nin önü-ne dayadı.
++ つき放す|つきはなす|itip bırakmak|つき放す
++ 鞘を払う|さやをはらう|kılıcı kınından çekmek|鞘を払っ
++ 鋼|はがね|çelik
++ つきつける|つきつける|dayamak, göstermek|つきつけ
+99 けれども、老婆{ろうば}は黙{だま}っている。
+= Ama yaşlı kadın sus-uyor.
++ 黙る|だまる|susmak|黙っ
+100 両手{りょうて}をわなわなふるわせて、肩{かた}で息{いき}を切{き}りながら、眼{め}を、眼球{がんきゅう}が眶{まぶた}の外{そと}へ出{で}そうになる程{ほど}、見開{みひら}いて、唖{おし}のように執拗{しゅうね}く黙{だま}っている。
+= İki el-i-ni tir tir titret-ip omuz-lar-ı-yla soluk soluğ-a, göz-ler-i-ni göz küre-ler-i yuva-lar-ı-ndan fırla-yacak kadar aç-ıp, dilsiz gibi inat-la sus-uyor.
++ わなわな|わなわな|tir tir|わなわな
++ ふるわせる|ふるわせる|titretmek|ふるわせ
++ 息を切る|いきをきる|soluk soluğa kalmak|息を切り
++ 眼球|がんきゅう|göz küresi
++ 眶|まぶた|göz kapağı
++ 見開く|みひらく|gözlerini kocaman açmak|見開い
++ 唖|おし|dilsiz
++ 執拗く|しゅうねく|inatla|執拗く
+101 これを見{み}ると、下人{げにん}は始{はじ}めて明白{めいはく}に、この老婆{ろうば}の生死{せいし}が、全然{ぜんぜん}、自分{じぶん}の意志{いし}に支配{しはい}されていると云{い}う事{こと}を意識{いしき}した。
+= Bu-nu gör-ünce uşak ilk kez açık-ça, bu yaşlı kadın-ın ölüm-ü kalım-ı-nın tamamen kendi irade-si-ne bağlı ol-duğ-u-nun farkı-na var-dı.
++ 明白|めいはく|açık, belirgin|明白に
++ 生死|せいし|ölüm kalım
++ 全然|ぜんぜん|tamamen (eski kullanım)
++ 意志|いし|irade
++ 支配|しはい|hâkimiyet
++ 意識|いしき|bilinç, farkına varma
+102 そうしてこの意識{いしき}は、今{いま}までけわしく燃{も}えていた憎悪{ぞうお}の心{こころ}を、何時{いつ}の間{ま}にか冷{さ}ましてしまった。
+= Ve bu farkındalık, o ana dek sert-çe yan-an nefret-i fark-ı-na var-ıl-ma-dan soğut-up söndür-dü.
++ けわしい|けわしい|sert, haşin|けわしく
++ 憎悪|ぞうお|nefret
++ 何時の間にか|いつのまにか|farkına varmadan|何時の間にか
++ 冷ます|さます|soğutmak|冷まし
+103 後{あと}に残{のこ}ったのは、唯{ただ}、或{ある}仕事{しごと}をして、それが円満{えんまん}に成就{じょうじゅ}した時{とき}の、安{やす}らかな得意{とくい}と満足{まんぞく}とがあるばかりである。
+= Geri-de kal-an, yalnızca bir iş-i yap-ıp o iş-i başarı-yla tamamla-dığ-ı zaman-ki huzur-lu gurur ve memnuniyet-ti.
++ 円満|えんまん|sorunsuz, eksiksiz|円満に
++ 成就|じょうじゅ|gerçekleşme, başarma
++ 安らか|やすらか|huzurlu|安らかな
++ 得意|とくい|gurur, övünç
++ 満足|まんぞく|memnuniyet
+104 そこで、下人{げにん}は、老婆{ろうば}を、見下{みおろ}しながら、少{すこ}し声{こえ}を柔{やわら}げてこう云{い}った。
+= Bunun üzerine uşak yaşlı kadın-a yukarı-dan bak-arak ses-i-ni biraz yumuşat-ıp şöyle de-di.
++ 見下す|みおろす|yukarıdan bakmak|見下し
++ 柔げる|やわらげる|yumuşatmak|柔げ
+105 「己{おれ}は検非違使{けびいし}の庁{ちょう}の役人{やくにん}などではない。」
+= "Ben kolluk dairesi-nin memur-u falan değil-im."
++ 己|おれ|ben (kaba)
++ 検非違使|けびいし|kebiishi (Heian döneminde kolluk görevlisi)
++ 庁|ちょう|daire, makam
++ 役人|やくにん|memur
+@ rasho8 羅生門 8 | 芥川龍之介 · 106–120. cümle
+106 「今{いま}し方{がた}この門{もん}の下{した}を通{とお}りかかった旅{たび}の者{もの}だ。」
+= "Az önce bu kapı-nın alt-ı-ndan geç-en bir yolcu-yum."
++ 今し方|いましがた|az önce
++ 通りかかる|とおりかかる|tesadüfen geçmek|通りかかっ
++ 旅の者|たびのもの|yolcu
+107 「だからお前{まえ}に縄{なわ}をかけて、どうしようと云{い}うような事{こと}はない。」
+= "Bu yüzden seni ip-le bağla-yıp bir şey yap-acak değil-im."
++ 縄をかける|なわをかける|iple bağlamak, tutuklamak|縄をかけ
+108 「唯{ただ}、今時分{いまじぶん}、この門{もん}の上{うえ}で、何{なに}をしていたのだか、それを己{おれ}に話{はな}しさえすればいいのだ」
+= "Yalnızca bu saat-te bu kapı-nın üst-ü-nde ne yap-ıyor-du-n, bu-nu bana anlat-sa-n yeter."
++ 今時分|いまじぶん|bu saatte
++ 己|おれ|ben (kaba)
++ さえすればいい|さえすればいい|…sa yeter|さえすればいい
+109 すると、老婆{ろうば}は、見開{みひら}いていた眼{め}を、一層{いっそう}大{おお}きくして、じっとその下人{げにん}の顔{かお}を見守{みまも}った。
+= Derken yaşlı kadın aç-ık ol-an göz-ler-i-ni daha da büyüt-üp uşağ-ın yüz-ü-ne dikkat-le bak-tı.
++ 見開く|みひらく|gözlerini kocaman açmak|見開い
++ 一層|いっそう|daha da
++ 見守る|みまもる|dikkatle bakmak|見守っ
+110 眶{まぶた}の赤{あか}くなった、肉食鳥{にくしょくちょう}のような、鋭{するど}い眼{め}で見{み}たのである。
+= Göz kapak-lar-ı kızar-mış, yırtıcı kuş-a benze-yen keskin göz-ler-le bak-tı.
++ 眶|まぶた|göz kapağı
++ 肉食鳥|にくしょくちょう|yırtıcı kuş
++ 鋭い|するどい|keskin
+111 それから、皺{しわ}で、殆{ほとんど}、鼻{はな}と一{ひと}つになった唇{くちびる}を、何{なに}か物{もの}でも噛{か}んでいるように、動{うご}かした。
+= Sonra kırışıklık-lar yüzün-den neredeyse burn-u-yla bir-leş-miş dudak-lar-ı-nı, bir şey çiğni-yor-muş gibi oynat-tı.
++ 皺|しわ|kırışıklık
++ 殆|ほとんど|neredeyse
++ 唇|くちびる|dudak
++ 噛む|かむ|çiğnemek, ısırmak|噛ん
+112 細{ほそ}い喉{のど}で、尖{とが}った喉仏{のどぼとけ}の動{うご}いているのが見{み}える。
+= İnce boğaz-ı-nda sivri gırtlak çıkıntı-sı-nın oyna-dığ-ı görün-üyor.
++ 喉|のど|boğaz
++ 尖る|とがる|sivrilmek|尖っ
++ 喉仏|のどぼとけ|gırtlak çıkıntısı (Âdem elması)
+113 その時{とき}、その喉{のど}から、鴉{からす}の啼{な}くような声{こえ}が、喘{あえ}ぎ喘{あえ}ぎ、下人{げにん}の耳{みみ}へ伝{つた}わって来{き}た。
+= O an, o boğaz-dan karga bağır-ış-ı-na benze-yen bir ses, kesik kesik soluk-lar-la uşağ-ın kulağ-ı-na ulaş-tı.
++ 鴉|からす|karga
++ 啼く|なく|(kuş) ötmek, bağırmak|啼く
++ 喘ぐ|あえぐ|soluk soluğa kalmak|喘ぎ
++ 伝わる|つたわる|ulaşmak, iletilmek|伝わっ
+114 「この髪{かみ}を抜{ぬ}いてな、この髪{かみ}を抜{ぬ}いてな、鬘{かずら}にしようと思{おも}うたのじゃ」
+= "Bu saç-ı yol-up, bu saç-ı yol-up peruk yap-ayım de-di-m."
++ 鬘|かずら|peruk, takma saç
++ 思うた|おもうた|düşündüm (eski: 思った)|思うた
+115 下人{げにん}は、老婆{ろうば}の答{こたえ}が存外{ぞんがい}、平凡{へいぼん}なのに失望{しつぼう}した。
+= Uşak yaşlı kadın-ın cevab-ı-nın beklenmedik derece-de sıradan ol-ma-sı-yla hayal kırıklığ-ı-na uğra-dı.
++ 答|こたえ|cevap
++ 存外|ぞんがい|beklenenden, umulmadık ölçüde
++ 平凡|へいぼん|sıradan
++ 失望|しつぼう|hayal kırıklığı
+116 そうして失望{しつぼう}すると同時{どうじ}に、又{また}前{まえ}の憎悪{ぞうお}が、冷{ひややか}な侮蔑{ぶべつ}と一{いっ}しょに、心{こころ}の中{なか}へはいって来{き}た。
+= Ve hayal kırıklığ-ı-yla aynı anda, eski nefret yine soğuk bir küçümseme-yle birlikte kalb-i-ne gir-di.
++ 同時に|どうじに|aynı anda|同時に
++ 憎悪|ぞうお|nefret
++ 冷か|ひややか|soğuk, ilgisiz|冷な
++ 侮蔑|ぶべつ|küçümseme, aşağılama
+117 すると、その気色{けしき}が、先方{せんぽう}へも通{つう}じたのであろう。
+= Derken bu hâl karşı taraf-a da yansı-mış ol-malı.
++ 気色|けしき|hâl, tavır
++ 先方|せんぽう|karşı taraf
++ 通じる|つうじる|anlaşılmak, ulaşmak|通じ
+118 老婆{ろうば}は、片手{かたて}に、まだ屍骸{しがい}の頭{あたま}から奪{と}った長{なが}い抜{ぬ}け毛{げ}を持{も}ったなり、蟇{ひき}のつぶやくような声{こえ}で、口{くち}ごもりながら、こんな事{こと}を云{い}った。
+= Yaşlı kadın bir el-i-nde ceset-in baş-ı-ndan kopar-dığ-ı uzun saç-lar-ı hâlâ tut-arak, kurbağa-nın mırıldan-ış-ı-na benze-yen bir ses-le geveleye geveleye şun-lar-ı söyle-di.
++ 片手|かたて|tek el
++ 奪る|とる|kapmak, koparıp almak|奪っ
++ 抜け毛|ぬけげ|dökülen (yolunan) saç
++ なり|なり|…duruşla, …hâlinde|なり
++ 蟇|ひき|kara kurbağası
++ 口ごもる|くちごもる|gevelemek|口ごもり
+119 「成程{なるほど}な、死人{しびと}の髪{かみ}の毛{け}を抜{ぬ}くと云{い}う事{こと}は、何{なん}ぼう悪{わる}い事{こと}かも知{し}れぬ。」
+= "Doğru, ölü-ler-in saç-ı-nı yol-mak ne kadar kötü bir şey ol-abilir."
++ 成程|なるほど|doğru, gerçekten
++ 死人|しびと|ölü (eski okunuş)
++ 何ぼう|なんぼう|ne kadar (eski)|何ぼう
++ 知れぬ|しれぬ|bilinmez (…abilir)|知れぬ
+120 「じゃが、ここにいる死人{しびと}どもは、皆{みな}、その位{くらい}な事{こと}を、されてもいい人間{にんげん}ばかりだぞよ。」
+= "Ama bura-daki ölü-ler-in hepsi bu kadar-ı-nı hak ed-en insan-lar-dır."
++ じゃが|じゃが|ama (ağız)|じゃが
++ ども|ども|-ler (küçümseyici çoğul)|ども
++ 位|くらい|kadar
+@ rasho9 羅生門 9 | 芥川龍之介 · 121–135. cümle
+121 「現在{げんざい}、わしが今{いま}、髪{かみ}を抜{ぬ}いた女{おんな}などはな、蛇{へび}を四寸{しすん}ばかりずつに切{き}って干{ほ}したのを、干魚{ほしうお}だと云{い}うて、太刀帯{たてわき}の陣{じん}へ売{う}りに往{い}んだわ。」
+= "Mesela demin saç-ı-nı yol-duğ-um bu kadın, yılan-lar-ı dört sun-luk parça-lar-a kes-ip kurut-ur, kuru balık di-ye muhafız-lar-ın karargâh-ı-na sat-ma-ya gid-er-di."
++ 現在|げんざい|işte, tam (burada: gözümüzün önündeki)
++ わし|わし|ben (yaşlı ağzı)|わし
++ 蛇|へび|yılan
++ 四寸|しすん|dört sun (≈12 cm)
++ 干す|ほす|kurutmak|干し
++ 干魚|ほしうお|kuru balık
++ 太刀帯|たてわき|saray muhafızı
++ 陣|じん|karargâh, nöbet yeri
++ 往ぬ|いぬ|gitmek (eski)|往ん
+122 「疫病{えやみ}にかかって死{し}ななんだら、今{いま}でも売{う}りに往{い}んでいた事{こと}であろ。」
+= "Salgın hastalığ-a yakalan-ıp öl-me-se-ydi, şimdi de sat-ma-ya gid-iyor ol-ur-du."
++ 疫病|えやみ|salgın hastalık (eski okunuş)
++ 死ななんだら|しななんだら|ölmeseydi (eski)|死ななんだら
+123 「それもよ、この女{おんな}の売{う}る干魚{ほしうお}は、味{あじ}がよいと云{い}うて、太刀帯{たてわき}どもが、欠{か}かさず菜料{さいりょう}に買{か}っていたそうな。」
+= "Üstelik bu kadın-ın sat-tığ-ı kuru balık lezzetli di-ye muhafız-lar hiç aksat-ma-dan katık için al-ır-lar-mış."
++ 欠かさず|かかさず|aksatmadan, mutlaka|欠かさず
++ 菜料|さいりょう|katık, yemek malzemesi
+124 「わしは、この女{おんな}のした事{こと}が悪{わる}いとは思{おも}うていぬ。」
+= "Ben bu kadın-ın yap-tığ-ı-nın kötü ol-duğ-u-nu düşün-müyor-um."
++ 思うていぬ|おもうていぬ|düşünmüyorum (eski)|思うていぬ
+125 「せねば、饑死{うえじに}をするのじゃて、仕方{しかた}がなくした事{こと}であろ。」
+= "Yap-ma-sa açlık-tan öl-ecek-ti; çare-siz-lik-ten yap-tı."
++ せねば|せねば|yapmazsa (eski)|せねば
++ 饑死|うえじに|açlıktan ölme
++ 仕方がない|しかたがない|çaresi yok|仕方がなく
+126 「されば、今又{いままた}、わしのしていた事{こと}も悪{わる}い事{こと}とは思{おも}わぬぞよ。」
+= "Öyleyse şimdi benim yap-tığ-ım da kötü bir şey değil di-ye düşün-üyor-um."
++ されば|されば|öyleyse|されば
++ 今又|いままた|şimdi de|今又
+127 「これとてもやはりせねば、饑死{うえじに}をするじゃて、仕方{しかた}がなくする事{こと}じゃわいの。」
+= "Bu da yap-ma-sa-m açlık-tan öl-eceğ-im için çare-siz-lik-ten yap-tığ-ım bir şey işte."
++ とても|とても|bile, de (…とても)|とても
++ じゃわいの|じゃわいの|işte, ya (yaşlı ağzı)|じゃわいの
+128 「じゃて、その仕方{しかた}がない事{こと}を、よく知{し}っていたこの女{おんな}は、大方{おおかた}わしのする事{こと}も大目{おおめ}に見{み}てくれるであろ」
+= "Bu yüzden bu çare-siz-liğ-i iyi bil-en bu kadın, büyük ihtimal-le benim yap-tık-lar-ım-ı da hoş gör-ür."
++ じゃて|じゃて|bu yüzden (ağız)|じゃて
++ 大方|おおかた|büyük ihtimalle
++ 大目に見る|おおめにみる|hoş görmek|大目に見
+129 老婆{ろうば}は、大体{だいたい}こんな意味{いみ}の事{こと}を云{い}った。
+= Yaşlı kadın aşağı yukarı bu anlam-da şey-ler söyle-di.
++ 大体|だいたい|aşağı yukarı
+130 下人{げにん}は、太刀{たち}を鞘{さや}におさめて、その太刀{たち}の柄{つか}を左{ひだり}の手{て}でおさえながら、冷然{れいぜん}として、この話{はなし}を聞{き}いていた。
+= Uşak kılıc-ı-nı kın-ı-na sok-up kılıc-ın kabza-sı-nı sol el-i-yle tut-arak bu konuşma-yı soğukkanlı-lık-la dinli-yor-du.
++ 鞘|さや|kın
++ おさめる|おさめる|yerine koymak, sokmak|おさめ
++ 柄|つか|kabza
++ 冷然|れいぜん|soğukkanlı, ilgisiz
+131 勿論{もちろん}、右{みぎ}の手{て}では、赤{あか}く頬{ほお}に膿{うみ}を持{も}った大{おお}きな面皰{にきび}を気{き}にしながら、聞{き}いているのである。
+= Elbette sağ el-i-yle de yanağ-ı-nda kızarık, irin-li büyük sivilce-yi kurcala-yarak dinli-yor-du.
++ 膿|うみ|irin
++ 面皰|にきび|sivilce
++ 気にする|きにする|kafaya takmak, kurcalamak|気にし
+132 しかし、これを聞{き}いている中{うち}に、下人{げにん}の心{こころ}には、或{ある}勇気{ゆうき}が生{う}まれて来{き}た。
+= Ama bu-nu dinle-r-ken uşağ-ın kalb-i-nde bir cesaret doğ-du.
++ 中に|うちに|…rken|中に
++ 勇気|ゆうき|cesaret
+133 それは、さっき門{もん}の下{した}で、この男{おとこ}には欠{か}けていた勇気{ゆうき}である。
+= Bu, demin kapı-nın alt-ı-nda bu adam-da eksik ol-an cesaret-ti.
++ 欠ける|かける|eksik olmak|欠け
+134 そうして、又{また}さっきこの門{もん}の上{うえ}へ上{あが}って、この老婆{ろうば}を捕{とら}えた時{とき}の勇気{ゆうき}とは、全然{ぜんぜん}、反対{はんたい}な方向{ほうこう}に動{うご}こうとする勇気{ゆうき}である。
+= Ve demin bu kapı-nın üst-ü-ne çık-ıp bu yaşlı kadın-ı yakala-dığ-ı an-daki cesaret-in tam ters yön-ü-ne git-mek iste-yen bir cesaret-ti.
++ 捕える|とらえる|yakalamak|捕え
++ 全然|ぜんぜん|tamamen (eski kullanım)
++ 反対|はんたい|ters, karşıt
++ 方向|ほうこう|yön
+135 下人{げにん}は、饑死{うえじに}をするか盗人{ぬすびと}になるかに、迷{まよ}わなかったばかりではない。
+= Uşak, açlık-tan öl-mek ile hırsız ol-mak ara-sı-nda tereddüt et-me-mek-le kal-ma-dı.
++ 迷う|まよう|tereddüt etmek|迷わ
++ 盗人|ぬすびと|hırsız
+@ rasho10 羅生門 10 | 芥川龍之介 · 136–150. cümle
+136 その時{とき}の、この男{おとこ}の心{こころ}もちから云{い}えば、饑死{うえじに}などと云{い}う事{こと}は、殆{ほとんど}、考{かんが}える事{こと}さえ出来{でき}ない程{ほど}、意識{いしき}の外{そと}に追{お}い出{だ}されていた。
+= O an-ki ruh hâl-i-ne bak-ıl-ır-sa, açlık-tan öl-mek gibi bir şey neredeyse düşün-ül-e-mey-ecek kadar bilinc-i-nin dış-ı-na itil-miş-ti.
++ 心もち|こころもち|ruh hâli|心もち
++ 饑死|うえじに|açlıktan ölme
++ 殆|ほとんど|neredeyse
++ 意識|いしき|bilinç
++ 追い出す|おいだす|dışarı atmak|追い出さ
+137 「きっと、そうか」
+= "Kesin öyle mi?"
++ きっと|きっと|kesinlikle|きっと
+138 老婆{ろうば}の話{はなし}が完{おわ}ると、下人{げにん}は嘲{あざけ}るような声{こえ}で念{ねん}を押{お}した。
+= Yaşlı kadın-ın söz-ü bit-ince uşak alay ed-er gibi bir ses-le üstüne bas-a bas-a sor-du.
++ 完る|おわる|bitmek|完る
++ 嘲る|あざける|alay etmek|嘲る
++ 念を押す|ねんをおす|üstüne basarak sormak, teyit etmek|念を押し
+139 そうして、一足{ひとあし}前{まえ}へ出{で}ると、不意{ふい}に右{みぎ}の手{て}を面皰{にきび}から離{はな}して、老婆{ろうば}の襟上{えりがみ}をつかみながら、噛{か}みつくようにこう云{い}った。
+= Sonra bir adım öne çık-ıp aniden sağ el-i-ni sivilce-si-nden çek-ti, yaşlı kadın-ın yaka-sı-nı yakala-yıp ısır-ır gibi şöyle de-di.
++ 一足|ひとあし|bir adım
++ 不意に|ふいに|aniden|不意に
++ 離す|はなす|ayırmak, çekmek|離し
++ 襟上|えりがみ|ense yakası
++ 噛みつく|かみつく|ısırmak, saldırmak|噛みつく
+140 「では、己{おれ}が引剥{ひはぎ}をしようと恨{うら}むまいな。」
+= "Öyleyse ben de seni soy-ar-sam bana kin tut-ma-yacak-sın, değil mi?"
++ 己|おれ|ben (kaba)
++ 引剥|ひはぎ|soygun (üstünü soyma)
++ 恨む|うらむ|kin tutmak|恨む
++ まい|まい|-meyecek, -mez herhalde|まい
+141 「己{おれ}もそうしなければ、饑死{うえじに}をする体{からだ}なのだ」
+= "Ben de bunu yap-ma-z-sa-m açlık-tan öl-ecek biri-yim."
++ 体|からだ|beden; (burada) durumda olan kişi
+142 下人{げにん}は、すばやく、老婆{ろうば}の着物{きもの}を剥{は}ぎとった。
+= Uşak hızla yaşlı kadın-ın kimono-su-nu soy-up al-dı.
++ すばやい|すばやい|çevik, hızlı|すばやく
++ 剥ぎとる|はぎとる|soyup almak|剥ぎとっ
+143 それから、足{あし}にしがみつこうとする老婆{ろうば}を、手荒{てあら}く屍骸{しがい}の上{うえ}へ蹴倒{けたお}した。
+= Sonra ayağ-ı-na sarıl-ma-ya çalış-an yaşlı kadın-ı kaba-ca ceset-ler-in üst-ü-ne tekmele-yip devir-di.
++ しがみつく|しがみつく|sımsıkı sarılmak|しがみつこ
++ 手荒く|てあらく|kabaca, sertçe|手荒く
++ 屍骸|しがい|ceset
++ 蹴倒す|けたおす|tekmeleyip devirmek|蹴倒し
+144 梯子{はしご}の口{くち}までは、僅{わずか}に五歩{ごほ}を数{かぞ}えるばかりである。
+= Merdiven ağz-ı-na kadar yalnızca beş adım var.
++ 梯子|はしご|merdiven (seyyar)
++ 僅に|わずかに|yalnızca, ancak|僅に
++ 歩|ほ|adım
++ 数える|かぞえる|saymak|数える
+145 下人{げにん}は、剥{は}ぎとった檜皮色{ひわだいろ}の着物{きもの}をわきにかかえて、またたく間{ま}に急{きゅう}な梯子{はしご}を夜{よる}の底{そこ}へかけ下{お}りた。
+= Uşak soy-up al-dığ-ı koyu kızıl kahve kimono-yu koltuğ-u-nun alt-ı-na sıkıştır-ıp, göz aç-ıp kapa-yıncaya kadar dik merdiven-den gece-nin dib-i-ne koş-arak in-di.
++ 檜皮色|ひわだいろ|koyu kızıl kahve
++ かかえる|かかえる|koltuğunun altına almak|かかえ
++ またたく間|またたくま|göz açıp kapayıncaya kadar|またたく間
++ 底|そこ|dip
++ かけ下りる|かけおりる|koşarak inmek|かけ下り
+146 暫{しばらく}、死{し}んだように倒{たお}れていた老婆{ろうば}が、屍骸{しがい}の中{なか}から、その裸{はだか}の体{からだ}を起{おこ}したのは、それから間{ま}もなくの事{こと}である。
+= Bir süre ölü gibi yığıl-ıp kal-an yaşlı kadın-ın ceset-ler-in ara-sı-ndan çıplak vücud-u-nu doğrult-ma-sı, bun-dan kısa süre sonra-ydı.
++ 暫|しばらく|bir süre
++ 倒れる|たおれる|yere yığılmak|倒れ
++ 裸|はだか|çıplak
++ 起す|おこす|doğrultmak, kaldırmak|起し
++ 間もなく|まもなく|kısa süre sonra|間もなく
+147 老婆{ろうば}は、つぶやくような、うめくような声{こえ}を立{た}てながら、まだ燃{も}えている火{ひ}の光{ひかり}をたよりに、梯子{はしご}の口{くち}まで、這{は}って行{い}った。
+= Yaşlı kadın mırıldan-ır gibi, inle-r gibi ses-ler çıkar-arak, hâlâ yan-an ateş-in ışığ-ı-na güven-ip merdiven ağz-ı-na kadar sürün-dü.
++ つぶやく|つぶやく|mırıldanmak|つぶやく
++ うめく|うめく|inlemek|うめく
++ たより|たより|dayanak, güvenilecek şey|たより
++ 這う|はう|sürünmek|這っ
+148 そうして、そこから、短{みじか}い白髪{しらが}を倒{さかさま}にして、門{もん}の下{した}を覗{のぞ}きこんだ。
+= Sonra ora-dan kısa ak saç-lar-ı-nı aşağı sarkıt-arak kapı-nın alt-ı-na eğil-ip bak-tı.
++ 白髪|しらが|ak saç
++ 倒|さかさま|baş aşağı, ters
++ 覗きこむ|のぞきこむ|eğilip içine bakmak|覗きこん
+149 外{そと}には、唯{ただ}、黒洞々{こくとうとう}たる夜{よる}があるばかりである。
+= Dışarı-da yalnızca zifiri karanlık bir gece var-dı.
++ 唯|ただ|yalnızca, sadece
++ 黒洞々たる|こくとうとうたる|zifiri karanlık|黒洞々たる
+150 下人{げにん}の行方{ゆくえ}は、誰{だれ}も知{し}らない。
+= Uşağ-ın nere-ye git-tiğ-i-ni kimse bil-mi-yor.
++ 下人|げにん|uşak, hizmetkâr (alt tabakadan)
++ 行方|ゆくえ|gidilen yer, akıbet
