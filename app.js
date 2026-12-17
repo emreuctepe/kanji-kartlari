@@ -1124,10 +1124,23 @@
   function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
   // bir oturumda en fazla ROUND_MAX kart; oturum bitince ana ekrana dönülür
   var ROUND_MAX = 20;
+  // Karıştır kapalıyken sıra: cümle cümle tur. Her cümleden (kartın ilk geçtiği cümle) sırayla bir kelime alınır;
+  // bütün cümleler bitince başa dönülüp her cümlenin sıradaki kelimesi alınır. Böylece aynı cümle art arda gelmez.
+  function bySentenceTurns(cards) {
+    var groups = [], at = new Map();
+    cards.forEach(function (c) {
+      var k = c.deck.id + '#' + (c.occ && c.occ.length ? c.occ[0][0] : 'w' + c.i);
+      var g = at.get(k);
+      if (!g) { g = []; at.set(k, g); groups.push(g); }
+      g.push(c);
+    });
+    var out = [];
+    for (var t = 0; out.length < cards.length; t++) groups.forEach(function (g) { if (t < g.length) out.push(g[t]); });
+    return out;
+  }
   function startRound(d, cards, fk) {
     if (!cards.length) return;
-    var q = cards.slice();
-    if (prefs.shuffle) shuffle(q);
+    var q = prefs.shuffle ? shuffle(cards.slice()) : bySentenceTurns(cards);
     go({ name: 'study', deck: d, queue: q.slice(0, ROUND_MAX), pos: 0, flipped: false, shownAt: Date.now(), hist: [], g: 0, r: 0, font: takeFont(), fk: !!fk });
   }
   function endRound(v, early, lastW) {
