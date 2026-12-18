@@ -417,8 +417,18 @@
   function flushNow() { localSave(); }
 
   function initStore() {
-    var all = lsGet('kk.sessions', {}), seed = window.SEED_SESSIONS || {};
-    Object.keys(seed).forEach(function (id) { if (!all[id] || all[id].e.length < seed[id].e.length) all[id] = seed[id]; });
+    var all = lsGet('kk.sessions', {});
+    // data/progress.js (eski hesaptan taşınan ilerleme) artık her açılışta eklenmez: siteyi ilk kez açan sıfırdan başlar.
+    // Bu tarayıcıda zaten çalışılmışsa (kayıt varsa) taşınan oturumlar bir kez kalıcı olarak buraya yazılır, ilerleme kaybolmaz.
+    if (!localStorage.getItem('kk.seeded')) {
+      var seed = window.SEED_SESSIONS || {};
+      var used = Object.keys(all).length || lsGet('kk.ping', []).length || lsGet('kk.rounds', []).length;
+      if (used) {
+        Object.keys(seed).forEach(function (id) { if (!all[id] || all[id].e.length < seed[id].e.length) all[id] = seed[id]; });
+        lsSet('kk.sessions', all);
+      }
+      lsSet('kk.seeded', used ? 1 : 0);
+    }
     Object.keys(all).forEach(function (id) { if (id !== cur.id) sessions.set(id, all[id]); });
     store.ready = true; recompute(); render();
   }
@@ -748,7 +758,7 @@
     var tdone = tl.filter(function (k) { return tc[k] >= TASK_TURS; }).length;
     var t0 = new Date(now - DAY_SHIFT); t0.setHours(0, 0, 0, 0);
     var tleft = Math.round((TRIP - t0) / 86400000);
-    var mini = (tleft >= 0 ? '🇯🇵 ' + tleft + ' gün · ' : '') + 'görevler ' + tdone + ' / ' + tl.length + (tdone === tl.length ? ' ✓' : '');
+    var mini = (tleft >= 0 ? 'son ' + tleft + ' gün · ' : '') + 'görevler ' + tdone + ' / ' + tl.length + (tdone === tl.length ? ' ✓' : '');
     var h = '<div class="streak' + (prefs.smin ? ' min' : '') + '"><div class="streak-top">' +
       '<span class="streak-n' + (streak ? '' : ' off') + '">🔥 <b class="tnum">' + streak + '</b> gün</span>' +
       '<span class="streak-today tnum">Bugün <b>' + min + '</b> / ' + prefs.goal + ' dk' + (today.ms >= goal ? ' ✓' : '') + '</span>' +
@@ -857,7 +867,7 @@
         '<span class="trip-emo" style="left:' + pct + '%">' + emo + '</span></div><span class="tnum">%' + pct.toFixed(1) + ' · ' + n + '</span></div>';
     }
     var diff = mine - ideal;
-    return '<div class="trip"><div class="tasks-head"><b>' + (left ? 'Japonya\'ya ' + left + ' gün kaldı!' : 'Bugün Japonya!') + '</b>' +
+    return '<div class="trip"><div class="tasks-head"><b>' + (left ? 'Son ' + left + ' gün' : 'Son gün') + '</b>' +
       '<span class="muted tnum">' + (diff >= 0 ? 'tavşanın ' + diff + ' kelime önünde' : 'tavşanın ' + (-diff) + ' kelime gerisinde') + '</span></div>' +
       bar('🏃', mine, 'me') + bar('🐇', ideal, 'rab') +
       '</div>';
