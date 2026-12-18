@@ -1020,7 +1020,7 @@
       '<button class="btn" id="study-all">Hepsini çalış · ' + d.cards.length + '</button>' +
       (c.r ? '<button class="btn" id="study-red">Sadece kırmızılar · ' + c.r + '</button>' : '') +
       (d.id === 'all' ? '<button class="btn" id="study-rev"' + (seen.length ? '' : ' disabled') + ' title="Şimdiye kadar çalıştığın bütün kelimeler: yeşil, sarı ve kırmızı · karışık">' + (TRUI ? 'Tekrar' : '復習 Fukushū') + ' · ' + seen.length + '</button>' : '') + '</div>';
-    h += '<p class="sub" style="margin:-.6rem 0 1.2rem">Her oturum en fazla ' + ROUND_MAX + ' kart; bitince ana ekrana dönersin.</p>';
+    h += '<p class="sub" style="margin:-.6rem 0 1.2rem">' + ROUND_MAX + ' kart cevaplayınca oturum tamamlanır; istersen listenin sonuna kadar devam edebilirsin.</p>';
     h += '<ul class="words">';
     // Tüm kelimeler listesi: en çok ✗ alandan aşağı doğru (eşitler kendi sırasında)
     var list = d.id === 'all' ? d.cards.slice().sort(function (a, b) {
@@ -1179,7 +1179,8 @@
   }
 
   function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
-  // bir oturumda en fazla ROUND_MAX kart; oturum bitince ana ekrana dönülür
+  // Oturum hedefi ROUND_MAX kart: o kadar kart cevaplanınca oturum tamamlanmış sayılır (kk.rounds'a yazılır), ama
+  // kuyruk kesilmez; listenin sonuna kadar devam edilebilir, ✕ ile çıkınca yarıda sayılmaz.
   var ROUND_MAX = 20;
   // Karıştır kapalıyken sıra: cümle cümle tur. Her cümleden (kartın ilk geçtiği cümle) sırayla bir kelime alınır;
   // bütün cümleler bitince başa dönülüp her cümlenin sıradaki kelimesi alınır. Böylece aynı cümle art arda gelmez.
@@ -1198,16 +1199,20 @@
   function startRound(d, cards, fk) {
     if (!cards.length) return;
     var q = prefs.shuffle ? shuffle(cards.slice()) : bySentenceTurns(cards);
-    go({ name: 'study', deck: d, queue: q.slice(0, ROUND_MAX), pos: 0, flipped: false, shownAt: Date.now(), hist: [], g: 0, r: 0, font: takeFont(), fk: !!fk });
+    go({ name: 'study', deck: d, queue: q, goal: Math.min(ROUND_MAX, q.length), pos: 0, flipped: false, shownAt: Date.now(), hist: [], g: 0, r: 0, font: takeFont(), fk: !!fk });
+  }
+  function saveRound(v) {
+    if (v.done) return;
+    v.done = true;
+    var rs = lsGet('kk.rounds', []);
+    var rec = { t: Date.now(), d: v.deck.ids || [v.deck.id] };
+    if (v.fk) rec.fk = 1;
+    rs.push(rec);
+    lsSet('kk.rounds', rs.filter(function (r) { return Date.now() - r.t < 400 * 86400000; }));
   }
   function endRound(v, early, lastW) {
-    if (!early) {
-      var rs = lsGet('kk.rounds', []);
-      var rec = { t: Date.now(), d: v.deck.ids || [v.deck.id] };
-      if (v.fk) rec.fk = 1;
-      rs.push(rec);
-      lsSet('kk.rounds', rs.filter(function (r) { return Date.now() - r.t < 400 * 86400000; }));
-    }
+    if (v.done) early = false;
+    if (!early) saveRound(v);
     flushNow();
     go({ name: 'home' });
     toast((early ? 'Oturum yarıda bitti' : 'Oturum bitti') + ' · ✓ ' + v.g + ' · ✗ ' + v.r + (lastW > 1 ? ' · son kelimeye ' + lastW + ' kırmızı eklendi' : ''));
@@ -1241,10 +1246,10 @@
     var o = card.occ[0];
     var h = '<div class="study' + fontAttrs(v) + '">';
     h += '<div class="studytop"><button class="iconbtn" id="quit" aria-label="Desteye dön">✕</button>' +
-      '<span class="title">' + esc(d0.title) + '</span><span class="muted tnum">' + (v.pos + 1) + ' / ' + v.queue.length + '</span>' +
+      '<span class="title">' + esc(d0.title) + '</span><span class="muted tnum">' + (v.done ? '✓ ' + (v.pos + 1) + ' / ' + v.queue.length : (v.pos + 1) + ' / ' + v.goal) + '</span>' +
       '<span class="spacer"></span><span class="tally"><span class="g">✓ ' + v.g + '</span><span class="r">✗ ' + v.r + '</span></span>' +
       '<button class="iconbtn" id="undo"' + (v.hist.length ? '' : ' disabled') + ' title="Son cevabı geri al">↶ Geri al</button></div>';
-    h += '<div class="progress"><i style="width:' + (v.pos / v.queue.length * 100) + '%"></i></div>' + fontTag(v);
+    h += '<div class="progress' + (v.done ? ' done' : '') + '"><i style="width:' + (v.done ? (v.pos / v.queue.length * 100) : (v.pos / v.goal * 100)) + '%"></i></div>' + fontTag(v);
     h += '<div class="card' + (v.flipped ? ' revealed' : '') + '" id="card"' + (v.flipped ? '' : ' role="button" tabindex="0" aria-label="Cevabı göster"') + '>';
     var tf = prefs.tate; // 縦書き: kelime, cümle ve okunuş sağdan sola dikey sütunlarda
     h += '<div class="front">' + (tf ? '<div class="tatebox">' : '') + '<div class="bigword" lang="ja">' + esc(card.w) + '</div>';
@@ -1302,9 +1307,9 @@
   // Kartlar kelimenin ilk destesindeki kartıdır; ✓/✗ basışları normal kaydedilir (durum kelimeyle ortak)
   var REV = { id: 'rev', title: TT('共通復習'), jt: '共通復習', sents: [], cards: [] };
   function startReview() {
-    var ks = shuffle(reviewKeys()).slice(0, ROUND_MAX);
+    var ks = shuffle(reviewKeys());
     if (!ks.length) return;
-    go({ name: 'study', deck: REV, queue: ks.map(function (gk) { return CARD.get(WORDS.get(gk).decks[0] + '/' + gk); }), pos: 0, flipped: false, shownAt: Date.now(), hist: [], g: 0, r: 0, font: takeFont(), fk: false });
+    go({ name: 'study', deck: REV, queue: ks.map(function (gk) { return CARD.get(WORDS.get(gk).decks[0] + '/' + gk); }), goal: Math.min(ROUND_MAX, ks.length), pos: 0, flipped: false, shownAt: Date.now(), hist: [], g: 0, r: 0, font: takeFont(), fk: false });
   }
   // Cevap bekletme: kart her ilk gösterildiğinde "Cevabı göster" prefs.waitSec saniye boyunca kapalı (buton, karta dokunma, Boşluk/Enter)
   var revealAt = 0, revealKey = null, revealTimer = 0;
@@ -1347,8 +1352,11 @@
     if (ok) v.g++; else v.r++;
     v.pos++; v.flipped = false; v.shownAt = Date.now();
     if (v.pos >= v.queue.length) { endRound(v, false, w); return; }
+    var reached = !v.done && v.pos >= v.goal;
+    if (reached) saveRound(v);
     renderStudy(); window.scrollTo(0, 0);
-    if (w > 1) toast('Öğrendiğin kelimeyi unuttun · ' + w + ' kırmızı eklendi');
+    if (reached) toast('Oturum tamamlandı ✓ · ' + v.goal + ' kart · istersen devam et, ✕ ile çık' + (w > 1 ? ' · ' + w + ' kırmızı eklendi' : ''));
+    else if (w > 1) toast('Öğrendiğin kelimeyi unuttun · ' + w + ' kırmızı eklendi');
   }
   function undo() {
     var v = view; if (v.name !== 'study' || !v.hist.length) return;

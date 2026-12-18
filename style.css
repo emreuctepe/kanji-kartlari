@@ -178,6 +178,7 @@ h1 .jp { font-family: var(--font-kanji); font-weight: 700; letter-spacing: .02em
 .studytop .title { font-family: var(--font-kanji); font-weight: 700; }
 .progress { height: 3px; background: var(--rule); border-radius: 2px; overflow: hidden; margin-bottom: .8rem; }
 .progress i { display: block; height: 100%; background: var(--text); transition: width .2s ease; }
+.progress.done i { background: var(--good, #3a8a4a); }
 .tally { font-size: .85rem; font-variant-numeric: tabular-nums; }
 .tally .g { color: var(--good); } .tally .r { color: var(--bad); margin-left: .5rem; }
 .iconbtn { background: none; border: 1px solid transparent; border-radius: 999px; padding: .3rem .6rem; cursor: pointer; color: var(--muted); font-size: .9rem; }
