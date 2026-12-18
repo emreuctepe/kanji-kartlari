@@ -32,6 +32,50 @@
     return DECKS.filter(function (d) { return d.id === x[0]; })[0] || { id: x[0], title: x[1], p: x[2], sents: [], words: [] };
   });
   DECKS = DECKS.filter(function (d) { return !/^alan\d+$/.test(d.id); }).concat(FIELD_DECKS);
+
+  // Türkçe arayüz (ayar): klasör, deste ve ekran başlıklarındaki Japonca adlar Türkçe gösterilir. Kart içerikleri
+  // (kelime, okunuş, cümle) ve dilbilgisi kalıbı adları değişmez. Asıl ad d.jt'de kalır: JSON indir/yükle onu kullanır.
+  var TRUI = !!lsGet('kk.prefs', {}).trui;
+  var TR_EXACT = {
+    'すべての単語': 'Tüm kelimeler', 'すべての文': 'Tüm cümleler', '共通復習': 'Ortak tekrar', '復習': 'Tekrar', '歴史': 'Tarih',
+    '2年文法': '2. sınıf dilbilgisi', '日本語能力試験': 'JLPT · Japonca Yeterlilik Sınavı', '文脈の中の漢字': 'Bağlamda kanji',
+    '文学研究入門': 'Edebiyat bilimine giriş', '日本文学入門': 'Japon edebiyatına giriş', 'アーカイブ': 'Arşiv', '専門用語': 'Alan terimleri',
+    '歌': 'Şarkılar', '文法演習': 'Dilbilgisi uygulaması', '文章表現': 'Yazılı anlatım', '敬語練習': 'Keigo alıştırması',
+    'オノマトペ': 'Yansıma sözcükler', 'ことわざ': 'Atasözleri', '慣用句': 'Deyimler',
+    '蜘蛛の糸': 'Örümcek İpliği', '鼻': 'Burun', '羅生門': 'Rashōmon',
+    '奈良時代まで': 'Nara dönemine kadar', '鎌倉・室町時代': 'Kamakura ve Muromachi dönemleri', '江戸時代': 'Edo dönemi',
+    '明治時代': 'Meiji dönemi', '大正時代': 'Taishō dönemi',
+    '第9課 引用・対比 例文': '9. ünite · alıntı ve karşılaştırma · örnek cümleler',
+    '第9課 引用・対比 完成文': '9. ünite · alıntı ve karşılaştırma · tamamlama', '第9課 名詞化 1': '9. ünite · adlaştırma 1',
+    '第9課 名詞化 2': '9. ünite · adlaştırma 2', '第8課 順序・定義': '8. ünite · sıralama ve tanım',
+    '第8課 処理の流れ・分類・例示': '8. ünite · işlem akışı, sınıflandırma, örnekleme', '第9課 指示文': '9. ünite · yönerge metinleri',
+    '第9課 課題': '9. ünite · ödev', '第8課 指示文・課題': '8. ünite · yönergeler ve ödev'
+  };
+  var TR_RE = [
+    [/^第(\d+)回$/, '$1. ders'], [/^第(\d+)–(\d+)回$/, '$1–$2. dersler'],
+    [/^2年文法 総合 (\d+)$/, '2. sınıf dilbilgisi · genel tekrar $1'], [/^2年文法 (\d+)$/, '2. sınıf dilbilgisi $1'],
+    [/^文章表現 (\d)・(\d)$/, 'Yazılı anlatım $1–$2'], [/^平安時代 (\d+)$/, 'Heian dönemi $1'],
+    [/^(蜘蛛の糸|鼻|羅生門) (\d+|Sorular)$/, function (m, a, b) { return TR_EXACT[a] + ' ' + b; }]
+  ];
+  var TR_SUB = [[/芥川龍之介/g, 'Akutagawa Ryūnosuke'], [/日本文学の流れ/g, 'Japon edebiyatının akışı'], [/総合練習/g, 'Genel alıştırma'],
+    [/○×/g, 'Doğru / yanlış'], [/初級/g, 'başlangıç'], [/中級/g, 'orta'], [/上級/g, 'ileri'], [/よく使う・おもしろい/g, 'Sık kullanılan, ilginç'],
+    [/ · (一|二|三)(–(一|二|三))? · /g, function (m, a, b, c) { var k = '一二三'; return ' · ' + (k.indexOf(a) + 1) + (c ? '–' + (k.indexOf(c) + 1) : '') + '. bölüm · '; }]];
+  function TT(t) {
+    if (!TRUI || typeof t !== 'string') return t;
+    if (TR_EXACT[t]) return TR_EXACT[t];
+    for (var i = 0; i < TR_RE.length; i++) if (TR_RE[i][0].test(t)) return t.replace(TR_RE[i][0], TR_RE[i][1]);
+    return t;
+  }
+  function TS(t) { if (!TRUI || !t) return t; TR_SUB.forEach(function (x) { t = t.replace(x[0], x[1]); }); return t; }
+  function trDeck(d) {
+    if (!TRUI || d.jt) return d;
+    d.jt = d.title;
+    if (/^alan\d+$/.test(d.id) && d.p) { d.title = d.p; d.p = ''; }
+    else { d.title = TT(d.title); if (d.p) d.p = TS(d.p); }
+    return d;
+  }
+  function rawT(d) { return d ? d.jt || d.title : ''; }
+  DECKS.forEach(trDeck);
   // kilide girmeyen, her zaman açık desteler
   var FREE = ['tato', 'ono', 'kotw', 'kany'].concat(FIELD_DECKS.map(function (d) { return d.id; }));
 
@@ -62,7 +106,7 @@
   }
 
   // tüm kelimeler: her kelime bir kez, kendi (ilk) destesindeki kartıyla
-  var ALL = { id: 'all', title: 'すべての単語', sents: [], cards: [] };
+  var ALL = { id: 'all', title: TT('すべての単語'), jt: 'すべての単語', sents: [], cards: [] };
   WORDS.forEach(function (w, gk) { ALL.cards.push(CARD.get(w.decks[0] + '/' + gk)); });
 
   // ---------- Gramer uygulaması (3. sınıf): yönlendirme desteleri ----------
@@ -126,7 +170,7 @@
   // klasörler iç içe olabilir (JLPT › N5–N4 › desteler); decks = alt desteler ya da alt klasörler
   var FOLDERS = {}, PARENT = {};
   function makeFolder(id, title, kids) {
-    var f = { id: id, title: title, folder: true, decks: kids, cards: [] };
+    var f = { id: id, title: TT(title), jt: title, folder: true, decks: kids, cards: [] };
     kids.forEach(function (k) { PARENT[k.id] = f; f.cards = f.cards.concat(k.cards); });
     FOLDERS[id] = f;
     return f;
@@ -231,7 +275,7 @@
   function lsGet(k, def) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : def; } catch (e) { return def; } }
   function lsSet(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; } }
 
-  var prefs = Object.assign({ ctx: true, shuffle: true, lock: false, recent: false, rfont: false, tr: true, en: false, tate: false, fs: 1, sentSort: 'abc', goal: 60, wait: true, waitSec: 3, scrollGate: true, tapRed: true, exam: false }, lsGet('kk.prefs', {}));
+  var prefs = Object.assign({ ctx: true, shuffle: true, lock: false, recent: false, rfont: false, tr: true, en: false, tate: false, fs: 1, sentSort: 'abc', goal: 60, wait: true, waitSec: 3, scrollGate: true, tapRed: true, exam: false, trui: false }, lsGet('kk.prefs', {}));
   if (!(prefs.goal >= 60)) prefs.goal = 60;
   var WAIT_MIN = 1, WAIT_MAX = 30;
   prefs.waitSec = Math.min(WAIT_MAX, Math.max(WAIT_MIN, Math.round(+prefs.waitSec) || 3));
@@ -437,7 +481,7 @@
   function importEvents(evs) {
     var have = new Set(allEvents().map(function (ev) { return ev.t + ' ' + ev.ck.slice(ev.ck.indexOf('/') + 1); }));
     var byTitle = {};
-    DECKS.concat(VDECKS).forEach(function (d) { byTitle[d.title] = d.id; });
+    DECKS.concat(VDECKS).forEach(function (d) { byTitle[d.title] = d.id; if (d.jt) byTitle[d.jt] = d.id; });
     var add = [];
     evs.forEach(function (x) {
       var t = Date.parse(x && x.at), gk = x && x.word + '|' + x.reading;
@@ -616,7 +660,7 @@
     var loading = !store.ready;
     var h = '<div class="wrap">';
     // başlık satırı: sağda ⚙ Ayarlar ve en alta atlama; ayarlar paneli başlığın altında açılır
-    h += '<div class="hd"><h1><span class="jp">漢字の授業</span> · Kelime kartları</h1><span class="hd-act">' +
+    h += '<div class="hd"><h1>' + (TRUI ? 'Kanji dersi' : '<span class="jp">漢字の授業</span>') + ' · Kelime kartları</h1><span class="hd-act">' +
       '<button class="btn" id="settings-btn" aria-expanded="' + settingsOpen + '" aria-controls="settings" aria-label="Ayarlar">⚙<span class="btn-lbl"> Ayarlar</span></button>' +
       '<button class="btn jump" id="to-bottom" aria-label="En alta git" title="En alta git">↓</button></span></div>';
     h += '<div class="settings" id="settings"' + (settingsOpen ? '' : ' hidden') + '>' +
@@ -626,11 +670,12 @@
       '<label class="toggle" title="Her oturumda kartlardaki Japonca metin 10 yaygın yazı tipinden biriyle gösterilir"><input type="checkbox" id="opt-rfont"' + (prefs.rfont ? ' checked' : '') + '> Rastgele font</label>' +
       '<label class="toggle" title="Desteleri ve klasörlerin içini en son çalışılandan eskiye sıralar"><input type="checkbox" id="opt-recent"' + (prefs.recent ? ' checked' : '') + '> Son çalışılan üstte</label>' +
       '<label class="toggle" title="Kelime anlamları ve cümle çevirileri"><input type="checkbox" id="opt-tr"' + (prefs.tr ? ' checked' : '') + '> Türkçe çeviriler</label>' +
-      '<label class="toggle" title="Bütün kartlarda Japonca kelime, okunuş ve cümleler yukarıdan aşağı, sağdan sola yazılır (縦書き)"><input type="checkbox" id="opt-tate"' + (prefs.tate ? ' checked' : '') + '> Dikey yazı <span lang="ja">縦書き</span></label>' +
-      '<label class="toggle" title="Cümlelerin İngilizce çevirileri (şimdilik 第61–69回 desteleri)"><input type="checkbox" id="opt-en"' + (prefs.en ? ' checked' : '') + '> İngilizce çeviriler</label>' +
+      '<label class="toggle" title="Bütün kartlarda Japonca kelime, okunuş ve cümleler yukarıdan aşağı, sağdan sola yazılır' + (TRUI ? '' : ' (縦書き)') + '"><input type="checkbox" id="opt-tate"' + (prefs.tate ? ' checked' : '') + '> Dikey yazı' + (TRUI ? '' : ' <span lang="ja">縦書き</span>') + '</label>' +
+      '<label class="toggle" title="Cümlelerin İngilizce çevirileri (şimdilik ' + TT('第61–69回').replace('. dersler', '. ders') + ' desteleri)"><input type="checkbox" id="opt-en"' + (prefs.en ? ' checked' : '') + '> İngilizce çeviriler</label>' +
       '<label class="toggle" title="Kart çevrildikten sonra sayfa sonuna kadar kaydırılmadan Öğrendim/Öğrenemedim basılamaz"><input type="checkbox" id="opt-gate"' + (prefs.scrollGate ? ' checked' : '') + '> Sonuna kadar kaydırmadan cevaplama</label>' +
       '<label class="toggle" title="Kart çevrilmeden önce ön yüzdeki cümlede bilmediğin kelimeye dokun: o kelimeye bir ✗ eklenir, tekrar dokununca geri alınır"><input type="checkbox" id="opt-tapred"' + (prefs.tapRed ? ' checked' : '') + '> Cümledeki kelimeye dokununca ✗</label>' +
-      '<label class="toggle" title="第12–23回 ve 第63–74回 destelerinde yalnızca sınavda sorumlu olunan kelimelerin kartları gösterilir"><input type="checkbox" id="opt-exam"' + (prefs.exam ? ' checked' : '') + '> Sınav kelimeleri</label>' +
+      '<label class="toggle" title="' + (TRUI ? '12–23. ve 63–74. ders' : '第12–23回 ve 第63–74回') + ' destelerinde yalnızca sınavda sorumlu olunan kelimelerin kartları gösterilir"><input type="checkbox" id="opt-exam"' + (prefs.exam ? ' checked' : '') + '> Sınav kelimeleri</label>' +
+      '<label class="toggle" title="Klasör, deste ve ekran başlıkları Türkçe gösterilir; kartlardaki Japonca kelime ve cümleler değişmez"><input type="checkbox" id="opt-trui"' + (prefs.trui ? ' checked' : '') + '> Türkçe arayüz</label>' +
       '<span class="fsctl" role="group" aria-label="Cevap bekletme"><label class="toggle" title="Kart açıldıktan sonra Cevabı göster seçilen süre boyunca kapalı kalır"><input type="checkbox" id="opt-wait"' + (prefs.wait ? ' checked' : '') + '> Cevabı beklet</label>' +
       '<button class="iconbtn" id="wait-dn" aria-label="Süreyi azalt"' + (prefs.waitSec <= WAIT_MIN ? ' disabled' : '') + '>−</button>' +
       '<b class="tnum" id="wait-val">' + prefs.waitSec + ' sn</b>' +
@@ -654,12 +699,12 @@
     h += streakHTML();
     var rk = loading ? [] : reviewKeys();
     h += '<ul class="decks"><li><button class="deck" id="rev" style="border-color:var(--bad)"' + (rk.length ? '' : ' disabled') + '>' +
-      '<span class="t">共通復習</span><span class="n tnum">' + rk.length + ' kart</span>' +
+      '<span class="t">' + esc(REV.title) + '</span><span class="n tnum">' + rk.length + ' kart</span>' +
       '<span class="meta">' + (loading ? 'yükleniyor…' : 'Tüm destelerden en az ' + REV_MIN + ' kez kırmızı basılmış ve son cevabı kırmızı olan kelimeler · karışık · ✓/✗ kaydedilir, ✓ basınca listeden çıkar') + '</span></button></li></ul>';
     var lk = locks();
     h += '<ul class="decks">';
     byRecent(HOME).concat([ALL]).forEach(function (d) { h += deckItemHTML(d, lk, loading); });
-    h += '<li><button class="deck" data-deck="sents"><span class="t">すべての文</span><span class="n tnum">' + SENTS.length + ' cümle</span>' +
+    h += '<li><button class="deck" data-deck="sents"><span class="t">' + TT('すべての文') + '</span><span class="n tnum">' + SENTS.length + ' cümle</span>' +
       '<span class="meta">Ara · alfabetik ya da en çok yanlış yapılan kelimeye göre sırala · cümleye dokununca furigana ve çeviri</span></button></li>';
     h += '</ul>';
     h += '<p class="to-top-row"><button class="btn jump" id="to-top" aria-label="En üste git" title="En üste git">↑</button></p>';
@@ -684,6 +729,7 @@
     document.getElementById('opt-shuffle').addEventListener('change', function (e) { prefs.shuffle = e.target.checked; savePrefs(); });
     document.getElementById('opt-ctx').addEventListener('change', function (e) { prefs.ctx = e.target.checked; savePrefs(); });
     document.getElementById('opt-exam').addEventListener('change', function (e) { prefs.exam = e.target.checked; savePrefs(); location.reload(); });
+    document.getElementById('opt-trui').addEventListener('change', function (e) { prefs.trui = e.target.checked; savePrefs(); location.reload(); });
     document.getElementById('opt-tapred').addEventListener('change', function (e) { prefs.tapRed = e.target.checked; savePrefs(); });
     document.getElementById('opt-gate').addEventListener('change', function (e) { prefs.scrollGate = e.target.checked; savePrefs(); });
     document.getElementById('opt-wait').addEventListener('change', function (e) { prefs.wait = e.target.checked; savePrefs(); });
@@ -804,6 +850,7 @@
     'tarih': { t: '歴史', open: null },
     'fk': { t: '復習', open: 'all', fk: true }
   };
+  Object.keys(TASKS).forEach(function (k) { TASKS[k].t = TT(TASKS[k].t); });
   // getDay(): 1 Pazartesi … 5 Cuma; görev olmayan günlerde (hafta sonu) yalnızca Fukushū (Tüm kelimeler → 復習) görevi
   var WEEK_FK = ['fk'];
   var WEEK = { 1: ['gu', 'gram', 'k11'], 2: ['gram', 'k61', 'edeb'], 3: ['k11'], 4: ['jedeb'], 5: ['ya', 'tarih'] };
@@ -972,7 +1019,7 @@
       '<button class="btn primary" id="study-due"' + (due.length ? '' : ' disabled') + '>Çalış · ' + due.length + ' kart</button>' +
       '<button class="btn" id="study-all">Hepsini çalış · ' + d.cards.length + '</button>' +
       (c.r ? '<button class="btn" id="study-red">Sadece kırmızılar · ' + c.r + '</button>' : '') +
-      (d.id === 'all' ? '<button class="btn" id="study-rev"' + (seen.length ? '' : ' disabled') + ' title="Şimdiye kadar çalıştığın bütün kelimeler: yeşil, sarı ve kırmızı · karışık">復習 Fukushū · ' + seen.length + '</button>' : '') + '</div>';
+      (d.id === 'all' ? '<button class="btn" id="study-rev"' + (seen.length ? '' : ' disabled') + ' title="Şimdiye kadar çalıştığın bütün kelimeler: yeşil, sarı ve kırmızı · karışık">' + (TRUI ? 'Tekrar' : '復習 Fukushū') + ' · ' + seen.length + '</button>' : '') + '</div>';
     h += '<p class="sub" style="margin:-.6rem 0 1.2rem">Her oturum en fazla ' + ROUND_MAX + ' kart; bitince ana ekrana dönersin.</p>';
     h += '<ul class="words">';
     // Tüm kelimeler listesi: en çok ✗ alandan aşağı doğru (eşitler kendi sırasında)
@@ -1025,8 +1072,8 @@
     var v = view, red = prefs.sentSort === 'red';
     var h = '<div class="wrap">';
     h += '<button class="back" id="back">← Bölümler</button>';
-    h += '<div class="deckhead"><h1>すべての文</h1><span class="muted tnum">' + SENTS.length + ' cümle · ' + DECKS.length + ' desteden</span></div>';
-    h += '<div class="sfind"><input type="search" id="sq" value="' + esc(v.q) + '" placeholder="Ara: 漢字, かな ya da Türkçe" aria-label="Cümlelerde ara" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">' +
+    h += '<div class="deckhead"><h1>' + TT('すべての文') + '</h1><span class="muted tnum">' + SENTS.length + ' cümle · ' + DECKS.length + ' desteden</span></div>';
+    h += '<div class="sfind"><input type="search" id="sq" value="' + esc(v.q) + '" placeholder="' + (TRUI ? 'Ara: kanji, kana ya da Türkçe' : 'Ara: 漢字, かな ya da Türkçe') + '" aria-label="Cümlelerde ara" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">' +
       '<div class="seg" role="group" aria-label="Sıralama">' +
       '<button class="btn' + (red ? '' : ' on') + '" data-sort="abc" aria-pressed="' + !red + '">Alfabetik</button>' +
       '<button class="btn' + (red ? ' on' : '') + '" data-sort="red" aria-pressed="' + red + '">En çok yanlış</button></div>' +
@@ -1253,7 +1300,7 @@
     return out;
   }
   // Kartlar kelimenin ilk destesindeki kartıdır; ✓/✗ basışları normal kaydedilir (durum kelimeyle ortak)
-  var REV = { id: 'rev', title: '共通復習', sents: [], cards: [] };
+  var REV = { id: 'rev', title: TT('共通復習'), jt: '共通復習', sents: [], cards: [] };
   function startReview() {
     var ks = shuffle(reviewKeys()).slice(0, ROUND_MAX);
     if (!ks.length) return;
@@ -1342,12 +1389,12 @@
       var s = stats.get(gk);
       tot[status(gk)]++;
       words.push({
-        word: w.w, reading: w.r, meaning: w.m, decks: w.decks.map(function (id) { return deckById(id).title; }),
+        word: w.w, reading: w.r, meaning: w.m, decks: w.decks.map(function (id) { return rawT(deckById(id)); }),
         status: STATUS_TR[status(gk)],
         extraSentence: EXTRA[gk] ? 'tatoeba:' + EXTRA[gk].id : null,
         green: s ? s.g : 0, red: s ? s.r : 0,
         firstAt: s ? iso(s.firstAt) : null, lastAt: s ? iso(s.lastAt) : null,
-        byDeck: s ? Object.keys(s.byDeck).reduce(function (o, id) { var x = deckById(id); o[x ? x.title : id] = { green: s.byDeck[id].g, red: s.byDeck[id].r }; return o; }, {}) : {}
+        byDeck: s ? Object.keys(s.byDeck).reduce(function (o, id) { var x = deckById(id); o[x ? rawT(x) : id] = { green: s.byDeck[id].g, red: s.byDeck[id].r }; return o; }, {}) : {}
       });
     });
     var days = {};
@@ -1371,12 +1418,12 @@
       },
       decks: DECKS.map(function (d) {
         var c = deckCounts(d);
-        return { id: d.id, title: d.title, cards: d.cards.length, learned: c.g, partial: c.y, notLearned: c.r, new: c.n, greenPresses: c.pg, redPresses: c.pr };
+        return { id: d.id, title: rawT(d), cards: d.cards.length, learned: c.g, partial: c.y, notLearned: c.r, new: c.n, greenPresses: c.pg, redPresses: c.pr };
       }),
       words: words,
       events: evs.map(function (ev) {
         var slash = ev.ck.indexOf('/'), gk = ev.ck.slice(slash + 1), d = deckById(liveDeckId(ev.ck.slice(0, slash), gk)), bar = gk.indexOf('|');
-        var o = { at: iso(ev.t), deck: d ? d.title : ev.ck.slice(0, slash), word: gk.slice(0, bar), reading: gk.slice(bar + 1), result: ev.res ? 'green' : 'red', ms: ev.ms, extraShown: !!ev.x };
+        var o = { at: iso(ev.t), deck: d ? rawT(d) : ev.ck.slice(0, slash), word: gk.slice(0, bar), reading: gk.slice(bar + 1), result: ev.res ? 'green' : 'red', ms: ev.ms, extraShown: !!ev.x };
         if (ev.w > 1) o.weight = ev.w;
         return o;
       }),
