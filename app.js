@@ -275,7 +275,7 @@
   function lsGet(k, def) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : def; } catch (e) { return def; } }
   function lsSet(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; } }
 
-  var prefs = Object.assign({ ctx: true, shuffle: true, lock: false, recent: false, rfont: false, tr: true, en: false, tate: false, fs: 1, sentSort: 'abc', goal: 60, wait: true, waitSec: 3, scrollGate: true, tapRed: true, exam: false, trui: false }, lsGet('kk.prefs', {}));
+  var prefs = Object.assign({ ctx: true, shuffle: true, lock: false, recent: false, rfont: false, tr: true, en: false, tate: false, fs: 1, sentSort: 'abc', goal: 60, wait: true, waitSec: 3, scrollGate: true, tapRed: true, exam: false, trui: false, more: true }, lsGet('kk.prefs', {}));
   if (!(prefs.goal >= 60)) prefs.goal = 60;
   var WAIT_MIN = 1, WAIT_MAX = 30;
   prefs.waitSec = Math.min(WAIT_MAX, Math.max(WAIT_MIN, Math.round(+prefs.waitSec) || 3));
@@ -651,44 +651,112 @@
     else if (view.name === 'sents') renderSents();
     else if (view.name === 'deck') renderDeck();
     else if (view.name === 'study') renderStudy();
+    else if (view.name === 'settings') renderSettings();
   }
 
-  var settingsOpen = false;
+  // ---------- Ayarlar sayfası ----------
+  // Gruplu liste: her satırda ad, kısa açıklama ve sağda anahtar (switch). k: prefs anahtarı; on: değişince yapılacak.
+  function settingGroups() {
+    var tateJa = TRUI ? '' : ' (縦書き)';
+    return [
+      { t: 'Çalışma', rows: [
+        { k: 'shuffle', t: 'Karıştır', d: 'Kartlar rastgele sırayla gelir. Kapalıyken cümle cümle sırayla: her cümleden bir kelime.' },
+        { k: 'ctx', t: 'Ön yüzde cümle', d: 'Kartın ön yüzünde kelimenin geçtiği cümle de görünür.' },
+        { k: 'more', t: ROUND_MAX + ' karttan sonra devam et', d: ROUND_MAX + ' kart cevaplanınca oturum tamamlanmış sayılır. Açıkken listenin sonuna kadar devam edersin; kapalıyken ' + ROUND_MAX + '. kartta ana ekrana dönersin.' },
+        { k: 'wait', t: 'Cevabı beklet', d: 'Kart açıldıktan sonra “Cevabı göster” seçilen süre kadar kapalı kalır.', step: 'wait' },
+        { k: 'scrollGate', t: 'Sonuna kadar kaydırmadan cevaplama', d: 'Kart çevrilince sayfanın sonuna inmeden Öğrendim / Öğrenemedim basılamaz.' },
+        { k: 'tapRed', t: 'Cümledeki kelimeye dokununca ✗', d: 'Kart çevrilmeden önce cümlede bilmediğin kelimeye dokun: o kelimeye bir ✗ eklenir.' },
+        { k: 'lock', t: 'Kilit', d: 'Desteler sırayla açılır: bir destenin tamamı yeşil olunca sıradaki açılır.', on: function () {
+          var b = locks().blocker;
+          if (prefs.lock) toast(b ? 'Kilit açık · sıradaki deste ' + b.title + ' tamamen yeşil olunca açılır' : 'Kilit açık · bütün desteler yeşil');
+        } },
+        { k: 'exam', t: 'Sınav kelimeleri', d: (TRUI ? '12–23. ve 63–74. ders' : '第12–23回 ve 第63–74回') + ' destelerinde yalnızca sınavda sorumlu olduğun kelimeler.', reload: true }
+      ] },
+      { t: 'Görünüm', rows: [
+        { k: 'tr', t: 'Türkçe çeviriler', d: 'Kelime anlamları ve cümle çevirileri.', on: applyDisplay },
+        { k: 'en', t: 'İngilizce çeviriler', d: 'Cümlelerin İngilizce çevirileri (şimdilik ' + TT('第61–69回').replace('. dersler', '. ders') + ' desteleri).', on: applyDisplay },
+        { k: 'tate', t: 'Dikey yazı', d: 'Japonca kelime, okunuş ve cümleler yukarıdan aşağı, sağdan sola' + tateJa + '.' },
+        { k: 'rfont', t: 'Rastgele font', d: 'Her oturumda Japonca metin 10 yaygın yazı tipinden biriyle gösterilir.', on: function () {
+          if (prefs.rfont) { pickNextFont(); toast('Rastgele font açık · her deste açılışında farklı bir yazı tipi'); }
+        } },
+        { k: 'recent', t: 'Son çalışılan üstte', d: 'Desteler ve klasörlerin içi en son çalışılandan eskiye sıralanır.' },
+        { k: 'trui', t: 'Türkçe arayüz', d: 'Klasör, deste ve ekran başlıkları Türkçe. Kartlardaki Japonca değişmez.', reload: true },
+        { fs: true }
+      ] }
+    ];
+  }
+  function swHTML(r) {
+    return '<label class="srow" for="opt-' + r.k + '"><span class="stx"><b>' + r.t + '</b><small>' + r.d + '</small></span>' +
+      '<input type="checkbox" role="switch" class="sw" id="opt-' + r.k + '" data-k="' + r.k + '"' + (prefs[r.k] ? ' checked' : '') + '></label>' +
+      (r.step === 'wait' ? '<div class="srow sub-row' + (prefs.wait ? '' : ' off') + '" id="wait-row"><span class="stx"><b>Bekleme süresi</b></span><span class="stepper">' +
+        '<button class="iconbtn" id="wait-dn" aria-label="Süreyi azalt"' + (prefs.waitSec <= WAIT_MIN ? ' disabled' : '') + '>−</button>' +
+        '<b class="tnum" id="wait-val">' + prefs.waitSec + ' sn</b>' +
+        '<button class="iconbtn" id="wait-up" aria-label="Süreyi arttır"' + (prefs.waitSec >= WAIT_MAX ? ' disabled' : '') + '>+</button></span></div>' : '');
+  }
+  function fsHTML() {
+    return '<div class="srow"><span class="stx"><b>Cümle puntosu</b><small>Kartlardaki cümlelerin büyüklüğü.</small></span><span class="stepper">' +
+      '<button class="iconbtn" id="fs-dn" aria-label="Küçült"' + (prefs.fs <= FS_MIN + 1e-9 ? ' disabled' : '') + '>A−</button>' +
+      '<b class="tnum" id="fs-val">' + Math.round(prefs.fs * 100) + '%</b>' +
+      '<button class="iconbtn" id="fs-up" aria-label="Büyüt"' + (prefs.fs >= FS_MAX - 1e-9 ? ' disabled' : '') + '>A+</button></span></div>' +
+      '<div class="srow demo"><p class="fsdemo" lang="ja">' + sentenceHTML([['漢字', 'かんじ'], 'を', ['勉強', 'べんきょう'], 'する。'], 0, 0, true) + '</p>' +
+      '<button class="iconbtn" id="fs-reset"' + (prefs.fs === 1 ? ' hidden' : '') + '>Sıfırla</button></div>';
+  }
+  function renderSettings() {
+    var groups = settingGroups(), rows = {};
+    var h = '<div class="wrap setpage">';
+    h += '<button class="back" id="back">← Ana sayfa</button>';
+    h += '<div class="deckhead"><h1>Ayarlar</h1></div>';
+    groups.forEach(function (g) {
+      h += '<h2 class="sgh">' + g.t + '</h2><div class="sgroup">';
+      g.rows.forEach(function (r) { if (r.fs) h += fsHTML(); else { rows[r.k] = r; h += swHTML(r); } });
+      h += '</div>';
+    });
+    h += '<h2 class="sgh">İlerleme</h2><div class="sgroup"><div class="srow stack"><span class="stx"><b>Yedek</b>' +
+      '<small>Basışlar bu tarayıcıda saklanır. Başka cihaza taşımak için burada indir, orada yükle; aynı basışlar iki kez sayılmaz.</small></span>' +
+      '<span class="stepper"><button class="btn" id="dl">JSON indir</button><input type="file" id="ul-file" class="vh"><label class="btn" for="ul-file">JSON yükle</label></span></div></div>';
+    h += '</div>';
+    app.innerHTML = h;
+    document.getElementById('back').addEventListener('click', function () { go({ name: 'home' }); });
+    app.querySelectorAll('input.sw').forEach(function (el) {
+      el.addEventListener('change', function () {
+        var r = rows[el.dataset.k];
+        prefs[r.k] = el.checked; savePrefs();
+        if (r.k === 'wait') document.getElementById('wait-row').classList.toggle('off', !prefs.wait);
+        if (r.on) r.on();
+        if (r.reload) location.reload();
+      });
+    });
+    function setWait(x) {
+      prefs.waitSec = Math.min(WAIT_MAX, Math.max(WAIT_MIN, x)); savePrefs();
+      document.getElementById('wait-val').textContent = prefs.waitSec + ' sn';
+      document.getElementById('wait-dn').disabled = prefs.waitSec <= WAIT_MIN;
+      document.getElementById('wait-up').disabled = prefs.waitSec >= WAIT_MAX;
+    }
+    document.getElementById('wait-dn').addEventListener('click', function () { setWait(prefs.waitSec - 1); });
+    document.getElementById('wait-up').addEventListener('click', function () { setWait(prefs.waitSec + 1); });
+    function setFs(x) {
+      prefs.fs = Math.round(Math.min(FS_MAX, Math.max(FS_MIN, x)) * 10) / 10; savePrefs(); applyDisplay();
+      document.getElementById('fs-val').textContent = Math.round(prefs.fs * 100) + '%';
+      document.getElementById('fs-dn').disabled = prefs.fs <= FS_MIN + 1e-9;
+      document.getElementById('fs-up').disabled = prefs.fs >= FS_MAX - 1e-9;
+      document.getElementById('fs-reset').hidden = prefs.fs === 1;
+    }
+    document.getElementById('fs-dn').addEventListener('click', function () { setFs(prefs.fs - FS_STEP); });
+    document.getElementById('fs-up').addEventListener('click', function () { setFs(prefs.fs + FS_STEP); });
+    document.getElementById('fs-reset').addEventListener('click', function () { setFs(1); });
+    document.getElementById('dl').addEventListener('click', downloadJSON);
+    var ul = document.getElementById('ul-file');
+    ul.addEventListener('change', function () { if (ul.files[0]) importFile(ul.files[0]); ul.value = ''; });
+  }
   function renderHome() {
     var tot = { g: 0, y: 0, r: 0, n: 0 }, presses = { g: 0, r: 0 };
     WORDS.forEach(function (w, gk) { tot[status(gk)]++; var s = stats.get(gk); if (s) { presses.g += s.g; presses.r += s.r; } });
     var loading = !store.ready;
     var h = '<div class="wrap">';
-    // başlık satırı: sağda ⚙ Ayarlar ve en alta atlama; ayarlar paneli başlığın altında açılır
+    // başlık satırı: sağda ⚙ Ayarlar (ayrı sayfa açar) ve en alta atlama
     h += '<div class="hd"><h1>' + (TRUI ? 'Kanji dersi' : '<span class="jp">漢字の授業</span>') + ' · Kelime kartları</h1><span class="hd-act">' +
-      '<button class="btn" id="settings-btn" aria-expanded="' + settingsOpen + '" aria-controls="settings" aria-label="Ayarlar">⚙<span class="btn-lbl"> Ayarlar</span></button>' +
+      '<button class="btn" id="settings-btn" aria-label="Ayarlar">⚙<span class="btn-lbl"> Ayarlar</span></button>' +
       '<button class="btn jump" id="to-bottom" aria-label="En alta git" title="En alta git">↓</button></span></div>';
-    h += '<div class="settings" id="settings"' + (settingsOpen ? '' : ' hidden') + '>' +
-      '<label class="toggle"><input type="checkbox" id="opt-shuffle"' + (prefs.shuffle ? ' checked' : '') + '> Karıştır</label>' +
-      '<label class="toggle"><input type="checkbox" id="opt-ctx"' + (prefs.ctx ? ' checked' : '') + '> Ön yüzde cümle</label>' +
-      '<label class="toggle" title="Desteler sırayla açılır: bir destenin tamamı yeşil olunca sıradaki açılır"><input type="checkbox" id="opt-lock"' + (prefs.lock ? ' checked' : '') + '> Kilit</label>' +
-      '<label class="toggle" title="Her oturumda kartlardaki Japonca metin 10 yaygın yazı tipinden biriyle gösterilir"><input type="checkbox" id="opt-rfont"' + (prefs.rfont ? ' checked' : '') + '> Rastgele font</label>' +
-      '<label class="toggle" title="Desteleri ve klasörlerin içini en son çalışılandan eskiye sıralar"><input type="checkbox" id="opt-recent"' + (prefs.recent ? ' checked' : '') + '> Son çalışılan üstte</label>' +
-      '<label class="toggle" title="Kelime anlamları ve cümle çevirileri"><input type="checkbox" id="opt-tr"' + (prefs.tr ? ' checked' : '') + '> Türkçe çeviriler</label>' +
-      '<label class="toggle" title="Bütün kartlarda Japonca kelime, okunuş ve cümleler yukarıdan aşağı, sağdan sola yazılır' + (TRUI ? '' : ' (縦書き)') + '"><input type="checkbox" id="opt-tate"' + (prefs.tate ? ' checked' : '') + '> Dikey yazı' + (TRUI ? '' : ' <span lang="ja">縦書き</span>') + '</label>' +
-      '<label class="toggle" title="Cümlelerin İngilizce çevirileri (şimdilik ' + TT('第61–69回').replace('. dersler', '. ders') + ' desteleri)"><input type="checkbox" id="opt-en"' + (prefs.en ? ' checked' : '') + '> İngilizce çeviriler</label>' +
-      '<label class="toggle" title="Kart çevrildikten sonra sayfa sonuna kadar kaydırılmadan Öğrendim/Öğrenemedim basılamaz"><input type="checkbox" id="opt-gate"' + (prefs.scrollGate ? ' checked' : '') + '> Sonuna kadar kaydırmadan cevaplama</label>' +
-      '<label class="toggle" title="Kart çevrilmeden önce ön yüzdeki cümlede bilmediğin kelimeye dokun: o kelimeye bir ✗ eklenir, tekrar dokununca geri alınır"><input type="checkbox" id="opt-tapred"' + (prefs.tapRed ? ' checked' : '') + '> Cümledeki kelimeye dokununca ✗</label>' +
-      '<label class="toggle" title="' + (TRUI ? '12–23. ve 63–74. ders' : '第12–23回 ve 第63–74回') + ' destelerinde yalnızca sınavda sorumlu olunan kelimelerin kartları gösterilir"><input type="checkbox" id="opt-exam"' + (prefs.exam ? ' checked' : '') + '> Sınav kelimeleri</label>' +
-      '<label class="toggle" title="Klasör, deste ve ekran başlıkları Türkçe gösterilir; kartlardaki Japonca kelime ve cümleler değişmez"><input type="checkbox" id="opt-trui"' + (prefs.trui ? ' checked' : '') + '> Türkçe arayüz</label>' +
-      '<span class="fsctl" role="group" aria-label="Cevap bekletme"><label class="toggle" title="Kart açıldıktan sonra Cevabı göster seçilen süre boyunca kapalı kalır"><input type="checkbox" id="opt-wait"' + (prefs.wait ? ' checked' : '') + '> Cevabı beklet</label>' +
-      '<button class="iconbtn" id="wait-dn" aria-label="Süreyi azalt"' + (prefs.waitSec <= WAIT_MIN ? ' disabled' : '') + '>−</button>' +
-      '<b class="tnum" id="wait-val">' + prefs.waitSec + ' sn</b>' +
-      '<button class="iconbtn" id="wait-up" aria-label="Süreyi arttır"' + (prefs.waitSec >= WAIT_MAX ? ' disabled' : '') + '>+</button></span>' +
-      '<span class="fsctl" role="group" aria-label="Cümle puntosu"><span>Cümle puntosu</span>' +
-      '<button class="iconbtn" id="fs-dn" aria-label="Küçült"' + (prefs.fs <= FS_MIN + 1e-9 ? ' disabled' : '') + '>A−</button>' +
-      '<b class="tnum" id="fs-val">' + Math.round(prefs.fs * 100) + '%</b>' +
-      '<button class="iconbtn" id="fs-up" aria-label="Büyüt"' + (prefs.fs >= FS_MAX - 1e-9 ? ' disabled' : '') + '>A+</button>' +
-      '<button class="iconbtn" id="fs-reset"' + (prefs.fs === 1 ? ' hidden' : '') + '>Sıfırla</button></span>' +
-      '<p class="fsdemo" lang="ja">' + sentenceHTML([['漢字', 'かんじ'], 'を', ['勉強', 'べんきょう'], 'する。'], 0, 0, true) + '</p>' +
-      '<div class="setio"><span>İlerleme</span><button class="btn" id="dl">JSON indir</button>' +
-      '<input type="file" id="ul-file" class="vh"><label class="btn" for="ul-file">JSON yükle</label></div>' +
-      '</div>';
     h += '<p class="sub">' + DECKS.length + ' bölüm · ' + WORDS.size + ' kelime · cümlelerdeki kanjili kelimeler</p>';
     h += '<div class="summary">' +
       '<div class="stat g"><b>' + (loading ? '…' : tot.g) + '</b><span>Öğrendim</span></div>' +
@@ -716,57 +784,8 @@
     bindStreak();
     document.getElementById('to-bottom').addEventListener('click', function () { window.scrollTo(0, document.documentElement.scrollHeight); });
     document.getElementById('to-top').addEventListener('click', function () { window.scrollTo(0, 0); });
-    document.getElementById('settings-btn').addEventListener('click', function (e) {
-      settingsOpen = !settingsOpen;
-      e.currentTarget.setAttribute('aria-expanded', settingsOpen);
-      document.getElementById('settings').hidden = !settingsOpen;
-    });
-    document.getElementById('opt-rfont').addEventListener('change', function (e) {
-      prefs.rfont = e.target.checked; savePrefs();
-      if (prefs.rfont) { pickNextFont(); toast('Rastgele font açık · her deste açılışında farklı bir yazı tipi'); }
-    });
+    document.getElementById('settings-btn').addEventListener('click', function () { go({ name: 'settings' }); });
     if (prefs.rfont && !nextFont) pickNextFont();
-    document.getElementById('opt-shuffle').addEventListener('change', function (e) { prefs.shuffle = e.target.checked; savePrefs(); });
-    document.getElementById('opt-ctx').addEventListener('change', function (e) { prefs.ctx = e.target.checked; savePrefs(); });
-    document.getElementById('opt-exam').addEventListener('change', function (e) { prefs.exam = e.target.checked; savePrefs(); location.reload(); });
-    document.getElementById('opt-trui').addEventListener('change', function (e) { prefs.trui = e.target.checked; savePrefs(); location.reload(); });
-    document.getElementById('opt-tapred').addEventListener('change', function (e) { prefs.tapRed = e.target.checked; savePrefs(); });
-    document.getElementById('opt-gate').addEventListener('change', function (e) { prefs.scrollGate = e.target.checked; savePrefs(); });
-    document.getElementById('opt-wait').addEventListener('change', function (e) { prefs.wait = e.target.checked; savePrefs(); });
-    function setWait(x) {
-      prefs.waitSec = Math.min(WAIT_MAX, Math.max(WAIT_MIN, x)); savePrefs();
-      document.getElementById('wait-val').textContent = prefs.waitSec + ' sn';
-      document.getElementById('wait-dn').disabled = prefs.waitSec <= WAIT_MIN;
-      document.getElementById('wait-up').disabled = prefs.waitSec >= WAIT_MAX;
-    }
-    document.getElementById('wait-dn').addEventListener('click', function () { setWait(prefs.waitSec - 1); });
-    document.getElementById('wait-up').addEventListener('click', function () { setWait(prefs.waitSec + 1); });
-    document.getElementById('opt-tr').addEventListener('change', function (e) { prefs.tr = e.target.checked; savePrefs(); applyDisplay(); });
-    document.getElementById('opt-tate').addEventListener('change', function (e) { prefs.tate = e.target.checked; savePrefs(); });
-    document.getElementById('opt-en').addEventListener('change', function (e) { prefs.en = e.target.checked; savePrefs(); applyDisplay(); });
-    var setFs = function (x) {
-      prefs.fs = Math.round(Math.min(FS_MAX, Math.max(FS_MIN, x)) * 10) / 10; savePrefs(); applyDisplay();
-      document.getElementById('fs-val').textContent = Math.round(prefs.fs * 100) + '%';
-      document.getElementById('fs-dn').disabled = prefs.fs <= FS_MIN + 1e-9;
-      document.getElementById('fs-up').disabled = prefs.fs >= FS_MAX - 1e-9;
-      document.getElementById('fs-reset').hidden = prefs.fs === 1;
-    };
-    document.getElementById('fs-dn').addEventListener('click', function () { setFs(prefs.fs - FS_STEP); });
-    document.getElementById('fs-up').addEventListener('click', function () { setFs(prefs.fs + FS_STEP); });
-    document.getElementById('fs-reset').addEventListener('click', function () { setFs(1); });
-    document.getElementById('opt-lock').addEventListener('change', function (e) {
-      prefs.lock = e.target.checked; savePrefs(); render();
-      document.getElementById('opt-lock').focus({ preventScroll: true });
-      var b = locks().blocker;
-      if (prefs.lock) toast(b ? 'Kilit açık · sıradaki deste ' + b.title + ' tamamen yeşil olunca açılır' : 'Kilit açık · bütün desteler yeşil');
-    });
-    document.getElementById('opt-recent').addEventListener('change', function (e) {
-      prefs.recent = e.target.checked; savePrefs(); render();
-      document.getElementById('opt-recent').focus({ preventScroll: true });
-    });
-    document.getElementById('dl').addEventListener('click', downloadJSON);
-    var ul = document.getElementById('ul-file');
-    ul.addEventListener('change', function () { if (ul.files[0]) importFile(ul.files[0]); ul.value = ''; });
   }
   // ---------- günlük çalışma (streak) ----------
   // Kutular hedefin yüzdesine göre renklenir (kırmızı → turuncu → amber → açık yeşil → yeşil) ve süre oranında
@@ -1020,7 +1039,7 @@
       '<button class="btn" id="study-all">Hepsini çalış · ' + d.cards.length + '</button>' +
       (c.r ? '<button class="btn" id="study-red">Sadece kırmızılar · ' + c.r + '</button>' : '') +
       (d.id === 'all' ? '<button class="btn" id="study-rev"' + (seen.length ? '' : ' disabled') + ' title="Şimdiye kadar çalıştığın bütün kelimeler: yeşil, sarı ve kırmızı · karışık">' + (TRUI ? 'Tekrar' : '復習 Fukushū') + ' · ' + seen.length + '</button>' : '') + '</div>';
-    h += '<p class="sub" style="margin:-.6rem 0 1.2rem">' + ROUND_MAX + ' kart cevaplayınca oturum tamamlanır; istersen listenin sonuna kadar devam edebilirsin.</p>';
+    h += '<p class="sub" style="margin:-.6rem 0 1.2rem">' + (prefs.more ? ROUND_MAX + ' kart cevaplayınca oturum tamamlanır; istersen listenin sonuna kadar devam edebilirsin.' : 'Her oturum en fazla ' + ROUND_MAX + ' kart; bitince ana ekrana dönersin.') + '</p>';
     h += '<ul class="words">';
     // Tüm kelimeler listesi: en çok ✗ alandan aşağı doğru (eşitler kendi sırasında)
     var list = d.id === 'all' ? d.cards.slice().sort(function (a, b) {
@@ -1199,6 +1218,7 @@
   function startRound(d, cards, fk) {
     if (!cards.length) return;
     var q = prefs.shuffle ? shuffle(cards.slice()) : bySentenceTurns(cards);
+    if (!prefs.more) q = q.slice(0, ROUND_MAX);
     go({ name: 'study', deck: d, queue: q, goal: Math.min(ROUND_MAX, q.length), pos: 0, flipped: false, shownAt: Date.now(), hist: [], g: 0, r: 0, font: takeFont(), fk: !!fk });
   }
   function saveRound(v) {
@@ -1308,6 +1328,7 @@
   var REV = { id: 'rev', title: TT('共通復習'), jt: '共通復習', sents: [], cards: [] };
   function startReview() {
     var ks = shuffle(reviewKeys());
+    if (!prefs.more) ks = ks.slice(0, ROUND_MAX);
     if (!ks.length) return;
     go({ name: 'study', deck: REV, queue: ks.map(function (gk) { return CARD.get(WORDS.get(gk).decks[0] + '/' + gk); }), goal: Math.min(ROUND_MAX, ks.length), pos: 0, flipped: false, shownAt: Date.now(), hist: [], g: 0, r: 0, font: takeFont(), fk: false });
   }

@@ -61,7 +61,6 @@ h1 .jp { font-family: var(--font-kanji); font-weight: 700; letter-spacing: .02em
 .hd h1 { flex: 1; min-width: 0; }
 .hd-act { display: flex; gap: .4rem; flex-shrink: 0; }
 .jump { padding-inline: .75rem; }
-.wrap > .settings { margin: .7rem 0 .2rem; }
 .to-top-row { display: flex; justify-content: flex-end; margin: .8rem 0 0; }
 
 /* summary */
@@ -83,19 +82,11 @@ h1 .jp { font-family: var(--font-kanji); font-weight: 700; letter-spacing: .02em
 .toggle { display: inline-flex; align-items: center; gap: .4rem; font-size: .9rem; color: var(--muted); cursor: pointer; }
 .toggle input { accent-color: var(--ruby); width: 1rem; height: 1rem; }
 .spacer { flex: 1; }
-.settings { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: .6rem 1.1rem; align-items: center; padding: .8rem .9rem; background: var(--surface); border: 1px solid var(--rule); border-radius: 10px; }
-.settings[hidden] { display: none; }
-.fsctl { display: inline-flex; align-items: center; gap: .4rem; font-size: .9rem; color: var(--muted); }
-.fsctl b { min-width: 3.2em; text-align: center; color: var(--text); font-weight: 600; }
-.fsdemo { flex-basis: 100%; margin: 0; font-size: calc(1.1rem * var(--sent-scale, 1)); line-height: 2.2; }
+.fsdemo { flex: 1; margin: 0; font-size: calc(1.1rem * var(--sent-scale, 1)); line-height: 2.2; }
 .no-tr .tr, .no-tr .meaning { display: none; }
 .no-en .en { display: none; }
 .sent .en { grid-column: 1 / -1; display: block; }
 .en { color: var(--muted); font-size: .9rem; line-height: 1.6; font-style: italic; margin: .15rem 0 0; }
-.setio { flex-basis: 100%; display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; padding-top: .7rem; border-top: 1px solid var(--rule); font-size: .9rem; color: var(--muted); }
-.setio span { margin-right: .3rem; }
-.settings .fonts { flex-basis: 100%; margin: 0; font-size: .78rem; color: var(--muted); line-height: 1.5; }
-#settings-btn[aria-expanded="true"] { border-color: var(--muted); }
 /* rastgele font: oturumun Japonca metni (kelime, okunuş, cümleler) seçilen yazı tipiyle */
 .study.rf [lang="ja"] { font-family: var(--font-study); font-synthesis: none; }
 .fontname { display: block; margin: -.4rem 0 .4rem; font-size: .75rem; color: var(--muted); text-align: right; }
@@ -344,3 +335,31 @@ ruby { ruby-position: over; } rt { font-size: .55em; color: var(--ruby); letter-
 .ctx .tw { font: inherit; color: inherit; background: none; border: 0; padding: 0; margin: 0; cursor: pointer;
   text-decoration: underline dotted; text-underline-offset: .25em; -webkit-tap-highlight-color: transparent; }
 .ctx .tw.on { color: var(--bad); text-decoration: underline solid; font-weight: 700; }
+
+/* Ayarlar sayfası: gruplu liste, her satırda ad + açıklama + anahtar */
+.setpage .deckhead { margin-bottom: .4rem; }
+.sgh { font-size: .78rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin: 1.4rem .2rem .45rem; }
+.sgroup { background: var(--surface); border: 1px solid var(--rule); border-radius: 14px; overflow: hidden; }
+.srow { display: flex; align-items: center; gap: 1rem; padding: .8rem 1rem; border-top: 1px solid var(--rule); min-height: 3.2rem; }
+.srow:first-child { border-top: 0; }
+label.srow { cursor: pointer; -webkit-tap-highlight-color: transparent; }
+label.srow:active { background: var(--rule); }
+.stx { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: .15rem; }
+.stx b { font-weight: 600; font-size: .98rem; }
+.stx small { color: var(--muted); font-size: .82rem; line-height: 1.45; }
+.srow.sub-row { padding-left: 1.8rem; min-height: 2.8rem; }
+.srow.sub-row.off { opacity: .45; }
+.srow.demo { padding-top: .3rem; border-top: 0; min-height: 0; }
+.stepper { display: flex; align-items: center; gap: .35rem; flex-shrink: 0; flex-wrap: wrap; justify-content: flex-end; }
+.stepper b { min-width: 3.2em; text-align: center; font-weight: 600; }
+.stepper .iconbtn { border-color: var(--rule); min-width: 2.4rem; }
+.sw { -webkit-appearance: none; appearance: none; flex-shrink: 0; position: relative; width: 3.1rem; height: 1.85rem; margin: 0;
+  border-radius: 999px; background: var(--rule); cursor: pointer; transition: background .18s ease; }
+.sw::after { content: ""; position: absolute; top: .2rem; left: .2rem; width: 1.45rem; height: 1.45rem; border-radius: 50%;
+  background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.3); transition: transform .18s ease; }
+.sw:checked { background: var(--good); }
+.sw:checked::after { transform: translateX(1.25rem); }
+.sw:focus-visible { outline: 2px solid var(--ruby); outline-offset: 2px; }
+.srow.stack { flex-wrap: wrap; }
+.srow.stack .stx { flex-basis: 100%; }
+.srow.stack .stepper { justify-content: flex-start; }
