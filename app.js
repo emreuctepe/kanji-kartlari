@@ -526,6 +526,15 @@
       var nd = importDecks(data && data.userDecks);
       if (!data || (!Array.isArray(data.events) && !nd)) throw new Error('events yok');
       var n = Array.isArray(data.events) ? importEvents(data.events) : 0;
+      if (data.favorites && typeof data.favorites === 'object') {
+        Object.keys(data.favorites).forEach(function (gk) {
+          var x = data.favorites[gk]; if (!x || !x.t) return;
+          var y = FAVS[gk];
+          if (!y) FAVS[gk] = { t: x.t, note: x.note || '' };
+          else if (x.note && x.note !== y.note) y.note = y.note ? y.note + (y.note.indexOf(x.note) < 0 ? '\n' + x.note : '') : x.note;
+        });
+        saveFavs();
+      }
       if (Array.isArray(data.rounds)) {
         var rs = lsGet('kk.rounds', []), have = new Set(rs.map(function (r) { return r.t + ' ' + r.d.join(','); }));
         data.rounds.forEach(function (r) { if (r && r.t && Array.isArray(r.d) && !have.has(r.t + ' ' + r.d.join(','))) { rs.push(r); have.add(r.t + ' ' + r.d.join(',')); } });
@@ -652,6 +661,7 @@
     else if (view.name === 'deck') renderDeck();
     else if (view.name === 'study') renderStudy();
     else if (view.name === 'read') renderRead();
+    else if (view.name === 'favs') renderFavs();
   }
 
   var settingsOpen = false;
@@ -706,6 +716,7 @@
       '<span class="meta">' + (loading ? 'yükleniyor…' : 'Tüm destelerden en az ' + REV_MIN + ' kez kırmızı basılmış ve son cevabı kırmızı olan kelimeler · karışık · ✓/✗ kaydedilir, ✓ basınca listeden çıkar') + '</span></button></li></ul>';
     var lk = locks();
     h += '<ul class="decks">';
+    h += deckItemHTML(favCards() && FAV, lk, loading);
     byRecent(HOME).concat([ALL]).forEach(function (d) { h += deckItemHTML(d, lk, loading); });
     h += '<li><button class="deck" data-deck="sents"><span class="t">' + TT('すべての文') + '</span><span class="n tnum">' + SENTS.length + ' cümle</span>' +
       '<span class="meta">Ara · alfabetik ya da en çok yanlış yapılan kelimeye göre sırala · cümleye dokununca furigana ve çeviri</span></button></li>';
@@ -886,6 +897,66 @@
     });
     return count;
   }
+  // ---------- beğendiklerim ----------
+  // Kartta ☆ ile beğenilen kelimeler kk.favs'ta: { "kelime|okunuş": { t: eklenme anı, note: "not" } }.
+  // Beğendiklerim sayfasında liste, kelime başına not ve Çalış; JSON indir/yükle ile birlikte taşınır.
+  var FAVS = lsGet('kk.favs', {});
+  var FAV = { id: 'fav', title: '★ Beğendiklerim', sents: [], cards: [] };
+  function favCards() {
+    FAV.cards = Object.keys(FAVS).filter(function (gk) { return WORDS.has(gk); })
+      .sort(function (a, b) { return FAVS[b].t - FAVS[a].t; })
+      .map(function (gk) { return CARD.get(WORDS.get(gk).decks[0] + '/' + gk); });
+    return FAV.cards;
+  }
+  favCards();
+  function saveFavs() { lsSet('kk.favs', FAVS); favCards(); }
+  function toggleFav(gk) {
+    if (FAVS[gk]) {
+      if (FAVS[gk].note && !confirm('Bu kelimenin notu da silinecek. Beğendiklerimden çıkarılsın mı?')) return false;
+      delete FAVS[gk];
+    } else FAVS[gk] = { t: Date.now(), note: '' };
+    saveFavs();
+    return true;
+  }
+  function renderFavs() {
+    var cards = favCards(), c = deckCounts(FAV);
+    var h = '<div class="wrap">';
+    h += '<button class="back" id="back">← Bölümler</button>';
+    h += '<div class="deckhead"><h1>' + esc(FAV.title) + '</h1><span class="muted tnum">' + cards.length + ' kelime</span></div>';
+    if (!cards.length) {
+      h += '<p class="sub">Henüz beğendiğin kelime yok. Çalışırken kartın üstündeki ☆ işaretine dokun; kelime buraya gelir ve not ekleyebilirsin.</p></div>';
+      app.innerHTML = h;
+      document.getElementById('back').addEventListener('click', function () { go({ name: 'home' }); });
+      return;
+    }
+    h += '<div style="margin-top:.8rem">' + barHTML(c, cards.length) + '</div>';
+    h += '<div class="actions"><button class="btn primary" id="fav-study">Çalış · ' + cards.length + ' kart</button></div>';
+    h += '<ul class="favs">' + cards.map(function (card) {
+      var f = FAVS[card.gk];
+      return '<li class="fav-item" data-gk="' + esc(card.gk) + '"><div class="fav-top"><i class="dot ' + status(card.gk) + '"></i>' +
+        '<b lang="ja">' + esc(card.w) + '</b><span class="muted" lang="ja">' + esc(card.r) + '</span>' +
+        '<span class="spacer"></span><button class="iconbtn fav-del" aria-label="Beğendiklerimden çıkar" title="Beğendiklerimden çıkar">★</button></div>' +
+        '<div class="fav-m">' + esc(card.m) + '</div>' +
+        '<textarea class="fav-note" rows="1" placeholder="Not ekle…" aria-label="' + esc(card.w) + ' için not">' + esc(f.note || '') + '</textarea></li>';
+    }).join('') + '</ul></div>';
+    app.innerHTML = h;
+    document.getElementById('back').addEventListener('click', function () { go({ name: 'home' }); });
+    document.getElementById('fav-study').addEventListener('click', function () { startRound(FAV, FAV.cards.slice()); });
+    app.querySelectorAll('.fav-item').forEach(function (li) {
+      var gk = li.dataset.gk, ta = li.querySelector('.fav-note'), timer = null;
+      function fit() { ta.style.height = 'auto'; ta.style.height = ta.scrollHeight + 'px'; }
+      fit();
+      ta.addEventListener('input', function () {
+        fit(); clearTimeout(timer);
+        timer = setTimeout(function () { if (FAVS[gk]) { FAVS[gk].note = ta.value; lsSet('kk.favs', FAVS); } }, 300);
+      });
+      ta.addEventListener('blur', function () { if (FAVS[gk]) { FAVS[gk].note = ta.value; lsSet('kk.favs', FAVS); } });
+      li.querySelector('.fav-del').addEventListener('click', function () {
+        if (FAVS[gk]) FAVS[gk].note = ta.value;
+        if (toggleFav(gk)) { renderFavs(); toast('Beğendiklerimden çıkarıldı'); }
+      });
+    });
+  }
   // ---------- Japonya geri sayımı ----------
   // Ölçü: アーカイブ dışındaki destelerdeki kelimelerin ne kadarı öğrenildi (yeşil); yalnızca Arşiv'de geçen kelimeler sayılmaz. 🏃 = şu anki oran.
   // 🐇 = senin gerçek hızınla, her gün tam hedef süre (prefs.goal dk) çalışsaydın bugünün sonunda olacağın yer.
@@ -991,6 +1062,7 @@
   }
   function openEntry(id) {
     if (id === 'sents') { go({ name: 'sents', q: '', open: new Set() }); return; }
+    if (id === 'fav') { go({ name: 'favs' }); return; }
     var d = FOLDERS[id] || deckById(id), lk = locks();
     if (isLocked(lk, d)) { toast('🔒 Önce ' + lockBlocker(lk, d).title + ' destesinin tamamını yeşil yap'); return; }
     go(d.folder ? { name: 'folder', f: d } : { name: 'deck', deck: d });
@@ -1265,6 +1337,7 @@
     h += '<div class="studytop"><button class="iconbtn" id="quit" aria-label="Desteye dön">✕</button>' +
       '<span class="title">' + esc(d0.title) + '</span><span class="muted tnum">' + (v.done ? '✓ ' + (v.pos + 1) + ' / ' + v.queue.length : (v.pos + 1) + ' / ' + v.goal) + '</span>' +
       '<span class="spacer"></span><span class="tally"><span class="g">✓ ' + v.g + '</span><span class="r">✗ ' + v.r + '</span></span>' +
+      '<button class="iconbtn favbtn' + (FAVS[card.gk] ? ' on' : '') + '" id="fav" aria-pressed="' + !!FAVS[card.gk] + '" title="' + (FAVS[card.gk] ? 'Beğendiklerimden çıkar' : 'Beğendiklerime ekle') + '">' + (FAVS[card.gk] ? '★' : '☆') + '</button>' +
       '<button class="iconbtn" id="undo"' + (v.hist.length ? '' : ' disabled') + ' title="Son cevabı geri al">↶ Geri al</button></div>';
     h += '<div class="progress' + (v.done ? ' done' : '') + '"><i style="width:' + (v.done ? (v.pos / v.queue.length * 100) : (v.pos / v.goal * 100)) + '%"></i></div>' + fontTag(v);
     h += '<div class="card' + (v.flipped ? ' revealed' : '') + '" id="card"' + (v.flipped ? '' : ' role="button" tabindex="0" aria-label="Cevabı göster"') + '>';
@@ -1275,7 +1348,7 @@
       if (tf) h += '</div>';
       h += '<div class="hint">Okunuşu ve anlamı düşün, sonra kartı çevir</div>';
     } else {
-      h += (tf ? '<div class="reading" lang="ja">' + esc(card.r) + '</div></div><div class="answer">' : '<div class="answer"><div class="reading" lang="ja">' + esc(card.r) + '</div>') + '<div class="meaning">' + esc(card.m) + '</div>' +
+      h += (tf ? '<div class="reading" lang="ja">' + esc(card.r) + '</div></div><div class="answer">' : '<div class="answer"><div class="reading" lang="ja">' + esc(card.r) + '</div>') + '<div class="meaning">' + esc(card.m) + '</div>' + (FAVS[card.gk] && FAVS[card.gk].note ? '<div class="fav-cnote">📝 ' + esc(FAVS[card.gk].note) + '</div>' : '') +
         '<div class="counts">' + countsHTML(card.gk) + (d0 === REV ? '<br><span>Deste: ' + esc(WORDS.get(card.gk).decks.map(function (id) { return deckById(id).title; }).join(', ')) + '</span>' : '') + '</div></div>';
     }
     h += '</div>';
@@ -1300,6 +1373,15 @@
     app.innerHTML = h;
     document.getElementById('quit').addEventListener('click', endRoundEarly);
     document.getElementById('undo').addEventListener('click', undo);
+    document.getElementById('fav').addEventListener('click', function (e) {
+      e.stopPropagation();
+      var gk = v.queue[v.pos].gk, was = !!FAVS[gk];
+      if (!toggleFav(gk)) return;
+      var b = document.getElementById('fav'), on = !was;
+      b.textContent = on ? '★' : '☆'; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on);
+      b.title = on ? 'Beğendiklerimden çıkar' : 'Beğendiklerime ekle';
+      toast(on ? '★ Beğendiklerime eklendi · not eklemek için ana sayfada Beğendiklerim' : 'Beğendiklerimden çıkarıldı');
+    });
     if (!v.flipped) {
       document.getElementById('card').addEventListener('click', function (e) {
         var tw = e.target.closest('.tw');
@@ -1437,6 +1519,7 @@
     var v = view;
     if (v.hist.length) endRound(v, true);
     else if (v.deck === REV) go({ name: 'home' });
+    else if (v.deck === FAV) go({ name: 'favs' });
     else go({ name: 'deck', deck: v.deck });
   }
 
@@ -1481,6 +1564,7 @@
       storage: 'tarayıcı',
       rounds: lsGet('kk.rounds', []),
       userDecks: lsGet('kk.userdecks', []),
+      favorites: FAVS,
       notes: 'status = kelimenin son cevabı (kırmızı=öğrenemedim; yeşil ise toplam yeşil > toplam kırmızı → öğrendim, değilse kısmen). Aynı kelime birden çok bölümde geçiyorsa sayaçlar kelime başına toplanır, byDeck bölüm kırılımını verir. events[].ms = kart gösterildikten cevaba kadar geçen süre. events[].extraShown = cevap verilirken kartta Tatoeba ek cümlesi görünüyordu (yalnızca daha önce kırmızı basılmış kelimelerde gösterilir). events[].weight = 3: öğrenilmiş (yeşil) kelime unutulup kırmızıya basıldı, kırmızı sayaçlarına 3 olarak eklendi; summary.redPresses basış sayısıdır, words[].red ve decks[].redPresses ağırlıklı toplamdır.',
       summary: {
         words: WORDS.size, cards: CARD.size, learned: tot.g, partial: tot.y, notLearned: tot.r, new: tot.n,
