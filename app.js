@@ -263,10 +263,11 @@
       d.cards.forEach(function (c) { c.occ.forEach(function (o) { if (gks[o[0]].indexOf(c.gk) < 0) gks[o[0]].push(c.gk); }); });
       d.sents.forEach(function (s, i) {
         var p = plainOf(s.g), e = byText.get(p);
-        if (!e) { e = { i: SENTS.length, g: s.g, t: s.t, e: s.e, p: p, src: [], ids: [], gks: [] }; byText.set(p, e); SENTS.push(e); }
+        if (!e) { e = { i: SENTS.length, g: s.g, t: s.t, e: s.e, p: p, src: [], ids: [], gks: [], at: [] }; byText.set(p, e); SENTS.push(e); }
         else if (s.e && !e.e) e.e = s.e;
         e.src.push(d.title + ' · ' + s.n + '. cümle');
         if (e.ids.indexOf(d.id) < 0) e.ids.push(d.id);
+        if (d !== TATO) e.at.push([d.id, i]);
         gks[i].forEach(function (gk) { if (e.gks.indexOf(gk) < 0) e.gks.push(gk); });
       });
     });
@@ -526,14 +527,14 @@
       var nd = importDecks(data && data.userDecks);
       if (!data || (!Array.isArray(data.events) && !nd)) throw new Error('events yok');
       var n = Array.isArray(data.events) ? importEvents(data.events) : 0;
-      if (data.favorites && typeof data.favorites === 'object') {
-        Object.keys(data.favorites).forEach(function (gk) {
-          var x = data.favorites[gk]; if (!x || !x.t) return;
-          var y = FAVS[gk];
-          if (!y) FAVS[gk] = { t: x.t, note: x.note || '' };
+      if (data.favoriteSentences && typeof data.favoriteSentences === 'object') {
+        Object.keys(data.favoriteSentences).forEach(function (gk) {
+          var x = data.favoriteSentences[gk]; if (!x || !x.t) return;
+          var y = SFAVS[gk];
+          if (!y) SFAVS[gk] = { t: x.t, note: x.note || '' };
           else if (x.note && x.note !== y.note) y.note = y.note ? y.note + (y.note.indexOf(x.note) < 0 ? '\n' + x.note : '') : x.note;
         });
-        saveFavs();
+        saveSfavs();
       }
       if (Array.isArray(data.rounds)) {
         var rs = lsGet('kk.rounds', []), have = new Set(rs.map(function (r) { return r.t + ' ' + r.d.join(','); }));
@@ -716,7 +717,7 @@
       '<span class="meta">' + (loading ? 'yükleniyor…' : 'Tüm destelerden en az ' + REV_MIN + ' kez kırmızı basılmış ve son cevabı kırmızı olan kelimeler · karışık · ✓/✗ kaydedilir, ✓ basınca listeden çıkar') + '</span></button></li></ul>';
     var lk = locks();
     h += '<ul class="decks">';
-    h += deckItemHTML(favCards() && FAV, lk, loading);
+    h += favHomeHTML();
     byRecent(HOME).concat([ALL]).forEach(function (d) { h += deckItemHTML(d, lk, loading); });
     h += '<li><button class="deck" data-deck="sents"><span class="t">' + TT('すべての文') + '</span><span class="n tnum">' + SENTS.length + ' cümle</span>' +
       '<span class="meta">Ara · alfabetik ya da en çok yanlış yapılan kelimeye göre sırala · cümleye dokununca furigana ve çeviri</span></button></li>';
@@ -897,63 +898,75 @@
     });
     return count;
   }
-  // ---------- beğendiklerim ----------
-  // Kartta ☆ ile beğenilen kelimeler kk.favs'ta: { "kelime|okunuş": { t: eklenme anı, note: "not" } }.
-  // Beğendiklerim sayfasında liste, kelime başına not ve Çalış; JSON indir/yükle ile birlikte taşınır.
-  var FAVS = lsGet('kk.favs', {});
-  var FAV = { id: 'fav', title: '★ Beğendiklerim', sents: [], cards: [] };
-  function favCards() {
-    FAV.cards = Object.keys(FAVS).filter(function (gk) { return WORDS.has(gk); })
-      .sort(function (a, b) { return FAVS[b].t - FAVS[a].t; })
-      .map(function (gk) { return CARD.get(WORDS.get(gk).decks[0] + '/' + gk); });
-    return FAV.cards;
+  // ---------- beğendiklerim (cümleler) ----------
+  // Kart çevrilince örnek cümlenin ☆'ına dokununca cümle kk.sfavs'a girer: { "düz cümle metni": { t: eklenme anı, note: "not" } }.
+  // Aynı cümle birden çok destede geçse de tek kayıt. Beğendiklerim sayfası yalnızca okuma ve not içindir;
+  // cümleye dokununca furigana ve çeviri, ↗ ile bağlamda oku. JSON indir/yükle ile taşınır.
+  var SFAVS = lsGet('kk.sfavs', {});
+  var SENT_BY_P = new Map();
+  SENTS.forEach(function (e) { SENT_BY_P.set(e.p, e); });
+  function saveSfavs() { lsSet('kk.sfavs', SFAVS); }
+  function favList() {
+    return Object.keys(SFAVS).filter(function (p) { return SENT_BY_P.has(p); })
+      .sort(function (a, b) { return SFAVS[b].t - SFAVS[a].t; });
   }
-  favCards();
-  function saveFavs() { lsSet('kk.favs', FAVS); favCards(); }
-  function toggleFav(gk) {
-    if (FAVS[gk]) {
-      if (FAVS[gk].note && !confirm('Bu kelimenin notu da silinecek. Beğendiklerimden çıkarılsın mı?')) return false;
-      delete FAVS[gk];
-    } else FAVS[gk] = { t: Date.now(), note: '' };
-    saveFavs();
+  function toggleSfav(p) {
+    if (SFAVS[p]) {
+      if (SFAVS[p].note && !confirm('Bu cümlenin notu da silinecek. Beğendiklerimden çıkarılsın mı?')) return false;
+      delete SFAVS[p];
+    } else SFAVS[p] = { t: Date.now(), note: '' };
+    saveSfavs();
     return true;
   }
+  function favHomeHTML() {
+    var n = favList().length;
+    return '<li><button class="deck" data-deck="fav"><span class="t">★ Beğendiklerim</span><span class="n tnum">' + n + ' cümle</span>' +
+      '<span class="meta">' + (n ? 'Beğendiğin cümleler · dokun: furigana ve çeviri · not al' : 'Kart çevrilince örnek cümlenin yanındaki ☆ ile cümle ekle') + '</span></button></li>';
+  }
+  function favInner(e, open) {
+    return '<span class="ja" lang="ja">' + (open ? sentenceHTML(e.g, 0, 0, true) : esc(e.p)) + '</span><span></span>' +
+      (open ? '<span class="tr">' + esc(e.t) + '</span>' + enHTML(e, 'span') : '');
+  }
   function renderFavs() {
-    var cards = favCards(), c = deckCounts(FAV);
+    var v = view, ps = favList();
+    v.open = v.open || new Set();
     var h = '<div class="wrap">';
     h += '<button class="back" id="back">← Bölümler</button>';
-    h += '<div class="deckhead"><h1>' + esc(FAV.title) + '</h1><span class="muted tnum">' + cards.length + ' kelime</span></div>';
-    if (!cards.length) {
-      h += '<p class="sub">Henüz beğendiğin kelime yok. Çalışırken kartın üstündeki ☆ işaretine dokun; kelime buraya gelir ve not ekleyebilirsin.</p></div>';
-      app.innerHTML = h;
-      document.getElementById('back').addEventListener('click', function () { go({ name: 'home' }); });
-      return;
-    }
-    h += '<div style="margin-top:.8rem">' + barHTML(c, cards.length) + '</div>';
-    h += '<div class="actions"><button class="btn primary" id="fav-study">Çalış · ' + cards.length + ' kart</button></div>';
-    h += '<ul class="favs">' + cards.map(function (card) {
-      var f = FAVS[card.gk];
-      return '<li class="fav-item" data-gk="' + esc(card.gk) + '"><div class="fav-top"><i class="dot ' + status(card.gk) + '"></i>' +
-        '<b lang="ja">' + esc(card.w) + '</b><span class="muted" lang="ja">' + esc(card.r) + '</span>' +
+    h += '<div class="deckhead"><h1>★ Beğendiklerim</h1><span class="muted tnum">' + ps.length + ' cümle</span></div>';
+    if (!ps.length) h += '<p class="sub">Henüz beğendiğin cümle yok. Çalışırken kartı çevir; örnek cümlenin üstündeki ☆ işaretine dokun.</p>';
+    h += '<ul class="favs">' + ps.map(function (p, k) {
+      var e = SENT_BY_P.get(p), open = v.open.has(p), at = e.at && e.at[0];
+      return '<li class="fav-item" data-k="' + k + '"><div class="sent' + (open ? ' open' : '') + '" role="button" tabindex="0" aria-expanded="' + open + '">' + favInner(e, open) + '</div>' +
+        '<div class="fav-top"><span class="src">' + esc(e.src[0]) + '</span>' +
+        (at ? '<button class="ctxlink" data-cd="' + esc(at[0]) + '" data-ci="' + at[1] + '" title="Destesinde önü ve arkasıyla oku">bağlamda oku ↗</button>' : '') +
         '<span class="spacer"></span><button class="iconbtn fav-del" aria-label="Beğendiklerimden çıkar" title="Beğendiklerimden çıkar">★</button></div>' +
-        '<div class="fav-m">' + esc(card.m) + '</div>' +
-        '<textarea class="fav-note" rows="1" placeholder="Not ekle…" aria-label="' + esc(card.w) + ' için not">' + esc(f.note || '') + '</textarea></li>';
+        '<textarea class="fav-note" rows="1" placeholder="Not ekle…" aria-label="Not">' + esc(SFAVS[p].note || '') + '</textarea></li>';
     }).join('') + '</ul></div>';
     app.innerHTML = h;
     document.getElementById('back').addEventListener('click', function () { go({ name: 'home' }); });
-    document.getElementById('fav-study').addEventListener('click', function () { startRound(FAV, FAV.cards.slice()); });
     app.querySelectorAll('.fav-item').forEach(function (li) {
-      var gk = li.dataset.gk, ta = li.querySelector('.fav-note'), timer = null;
+      var p = ps[+li.dataset.k], e = SENT_BY_P.get(p), ta = li.querySelector('.fav-note'), sent = li.querySelector('.sent'), timer = null;
       function fit() { ta.style.height = 'auto'; ta.style.height = ta.scrollHeight + 'px'; }
+      function keep() { if (SFAVS[p]) { SFAVS[p].note = ta.value; saveSfavs(); } }
       fit();
-      ta.addEventListener('input', function () {
-        fit(); clearTimeout(timer);
-        timer = setTimeout(function () { if (FAVS[gk]) { FAVS[gk].note = ta.value; lsSet('kk.favs', FAVS); } }, 300);
+      ta.addEventListener('input', function () { fit(); clearTimeout(timer); timer = setTimeout(keep, 300); });
+      ta.addEventListener('blur', keep);
+      function tog() {
+        var open = !v.open.has(p);
+        if (open) v.open.add(p); else v.open.delete(p);
+        sent.classList.toggle('open', open); sent.setAttribute('aria-expanded', open); sent.innerHTML = favInner(e, open);
+      }
+      sent.addEventListener('click', function () {
+        var sel = window.getSelection && window.getSelection();
+        if (sel && !sel.isCollapsed && sent.contains(sel.anchorNode)) return;
+        tog();
       });
-      ta.addEventListener('blur', function () { if (FAVS[gk]) { FAVS[gk].note = ta.value; lsSet('kk.favs', FAVS); } });
+      sent.addEventListener('keydown', function (ev) { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); tog(); } });
+      var cl = li.querySelector('.ctxlink');
+      if (cl) cl.addEventListener('click', function () { keep(); openRead(cl.dataset.cd, +cl.dataset.ci); });
       li.querySelector('.fav-del').addEventListener('click', function () {
-        if (FAVS[gk]) FAVS[gk].note = ta.value;
-        if (toggleFav(gk)) { renderFavs(); toast('Beğendiklerimden çıkarıldı'); }
+        keep();
+        if (toggleSfav(p)) { renderFavs(); toast('Beğendiklerimden çıkarıldı'); }
       });
     });
   }
@@ -1322,7 +1335,9 @@
       var lbl = s.from ? esc(s.from) : esc(x.d.title) + ' · ' + s.n + '. cümle' + (x.d === card.deck ? '' : ' · diğer deste');
       var cs = prefs.ctxlink ? ctxSrc(x.d, x.oc[0]) : null;
       if (cs) lbl = '<button class="ctxlink" data-cd="' + esc(cs[0]) + '" data-ci="' + cs[1] + '" title="Bu cümleyi destesinde önü ve arkasıyla oku">' + lbl + ' ↗</button>';
-      return '<div class="ex"><div class="no">' + lbl +
+      var sp = plainOf(s.g), sf = SFAVS[sp];
+      var star = '<button class="iconbtn sfav' + (sf ? ' on' : '') + '" data-p="' + esc(sp) + '" aria-pressed="' + !!sf + '" title="' + (sf ? 'Beğendiklerimden çıkar' : 'Cümleyi beğendiklerime ekle') + '">' + (sf ? '★' : '☆') + '</button>';
+      return '<div class="ex"><div class="no">' + star + lbl +
         (s.tid ? ' · <a href="https://tatoeba.org/tr/sentences/show/' + encodeURIComponent(s.tid) + '" target="_blank" rel="noopener">#' + esc(s.tid) + '</a>' : '') + '</div><p class="ja' + tateC() + '" lang="ja">' + sentenceHTML(s.g, x.oc[1], x.oc[2], true) + '</p><p class="tr">' + esc(s.t) + '</p>' + enHTML(s, 'p') + '</div>';
     };
     var h = '<div class="exs">' + (list.length > 1 ? '<div class="exn">' + list.length + ' cümlede geçiyor</div>' : '');
@@ -1337,7 +1352,6 @@
     h += '<div class="studytop"><button class="iconbtn" id="quit" aria-label="Desteye dön">✕</button>' +
       '<span class="title">' + esc(d0.title) + '</span><span class="muted tnum">' + (v.done ? '✓ ' + (v.pos + 1) + ' / ' + v.queue.length : (v.pos + 1) + ' / ' + v.goal) + '</span>' +
       '<span class="spacer"></span><span class="tally"><span class="g">✓ ' + v.g + '</span><span class="r">✗ ' + v.r + '</span></span>' +
-      '<button class="iconbtn favbtn' + (FAVS[card.gk] ? ' on' : '') + '" id="fav" aria-pressed="' + !!FAVS[card.gk] + '" title="' + (FAVS[card.gk] ? 'Beğendiklerimden çıkar' : 'Beğendiklerime ekle') + '">' + (FAVS[card.gk] ? '★' : '☆') + '</button>' +
       '<button class="iconbtn" id="undo"' + (v.hist.length ? '' : ' disabled') + ' title="Son cevabı geri al">↶ Geri al</button></div>';
     h += '<div class="progress' + (v.done ? ' done' : '') + '"><i style="width:' + (v.done ? (v.pos / v.queue.length * 100) : (v.pos / v.goal * 100)) + '%"></i></div>' + fontTag(v);
     h += '<div class="card' + (v.flipped ? ' revealed' : '') + '" id="card"' + (v.flipped ? '' : ' role="button" tabindex="0" aria-label="Cevabı göster"') + '>';
@@ -1348,7 +1362,7 @@
       if (tf) h += '</div>';
       h += '<div class="hint">Okunuşu ve anlamı düşün, sonra kartı çevir</div>';
     } else {
-      h += (tf ? '<div class="reading" lang="ja">' + esc(card.r) + '</div></div><div class="answer">' : '<div class="answer"><div class="reading" lang="ja">' + esc(card.r) + '</div>') + '<div class="meaning">' + esc(card.m) + '</div>' + (FAVS[card.gk] && FAVS[card.gk].note ? '<div class="fav-cnote">📝 ' + esc(FAVS[card.gk].note) + '</div>' : '') +
+      h += (tf ? '<div class="reading" lang="ja">' + esc(card.r) + '</div></div><div class="answer">' : '<div class="answer"><div class="reading" lang="ja">' + esc(card.r) + '</div>') + '<div class="meaning">' + esc(card.m) + '</div>' +
         '<div class="counts">' + countsHTML(card.gk) + (d0 === REV ? '<br><span>Deste: ' + esc(WORDS.get(card.gk).decks.map(function (id) { return deckById(id).title; }).join(', ')) + '</span>' : '') + '</div></div>';
     }
     h += '</div>';
@@ -1373,15 +1387,6 @@
     app.innerHTML = h;
     document.getElementById('quit').addEventListener('click', endRoundEarly);
     document.getElementById('undo').addEventListener('click', undo);
-    document.getElementById('fav').addEventListener('click', function (e) {
-      e.stopPropagation();
-      var gk = v.queue[v.pos].gk, was = !!FAVS[gk];
-      if (!toggleFav(gk)) return;
-      var b = document.getElementById('fav'), on = !was;
-      b.textContent = on ? '★' : '☆'; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on);
-      b.title = on ? 'Beğendiklerimden çıkar' : 'Beğendiklerime ekle';
-      toast(on ? '★ Beğendiklerime eklendi · not eklemek için ana sayfada Beğendiklerim' : 'Beğendiklerimden çıkarıldı');
-    });
     if (!v.flipped) {
       document.getElementById('card').addEventListener('click', function (e) {
         var tw = e.target.closest('.tw');
@@ -1395,6 +1400,18 @@
       document.getElementById('yes').addEventListener('click', function () { answer(true); });
       checkGate(); setTimeout(checkGate, 300);
       app.querySelectorAll('.ctxlink').forEach(function (b) { b.addEventListener('click', function () { openRead(b.dataset.cd, +b.dataset.ci); }); });
+      app.querySelectorAll('.sfav').forEach(function (b) {
+        b.addEventListener('click', function () {
+          var p = b.dataset.p, on = !SFAVS[p];
+          if (!toggleSfav(p)) return;
+          app.querySelectorAll('.sfav').forEach(function (x) {
+            if (x.dataset.p !== p) return;
+            x.textContent = on ? '★' : '☆'; x.classList.toggle('on', on); x.setAttribute('aria-pressed', on);
+            x.title = on ? 'Beğendiklerimden çıkar' : 'Cümleyi beğendiklerime ekle';
+          });
+          toast(on ? '★ Cümle beğendiklerime eklendi' : 'Beğendiklerimden çıkarıldı');
+        });
+      });
     }
   }
   // ---------- bağlamda oku ----------
@@ -1407,7 +1424,7 @@
     return [d.id, si];
   }
   function openRead(id, si) {
-    var back = view.name === 'study' ? view : null;
+    var back = view.name === 'study' || view.name === 'favs' ? view : null;
     if (back) back.y = window.scrollY;
     go({ name: 'read', deck: deckById(id), at: si, back: back, open: new Set([si]) });
     var el = document.getElementById('rd-' + si);
@@ -1420,7 +1437,7 @@
   function renderRead() {
     var v = view, d = v.deck;
     var h = '<div class="wrap">';
-    h += '<button class="back" id="back">← ' + (v.back ? 'Karta dön' : 'Bölümler') + '</button>';
+    h += '<button class="back" id="back">← ' + (v.back ? (v.back.name === 'favs' ? 'Beğendiklerim' : 'Karta dön') : 'Bölümler') + '</button>';
     h += '<div class="deckhead"><h1>' + esc(d.title) + '</h1><span class="muted tnum">' + d.sents.length + ' cümle · dokun: furigana ve çeviri</span>' + (d.p ? '<span class="pat">' + esc(d.p) + '</span>' : '') + '</div>';
     h += '<ul class="sents rd">' + d.sents.map(function (s, i) {
       var open = v.open.has(i);
@@ -1519,7 +1536,6 @@
     var v = view;
     if (v.hist.length) endRound(v, true);
     else if (v.deck === REV) go({ name: 'home' });
-    else if (v.deck === FAV) go({ name: 'favs' });
     else go({ name: 'deck', deck: v.deck });
   }
 
@@ -1564,7 +1580,7 @@
       storage: 'tarayıcı',
       rounds: lsGet('kk.rounds', []),
       userDecks: lsGet('kk.userdecks', []),
-      favorites: FAVS,
+      favoriteSentences: SFAVS,
       notes: 'status = kelimenin son cevabı (kırmızı=öğrenemedim; yeşil ise toplam yeşil > toplam kırmızı → öğrendim, değilse kısmen). Aynı kelime birden çok bölümde geçiyorsa sayaçlar kelime başına toplanır, byDeck bölüm kırılımını verir. events[].ms = kart gösterildikten cevaba kadar geçen süre. events[].extraShown = cevap verilirken kartta Tatoeba ek cümlesi görünüyordu (yalnızca daha önce kırmızı basılmış kelimelerde gösterilir). events[].weight = 3: öğrenilmiş (yeşil) kelime unutulup kırmızıya basıldı, kırmızı sayaçlarına 3 olarak eklendi; summary.redPresses basış sayısıdır, words[].red ve decks[].redPresses ağırlıklı toplamdır.',
       summary: {
         words: WORDS.size, cards: CARD.size, learned: tot.g, partial: tot.y, notLearned: tot.r, new: tot.n,

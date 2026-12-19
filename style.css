@@ -351,15 +351,15 @@ ruby { ruby-position: over; } rt { font-size: .55em; color: var(--ruby); letter-
 .rd .sent.hit { background: var(--mark); border-radius: 8px; }
 .trip-note { margin: .45rem 0 0; font-size: .75rem; line-height: 1.5; }
 /* beğendiklerim */
-.favbtn { font-size: 1.05rem; line-height: 1; }
-.favbtn.on { color: #d9a400; }
 .favs { list-style: none; padding: 0; margin: 1rem 0 0; }
 .fav-item { padding: .75rem 0; border-top: 1px solid var(--rule); }
 .fav-top { display: flex; align-items: center; gap: .55rem; }
-.fav-top b { font-size: 1.15rem; font-weight: 600; }
 .fav-top .fav-del { color: #d9a400; font-size: 1.05rem; }
-.fav-m { font-size: .9rem; color: var(--muted); margin: .15rem 0 .4rem 1.05rem; }
 .fav-note { display: block; width: 100%; box-sizing: border-box; resize: none; overflow: hidden; font: inherit; font-size: .92rem; line-height: 1.5;
   padding: .45rem .6rem; border: 1px solid var(--rule); border-radius: 8px; background: var(--surface); color: var(--text); }
 .fav-note:focus { outline: none; border-color: var(--muted); }
-.fav-cnote { margin-top: .4rem; font-size: .9rem; color: var(--muted); white-space: pre-wrap; }
+.sfav { padding: .1rem .35rem .1rem 0; margin-right: .2rem; font-size: 1rem; line-height: 1; vertical-align: -.05em; }
+.sfav.on { color: #d9a400; }
+.fav-item .sent { padding: 0 0 .2rem; }
+.fav-top { font-size: .74rem; color: var(--muted); margin-bottom: .35rem; flex-wrap: wrap; }
+.fav-top .ctxlink { font-size: .74rem; }
