@@ -349,3 +349,4 @@ ruby { ruby-position: over; } rt { font-size: .55em; color: var(--ruby); letter-
 .ctxlink:hover { text-decoration: underline; }
 .rd .rn { display: inline-block; min-width: 1.9em; font-size: .72rem; color: var(--muted); vertical-align: .15em; }
 .rd .sent.hit { background: var(--mark); border-radius: 8px; }
+.trip-note { margin: .45rem 0 0; font-size: .75rem; line-height: 1.5; }

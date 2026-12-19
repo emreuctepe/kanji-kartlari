@@ -888,8 +888,11 @@
   }
   // ---------- Japonya geri sayımı ----------
   // Ölçü: アーカイブ dışındaki destelerdeki kelimelerin ne kadarı öğrenildi (yeşil); yalnızca Arşiv'de geçen kelimeler sayılmaz. 🏃 = şu anki oran.
-  // 🐇 = TRIP_FROM'daki orandan TRIP'e kadar %100'e eşit günlük adımlarla gidilseydi bugünün sonunda olunacak oran.
-  var TRIP = new Date(2027, 0, 15), TRIP_FROM = new Date(2026, 11, 1);
+  // 🐇 = senin gerçek hızınla, her gün tam hedef süre (prefs.goal dk) çalışsaydın bugünün sonunda olacağın yer.
+  //   hız = son RAB_DAYS tam günde (bugün hariç) net yeşile dönen kelime / o günlerde çalışılan dakika
+  //   adım = hız × hedef dk (hedef değişince tavşan da değişir); tavşan RAB_DAYS gün önceki senin seviyenden başlar,
+  //   o günlerden ve bugünden her biri için bir adım atar. Hız her gün yeniden hesaplanır.
+  var TRIP = new Date(2027, 0, 15), RAB_DAYS = 10;
   var ARCH_IDS = leaves(ARCHIVE).map(function (d) { return d.id; });
   var TRIP_WORDS = new Set();
   WORDS.forEach(function (w, gk) { if (w.decks.some(function (id) { return ARCH_IDS.indexOf(id) < 0; })) TRIP_WORDS.add(gk); });
@@ -910,9 +913,12 @@
     if (left < 0) return '';
     var total = TRIP_WORDS.size, mine = 0;
     TRIP_WORDS.forEach(function (gk) { if (status(gk) === 'g') mine++; });
-    var span = Math.round((TRIP - TRIP_FROM) / 86400000), done = Math.min(span, Math.round((today - TRIP_FROM) / 86400000) + 1);
-    var base = greenAt(TRIP_FROM.getTime() + DAY_SHIFT);
-    var ideal = Math.round(base + (total - base) * done / span), perDay = Math.ceil((total - mine) / Math.max(1, left));
+    var dayStart = today.getTime() + DAY_SHIFT, from = dayStart - RAB_DAYS * 86400000;
+    var g0 = greenAt(from), g1 = greenAt(dayStart), days = dailyActivity(), mins = 0;
+    for (var i = 1; i <= RAB_DAYS; i++) { var a = days[dayKey(dayStart - i * 86400000 + 3600000)]; if (a) mins += a.ms / 60000; }
+    var rate = mins > 0 ? Math.max(0, g1 - g0) / mins : 0, step = rate * prefs.goal;
+    var ideal = Math.min(total, Math.round(g0 + step * (RAB_DAYS + 1)));
+    var proj = Math.min(total, Math.round(mine + step * left));
     function bar(emo, n, cls) {
       var pct = n / total * 100;
       return '<div class="trip-row"><div class="trip-bar ' + cls + '"><i style="width:' + pct + '%"></i>' +
@@ -922,6 +928,8 @@
     return '<div class="trip"><div class="tasks-head"><b>' + (left ? 'Son ' + left + ' gün' : 'Son gün') + '</b>' +
       '<span class="muted tnum">' + (diff >= 0 ? 'tavşanın ' + diff + ' kelime önünde' : 'tavşanın ' + (-diff) + ' kelime gerisinde') + '</span></div>' +
       bar('🏃', mine, 'me') + bar('🐇', ideal, 'rab') +
+      '<p class="trip-note muted tnum">Son ' + RAB_DAYS + ' gün: ' + Math.round(mins) + ' dk · net ' + (g1 - g0) + ' kelime · 10 dk\'da ' + (rate * 10).toFixed(1) +
+      ' · günde ' + prefs.goal + ' dk ile ~' + step.toFixed(1) + ' kelime/gün · 15 Ocak\'ta ~' + proj + '</p>' +
       '</div>';
   }
   function tasksHTML() {
