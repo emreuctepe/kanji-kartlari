@@ -344,3 +344,8 @@ ruby { ruby-position: over; } rt { font-size: .55em; color: var(--ruby); letter-
 .ctx .tw { font: inherit; color: inherit; background: none; border: 0; padding: 0; margin: 0; cursor: pointer;
   text-decoration: underline dotted; text-underline-offset: .25em; -webkit-tap-highlight-color: transparent; }
 .ctx .tw.on { color: var(--bad); text-decoration: underline solid; font-weight: 700; }
+/* bağlamda oku: karttaki cümle etiketi bağlantı; okuma sayfasında hedef cümle vurgulu */
+.ctxlink { background: none; border: 0; padding: .15rem 0; margin: 0; font: inherit; color: var(--ruby); cursor: pointer; text-align: left; letter-spacing: inherit; }
+.ctxlink:hover { text-decoration: underline; }
+.rd .rn { display: inline-block; min-width: 1.9em; font-size: .72rem; color: var(--muted); vertical-align: .15em; }
+.rd .sent.hit { background: var(--mark); border-radius: 8px; }

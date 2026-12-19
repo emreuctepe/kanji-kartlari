@@ -143,7 +143,7 @@
           var p = plainG(s.g);
           if (!pt[1].test(p) || seen.has(p)) return;
           seen.add(p); hit[i] = d.sents.length;
-          d.sents.push({ n: d.sents.length + 1, g: s.g, t: s.t, from: src.title + ' · ' + s.n + '. cümle' });
+          d.sents.push({ n: d.sents.length + 1, g: s.g, t: s.t, from: src.title + ' · ' + s.n + '. cümle', src: [src.id, i] });
         });
         src.words.forEach(function (x) {
           x[3].forEach(function (o) {
@@ -275,7 +275,7 @@
   function lsGet(k, def) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : def; } catch (e) { return def; } }
   function lsSet(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; } }
 
-  var prefs = Object.assign({ ctx: true, shuffle: true, lock: false, recent: false, rfont: false, tr: true, en: false, tate: false, fs: 1, sentSort: 'abc', goal: 60, wait: true, waitSec: 3, scrollGate: true, tapRed: true, exam: false, trui: false, more: true }, lsGet('kk.prefs', {}));
+  var prefs = Object.assign({ ctx: true, shuffle: true, lock: false, recent: false, rfont: false, tr: true, en: false, tate: false, fs: 1, sentSort: 'abc', goal: 60, wait: true, waitSec: 3, scrollGate: true, tapRed: true, exam: false, trui: false, more: true, ctxlink: true }, lsGet('kk.prefs', {}));
   if (!(prefs.goal >= 60)) prefs.goal = 60;
   var WAIT_MIN = 1, WAIT_MAX = 30;
   prefs.waitSec = Math.min(WAIT_MAX, Math.max(WAIT_MIN, Math.round(+prefs.waitSec) || 3));
@@ -651,6 +651,7 @@
     else if (view.name === 'sents') renderSents();
     else if (view.name === 'deck') renderDeck();
     else if (view.name === 'study') renderStudy();
+    else if (view.name === 'read') renderRead();
   }
 
   var settingsOpen = false;
@@ -667,6 +668,7 @@
       '<label class="toggle"><input type="checkbox" id="opt-shuffle"' + (prefs.shuffle ? ' checked' : '') + '> Karıştır</label>' +
       '<label class="toggle"><input type="checkbox" id="opt-ctx"' + (prefs.ctx ? ' checked' : '') + '> Ön yüzde cümle</label>' +
       '<label class="toggle" title="' + ROUND_MAX + ' kart cevaplanınca oturum tamamlanmış sayılır; açıkken listenin sonuna kadar devam edilir, kapalıyken ana ekrana dönülür"><input type="checkbox" id="opt-more"' + (prefs.more ? ' checked' : '') + '> ' + ROUND_MAX + ' karttan sonra devam</label>' +
+      '<label class="toggle" title="Karttaki örnek cümlenin etiketine dokununca cümle destesinde önü ve arkasıyla açılır"><input type="checkbox" id="opt-ctxlink"' + (prefs.ctxlink ? ' checked' : '') + '> Bağlamda oku</label>' +
       '<label class="toggle" title="Desteler sırayla açılır: bir destenin tamamı yeşil olunca sıradaki açılır"><input type="checkbox" id="opt-lock"' + (prefs.lock ? ' checked' : '') + '> Kilit</label>' +
       '<label class="toggle" title="Her oturumda kartlardaki Japonca metin 10 yaygın yazı tipinden biriyle gösterilir"><input type="checkbox" id="opt-rfont"' + (prefs.rfont ? ' checked' : '') + '> Rastgele font</label>' +
       '<label class="toggle" title="Desteleri ve klasörlerin içini en son çalışılandan eskiye sıralar"><input type="checkbox" id="opt-recent"' + (prefs.recent ? ' checked' : '') + '> Son çalışılan üstte</label>' +
@@ -730,6 +732,7 @@
     document.getElementById('opt-shuffle').addEventListener('change', function (e) { prefs.shuffle = e.target.checked; savePrefs(); });
     document.getElementById('opt-ctx').addEventListener('change', function (e) { prefs.ctx = e.target.checked; savePrefs(); });
     document.getElementById('opt-more').addEventListener('change', function (e) { prefs.more = e.target.checked; savePrefs(); });
+    document.getElementById('opt-ctxlink').addEventListener('change', function (e) { prefs.ctxlink = e.target.checked; savePrefs(); });
     document.getElementById('opt-exam').addEventListener('change', function (e) { prefs.exam = e.target.checked; savePrefs(); location.reload(); });
     document.getElementById('opt-trui').addEventListener('change', function (e) { prefs.trui = e.target.checked; savePrefs(); location.reload(); });
     document.getElementById('opt-tapred').addEventListener('change', function (e) { prefs.tapRed = e.target.checked; savePrefs(); });
@@ -1236,7 +1239,10 @@
     });
     var one = function (x) {
       var s = x.d.sents[x.oc[0]];
-      return '<div class="ex"><div class="no">' + (s.from ? esc(s.from) : esc(x.d.title) + ' · ' + s.n + '. cümle' + (x.d === card.deck ? '' : ' · diğer deste')) +
+      var lbl = s.from ? esc(s.from) : esc(x.d.title) + ' · ' + s.n + '. cümle' + (x.d === card.deck ? '' : ' · diğer deste');
+      var cs = prefs.ctxlink ? ctxSrc(x.d, x.oc[0]) : null;
+      if (cs) lbl = '<button class="ctxlink" data-cd="' + esc(cs[0]) + '" data-ci="' + cs[1] + '" title="Bu cümleyi destesinde önü ve arkasıyla oku">' + lbl + ' ↗</button>';
+      return '<div class="ex"><div class="no">' + lbl +
         (s.tid ? ' · <a href="https://tatoeba.org/tr/sentences/show/' + encodeURIComponent(s.tid) + '" target="_blank" rel="noopener">#' + esc(s.tid) + '</a>' : '') + '</div><p class="ja' + tateC() + '" lang="ja">' + sentenceHTML(s.g, x.oc[1], x.oc[2], true) + '</p><p class="tr">' + esc(s.t) + '</p>' + enHTML(s, 'p') + '</div>';
     };
     var h = '<div class="exs">' + (list.length > 1 ? '<div class="exn">' + list.length + ' cümlede geçiyor</div>' : '');
@@ -1298,8 +1304,56 @@
       document.getElementById('no').addEventListener('click', function () { answer(false); });
       document.getElementById('yes').addEventListener('click', function () { answer(true); });
       checkGate(); setTimeout(checkGate, 300);
+      app.querySelectorAll('.ctxlink').forEach(function (b) { b.addEventListener('click', function () { openRead(b.dataset.cd, +b.dataset.ci); }); });
     }
   }
+  // ---------- bağlamda oku ----------
+  // Karttaki örnek cümlenin etiketine (ör. 第12回 · 7. cümle ↗) dokununca o cümlenin asıl destesi sırayla açılır,
+  // cümle vurgulanır; "← Karta dön" çalışma oturumuna kaldığı yerden döner. Ayar: Bağlamda oku (prefs.ctxlink).
+  function ctxSrc(d, si) {
+    var s = d.sents[si];
+    if (s.src) return s.src;            // Dilbilgisi uygulaması: cümlenin asıl destesi
+    if (d === TATO || s.tid) return null; // Tatoeba: tek cümle, bağlamı yok
+    return [d.id, si];
+  }
+  function openRead(id, si) {
+    var back = view.name === 'study' ? view : null;
+    if (back) back.y = window.scrollY;
+    go({ name: 'read', deck: deckById(id), at: si, back: back, open: new Set([si]) });
+    var el = document.getElementById('rd-' + si);
+    if (el) el.scrollIntoView({ block: 'center' });
+  }
+  function readInner(s, open) {
+    return '<span class="ja" lang="ja"><span class="rn tnum">' + s.n + '</span>' + (open ? sentenceHTML(s.g, 0, 0, true) : esc(plainOf(s.g))) + '</span><span></span>' +
+      (open ? '<span class="tr">' + esc(s.t) + '</span>' + enHTML(s, 'span') : '');
+  }
+  function renderRead() {
+    var v = view, d = v.deck;
+    var h = '<div class="wrap">';
+    h += '<button class="back" id="back">← ' + (v.back ? 'Karta dön' : 'Bölümler') + '</button>';
+    h += '<div class="deckhead"><h1>' + esc(d.title) + '</h1><span class="muted tnum">' + d.sents.length + ' cümle · dokun: furigana ve çeviri</span>' + (d.p ? '<span class="pat">' + esc(d.p) + '</span>' : '') + '</div>';
+    h += '<ul class="sents rd">' + d.sents.map(function (s, i) {
+      var open = v.open.has(i);
+      return '<li><div class="sent' + (open ? ' open' : '') + (i === v.at ? ' hit' : '') + '" id="rd-' + i + '" role="button" tabindex="0" aria-expanded="' + open + '" data-i="' + i + '">' + readInner(s, open) + '</div></li>';
+    }).join('') + '</ul></div>';
+    app.innerHTML = h;
+    document.getElementById('back').addEventListener('click', readBack);
+    app.querySelector('.rd').addEventListener('click', function (e) {
+      var el = e.target.closest('.sent'); if (!el) return;
+      var sel = window.getSelection && window.getSelection();
+      if (sel && !sel.isCollapsed && el.contains(sel.anchorNode)) return;
+      var i = +el.dataset.i, open = !v.open.has(i);
+      if (open) v.open.add(i); else v.open.delete(i);
+      el.classList.toggle('open', open); el.setAttribute('aria-expanded', open);
+      el.innerHTML = readInner(d.sents[i], open);
+    });
+  }
+  function readBack() {
+    var b = view.back;
+    if (!b) { go({ name: 'home' }); return; }
+    go(b); window.scrollTo(0, b.y || 0);
+  }
+  document.addEventListener('keydown', function (e) { if (view.name === 'read' && e.key === 'Escape') readBack(); });
   // ---------- ortak tekrar ----------
   var REV_MIN = 5;
   function reviewKeys() {
