@@ -593,7 +593,7 @@
   // tekrar dokununca geri). Furigana yok; çakışan aralıklarda uzun kelime öncelikli, kartın kendi kelimesi <mark>.
   function ctxHTML(card, o, taps) {
     var d = card.deck, g = d.sents[o[0]].g;
-    if (!prefs.tapRed) return sentenceHTML(g, o[1], o[2], false);
+    if (!prefs.tapRed && !view.so) return sentenceHTML(g, o[1], o[2], false);
     var txt = g.map(function (seg) { return typeof seg === 'string' ? seg : seg[0]; }).join('');
     var own = new Array(txt.length).fill(null), MARK = {};
     for (var i = o[1]; i < o[2]; i++) own[i] = MARK;
@@ -1108,6 +1108,7 @@
     var due = d.cards.filter(function (card) { return status(card.gk) !== 'g'; });
     // fukushū: daha önce en az bir kez basılmış (yeşil, sarı, kırmızı) bütün kelimeler
     var seen = d.cards.filter(function (card) { return status(card.gk) !== 'n'; });
+    var sg = sentGroups(d.id === 'all' ? DECKS : d.ids ? d.ids.map(deckById) : [d]);
     var h = '<div class="wrap">';
     h += '<button class="back" id="back">← ' + (inFolder ? esc(inFolder.title) : 'Bölümler') + '</button>';
     h += '<div class="deckhead"><h1>' + esc(d.title) + '</h1><span class="muted tnum">' + d.cards.length + ' kart · ' + (d.id === 'all' ? DECKS.length + ' desteden' : d.union ? d.ids.length + ' desteden' : d.sents.length + ' cümle') + '</span>' + (d.p ? '<span class="pat">' + esc(d.p) + '</span>' : '') + (d.exam ? '<span class="pat">Sınav kelimeleri</span>' : '') + '</div>';
@@ -1117,6 +1118,7 @@
       '<button class="btn primary" id="study-due"' + (due.length ? '' : ' disabled') + '>Çalış · ' + due.length + ' kart</button>' +
       '<button class="btn" id="study-all">Hepsini çalış · ' + d.cards.length + '</button>' +
       (c.r ? '<button class="btn" id="study-red">Sadece kırmızılar · ' + c.r + '</button>' : '') +
+      (sg.length ? '<button class="btn" id="study-sfk" title="Bütün kelimeleri yeşil olan cümleler · cümle cümle, karışık · ön yüzde cümledeki bilmediğin kelimeye dokununca ✗ eklenir">' + (TRUI ? 'Cümle tekrarı' : '文復習 Cümle fukushū') + ' · ' + sg.length + ' cümle</button>' : '') +
       (d.id === 'all' ? '<button class="btn" id="study-rev"' + (seen.length ? '' : ' disabled') + ' title="Şimdiye kadar çalıştığın bütün kelimeler: yeşil, sarı ve kırmızı · karışık">' + (TRUI ? 'Tekrar' : '復習 Fukushū') + ' · ' + seen.length + '</button>' : '') + '</div>';
     h += '<p class="sub" style="margin:-.6rem 0 1.2rem">' + (prefs.more ? ROUND_MAX + ' kart cevaplayınca oturum tamamlanır; istersen listenin sonuna kadar devam edebilirsin.' : 'Her oturum en fazla ' + ROUND_MAX + ' kart; bitince ana ekrana dönersin.') + '</p>';
     h += '<ul class="words">';
@@ -1139,6 +1141,45 @@
     if (red) red.addEventListener('click', function () { startRound(d, d.cards.filter(function (x) { return status(x.gk) === 'r'; })); });
     var rev = document.getElementById('study-rev');
     if (rev) rev.addEventListener('click', function () { startRound(d, shuffle(seen.slice()), true); });
+    var sfk = document.getElementById('study-sfk');
+    if (sfk) sfk.addEventListener('click', function () { startSentRound(d, sg); });
+  }
+  // ---------- cümle fukushū ----------
+  // Yalnızca içindeki bütün kelimeleri yeşil (öğrendim) olan cümleler girer. Oturum cümle cümle ilerler: her cümlenin
+  // kelimeleri (cümledeki sırasıyla) art arda gelir, ön yüzde hep o cümle gösterilir. Cümledeki diğer kelimelere dokunma
+  // (✗) bu oturumda ayardan bağımsız hep açıktır; ✗ alan kelime kırmızıya döner, cümle bir sonraki fukushūya girmez.
+  // Aynı cümle birden çok destede geçiyorsa bir kez alınır; Tatoeba (tek kelimelik ek cümleler) dahil değildir.
+  function sentGroups(ds) {
+    var out = [], seenP = new Set();
+    ds.forEach(function (d) {
+      if (!d || d === TATO || !d.sents || !d.cards) return;
+      var by = new Map();
+      d.cards.forEach(function (c) {
+        c.occ.forEach(function (oc) {
+          var a = by.get(oc[0]);
+          if (!a) { a = []; by.set(oc[0], a); }
+          if (!a.some(function (x) { return x.c.gk === c.gk; })) a.push({ c: c, o: oc });
+        });
+      });
+      by.forEach(function (items, si) {
+        if (!items.every(function (x) { return status(x.c.gk) === 'g'; })) return;
+        var p = plainG(d.sents[si].g);
+        if (seenP.has(p)) return;
+        seenP.add(p);
+        out.push(items.sort(function (a, b) { return a.o[1] - b.o[1]; }));
+      });
+    });
+    return out;
+  }
+  function startSentRound(d, groups) {
+    var gs = shuffle(groups.slice()), q = [], so = [], sn = [], n = 0;
+    for (var i = 0; i < gs.length; i++) {
+      if (!prefs.more && q.length >= ROUND_MAX) break;
+      n++;
+      gs[i].forEach(function (x) { q.push(x.c); so.push(x.o); sn.push(n); });
+    }
+    if (!q.length) return;
+    go({ name: 'study', deck: d, queue: q, so: so, sn: sn, sk: n, goal: Math.min(ROUND_MAX, q.length), pos: 0, flipped: false, shownAt: Date.now(), hist: [], g: 0, r: 0, font: takeFont(), fk: true });
   }
 
   // ---------- tüm cümleler ----------
@@ -1347,10 +1388,10 @@
   }
   function renderStudy() {
     var v = view, d0 = v.deck, card = v.queue[v.pos], d = card.deck;
-    var o = card.occ[0];
+    var o = (v.so && v.so[v.pos]) || card.occ[0];
     var h = '<div class="study' + fontAttrs(v) + '">';
     h += '<div class="studytop"><button class="iconbtn" id="quit" aria-label="Desteye dön">✕</button>' +
-      '<span class="title">' + esc(d0.title) + '</span><span class="muted tnum">' + (v.done ? '✓ ' + (v.pos + 1) + ' / ' + v.queue.length : (v.pos + 1) + ' / ' + v.goal) + '</span>' +
+      '<span class="title">' + esc(d0.title) + '</span><span class="muted tnum">' + (v.done ? '✓ ' + (v.pos + 1) + ' / ' + v.queue.length : (v.pos + 1) + ' / ' + v.goal) + (v.sn ? ' · cümle ' + v.sn[v.pos] + '/' + v.sk : '') + '</span>' +
       '<span class="spacer"></span><span class="tally"><span class="g">✓ ' + v.g + '</span><span class="r">✗ ' + v.r + '</span></span>' +
       '<button class="iconbtn" id="undo"' + (v.hist.length ? '' : ' disabled') + ' title="Son cevabı geri al">↶ Geri al</button></div>';
     h += '<div class="progress' + (v.done ? ' done' : '') + '"><i style="width:' + (v.done ? (v.pos / v.queue.length * 100) : (v.pos / v.goal * 100)) + '%"></i></div>' + fontTag(v);
@@ -1358,9 +1399,9 @@
     var tf = prefs.tate; // 縦書き: kelime, cümle ve okunuş sağdan sola dikey sütunlarda
     h += '<div class="front">' + (tf ? '<div class="tatebox">' : '') + '<div class="bigword" lang="ja">' + esc(card.w) + '</div>';
     if (!v.flipped) {
-      if (prefs.ctx) h += '<div class="ctx" lang="ja">' + ctxHTML(card, o, v.taps || {}) + '</div>';
+      if (prefs.ctx || v.so) h += '<div class="ctx" lang="ja">' + ctxHTML(card, o, v.taps || {}) + '</div>';
       if (tf) h += '</div>';
-      h += '<div class="hint">Okunuşu ve anlamı düşün, sonra kartı çevir</div>';
+      h += '<div class="hint">' + (v.so ? 'Cümledeki bilmediğin kelimeye dokun (✗), sonra kartı çevir' : 'Okunuşu ve anlamı düşün, sonra kartı çevir') + '</div>';
     } else {
       h += (tf ? '<div class="reading" lang="ja">' + esc(card.r) + '</div></div><div class="answer">' : '<div class="answer"><div class="reading" lang="ja">' + esc(card.r) + '</div>') + '<div class="meaning">' + esc(card.m) + '</div>' +
         '<div class="counts">' + countsHTML(card.gk) + (d0 === REV ? '<br><span>Deste: ' + esc(WORDS.get(card.gk).decks.map(function (id) { return deckById(id).title; }).join(', ')) + '</span>' : '') + '</div></div>';
