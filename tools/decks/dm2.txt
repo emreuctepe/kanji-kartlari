@@ -1,0 +1,89 @@
+// デミルの逃げ場 (YouTube) 「日本は無宗教か？」 https://youtu.be/K932BDFymOI — devamı (bkz. dm1.txt).
+@ dm2 日本は無宗教か 2 | デミルの逃げ場 · 21–39. cümle
+21 まあ条件{じょうけん}があって、信者{しんじゃ}の、これが神道{しんとう}にないと。
+= Yani koşul-lar var, inan-an ol-ma-nın; bu Şinto-da yok.
+22 でも、えー、まあ神々{かみがみ}、自然{しぜん}に存在{そんざい}する神々{かみがみ}を思{おも}う心{こころ}、えー、この日常{にちじょう}生活{せいかつ}に溶{と}け込{こ}んだ、まあ儀礼{ぎれい}だったり、神話{しんわ}というのがあるので、信仰{しんこう}であっても宗教{しゅうきょう}じゃないと言{い}えるという風{ふう}に、えー、私{わたし}は学{まな}びましたので、
+= Ama tanrı-lar, doğa-da var ol-an tanrı-lar-ı düşün-en gönül, bu gündelik yaşam-a karış-mış tören-ler, mit-ler ol-duğ-u için "inanç ol-sa da din değil-dir de-nebil-ir" diye öğren-di-m,
++ 神々|かみがみ|tanrılar
++ 自然|しぜん|doğa
++ 心|こころ|kalp, gönül
++ 日常生活|にちじょうせいかつ|gündelik yaşam
++ 溶け込む|とけこむ|karışmak, kaynaşmak|溶け込ん
++ 儀礼|ぎれい|tören, ritüel
++ 神話|しんわ|mit, mitoloji
++ 風|ふう|tarz, biçim (…という風に: …şeklinde)
+23 でもまあ、他{ほか}の宗教{しゅうきょう}と同時{どうじ}に信仰{しんこう}することも、まあ難{むずか}しい、仏教{ぶっきょう}との、まあ相性{あいしょう}がもっといいかもしれないですけど。
+= Ama başka din-ler-le aynı an-da inan-mak da zor; Budizm-le uyum-u daha iyi ol-abil-ir gerçi.
++ 他|ほか|başka, diğer
++ 同時に|どうじに|aynı anda
++ 難しい|むずかしい|zor|難しい
++ 相性|あいしょう|uyum, geçinme
+24 例{たと}えばキリスト教{きょう}の人{ひと}だとね、唯一神{ゆいいつしん}を信{しん}じてるわけなんで、自然{しぜん}の中{なか}にたくさん他{ほか}の神々{かみがみ}が実{じつ}はいらっしゃるっていう思{おも}いと同時{どうじ}に、キリスト教{きょう}だからクリスマスを祝{いわ}ってどうのこうのするっていうのは、これは本来{ほんらい}同{おな}じ人{ひと}ができないわけですよ。
+= Örneğin Hristiyan biri tek tanrı-ya inan-dığ-ı için, "doğa-da aslında başka birçok tanrı var" düşünce-si-yle birlikte "Hristiyan-ım" diye Noel kutla-ma-yı aynı kişi normal-de yap-a-ma-z.
++ 唯一神|ゆいいつしん|tek tanrı
++ 実は|じつは|aslında
++ 思い|おもい|düşünce, duygu
++ 祝う|いわう|kutlamak|祝って
++ 本来|ほんらい|aslında, özünde
+25 でも日本{にほん}ではできるんですよね。これが無宗教{むしゅうきょう}というものだと俺{おれ}は思{おも}います。
+= Ama Japonya-da yap-ıl-abil-iyor. Bence dinsizlik de-nen şey bu.
+26 多宗教{たしゅうきょう}だからこその無宗教{むしゅうきょう}。
+= Tam da çok dinli ol-duğ-u için dinsiz.
++ 多宗教|たしゅうきょう|çok dinlilik, çok dinli
+27 えー、こう、それぞれ、こう、日常{にちじょう}生活{せいかつ}に溶{と}け込{こ}んでね、まあ家{いえ}に仏壇{ぶつだん}があっても、初詣{はつもうで}は神社{じんじゃ}に行{い}くっていうのもできるじゃないですか。
+= Her biri gündelik yaşam-a karış-mış; ev-de Buda sunağ-ı ol-sa da yıl-ın ilk ziyaret-i için Şinto tapınağ-ı-na git-mek de mümkün ya.
++ 家|いえ|ev
++ 仏壇|ぶつだん|evdeki Budist sunağı
++ 初詣|はつもうで|yılın ilk tapınak ziyareti
++ 神社|じんじゃ|Şinto tapınağı
++ 行く|いく|gitmek|行く
+28 そしてクリスマスも、まあ何{なに}かしら祝{いわ}う、デートする、俺{おれ}はそれもしないから、何{なに}も思{おも}ってないんで、クリスマスに対{たい}しては。
+= Noel-i de bir şekil-de kutlu-yor-lar, buluşma-ya çık-ıyor-lar; ben o-nu da yap-ma-dığ-ım için Noel hakkında hiçbir şey hisset-mi-yor-um.
++ 何かしら|なにかしら|bir şey, bir şekilde
+29 サンタは来{き}てましたけどね、サンタは、えー、元旦{がんたん}に、年末年始{ねんまつねんし}に来{き}てましたけどね。
+= Noel Baba gel-iyor-du ama; Noel Baba yılbaşı sabah-ı, yıl son-u ve yılbaşı-nda gel-iyor-du.
++ 来る|くる|gelmek|来て
++ 元旦|がんたん|1 Ocak (sabahı), yılbaşı günü
++ 年末年始|ねんまつねんし|yıl sonu ve yılbaşı
+30 でもまあまあ、えー、そういう意味{いみ}で日本{にほん}は無宗教{むしゅうきょう}だと言{い}わせてください。
+= Ama işte, bu anlam-da Japonya dinsiz de-me-m-e izin ver-in.
+31 もう一回{いっかい}言{い}いますと、日本{にほん}が無宗教{むしゅうきょう}だと思{おも}っている理由{りゆう}は、国民{こくみん}のほとんどが同{おな}じ一{ひと}つだけの宗教{しゅうきょう}に入{はい}っているっていう状態{じょうたい}はないからです。
+= Bir kez daha söyle-r-sem, Japonya-nın dinsiz ol-duğ-u-nu düşün-me-m-in neden-i, halk-ın çoğ-u-nun aynı tek bir din-e bağlı ol-duğ-u bir durum ol-ma-ma-sı-dır.
++ 一回|いっかい|bir kez
++ 理由|りゆう|neden, sebep
++ 状態|じょうたい|hâl, durum
+32 これを、えー、まあもちろん意見{いけん}が違{ちが}う、そうじゃない、そう思{おも}ってないよ、違{ちが}うと思{おも}うよ、というのも全然{ぜんぜん}いいんですけど、
+= Bu-na elbette "fikr-im farklı, öyle değil, öyle düşün-mü-yor-um, bence yanlış" de-me-niz de hiç sorun değil,
++ 意見|いけん|fikir, görüş
++ 違う|ちがう|farklı olmak; yanlış olmak|違う
++ 全然|ぜんぜん|hiç; (konuşma dili) gayet
+33 まあただこう、こういう意味合{いみあ}いで使{つか}いました。まあ、もっと説明{せつめい}してればよかったんですけどね、あの時{とき}ね。
+= Ama işte, bu anlam-da kullan-dı-m. O zaman daha çok açıkla-sa-ydı-m iyi ol-ur-du.
++ 使う|つかう|kullanmak|使い
++ 時|とき|zaman, an
+34 ただこう、7年{ねん}日本{にほん}に生{い}きてきて、結構{けっこう}話{はな}す人{ひと}話{はな}す人{ひと}、結構{けっこう}、まあ日本{にほん}は無宗教{むしゅうきょう}だからねとか、ポロッと簡単{かんたん}に言{い}ってたので、みんなの共通{きょうつう}意識{いしき}だと俺{おれ}思{おも}ってたんですけど、
+= Yalnız yedi yıl-dır Japonya-da yaşı-yor-um ve konuş-tuğ-um insan-lar-ın epey-i "Japonya dinsiz zaten" diye ağz-ı-ndan kolayca kaçır-dığ-ı için, ben bu-nu herkes-in ortak görüş-ü san-ıyor-du-m,
++ 生きる|いきる|yaşamak|生きて
++ 話す|はなす|konuşmak|話す
++ 簡単|かんたん|kolay, basit
++ 共通意識|きょうつういしき|ortak bilinç, ortak anlayış
+35 意外{いがい}と違{ちが}うよっていう人{ひと}が多{おお}かったので、あー、全然{ぜんぜん}共通{きょうつう}意識{いしき}じゃないし、
+= ama beklen-me-dik biçim-de "öyle değil" di-yen çok ol-du; demek ki hiç de ortak görüş değil-miş,
++ 意外|いがい|beklenmedik (意外と: umulandan fazla)
+36 多分{たぶん}、神道{しんとう}が、えー、神道{しんとう}が宗教{しゅうきょう}じゃないっていうものも、共通{きょうつう}意識{いしき}じゃなさそうですね。
+= galiba Şinto-nun din ol-ma-dığ-ı da ortak görüş değil gibi.
++ 多分|たぶん|galiba, herhâlde
+37 ということで、あのまあ、こういう背景{はいけい}で、そう言葉{ことば}を使{つか}っています。
+= İşte bu yüzden, böyle bir arka plan-la o söz-ü kullan-ıyor-um.
++ 背景|はいけい|arka plan
+38 まあ、宗教色{しゅうきょうしょく}が薄{うす}いとか、まあ、言{い}えば強{つよ}くないとかに変{か}えれば、言{い}い換{か}えれば、よかったかもしれないですね。
+= Belki "dinî renk-i soluk" ya da "güçlü değil" diye değiştir-se-m, başka söz-le söyle-se-m daha iyi ol-ur-du.
++ 宗教色|しゅうきょうしょく|dinî renk, dinî hava
++ 薄い|うすい|ince; soluk, zayıf|薄い
++ 変える|かえる|değiştirmek|変えれ
++ 言い換える|いいかえる|başka sözle söylemek|言い換えれ
+39 まあ以後{いご}、ちょっともう、もうちょっと説明{せつめい}を大事{だいじ}にしながら、発言{はつげん}していきたいと思{おも}います。
+= Bundan sonra açıkla-ma-ya biraz daha önem ver-erek konuş-mak isti-yor-um.
++ 以後|いご|bundan sonra
++ 大事|だいじ|önemli (大事にする: önem vermek)
++ 発言|はつげん|söz, beyan

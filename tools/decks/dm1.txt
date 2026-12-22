@@ -1,0 +1,120 @@
+// デミルの逃げ場 (YouTube) 「日本は無宗教か？」 https://youtu.be/K932BDFymOI — konuşma birebir (えー, まあ dahil); selamlama ve kapanış hariç.
+// Metin otomatik döküm + elle düzeltme; noktalama eklendi. Kelime yalnızca ilk geçtiği cümlede listelenir.
+@ dm1 日本は無宗教か 1 | デミルの逃げ場 · 1–20. cümle
+1 先日{せんじつ}、ニックさんのところで、なぜイスラム教{きょう}をやめたの？っていう動画{どうが}が上{あ}がったと思{おも}うんですけど、その動画{どうが}の中{なか}で私{わたし}は日本{にほん}のことを無宗教{むしゅうきょう}だと言{い}ってしまったことに対{たい}して、言{い}ってしまったというか、言{い}った、別{べつ}にしまったと思{おも}ってない、言{い}いました。
+= Geçen gün Nick-in kanal-ı-nda "Neden İslam-ı bırak-tı-n?" diye bir video çık-tı sanırım; o video-da ben-im Japonya için dinsiz de-yiver-miş ol-ma-m-a karşı... de-yiver-miş değil de, de-di-m; öyle eyvah de-diğ-im de yok, söyle-di-m.
++ 先日|せんじつ|geçen gün
++ イスラム教|イスラムきょう|İslam
++ 動画|どうが|video
++ 上がる|あがる|(video) yüklenmek, yayımlanmak; çıkmak|上がった
++ 無宗教|むしゅうきょう|dinsizlik, dinsiz; belli bir dine bağlı olmama
++ 対する|たいする|karşı olmak (…に対して: …a karşı)|対して
++ 別に|べつに|özellikle (…değil), öyle bir şey yok
+2 ということに対{たい}して指摘{してき}される方{かた}と、腹{はら}を立{た}てている方{かた}がたくさんいました、コメント読{よ}んでると。
+= Bu-na karşı düzeltme yap-an-lar ve kız-an-lar çok-tu, yorum-lar-ı oku-yunca.
++ 指摘|してき|dile getirme, işaret etme
++ 方|かた|kişi (saygılı)
++ 腹を立てる|はらをたてる|kızmak, öfkelenmek|腹を立てて
++ 読む|よむ|okumak|読ん
+3 ということで、ちょっとなんで日本{にほん}は無宗教{むしゅうきょう}だと思{おも}っているのかを、ちょっと説明{せつめい}したいと思{おも}います。
+= Bu yüzden, neden Japonya-nın dinsiz ol-duğ-u-nu düşün-düğ-üm-ü biraz açıkla-mak isti-yor-um.
++ 説明|せつめい|açıklama
+4 日本{にほん}は無宗教{むしゅうきょう}って言{い}った時{とき}に、これね、日本{にほん}に宗教{しゅうきょう}が全{まった}く存在{そんざい}しないという意味合{いみあ}いで言{い}ってないです。言{い}うわけがないでしょ。
+= Japonya dinsiz de-diğ-im-de, bu-nu Japonya-da din hiç yok anlam-ı-nda söyle-mi-yor-um. Öyle bir şey de-r mi-yim hiç?
++ 宗教|しゅうきょう|din
++ 全く|まったく|hiç, tamamen
++ 存在|そんざい|varlık, var olma
++ 意味合い|いみあい|anlam, ima edilen anlam
+5 それでね、神道{しんとう}のこと何{なに}も言{い}ってないじゃんとかね、いや、仏教{ぶっきょう}があるのにというコメントもありますが、非常{ひじょう}にこれ誤解{ごかい}されてまして、その、ない、何{なん}にもないぞと言{い}ってるわけじゃないですよ。
+= Bir de "Şinto-dan hiç söz et-me-miş-sin ki" ya da "Yok canım, Budizm var-ken" diye yorum-lar da var; bu çok yanlış anlaşıl-ıyor, şey, yok, hiçbir şey yok de-miyor-um.
++ 神道|しんとう|Şinto
++ 仏教|ぶっきょう|Budizm
++ 非常に|ひじょうに|çok, son derece
++ 誤解|ごかい|yanlış anlama
++ 何にも|なんにも|hiçbir şey (değil/yok)
+6 ただ、ね、日本{にほん}といえば、国民{こくみん}の8割方{わりがた}、9割方{わりがた}が必{かなら}ずこの宗教{しゅうきょう}に入{はい}っていると言{い}えるという、明確{めいかく}な宗教{しゅうきょう}がないです、ね。
+= Ancak Japonya de-nince, halk-ın yüzde 80-i, 90-ı mutlaka şu din-den-dir di-yebil-eceğ-imiz belirgin bir din yok.
++ 国民|こくみん|halk, vatandaşlar
++ 割方|わりがた|onda … kadarı (8割方: yaklaşık yüzde 80)
++ 必ず|かならず|mutlaka
++ 入る|はいる|girmek; (dine, gruba) mensup olmak|入って
++ 明確|めいかく|net, açık
+7 例{たと}えばマレーシアといえばイスラムの国{くに}、ね、イランといえばイスラムの国{くに}、アメリカといえばキリスト教{きょう}の国{くに}。
+= Örneğin Malezya de-nince İslam ülke-si, İran de-nince İslam ülke-si, Amerika de-nince Hristiyan ülke-si.
++ 例えば|たとえば|örneğin
++ 国|くに|ülke
++ キリスト教|キリストきょう|Hristiyanlık
+8 いろいろそこはね、たくさんの人{ひと}がいるでしょうけど、大統領{だいとうりょう}が明{あき}らかに今{いま}、ゴッドセーブアメリカとか、ゴッド、ゴッドの神様{かみさま}どうのこうの、結構{けっこう}このキリスト色{しょく}をね、また出{だ}してらっしゃる。
+= Orada da türlü türlü, çok insan var-dır ama başkan şu an-da açıkça God save America falan, God, God tanrı şöyle böyle diye bu Hristiyan hava-yı epey öne çıkar-ıyor.
++ 大統領|だいとうりょう|cumhurbaşkanı, başkan
++ 明らか|あきらか|açık, belli|明らか
++ 神様|かみさま|Tanrı, tanrı
++ 結構|けっこう|epey, oldukça
++ キリスト色|キリストしょく|Hristiyan havası, Hristiyan rengi
++ 出す|だす|çıkarmak, ortaya koymak|出して
+9 で、まあヨーロッパもね、つい最近{さいきん}までかなりキリスト教{きょう}の国{くに}だったんですけどね、ちょっと今{いま}はもういろんな人口{じんこう}が入{はい}ってきて、ちょっとぐちゃっとなってますけど、というのがありまして。
+= Avrupa da daha yakın zaman-a kadar epey Hristiyan-dı ama şimdi artık çeşitli nüfus-lar gel-di, biraz karış-mış durum-da; böyle bir durum var.
++ 最近|さいきん|son zamanlar
++ 人口|じんこう|nüfus
+10 これ、こういうのが、あの国{くに}といえばまあほとんど何教{なにきょう}だよねというのが、まあ、有宗教{ゆうしゅうきょう}、ね、宗教{しゅうきょう}があると書{か}いて有宗教{ゆうしゅうきょう}、だとしたら、日本{にほん}は無宗教{むしゅうきょう}です。
+= İşte böyle, "o ülke de-nince çoğu şu din-den" de-nebil-en durum "dinli"-yse, yani "din var" diye yaz-ıl-ıp dinli ol-uyor-sa, Japonya dinsiz-dir.
++ 何教|なにきょう|hangi din
++ 有宗教|ゆうしゅうきょう|"dinli" (無宗教'nun karşıtı olarak konuşanın türettiği söz)
++ 書く|かく|yazmak|書い
+11 もちろん、信仰{しんこう}、それぞれの宗教{しゅうきょう}を信仰{しんこう}してらっしゃる方{かた}がいろいろいるし、その、仏教{ぶっきょう}といえばその中{なか}にも宗派{しゅうは}がたくさんあって、神道{しんとう}の中{なか}でも宗派{しゅうは}がたくさんあって、
+= Elbette inanç, her bir din-e inan-an türlü türlü insan var; Budizm de-nince onun iç-i-nde de çok mezhep var, Şinto-nun iç-i-nde de çok mezhep var,
++ 信仰|しんこう|inanç, iman
++ 宗派|しゅうは|mezhep, tarikat
+12 ね、あの、あそこでも言{い}ってますけど、実家{じっか}が何々教{なになにきょう}だよね、でも自分{じぶん}もよくわからないや、という人{ひと}が多{おお}いし、
+= Hani orada da söylü-yor-um: "Aile-m falanca din-den ama ben de pek bil-mi-yor-um" di-yen insan çok,
++ 実家|じっか|baba evi, ailenin evi
++ 何々教|なになにきょう|falanca din
++ 自分|じぶん|kendi, ben
++ 多い|おおい|çok|多い
+13 この個人個人{こじんこじん}の意識{いしき}が、まあちょっとそんなに強{つよ}くないよねという意味{いみ}で、こう、ほとんどが一{ひと}つ、同{おな}じ一{ひと}つに入{はい}っている状況{じょうきょう}はないという意味{いみ}で、日本{にほん}は無宗教{むしゅうきょう}だと言{い}いました。
+= Tek tek kişi-ler-in bu bilinc-i pek o kadar güçlü değil anlam-ı-nda, çoğunluğ-un tek, aynı bir din-e bağlı ol-duğ-u bir durum yok anlam-ı-nda Japonya dinsiz de-di-m.
++ 個人個人|こじんこじん|tek tek her birey
++ 意識|いしき|bilinç
++ 強い|つよい|güçlü|強く
++ 意味|いみ|anlam
++ 同じ|おなじ|aynı
++ 状況|じょうきょう|durum
+14 えー、そして、たくさんの方{かた}、やっぱりその神道{しんとう}のこと何{なに}も言{い}わないのか、神道{しんとう}があるじゃんと。
+= Ve birçok kişi yine "Şinto-dan hiç söz et-mey-ecek mi-sin, Şinto var ya" di-yor.
+15 俺{おれ}が知{し}っている限{かぎ}りは、まあ神道{しんとう}は宗教{しゅうきょう}じゃないと学{まな}びました。
+= Bil-diğ-im kadar-ı-yla, yani Şinto-nun din ol-ma-dığ-ı-nı öğren-di-m.
++ 俺|おれ|ben (erkek, samimi)
++ 知る|しる|bilmek|知って
++ 限り|かぎり|sınır (…限り: …dığı kadarıyla)
++ 学ぶ|まなぶ|öğrenmek|学び
+16 えー、とある本{ほん}がね、眠{ねむ}れなくなるほど面白{おもしろ}い図解{ずかい}神道{しんとう}という本{ほん}を読{よ}みましてですね、えー、ちょっとまあわかりやすく、えー、理解{りかい}しようと思{おも}ってたからですけど、
+= Bir kitap var, "Uyku-nu Kaçır-acak Kadar İlginç: Resimli Şinto" adlı kitab-ı oku-du-m; biraz kolay anlaşıl-ır biçim-de öğren-mek iste-diğ-im için-di,
++ 本|ほん|kitap
++ 眠る|ねむる|uyumak|眠れ
++ 面白い|おもしろい|ilginç, eğlenceli
++ 図解|ずかい|şekilli, resimli açıklama
++ 理解|りかい|anlama, kavrama
+17 そこで書{か}いてある通{とお}りは、まあ神道{しんとう}に開祖{かいそ}がないと、こう、明確{めいかく}にこの人{ひと}が始{はじ}めたっていうのがないと、そしてその開祖{かいそ}の教{おし}えが書{か}いてある聖典{せいてん}がないと。
+= Orada yaz-dığ-ı-na göre Şinto-nun kurucu-su yok, yani açıkça "bu-nu şu kişi başlat-tı" de-nen biri yok; o kurucu-nun öğreti-si-nin yaz-ıl-ı ol-duğ-u bir kutsal kitap da yok.
++ 通り|とおり|gibi, …dığı üzere
++ 開祖|かいそ|(din, mezhep) kurucusu
++ 始める|はじめる|başlatmak|始めた
++ 教え|おしえ|öğreti
++ 聖典|せいてん|kutsal kitap
+18 そして、こう、信者{しんじゃ}の定義{ていぎ}もない。
+= Ayrıca inan-an-ın tanım-ı da yok.
++ 信者|しんじゃ|inanan, mümin
++ 定義|ていぎ|tanım, tanımlama
+19 例{たと}えばイスラム教{きょう}だったら、まあ、まあ5つの条件{じょうけん}があり、えー、この5つの存在{そんざい}を、えー、信{しん}じればイスラム教徒{きょうと}と言{い}えるとか。
+= Örneğin İslam-sa beş koşul var ve bu beş varlığ-a inan-ır-sa-n Müslüman say-ıl-ır-sın gibi.
++ 条件|じょうけん|koşul, şart
++ 信じる|しんじる|inanmak|信じれ
++ イスラム教徒|イスラムきょうと|Müslüman
+20 キリスト教{きょう}もね、いますよね、えー、父親{ちちおや}、父親{ちちおや}と息子{むすこ}と、えー、何{なに}、聖{せい}なる魂{たましい}みたいな、ちょっとごめんなさい、あの、言葉{ことば}が出{で}てこないんですけど、
+= Hristiyanlık-ta da var ya, Baba, Baba ile Oğul ve, ne-ydi, kutsal ruh gibi; kusura bak-ma-yın, kelime ağz-ım-a gel-mi-yor,
++ 父親|ちちおや|baba
++ 息子|むすこ|oğul
++ 聖なる|せいなる|kutsal
++ 魂|たましい|ruh, can
++ 言葉|ことば|söz, kelime
++ 出る|でる|çıkmak (言葉が出てこない: kelime akla gelmemek)|出て

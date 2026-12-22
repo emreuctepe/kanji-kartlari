@@ -224,6 +224,9 @@
   // 文章表現 8・9: konu sınırlarında en fazla 20 cümlelik alt desteler (yaN)
   var YA = byNum(/^ya\d+$/, 2);
   var YAF = YA.length ? makeFolder('yaf', '文章表現 8・9', YA) : null;
+  // デミル: デミルの逃げ場 (YouTube) videolarının dökümleri (dmN); kilit zincirine girmez, hep açık
+  var DM = byNum(/^dm\d+$/, 2);
+  var DEMIR = DM.length ? makeFolder('dmf', 'デミル', DM) : null;
   // Arşiv: bitmiş/ara sıra bakılan desteler tek klasörde, ana listenin sonunda; kilit zincirine girmez (hep açık)
   var ARCHIVE = makeFolder('arsiv', 'アーカイブ', ['keigo', 'wiki', 'y67', 'g2d', 'tato', 'ono', 'kotw', 'kany']
     .map(function (id) { return DECKS.filter(function (d) { return d.id === id; })[0]; }).filter(Boolean).concat(WAKAKO ? [WAKAKO] : []));
@@ -245,11 +248,12 @@
     else HOME.push(d);
   });
   HOME.push(FIELD);
+  if (DEMIR) HOME.push(DEMIR);
   if (SONGS) HOME.push(SONGS);
   if (ARCHIVE.decks.length) HOME.push(ARCHIVE);
   // kilit sırası: ana listede yukarıdan aşağı, klasörün içindekiler kendi sırasıyla; JLPT kendi zinciri (ana listeyi kilitlemez)
   var ORDER = [];
-  HOME.forEach(function (x) { if (FREE.indexOf(x.id) < 0 && x !== JLPT && x !== WAKAKO && x !== ARCHIVE && x !== GU && x !== SONGS && x !== FIELD) ORDER = ORDER.concat(leaves(x)); });
+  HOME.forEach(function (x) { if (FREE.indexOf(x.id) < 0 && x !== JLPT && x !== WAKAKO && x !== ARCHIVE && x !== GU && x !== SONGS && x !== FIELD && x !== DEMIR) ORDER = ORDER.concat(leaves(x)); });
   var CHAINS = [ORDER].concat(JL_LEVELS.map(leaves));
 
   // tüm cümleler: aynı metin birden çok destede geçiyorsa tek satır; gks = cümlede geçen kartların kelimeleri
