@@ -6,4 +6,9 @@ Kanji kelime kartları. Her basış tarayıcıda saklanır; internetsiz de çal�
 - iPhone (Safari): Paylaş → Ana Ekrana Ekle
 - Android (Chrome): ⋮ → Uygulamayı yükle
 
+**Kanji Bağlantı oyunu** `oyun/` klasöründe: kelimeleri ortak kanjiyle birbirine bağla. Yalnızca sınav kelimelerini
+(`data/exam.js`) kullanır. İpucu, çalışma kartı görünümünde bir pencerede açılır ve basamaklıdır: boşluklu ders cümlesi → Türkçesi → ilk hece → okunuş → cevap. Cevabı
+gösterilen kelime 6 kelime sonra yeniden sorulur. Puan: kelime 10, her ek bağlantı +5, her ipucu basamağı −2, tekrarda
+hatırlanan kelime 6 (`oyun/oyun.js` içinde `PUAN`). Test: `node --test tools/oyun-test/*.test.js`
+
 Ek örnek cümleler [Tatoeba](https://tatoeba.org)'dan (CC BY 2.0 FR).
