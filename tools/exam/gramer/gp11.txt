@@ -1,0 +1,60 @@
+// Sınav cümleleri (日本語文法 33–70 例文); ayar: Sınav için
+@ gp11 2年文法 11 | げ
+1 彼女{かのじょ}は楽{たの}しげに初{はじ}めての海外旅行{かいがいりょこう}の話{はなし}をしてくれた。
+= O, neşe-yle ilk yurt dışı seyahat-i-ni anlat-tı.
++ 彼女|かのじょ|o (kadın); kız arkadaş
++ 楽しい|たのしい|eğlenceli, keyifli|楽し
++ げ|げ|…gibi görünen, …imsi
++ 初めて|はじめて|ilk kez
++ 海外旅行|かいがいりょこう|yurt dışı seyahati
++ 話|はなし|söz, konuşma, hikâye
+2 会議{かいぎ}の後{あと}、彼{かれ}はいかにも不満{ふまん}ありげな顔{かお}をしていた。
+= Toplantı-dan sonra, o besbelli hoşnutsuz bir yüz ifade-si takın-mış-tı.
++ 会議|かいぎ|toplantı
++ 後|あと|sonra; arka
++ 彼|かれ|o (erkek)
++ 不満|ふまん|hoşnutsuzluk, memnuniyetsizlik
++ げ|げ|…gibi görünen, …imsi
++ 顔をする|かおをする|(öyle) bir yüz takınmak|顔をし
+3 彼{かれ}は自分{じぶん}が作{つく}った料理{りょうり}を得意{とくい}げにみんなに見{み}せた。
+= O kendi yap-tığ-ı yemeğ-i gurur-la herkes-e göster-di.
++ 彼|かれ|o (erkek)
++ 自分|じぶん|kendi, kendisi
++ 作る|つくる|yapmak|作っ
++ 料理|りょうり|yemek yapma, yemek
++ 得意|とくい|(iyi olduğu şeyle) gururlu; iyi olduğu şey
++ げ|げ|…gibi görünen, …imsi
++ 見せる|みせる|göstermek|見せ
+4 彼{かれ}は私{わたし}の答{こた}えを聞{き}いて、意外{いがい}げな顔{かお}をした。
+= O benim cevab-ım-ı duy-unca şaşır-mış gibi bir yüz yap-tı.
++ 彼|かれ|o (erkek)
++ 私|わたし|ben
++ 答え|こたえ|cevap
++ 聞く|きく|sormak; duymak|聞い
++ 意外|いがい|beklenmedik, şaşırtıcı
++ げ|げ|…gibi görünen, …imsi
++ 顔をする|かおをする|(öyle) bir yüz takınmak|顔をし
+5 子供{こども}がケーキを食{た}べたげに見{み}ている。
+= Çocuk, pasta-yı ye-mek iste-r gibi bak-ıyor.
++ 子供|こども|çocuk
++ 食べる|たべる|yemek|食べ
++ げ|げ|…gibi görünen, …imsi
++ 見る|みる|görmek, bakmak|見
+6 社員{しゃいん}たちは不満{ふまん}げな顔{かお}で、上司{じょうし}の話{はなし}を聞{き}いていた。
+= Çalışan-lar hoşnutsuz bir yüz-le amir-in söz-ler-i-ni dinli-yor-du.
++ 社員|しゃいん|şirket çalışanı
++ 不満|ふまん|hoşnutsuzluk, memnuniyetsizlik
++ げ|げ|…gibi görünen, …imsi
++ 顔|かお|yüz
++ 上司|じょうし|amir, üst
++ 話|はなし|söz, konuşma, hikâye
++ 聞く|きく|sormak; duymak|聞い
+7 彼{かれ}は不安{ふあん}げな表情{ひょうじょう}で、何度{なんど}も時計{とけい}を見{み}ていた。
+= O kaygılı bir ifade-yle defalarca saat-e bakı-yor-du.
++ 彼|かれ|o (erkek)
++ 不安|ふあん|kaygı, huzursuzluk
++ げ|げ|…gibi görünen, …imsi
++ 表情|ひょうじょう|yüz ifadesi
++ 何度も|なんども|defalarca
++ 時計|とけい|saat
++ 見る|みる|görmek, bakmak|見

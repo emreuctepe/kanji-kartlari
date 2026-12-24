@@ -1,0 +1,132 @@
+// Sınav cümleleri (日本語文法 33–70 例文); ayar: Sınav için
+@ gp16 2年文法 16 | に限らず・どころではない・に決まっている
+1 ディズニーランドは子供{こども}に限{かぎ}らず、大人{おとな}にも人気{にんき}がある。
+= Disneyland sadece çocuk-lar arası-nda değil, yetişkin-ler arası-nda da popüler.
++ 子供|こども|çocuk
++ に限らず|にかぎらず|sadece …değil, …de
++ 大人|おとな|yetişkin
++ 人気|にんき|popülerlik, rağbet
+2 この講座{こうざ}は学生{がくせい}に限{かぎ}らず、社会人{しゃかいじん}も聴講{ちょうこう}できる。
+= Bu ders-i sadece öğrenci-ler değil, çalışan-lar da dinle-yebil-ir.
++ 講座|こうざ|kurs, ders
++ 学生|がくせい|öğrenci
++ に限らず|にかぎらず|sadece …değil, …de
++ 社会人|しゃかいじん|çalışan yetişkin, toplumun bir ferdi
++ 聴講|ちょうこう|ders dinleme
+3 この家{いえ}に限{かぎ}らず、このあたりの家{いえ}は庭{にわ}の手入{てい}れが行{い}き届{とど}いている。
+= Sadece bu ev değil, bu civar-da-ki ev-ler-in bahçe-ler-i bakımlı.
++ 家|いえ|ev
++ に限らず|にかぎらず|sadece …değil, …de
++ 家|いえ|ev|家#2
++ 庭|にわ|bahçe
++ 手入れ|ていれ|bakım
++ 行き届く|いきとどく|özenli, eksiksiz olmak|行き届い
+4 最近{さいきん}、女性{じょせい}に限{かぎ}らず、男性{だんせい}も化粧{けしょう}をしています。
+= Son zaman-lar-da sadece kadın-lar değil, erkek-ler de makyaj yap-ıyor.
++ 最近|さいきん|son zamanlarda
++ 女性|じょせい|kadın
++ に限らず|にかぎらず|sadece …değil, …de
++ 男性|だんせい|erkek
++ 化粧|けしょう|makyaj
+5 日曜日{にちようび}に限{かぎ}らず、休{やす}みの日{ひ}はいつでも家族{かぞく}と運動{うんどう}をしに出{で}かけます。
+= Sadece pazar değil, tatil gün-ler-i-nde hep aile-m-le spor yap-ma-ya çık-ar-ım.
++ 日曜日|にちようび|pazar günü
++ に限らず|にかぎらず|sadece …değil, …de
++ 休み|やすみ|dinlenme, tatil
++ 日|ひ|gün|日#3
++ 家族|かぞく|aile
++ 運動|うんどう|egzersiz, spor; hareket
++ 出かける|でかける|dışarı çıkmak|出かけ
+6 明日{あした}は試験{しけん}だから、映画{えいが}を見{み}るどころではない。
+= Yarın sınav ol-duğ-u için, film izle-yecek durum-da değil-im.
++ 明日|あした|yarın
++ 試験|しけん|sınav
++ 映画|えいが|film
++ 見る|みる|görmek, bakmak
++ どころではない|どころではない|…ecek durumda değil, …ı bırak
+7 人{ひと}の仕事{しごと}を手伝{てつだ}うどころではありません。自分{じぶん}の仕事{しごと}も間{ま}に合{あ}わないんです。
+= Başka-sı-nın iş-i-ne yardım ed-ecek durum-da değil-im. Kendi iş-im bile yetiş-mi-yor.
++ 人|ひと|insan, kişi
++ 仕事|しごと|iş
++ 手伝う|てつだう|yardım etmek
++ どころではない|どころではない|…ecek durumda değil, …ı bırak|どころではありません
++ 自分|じぶん|kendi, kendisi
++ 仕事|しごと|iş|仕事#2
++ 間に合う|まにあう|yetişmek|間に合わ
+8 せっかく海{うみ}へ行{い}ったのに、寒{さむ}くて泳{およ}ぐどころではなかった。
+= Onca yol deniz-e git-ti-m ama, soğuk-tan yüz-ecek hâl yok-tu.
++ 海|うみ|deniz
++ 行く|いく|gitmek|行っ
++ 寒い|さむい|soğuk|寒く
++ 泳ぐ|およぐ|yüzmek
++ どころではない|どころではない|…ecek durumda değil, …ı bırak|どころではなかった
+9 春{はる}なのに、お花見{はなみ}どころではなく、夜遅{よるおそ}くまで仕事{しごと}をしている。
+= Bahar ol-ma-sı-na rağmen, çiçek seyr-i şöyle dur-sun, gece geç saat-e kadar çalış-ıyor-um.
++ 春|はる|ilkbahar
++ 花見|はなみ|çiçek (kiraz) seyri
++ どころではない|どころではない|…ecek durumda değil, …ı bırak|どころではなく
++ 夜遅く|よるおそく|gece geç saatte
++ 仕事|しごと|iş
+10 「高橋{たかはし}さん、今度{こんど}の休{やす}みに京都{きょうと}へ行{い}くんだけど、一緒{いっしょ}に行{い}かない？」「ごめんなさいね、私{わたし}は忙{いそが}しくて、旅行{りょこう}どころじゃないの。」
+= “Takahashi, bu tatil-de Kyoto-ya gid-iyor-um, birlikte git-me-ye ne de-r-sin?” “Kusura bak-ma, meşgul-üm, seyahat ed-ecek durum-da değil-im.”
++ 高橋|たかはし|Takahashi (soyadı)
++ 今度|こんど|bu sefer, bu kez
++ 休み|やすみ|dinlenme, tatil
++ 京都|きょうと|Kyoto
++ 行く|いく|gitmek
++ 一緒に|いっしょに|birlikte
++ 行く|いく|gitmek|行か
++ 私|わたし|ben
++ 忙しい|いそがしい|meşgul|忙しく
++ 旅行|りょこう|seyahat, gezi
++ どころではない|どころではない|…ecek durumda değil, …ı bırak|どころじゃない
+11 母{はは}が入院{にゅういん}しているから、勉強{べんきょう}するどころじゃないよ！
+= Anne-m hastane-de yat-ıyor, ders çalış-acak durum-da değil-im!
++ 母|はは|(benim) annem
++ 入院|にゅういん|hastaneye yatma
++ 勉強|べんきょう|ders çalışma
++ どころではない|どころではない|…ecek durumda değil, …ı bırak|どころじゃない
+12 全然{ぜんぜん}練習{れんしゅう}していないんだから、今度{こんど}の試合{しあい}は負{ま}けるに決{き}まっている。
+= Hiç çalış-ma-dığ-ı-na göre, bu maç-ı kesin kaybed-ecek.
++ 全然|ぜんぜん|(olumsuzla) hiç
++ 練習|れんしゅう|alıştırma
++ 今度|こんど|bu sefer, bu kez
++ 試合|しあい|maç, karşılaşma
++ 負ける|まける|yenilmek, kaybetmek
++ に決まっている|にきまっている|kesinlikle …dir, …e kesin
+13 実力{じつりょく}から見{み}れば、Aチームが勝{か}つに決{き}まっている。
+= Güc-ü-ne bak-ıl-ır-sa, A takım-ı kesin kazan-ır.
++ 実力|じつりょく|gerçek güç
++ から見ると|からみると|…e bakılırsa, …açısından|から見れば
++ 勝つ|かつ|kazanmak
++ に決まっている|にきまっている|kesinlikle …dir, …e kesin
+14 オーダーメイドの服{ふく}だから、高{たか}いに決{き}まっている。
+= Ismarlama kıyafet ol-duğ-u için, kesin pahalı-dır.
++ 服|ふく|kıyafet
++ 高い|たかい|yüksek; pahalı
++ に決まっている|にきまっている|kesinlikle …dir, …e kesin
+15 そんな暗{くら}いところで本{ほん}を読{よ}んだら、目{め}に悪{わる}いに決{き}まっている。
+= Öyle karanlık yer-de kitap oku-r-sa-n, göz-ler-in-e kesin zararlı-dır.
++ 暗い|くらい|karanlık; karamsar
++ 本|ほん|kitap
++ 読む|よむ|okumak|読ん
++ 目|め|göz
++ 悪い|わるい|kötü
++ に決まっている|にきまっている|kesinlikle …dir, …e kesin
+16 今週中{こんしゅうちゅう}に30枚{まい}のレポートを書{か}くなんて、無理{むり}に決{き}まっている。
+= Bu hafta için-de 30 sayfa-lık rapor yaz-mak kesin imkânsız.
++ 今週中|こんしゅうちゅう|bu hafta içinde
++ 枚|まい|(yassı şeyler için sayma sözcüğü) tane, yaprak
++ 書く|かく|yazmak
++ 無理|むり|zorlama, imkânsız
++ に決まっている|にきまっている|kesinlikle …dir, …e kesin
+17 この字{じ}は彼{かれ}が書{か}いたに決{き}まっている。私{わたし}は彼{かれ}の字{じ}をよく知{し}っている。
+= Bu yazı-yı kesin o yaz-mış-tır. Ben onun yazı-sı-nı iyi bil-ir-im.
++ 字|じ|yazı, harf, karakter
++ 彼|かれ|o (erkek)
++ 書く|かく|yazmak|書い
++ に決まっている|にきまっている|kesinlikle …dir, …e kesin
++ 私|わたし|ben
++ 彼|かれ|o (erkek)|彼#2
++ 字|じ|yazı, harf, karakter|字#2
++ 知る|しる|bilmek, öğrenmek|知っ

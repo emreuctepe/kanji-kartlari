@@ -1,0 +1,50 @@
+// Sınav cümleleri (日本語文法 33–70 例文); ayar: Sınav için
+@ gp24 2年文法 24 | ものを
+1 もうちょっと頑張{がんば}れば、合格{ごうかく}できたものを。
+= Biraz daha çabala-sa-y-dı kazan-abil-ir-di hâlbuki.
++ 頑張る|がんばる|çabalamak, dayanmak|頑張れ
++ 合格|ごうかく|sınavı geçme
++ ものを|ものを|…sa olurdu ya (sitem, pişmanlık)
+2 連絡{れんらく}してくれれば、駅{えき}まで迎{むか}えに行{い}ったものを。
+= Haber ver-se-y-di-n istasyon-a karşıla-ma-ya gel-ir-di-m hâlbuki.
++ 連絡|れんらく|haber verme, iletişim
++ 駅|えき|istasyon
++ 迎える|むかえる|karşılamak (almaya gitmek)|迎え
++ 行く|いく|gitmek|行っ
++ ものを|ものを|…sa olurdu ya (sitem, pişmanlık)
+3 知{し}っているなら、教{おし}えてくれればいいものを。彼{かれ}は私{わたし}を困{こま}らせるため、わざと黙{だま}っていたらしい。
+= Bil-iyor-sa söyle-se-y-di ya. Ben-i zor-da bırak-mak için bile bile sus-muş.
++ 知る|しる|bilmek, öğrenmek|知っ
++ 教える|おしえる|öğretmek; söylemek|教え
++ ものを|ものを|…sa olurdu ya (sitem, pişmanlık)
++ 彼|かれ|o (erkek)
++ 私|わたし|ben
++ 困る|こまる|zor durumda kalmak|困ら
++ 黙る|だまる|susmak|黙っ
+4 一言{ひとこと}謝{あやま}ってくれれば、許{ゆる}してやるものを。
+= Bir kelime özür dile-se affed-er-di-m hâlbuki.
++ 一言|ひとこと|tek kelime, bir söz
++ 謝る|あやまる|özür dilemek|謝っ
++ 許す|ゆるす|affetmek|許し
++ ものを|ものを|…sa olurdu ya (sitem, pişmanlık)
+5 知{し}っていれば、教{おし}えたものを。知{し}らなかったです。ごめんなさい。
+= Bil-se-y-di-m söyle-r-di-m hâlbuki. Bil-mi-yor-du-m. Özür dile-r-im.
++ 知る|しる|bilmek, öğrenmek|知っ
++ 教える|おしえる|öğretmek; söylemek|教え
++ ものを|ものを|…sa olurdu ya (sitem, pişmanlık)
++ 知る|しる|bilmek, öğrenmek|知ら
+6 あのとき、薬{くすり}さえあれば、彼{かれ}は助{たす}かったものを。
+= O zaman ilaç ol-sa-y-dı, o kurtul-ur-du hâlbuki.
++ 薬|くすり|ilaç
++ 彼|かれ|o (erkek)
++ 助かる|たすかる|kurtulmak|助かっ
++ ものを|ものを|…sa olurdu ya (sitem, pişmanlık)
+7 先輩{せんぱい}に聞{き}けば、親切{しんせつ}に答{こた}えてくれるものを。彼{かれ}はどうして聞{き}かないのだろう。
+= Kıdemli-si-ne sor-sa, nazik-çe cevapla-r hâlbuki. O neden sor-mu-yor acaba.
++ 先輩|せんぱい|üst dönem öğrencisi, kıdemli
++ 聞く|きく|sormak; duymak|聞け
++ 親切|しんせつ|nazik, iyi kalpli
++ 答える|こたえる|cevap vermek|答え
++ ものを|ものを|…sa olurdu ya (sitem, pişmanlık)
++ 彼|かれ|o (erkek)
++ 聞く|きく|sormak; duymak|聞か

@@ -1,0 +1,133 @@
+// Sınav cümleleri (日本語文法 33–70 例文); ayar: Sınav için
+@ gp20 2年文法 20 | に応えて・から見ると・まみれ
+1 社員{しゃいん}の要求{ようきゅう}に応{こた}えて、労働時間{ろうどうじかん}を短縮{たんしゅく}した。
+= Çalışan-lar-ın taleb-i-ne karşılık, çalışma saat-ler-i kısaltıl-dı.
++ 社員|しゃいん|şirket çalışanı
++ 要求|ようきゅう|talep
++ に応えて|にこたえて|…e karşılık olarak, …e cevaben
++ 労働時間|ろうどうじかん|çalışma saatleri
++ 短縮|たんしゅく|kısaltma
+2 国民{こくみん}の声{こえ}に応{こた}えて、新{あたら}しい政策{せいさく}が実施{じっし}された。
+= Halk-ın ses-i-ne karşılık, yeni politika-lar uygulan-dı.
++ 国民|こくみん|halk, vatandaşlar
++ 声|こえ|ses
++ に応えて|にこたえて|…e karşılık olarak, …e cevaben
++ 新しい|あたらしい|yeni
++ 政策|せいさく|politika
++ 実施|じっし|uygulama
+3 多数{たすう}の学生{がくせい}の要望{ようぼう}に応{こた}えて、日曜日{にちようび}も図書館{としょかん}を開館{かいかん}することにしました。
+= Çok sayıda öğrenci-nin isteğ-i üzeri-ne, kütüphane-yi pazar gün-ler-i de aç-ma-ya karar ver-di-k.
++ 多数|たすう|çok sayıda
++ 学生|がくせい|öğrenci
++ 要望|ようぼう|istek, talep
++ に応えて|にこたえて|…e karşılık olarak, …e cevaben
++ 日曜日|にちようび|pazar günü
++ 図書館|としょかん|kütüphane
++ 開館|かいかん|açılış, açık olma
+4 多{おお}くの消費者{しょうひしゃ}の皆様{みなさま}のご意見{いけん}に応{こた}えて、使{つか}いやすい製品{せいひん}を発売{はつばい}いたします。
+= Birçok tüketici-nin görüş-ü-ne karşılık, kullan-ma-sı kolay ürün-ler piyasa-ya sür-eceğ-iz.
++ 多く|おおく|birçok, çok
++ 消費者|しょうひしゃ|tüketici
++ 皆様|みなさま|herkes (saygılı)
++ 意見|いけん|görüş
++ に応えて|にこたえて|…e karşılık olarak, …e cevaben
++ 使う|つかう|kullanmak|使い
++ 製品|せいひん|ürün
++ 発売|はつばい|satışa çıkma
+5 あの学生{がくせい}は両親{りょうしん}の期待{きたい}に応{こた}えて、医学部{いがくぶ}を目指{めざ}している。
+= O öğrenci, anne-baba-sı-nın beklenti-si-ne karşılık ver-ip tıp fakülte-si-ni hedefli-yor.
++ 学生|がくせい|öğrenci
++ 両親|りょうしん|anne-baba
++ 期待|きたい|beklenti, umut
++ に応えて|にこたえて|…e karşılık olarak, …e cevaben
++ 医学部|いがくぶ|tıp fakültesi
++ 目指す|めざす|hedeflemek|目指し
+6 子供{こども}の教育{きょういく}という点{てん}から見{み}ると、豊{ゆた}かすぎる生活{せいかつ}は必{かなら}ずしもよいとは言{い}えない。
+= Çocuk eğitim-i açısı-ndan bak-ınca, aşırı bolluk için-de bir yaşam her zaman iyi de-n-e-mez.
++ 子供|こども|çocuk
++ 教育|きょういく|eğitim
++ 点|てん|nokta, açı
++ から見ると|からみると|…e bakılırsa, …açısından
++ 豊か|ゆたか|zengin, bolluk içinde
++ 生活|せいかつ|yaşam, hayat
++ 必ずしも|かならずしも|her zaman (değil), illa ki (değil)
++ 言う|いう|söylemek, demek|言え
+7 昨日{きのう}の首相{しゅしょう}の発言{はつげん}から見{み}れば、彼{かれ}はこの法案{ほうあん}に否定的{ひていてき}な考{かんが}えを持{も}っているようだ。
+= Başbakan-ın dün-kü söz-ler-i-ne bakıl-ır-sa, o bu tasarı-ya olumsuz bak-ıyor gibi.
++ 昨日|きのう|dün
++ 首相|しゅしょう|başbakan
++ 発言|はつげん|söz, beyan
++ から見ると|からみると|…e bakılırsa, …açısından|から見れば
++ 彼|かれ|o (erkek)
++ 法案|ほうあん|yasa tasarısı
++ 否定的|ひていてき|olumsuz
++ 考え|かんがえ|fikir, düşünce
++ 持つ|もつ|tutmak, sahip olmak|持っ
+8 どう見{み}ても、紳士{しんし}だ。
+= Nere-den bak-ar-sa-n bak, bir beyefendi.
++ どう見ても|どうみても|nereden bakılırsa bakılsın
++ 紳士|しんし|beyefendi
+9 先生{せんせい}から見{み}ると、私{わたし}のやり方{かた}は間違{まちが}っているかもしれませんが、私{わたし}にとってはこれがいいんです。
+= Hoca-ya göre benim yöntem-im yanlış ol-abil-ir ama, ben-im için bu iyi.
++ 先生|せんせい|öğretmen
++ から見ると|からみると|…e bakılırsa, …açısından
++ 私|わたし|ben
++ やり方|やりかた|yöntem, yapış şekli
++ 間違う|まちがう|yanlış olmak|間違っ
++ 私|わたし|ben|私#2
+10 外国人{がいこくじん}の私{わたし}から見{み}ると、日本人{にほんじん}は厳{きび}しいです。
+= Yabancı ol-an ben-im göz-üm-le bak-ınca, Japon-lar katı.
++ 外国人|がいこくじん|yabancı
++ 私|わたし|ben
++ から見ると|からみると|…e bakılırsa, …açısından
++ 日本人|にほんじん|Japon
++ 厳しい|きびしい|sert, şiddetli
+11 来日当時{らいにちとうじ}の状態{じょうたい}から見{み}ると、彼{かれ}はすばらしい成長{せいちょう}を遂{と}げたといえるだろう。
+= Japonya-ya gel-diğ-i zaman-ki durum-u-na bak-ınca, muhteşem bir gelişme göster-diğ-i söylen-ebil-ir.
++ 来日|らいにち|Japonya'ya gelme
++ 当時|とうじ|o zaman(lar)
++ 状態|じょうたい|durum, hal
++ から見ると|からみると|…e bakılırsa, …açısından
++ 彼|かれ|o (erkek)
++ 成長|せいちょう|büyüme
++ 遂げる|とげる|gerçekleştirmek (発展を遂げる: gelişme kaydetmek)|遂げ
+12 病院{びょういん}には電車{でんしゃ}の事故{じこ}で血{ち}まみれになった人{ひと}が次々{つぎつぎ}と運{はこ}ばれてきた。
+= Hastane-ye, tren kaza-sı-nda kan revan için-de kal-an insan-lar art arda getiril-di.
++ 病院|びょういん|hastane
++ 電車|でんしゃ|tren
++ 事故|じこ|kaza
++ 血|ち|kan
++ まみれ|まみれ|…e bulanmış, …içinde
++ 人|ひと|insan, kişi
++ 次々|つぎつぎ|birbiri ardınca
++ 運ぶ|はこぶ|taşımak|運ば
+13 3時間{じかん}もサッカーをしていた息子{むすこ}は、汗{あせ}まみれ、泥{どろ}まみれになって帰宅{きたく}した。
+= Üç saat futbol oyna-yan oğl-um, ter ve çamur için-de ev-e dön-dü.
++ 息子|むすこ|oğul
++ 汗|あせ|ter
++ まみれ|まみれ|…e bulanmış, …içinde
++ 泥|どろ|çamur
++ まみれ|まみれ|…e bulanmış, …içinde|まみれ#2
++ 帰宅|きたく|eve dönme
+14 足跡{あしあと}から、犯人{はんにん}は泥{どろ}まみれの靴{くつ}をはいていたと思{おも}われる。
+= Ayak iz-ler-i-nden, suçlu-nun çamur-a bulan-mış ayakkabı giy-diğ-i düşünül-üyor.
++ 足跡|あしあと|ayak izi
++ 犯人|はんにん|suçlu, fail
++ 泥|どろ|çamur
++ まみれ|まみれ|…e bulanmış, …içinde
++ 靴|くつ|ayakkabı
++ 思う|おもう|düşünmek, sanmak|思わ
+15 二人{ふたり}とも血{ち}まみれになるまで戦{たたか}った。
+= İki-si de kan için-de kal-ana kadar dövüş-tü.
++ 二人|ふたり|iki kişi
++ 血|ち|kan
++ まみれ|まみれ|…e bulanmış, …içinde
++ 戦う|たたかう|savaşmak, mücadele etmek|戦っ
+16 山田{やまだ}さんは工事現場{こうじげんば}で毎日{まいにち}ほこりまみれになって働{はたら}いている。
+= Yamada, inşaat alan-ı-nda her gün toz için-de çalış-ıyor.
++ 山田|やまだ|Yamada (soyadı)
++ 工事|こうじ|inşaat, yapım işi
++ 現場|げんば|alan, sahne
++ 毎日|まいにち|her gün
++ まみれ|まみれ|…e bulanmış, …içinde
++ 働く|はたらく|çalışmak|働い

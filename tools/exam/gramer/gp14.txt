@@ -1,0 +1,179 @@
+// Sınav cümleleri (日本語文法 33–70 例文); ayar: Sınav için
+@ gp14 2年文法 14 | さえ・あまり・あげく
+1 そこは電気{でんき}さえない山奥{やまおく}だ。
+= Orası elektriğ-in bile ol-ma-dığ-ı bir dağ başı.
++ 電気|でんき|elektrik, ışık
++ さえ|さえ|bile; …yeter ki (…さえ…ば)
++ 山奥|やまおく|dağın derinlikleri
+2 親{おや}にさえ相談{そうだん}しないで結婚{けっこん}を決{き}めた。
+= Aile-si-ne bile danış-ma-dan evlen-me-ye karar ver-di.
++ 親|おや|ebeveyn, anne-baba
++ さえ|さえ|bile; …yeter ki (…さえ…ば)
++ 相談|そうだん|danışma
++ 結婚|けっこん|evlilik
++ 決める|きめる|karar vermek|決め
+3 専門家{せんもんか}でさえわからないのだから、私{わたし}たちには無理{むり}でしょう。
+= Uzman-lar bile anla-ma-dığ-ı-na göre, biz-im için imkânsız-dır.
++ 専門家|せんもんか|uzman
++ さえ|さえ|bile; …yeter ki (…さえ…ば)
++ 私|わたし|ben
++ 無理|むり|zorlama, imkânsız
+4 私{わたし}の故郷{こきょう}は地図{ちず}にさえ書{か}かれていない小{ちい}さな村{むら}です。
+= Memleket-im, harita-da bile yazıl-ma-yan küçük bir köy.
++ 私|わたし|ben
++ 故郷|こきょう|memleket
++ 地図|ちず|harita
++ さえ|さえ|bile; …yeter ki (…さえ…ば)
++ 書く|かく|yazmak|書か
++ 小さな|ちいさな|küçük
++ 村|むら|köy
+5 この本{ほん}は難{むずか}しすぎます。何{なに}について書{か}いてあるかさえわかりません。
+= Bu kitap fazla zor. Ne hakkında yazıl-dığ-ı-nı bile anla-mı-yor-um.
++ 本|ほん|kitap
++ 難しい|むずかしい|zor|難し
++ 何|なに|ne
++ 書く|かく|yazmak|書い
++ さえ|さえ|bile; …yeter ki (…さえ…ば)
+6 あなたさえそばにいてくれれば、ほかに何{なに}も要{い}りません。
+= Yeter ki sen yan-ım-da ol, başka hiçbir şey-e ihtiyac-ım yok.
++ さえ|さえ|bile; …yeter ki (…さえ…ば)
++ 何も|なにも|hiçbir şey (olumsuzla)
++ 要る|いる|gerekmek|要り
+7 幼{おさな}い子供{こども}を失{うしな}った彼女{かのじょ}は生{い}きる希望{きぼう}さえなくしてしまった。
+= Küçük çocuğ-u-nu kaybed-en kadın, yaşama umud-u-nu bile yitir-di.
++ 幼い|おさない|küçük (yaşça), çocuksu
++ 子供|こども|çocuk
++ 失う|うしなう|kaybetmek|失っ
++ 彼女|かのじょ|o (kadın); kız arkadaş
++ 生きる|いきる|yaşamak
++ 希望|きぼう|istek, umut
++ さえ|さえ|bile; …yeter ki (…さえ…ば)
+8 水{みず}さえ飲{の}まない。
+= Su bile iç-mi-yor.
++ 水|みず|su
++ さえ|さえ|bile; …yeter ki (…さえ…ば)
++ 飲む|のむ|içmek|飲ま
+9 アリは親友{しんゆう}のアイシェにさえ知{し}らせずに外国{がいこく}へ行{い}った。
+= Ali, yakın arkadaş-ı Ayşe-ye bile haber ver-me-den yurt dışı-na git-ti.
++ 親友|しんゆう|yakın arkadaş
++ さえ|さえ|bile; …yeter ki (…さえ…ば)
++ 知らせる|しらせる|haber vermek, bildirmek|知らせ
++ 外国|がいこく|yabancı ülke
++ 行く|いく|gitmek|行っ
+10 驚{おどろ}いたあまり、声{こえ}が出{で}なかった。
+= Şaşkınlık-tan ses-im çık-ma-dı.
++ 驚く|おどろく|şaşırmak|驚い
++ あまり|あまり|aşırı …den, o kadar …ki
++ 声|こえ|ses
++ 出る|でる|çıkmak|出
+11 彼{かれ}は働{はたら}きすぎたあまり、過労{かろう}で倒{たお}れてしまった。
+= O aşırı çalış-mak-tan, yorgunluk-tan yığıl-dı.
++ 彼|かれ|o (erkek)
++ 働く|はたらく|çalışmak|働き
++ あまり|あまり|aşırı …den, o kadar …ki
++ 過労|かろう|aşırı çalışma, yorgunluk
++ 倒れる|たおれる|düşmek, yıkılmak, yığılmak|倒れ
+12 子供{こども}の将来{しょうらい}を思{おも}うあまり、厳{きび}しすぎることを言{い}ってしまった。
+= Çocuğ-um-un geleceğ-i-ni o kadar düşün-düğ-üm için, fazla sert şey-ler söyle-di-m.
++ 子供|こども|çocuk
++ 将来|しょうらい|gelecek
++ 思う|おもう|düşünmek, sanmak
++ あまり|あまり|aşırı …den, o kadar …ki
++ 厳しい|きびしい|sert, şiddetli|厳し
++ 言う|いう|söylemek, demek|言っ
+13 科学者{かがくしゃ}である小林{こばやし}さんは、実験{じっけん}に熱心{ねっしん}なあまり、昼食{ちゅうしょく}を取{と}るのを忘{わす}れることがしばしばある。
+= Bilim insan-ı ol-an Kobayashi, deney-e o kadar dal-ıyor ki, sık sık öğle yemeğ-i-ni unut-uyor.
++ 科学者|かがくしゃ|bilim insanı
++ 小林|こばやし|Kobayashi (soyadı)
++ 実験|じっけん|deney
++ 熱心|ねっしん|hevesli, istekli
++ あまり|あまり|aşırı …den, o kadar …ki
++ 昼食|ちゅうしょく|öğle yemeği
++ 取る|とる|almak
++ 忘れる|わすれる|unutmak
+14 問題{もんだい}は簡単{かんたん}だったのに、考{かんが}えすぎたあまり、間違{まちが}えてしまった。
+= Soru kolay ol-duğ-u hâlde, fazla düşün-mek-ten yanlış yap-tı-m.
++ 問題|もんだい|sorun, mesele
++ 簡単|かんたん|kolay, basit
++ 考える|かんがえる|düşünmek|考え
++ あまり|あまり|aşırı …den, o kadar …ki
++ 間違える|まちがえる|yanlış yapmak|間違え
+15 合格{ごうかく}の知{し}らせを聞{き}いて、彼女{かのじょ}はうれしさのあまり泣{な}き出{だ}した。
+= Kazan-dığ-ı haber-i-ni duy-unca, sevinç-ten ağla-ma-ya başla-dı.
++ 合格|ごうかく|sınavı geçme
++ 知らせ|しらせ|haber
++ 聞く|きく|sormak; duymak|聞い
++ 彼女|かのじょ|o (kadın); kız arkadaş
++ あまり|あまり|aşırı …den, o kadar …ki
++ 泣き出す|なきだす|ağlamaya başlamak|泣き出し
+16 夫{おっと}が突然{とつぜん}の事故{じこ}で亡{な}くなったので、彼女{かのじょ}は悲{かな}しみのあまり仕事{しごと}を辞{や}めた。
+= Koca-sı ani bir kaza-da öl-ünce, o üzüntü-den iş-i-ni bırak-tı.
++ 夫|おっと|koca
++ 突然|とつぜん|aniden, birdenbire
++ 事故|じこ|kaza
++ 亡くなる|なくなる|vefat etmek|亡くなっ
++ 彼女|かのじょ|o (kadın); kız arkadaş
++ 悲しみ|かなしみ|üzüntü, acı
++ あまり|あまり|aşırı …den, o kadar …ki
++ 仕事|しごと|iş
++ 辞める|やめる|(işten) ayrılmak, bırakmak|辞め
+17 さんざん迷{まよ}ったあげく、大学{だいがく}には行{い}かないことにした。
+= Uzun uzun kararsız kal-dık-tan sonra, üniversite-ye git-me-me-ye karar ver-di-m.
++ 迷う|まよう|tereddüt etmek, kararsız kalmak; kaybolmak|迷っ
++ あげく|あげく|(uzun uğraştan) sonunda (çoğu kötü sonuç)
++ 大学|だいがく|üniversite
++ 行く|いく|gitmek|行か
+18 その男{おとこ}はお金{かね}に困{こま}ったあげく、銀行強盗{ぎんこうごうとう}を計画{けいかく}した。
+= O adam para sıkıntı-sı çek-e çek-e, sonunda banka soygun-u planla-dı.
++ 男|おとこ|erkek
++ お金|おかね|para
++ 困る|こまる|zor durumda kalmak|困っ
++ あげく|あげく|(uzun uğraştan) sonunda (çoğu kötü sonuç)
++ 銀行強盗|ぎんこうごうとう|banka soygunu
++ 計画|けいかく|plan
+19 長時間{ちょうじかん}の議論{ぎろん}のあげく、その開発計画{かいはつけいかく}は中止{ちゅうし}することに決{き}まった。
+= Uzun tartışma-lar-ın sonu-nda, o geliştirme proje-si-nin durdurul-ma-sı-na karar veril-di.
++ 長時間|ちょうじかん|uzun süre
++ 議論|ぎろん|tartışma
++ あげく|あげく|(uzun uğraştan) sonunda (çoğu kötü sonuç)
++ 開発|かいはつ|geliştirme
++ 計画|けいかく|plan
++ 中止|ちゅうし|iptal
++ 決まる|きまる|kararlaşmak, belli olmak|決まっ
+20 大学{だいがく}を受験{じゅけん}するかどうか、いろいろ考{かんが}えたあげく、今年{ことし}は受{う}けないことに決{き}めた。
+= Üniversite sınav-ı-na gir-ip gir-me-mey-i epey düşün-dük-ten sonra, bu yıl gir-me-me-ye karar ver-di-m.
++ 大学|だいがく|üniversite
++ 受験|じゅけん|sınava girme
++ 考える|かんがえる|düşünmek|考え
++ あげく|あげく|(uzun uğraştan) sonunda (çoğu kötü sonuç)
++ 今年|ことし|bu yıl
++ 受ける|うける|almak; maruz kalmak (ショックを受ける)|受け
++ 決める|きめる|karar vermek|決め
+21 この問題{もんだい}については長時間{ちょうじかん}にわたる議論{ぎろん}のあげく、とうとう結論{けつろん}は出{で}なかった。
+= Bu sorun hakkında uzun süre-n tartışma-lar-a rağmen, sonunda bir karar-a varıl-a-ma-dı.
++ 問題|もんだい|sorun, mesele
++ 長時間|ちょうじかん|uzun süre
++ 議論|ぎろん|tartışma
++ あげく|あげく|(uzun uğraştan) sonunda (çoğu kötü sonuç)
++ 結論|けつろん|sonuç, karar
++ 出る|でる|çıkmak|出
+22 さんざん悩{なや}んだあげく、彼{かれ}には手紙{てがみ}で謝{あやま}ることにした。
+= Çok kafa yor-duk-tan sonra, on-dan mektup-la özür dile-me-ye karar ver-di-m.
++ 悩む|なやむ|dertlenmek, kafa yormak|悩ん
++ あげく|あげく|(uzun uğraştan) sonunda (çoğu kötü sonuç)
++ 彼|かれ|o (erkek)
++ 手紙|てがみ|mektup
++ 謝る|あやまる|özür dilemek
+23 考{かんが}えに考{かんが}えたあげく、家{いえ}を売{う}ることにした。
+= Düşün-üp taşın-dık-tan sonra, ev-i sat-ma-ya karar ver-di-m.
++ 考える|かんがえる|düşünmek|考え
++ あげく|あげく|(uzun uğraştan) sonunda (çoğu kötü sonuç)
++ 家|いえ|ev
++ 売る|うる|satmak
+24 夫婦{ふうふ}げんかのあげく、彼{かれ}は家{いえ}を出{で}ていった。
+= Karı koca kavga-sı-nın sonu-nda, o ev-i terk et-ti.
++ 夫婦|ふうふ|karı koca
++ あげく|あげく|(uzun uğraştan) sonunda (çoğu kötü sonuç)
++ 彼|かれ|o (erkek)
++ 家|いえ|ev
++ 出る|でる|çıkmak|出

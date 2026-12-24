@@ -1,0 +1,152 @@
+// Sınav cümleleri (日本語文法 33–70 例文); ayar: Sınav için
+@ gp19 2年文法 19 | にかかわらず・にもかかわらず・のみならず
+1 参加{さんか}する・しないにかかわらず、必{かなら}ず返事{へんじ}をしてください。
+= Katıl-ıp katıl-ma-yacağ-ınız-a bakılmaksızın, mutlaka cevap ver-in.
++ 参加|さんか|katılım
++ にかかわらず|にかかわらず|…e bakılmaksızın, …fark etmez
++ 必ず|かならず|kesinlikle, mutlaka
++ 返事|へんじ|cevap
+2 あの会社{かいしゃ}は外国語{がいこくご}の能力{のうりょく}にかかわらず、国際感覚{こくさいかんかく}を持{も}った人{ひと}を採用{さいよう}する。
+= O şirket, yabancı dil becerisi-ne bakmaksızın, uluslararası bakış-a sahip kişi-ler-i iş-e al-ır.
++ 会社|かいしゃ|şirket
++ 外国語|がいこくご|yabancı dil
++ 能力|のうりょく|yeterlilik, yetenek
++ にかかわらず|にかかわらず|…e bakılmaksızın, …fark etmez
++ 国際感覚|こくさいかんかく|uluslararası bakış açısı
++ 持つ|もつ|tutmak, sahip olmak|持っ
++ 人|ひと|insan, kişi
++ 採用|さいよう|benimseme; işe alma
+3 経験{けいけん}の有無{うむ}にかかわりなく、入社後{にゅうしゃご}の研修{けんしゅう}に参加{さんか}していただきたい。
+= Deneyim-iniz ol-sun ol-ma-sın, iş-e gir-dik-ten sonra-ki eğitim-e katıl-ma-nız-ı isti-yor-uz.
++ 経験|けいけん|deneyim
++ 有無|うむ|var olup olmaması
++ にかかわらず|にかかわらず|…e bakılmaksızın, …fark etmez|にかかわりなく
++ 入社後|にゅうしゃご|işe girdikten sonra
++ 研修|けんしゅう|(meslekî) eğitim
++ 参加|さんか|katılım
+4 このゲームは、年齢{ねんれい}や性別{せいべつ}にかかわらず、だれでも楽{たの}しめる。
+= Bu oyun-dan yaş ve cinsiyet fark et-meksizin herkes keyif al-abil-ir.
++ 年齢|ねんれい|yaş
++ 性別|せいべつ|cinsiyet
++ にかかわらず|にかかわらず|…e bakılmaksızın, …fark etmez
++ 楽しむ|たのしむ|keyif almak|楽しめ
+5 このデパートは曜日{ようび}にかかわらず、いつも込{こ}んでいる。
+= Bu mağaza haftanın hangi gün-ü ol-ur-sa ol-sun hep kalabalık.
++ 曜日|ようび|haftanın günü
++ にかかわらず|にかかわらず|…e bakılmaksızın, …fark etmez
++ 込む|こむ|kalabalık olmak|込ん
+6 当社{とうしゃ}は学校{がっこう}の成績{せいせき}の良{よ}し悪{あ}しにかかわりなく、やる気{き}のある人材{じんざい}を求{もと}めています。
+= Şirket-imiz, okul not-lar-ı iyi ol-sun kötü ol-sun, istekli eleman-lar arı-yor.
++ 当社|とうしゃ|şirketimiz
++ 学校|がっこう|okul
++ 成績|せいせき|notlar, başarı
++ 良し悪し|よしあし|iyi ya da kötü olma
++ にかかわらず|にかかわらず|…e bakılmaksızın, …fark etmez|にかかわりなく
++ やる気|やるき|istek, motivasyon
++ 人材|じんざい|nitelikli eleman, insan kaynağı
++ 求める|もとめる|talep etmek, aramak|求め
+7 金額{きんがく}の多少{たしょう}にかかわらず、寄付{きふ}は大歓迎{だいかんげい}です。
+= Tutar az ol-sun çok ol-sun, bağış-lar-ınız-ı memnuniyet-le kabul ed-er-iz.
++ 金額|きんがく|tutar, miktar
++ 多少|たしょう|az çok, biraz
++ にかかわらず|にかかわらず|…e bakılmaksızın, …fark etmez
++ 寄付|きふ|bağış
++ 大歓迎|だいかんげい|memnuniyetle karşılama
+8 値段{ねだん}の高低{こうてい}にかかわらず、必要{ひつよう}なものは買{か}います。
+= Fiyat-ı yüksek ol-sun düşük ol-sun, gerekli şey-ler-i al-ır-ım.
++ 値段|ねだん|fiyat
++ 高低|こうてい|yükseklik ve alçaklık
++ にかかわらず|にかかわらず|…e bakılmaksızın, …fark etmez
++ 必要|ひつよう|gerekli
++ 買う|かう|satın almak|買い
+9 彼{かれ}は熱{ねつ}があるにもかかわらず、サッカーの試合{しあい}に出場{しゅつじょう}した。
+= O, ateş-i ol-ma-sı-na rağmen futbol maç-ı-na çık-tı.
++ 彼|かれ|o (erkek)
++ 熱|ねつ|ateş (vücut)
++ にもかかわらず|にもかかわらず|…e rağmen
++ 試合|しあい|maç, karşılaşma
++ 出場|しゅつじょう|(yarışmaya) katılma
+10 問題{もんだい}が易{やさ}しかったにもかかわらず、不注意{ふちゅうい}でミスをしてしまった。
+= Soru kolay ol-ma-sı-na rağmen, dikkatsizlik-ten hata yap-tı-m.
++ 問題|もんだい|sorun, mesele
++ 易しい|やさしい|kolay|易しかっ
++ にもかかわらず|にもかかわらず|…e rağmen
++ 不注意|ふちゅうい|dikkatsizlik
+11 そのパソコンは操作{そうさ}が複雑{ふくざつ}であるにもかかわらず、よく売{う}れている。
+= O bilgisayar, kullanım-ı karmaşık ol-ma-sı-na rağmen iyi satıl-ıyor.
++ 操作|そうさ|kullanım, işletme
++ 複雑|ふくざつ|karmaşık
++ にもかかわらず|にもかかわらず|…e rağmen
++ 売れる|うれる|satılmak|売れ
+12 ご多忙{たぼう}にもかかわらず、ご出席{しゅっせき}くださいましてありがとうございます。
+= Yoğun ol-ma-nız-a rağmen katıl-dığ-ınız için teşekkür ed-er-iz.
++ ご多忙|ごたぼう|yoğun olma (saygılı)
++ にもかかわらず|にもかかわらず|…e rağmen
++ 出席|しゅっせき|katılma, hazır bulunma
+13 本日{ほんじつ}は雨{あめ}にもかかわらず、大勢{おおぜい}の方々{かたがた}にお集{あつ}まりいただき、本当{ほんとう}にありがとうございます。
+= Bugün yağmur-a rağmen bu kadar çok kişi toplan-dığ-ınız için gerçekten teşekkür ed-er-iz.
++ 本日|ほんじつ|bugün (resmî)
++ 雨|あめ|yağmur
++ にもかかわらず|にもかかわらず|…e rağmen
++ 大勢|おおぜい|çok sayıda (insan)
++ 方々|かたがた|kişiler, insanlar (saygılı)
++ 集まる|あつまる|toplanmak|集まり
++ 本当に|ほんとうに|gerçekten
+14 あれだけ多{おお}くの人{ひと}がいたにもかかわらず、犯人{はんにん}の顔{かお}を見{み}た人{ひと}は一人{ひとり}もいない。
+= O kadar çok insan ol-ma-sı-na rağmen, suçlu-nun yüz-ü-nü gör-en tek kişi yok.
++ 多く|おおく|birçok, çok
++ 人|ひと|insan, kişi
++ にもかかわらず|にもかかわらず|…e rağmen
++ 犯人|はんにん|suçlu, fail
++ 顔|かお|yüz
++ 見る|みる|görmek, bakmak|見
++ 人|ひと|insan, kişi|人#3
++ 一人|ひとり|bir kişi; tek başına
+15 規則{きそく}で禁止{きんし}されているにもかかわらず、彼{かれ}はバイクで通学{つうがく}した。
+= Kural-lar-la yasak ol-ma-sı-na rağmen, o okul-a motosiklet-le git-ti.
++ 規則|きそく|kural
++ 禁止|きんし|yasak
++ にもかかわらず|にもかかわらず|…e rağmen
++ 彼|かれ|o (erkek)
++ 通学|つうがく|okula gidip gelme
+16 学生{がくせい}のみならず、教師{きょうし}もスポーツ大会{たいかい}に参加{さんか}することになっている。
+= Sadece öğrenci-ler değil, öğretmen-ler de spor turnuva-sı-na katıl-acak.
++ 学生|がくせい|öğrenci
++ のみならず|のみならず|sadece …değil, …de
++ 教師|きょうし|öğretmen
++ 大会|たいかい|kongre, büyük toplantı; turnuva
++ 参加|さんか|katılım
+17 この会社{かいしゃ}は安定性{あんていせい}が高{たか}いのみならず、将来性{しょうらいせい}もある。
+= Bu şirket sadece istikrarlı değil, gelecek de vaat ed-iyor.
++ 会社|かいしゃ|şirket
++ 安定性|あんていせい|istikrar
++ 高い|たかい|yüksek; pahalı
++ のみならず|のみならず|sadece …değil, …de
++ 将来性|しょうらいせい|gelecek vaat etme
+18 彼女{かのじょ}は成績優秀{せいせきゆうしゅう}であるのみならず、人柄{ひとがら}も申{もう}し分{ぶん}ない。
+= O sadece üstün başarılı değil, kişiliğ-i de kusursuz.
++ 彼女|かのじょ|o (kadın); kız arkadaş
++ 成績|せいせき|notlar, başarı
++ 優秀|ゆうしゅう|üstün, başarılı
++ のみならず|のみならず|sadece …değil, …de
++ 人柄|ひとがら|karakter, kişilik
++ 申し分ない|もうしぶんない|kusursuz
+19 私立大学{しりつだいがく}のみならず、国立大学{こくりつだいがく}でも学費{がくひ}の値上{ねあ}げは避{さ}けられないようだ。
+= Sadece özel değil, devlet üniversite-ler-i-nde de harç zamm-ı kaçınılmaz görün-üyor.
++ 私立|しりつ|özel (okul)
++ 大学|だいがく|üniversite
++ のみならず|のみならず|sadece …değil, …de
++ 国立|こくりつ|ulusal, devlet
++ 大学|だいがく|üniversite|大学#2
++ 学費|がくひ|öğrenim ücreti
++ 値上げ|ねあげ|zam, fiyat artışı
++ 避ける|さける|kaçınmak|避け
+20 この不景気{ふけいき}では、中小企業{ちゅうしょうきぎょう}のみならず、大企業{だいきぎょう}でも経費{けいひ}を削{けず}る必要{ひつよう}がある。
+= Bu durgunluk-ta sadece küçük ve orta işletme-ler değil, büyük şirket-ler de gider-ler-i kıs-mak zorunda.
++ 不景気|ふけいき|durgunluk, kötü ekonomi
++ 中小企業|ちゅうしょうきぎょう|küçük ve orta ölçekli işletme
++ のみならず|のみならず|sadece …değil, …de
++ 大企業|だいきぎょう|büyük şirket
++ 経費|けいひ|masraf, gider
++ 削る|けずる|kırpmak, azaltmak
++ 必要|ひつよう|gerekli

@@ -1,0 +1,163 @@
+// Sınav cümleleri (日本語文法 33–70 例文); ayar: Sınav için
+@ gp21 2年文法 21 | なしに・っぱなし・といっても
+1 予告{よこく}なしに会社{かいしゃ}から解雇{かいこ}された。
+= Önceden bildir-il-me-den iş-ten çıkar-ıl-dı-m.
++ 予告|よこく|ön duyuru, önceden bildirim
++ なしに|なしに|…olmadan, …siz
++ 会社|かいしゃ|şirket
++ 解雇|かいこ|işten çıkarma
+2 彼{かれ}はどうしたのだろう。何{なに}の断{ことわ}りもなしに途中{とちゅう}で帰{かえ}ってしまった。
+= O-na ne ol-du acaba. Hiçbir şey de-me-den yarı-da çık-ıp git-ti.
++ 彼|かれ|o (erkek)
++ 断り|ことわり|izin isteme, haber verme
++ なしに|なしに|…olmadan, …siz
++ 途中|とちゅう|yarı yol, yolun ortası
++ 帰る|かえる|dönmek (eve)|帰っ
+3 彼{かれ}の成功{せいこう}は、数々{かずかず}の困難{こんなん}なしには語{かた}れない。
+= O-nun başarı-sı, sayısız zorluk-tan söz et-me-den anlat-ıl-a-maz.
++ 彼|かれ|o (erkek)
++ 成功|せいこう|başarı
++ 数々|かずかず|sayısız, birçok
++ 困難|こんなん|zorluk, zor
++ なしに|なしに|…olmadan, …siz
++ 語る|かたる|anlatmak|語れ
+4 血{ち}を流{なが}すことなしに国{くに}を守{まも}ることはできるのか。
+= Kan dök-me-den ülke-yi koru-mak mümkün mü?
++ 血|ち|kan
++ 流す|ながす|akıtmak
++ なしに|なしに|…olmadan, …siz
++ 国|くに|ülke, devlet
++ 守る|まもる|uymak, korumak
+5 断{ことわ}りなしに人{ひと}の部屋{へや}に入{はい}るな。
+= İzin al-ma-dan başka-sı-nın oda-sı-na gir-me.
++ 断り|ことわり|izin isteme, haber verme
++ なしに|なしに|…olmadan, …siz
++ 人|ひと|insan, kişi
++ 部屋|へや|oda
++ 入る|はいる|girmek
+6 私{わたし}たちは3時間{じかん}、休息{きゅうそく}なしに歩{ある}き続{つづ}けた。
+= Biz üç saat din-len-me-den yürü-dü-k.
++ 私|わたし|ben
++ 休息|きゅうそく|dinlenme
++ なしに|なしに|…olmadan, …siz
++ 歩き続ける|あるきつづける|yürümeyi sürdürmek|歩き続け
+7 彼{かれ}は研究{けんきゅう}のため、夏休{なつやす}み中{ちゅう}も帰国{きこく}することなく、ずっと大学{だいがく}にいた。
+= O araştırma-sı için, yaz tatil-i-nde de ülke-si-ne dön-me-den hep üniversite-de-y-di.
++ 彼|かれ|o (erkek)
++ 研究|けんきゅう|araştırma
++ 夏休み|なつやすみ|yaz tatili
++ 帰国|きこく|ülkeye dönüş
++ ことなく|ことなく|…meden, …maksızın
++ 大学|だいがく|üniversite
+8 彼女{かのじょ}のことが気{き}になって、朝{あさ}まで一睡{いっすい}もすることなく起{お}きていた。
+= O-nu merak et-mek-ten, sabah-a kadar göz-üm-ü kırp-ma-dan uyanık kal-dı-m.
++ 彼女|かのじょ|o (kadın); kız arkadaş
++ 気になる|きになる|merak etmek, aklına takılmak|気になっ
++ 朝|あさ|sabah
++ 一睡|いっすい|azıcık uyku
++ ことなく|ことなく|…meden, …maksızın
++ 起きる|おきる|kalkmak, uyanmak; meydana gelmek|起き
+9 この一週間{いっしゅうかん}、雨{あめ}が降{ふ}りっぱなしで、洗濯物{せんたくもの}が乾{かわ}かない。
+= Bu bir hafta-dır yağmur durma-dan yağ-dığ-ı için, çamaşır-lar kuru-mu-yor.
++ 一週間|いっしゅうかん|bir hafta
++ 雨|あめ|yağmur
++ 降る|ふる|(yağmur/kar) yağmak|降り
++ っぱなし|っぱなし|…ıp öylece bırakmak, sürekli …
++ 洗濯物|せんたくもの|çamaşır
++ 乾く|かわく|kurumak|乾か
+10 電車{でんしゃ}が混{こ}んでいて、大阪{おおさか}まで3時間{じかん}立{た}ちっぱなしだった。
+= Tren kalabalık-tı, Osaka-ya kadar üç saat hep ayak-ta kal-dı-m.
++ 電車|でんしゃ|tren
++ 混む|こむ|kalabalık olmak|混ん
++ 大阪|おおさか|Osaka
++ 立つ|たつ|ayakta durmak, kalkmak|立ち
++ っぱなし|っぱなし|…ıp öylece bırakmak, sürekli …
+11 朝{あさ}から電話{でんわ}が鳴{な}りっぱなしだ。
+= Sabah-tan beri telefon durma-dan çal-ıyor.
++ 朝|あさ|sabah
++ 電話|でんわ|telefon
++ 鳴る|なる|(telefon, zil) çalmak|鳴り
++ っぱなし|っぱなし|…ıp öylece bırakmak, sürekli …
+12 引{ひ}き出{だ}しは開{あ}けっぱなしだ。
+= Çekmece açık bırak-ıl-mış.
++ 引き出し|ひきだし|çekmece
++ 開ける|あける|açmak|開け
++ っぱなし|っぱなし|…ıp öylece bırakmak, sürekli …
+13 道具{どうぐ}が出{だ}しっぱなしだよ！使{つか}ったら、片付{かたづ}けなさい。
+= Alet-ler orta-da kal-mış! Kullan-dı-ysa-n, topla.
++ 道具|どうぐ|alet
++ 出す|だす|çıkarmak|出し
++ っぱなし|っぱなし|…ıp öylece bırakmak, sürekli …
++ 使う|つかう|kullanmak|使っ
++ 片付ける|かたづける|toplamak, toparlamak|片付け
+14 靴{くつ}は脱{ぬ}ぎっぱなしにしないで、きちんとそろえておきなさい。
+= Ayakkabı-lar-ın-ı çıkar-dığ-ın gibi bırak-ma, düzgün-ce diz.
++ 靴|くつ|ayakkabı
++ 脱ぐ|ぬぐ|(giysi) çıkarmak|脱ぎ
++ っぱなし|っぱなし|…ıp öylece bırakmak, sürekli …
+15 庭{にわ}があるといっても、猫{ねこ}の額{ひたい}ほどです。
+= Bahçe-si var de-se-m de, avuç iç-i kadar.
++ 庭|にわ|bahçe
++ といっても|といっても|…dese de, …ama aslında
++ 猫|ねこ|kedi
++ 額|ひたい|alın
+16 朝{あさ}ごはんを食{た}べたといっても、パンとコーヒーだけの簡単{かんたん}なものです。
+= Kahvaltı yap-tı-m de-se-m de, sadece ekmek ve kahve-den oluş-an basit bir şey.
++ 朝ごはん|あさごはん|kahvaltı
++ 食べる|たべる|yemek|食べ
++ といっても|といっても|…dese de, …ama aslında
++ 簡単|かんたん|kolay, basit
+17 日本{にほん}は物価{ぶっか}が高{たか}いといっても、安{やす}いものもある。
+= Japonya pahalı de-n-se de, ucuz şey-ler de var.
++ 日本|にほん|Japonya
++ 物価|ぶっか|fiyatlar (genel), hayat pahalılığı
++ 高い|たかい|yüksek; pahalı
++ といっても|といっても|…dese de, …ama aslında
++ 安い|やすい|ucuz, düşük
+18 日本料理{にほんりょうり}が好{す}きだといっても、てんぷらとすしが好{す}きなだけです。
+= Japon yemeğ-i sev-er-im de-se-m de, sadece tempura ve suşi sev-iyor-um.
++ 日本料理|にほんりょうり|Japon mutfağı
++ 好き|すき|sevmek, hoşlanmak
++ といっても|といっても|…dese de, …ama aslında
++ 好き|すき|sevmek, hoşlanmak|好き#2
+19 アフリカで暮{く}らしたことがあるといっても、実{じつ}は3か月{げつ}だけなんです。
+= Afrika-da yaşa-dı-m de-se-m de, aslında sadece üç ay.
++ 暮らす|くらす|yaşamak, geçinmek|暮らし
++ といっても|といっても|…dese de, …ama aslında
++ 実は|じつは|aslında
++ か月|かげつ|… ay (süre)
+20 彼{かれ}はロシア語{ご}ができるといっても、日常会話{にちじょうかいわ}ができるだけで、読{よ}んだり書{か}いたりすることはできない。
+= O Rusça bil-iyor de-n-se de, sadece günlük konuşma yap-abil-iyor, oku-yup yaz-a-mı-yor.
++ 彼|かれ|o (erkek)
++ ロシア語|ロシアご|Rusça
++ といっても|といっても|…dese de, …ama aslında
++ 日常会話|にちじょうかいわ|günlük konuşma
++ 読む|よむ|okumak|読ん
++ 書く|かく|yazmak|書い
+21 家賃{やちん}は高{たか}いといっても、払{はら}えない額{がく}ではない。
+= Kira yüksek de-se-m de, öde-n-e-me-yecek bir tutar değil.
++ 家賃|やちん|kira
++ 高い|たかい|yüksek; pahalı
++ といっても|といっても|…dese de, …ama aslında
++ 払う|はらう|ödemek|払え
++ 額|がく|tutar, miktar
+22 日本語{にほんご}が話{はな}せるといっても、簡単{かんたん}な会話{かいわ}ができる程度{ていど}です。
+= Japonca konuş-abil-iyor-um de-se-m de, basit konuşma yap-abil-ecek düzey-de-yim.
++ 日本語|にほんご|Japonca
++ 話す|はなす|konuşmak, anlatmak|話せ
++ といっても|といっても|…dese de, …ama aslında
++ 簡単|かんたん|kolay, basit
++ 会話|かいわ|konuşma, diyalog
++ 程度|ていど|düzey, derece
+23 旅行{りょこう}が好{す}きといっても、年{ねん}に一{いち}、二回{にかい}行{い}くぐらいです。
+= Seyahat-i sev-er-im de-se-m de, yıl-da bir iki kez gid-er-im.
++ 旅行|りょこう|seyahat, gezi
++ 好き|すき|sevmek, hoşlanmak
++ といっても|といっても|…dese de, …ama aslında
++ 年|ねん|yıl
++ 行く|いく|gitmek
+24 この仕事{しごと}は大変{たいへん}だといっても、できないほどではない。
+= Bu iş zor de-n-se de, yapıl-a-ma-yacak kadar değil.
++ 仕事|しごと|iş
++ 大変|たいへん|zor, zahmetli; çok
++ といっても|といっても|…dese de, …ama aslında

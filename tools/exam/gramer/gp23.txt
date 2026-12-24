@@ -1,0 +1,155 @@
+// Sınav cümleleri (日本語文法 33–70 例文); ayar: Sınav için
+@ gp23 2年文法 23 | そばから・わりに・に過ぎない
+1 掃除{そうじ}をするそばから、子供{こども}が散{ち}らかしてしまう。
+= Ben temizle-r temizle-mez çocuk-lar dağıt-ıyor.
++ 掃除|そうじ|temizlik
++ そばから|そばから|…ır …maz hemen (tekrar tekrar)
++ 子供|こども|çocuk
++ 散らかす|ちらかす|dağıtmak|散らかし
+2 漢字{かんじ}を勉強{べんきょう}したそばから、忘{わす}れてしまいます。
+= Kanji-yi çalış-ır çalış-maz unut-uyor-um.
++ 漢字|かんじ|kanji
++ 勉強|べんきょう|ders çalışma
++ そばから|そばから|…ır …maz hemen (tekrar tekrar)
++ 忘れる|わすれる|unutmak|忘れ
+3 もっと若{わか}いうちに語学{ごがく}を勉強{べんきょう}しておけばよかった。今{いま}は、習{なら}ったそばから忘{わす}れてしまう。
+= Daha genç-ken dil çalış-sa-y-dı-m keşke. Şimdi öğren-ir öğren-mez unut-uyor-um.
++ 若い|わかい|genç
++ 語学|ごがく|dil öğrenimi
++ 勉強|べんきょう|ders çalışma
++ 今|いま|şimdi
++ 習う|ならう|öğrenmek (birinden)|習っ
++ そばから|そばから|…ır …maz hemen (tekrar tekrar)
++ 忘れる|わすれる|unutmak|忘れ
+4 仕事{しごと}を片付{かたづ}けるそばから、次{つぎ}の仕事{しごと}を頼{たの}まれるので、体{からだ}がいくつあっても足{た}りない。
+= İş-i bitir-ir bitir-mez yeni iş ver-il-iyor, kaç beden-im ol-sa yet-mez.
++ 仕事|しごと|iş
++ 片付ける|かたづける|toplamak, toparlamak
++ そばから|そばから|…ır …maz hemen (tekrar tekrar)
++ 次|つぎ|sonraki
++ 仕事|しごと|iş|仕事#2
++ 頼む|たのむ|rica etmek, istemek|頼ま
++ 体|からだ|vücut
++ 足りる|たりる|yetmek|足り
+5 聞{き}いたそばから、すぐ忘{わす}れてしまう。
+= Duy-ar duy-maz hemen unut-uyor-um.
++ 聞く|きく|sormak; duymak|聞い
++ そばから|そばから|…ır …maz hemen (tekrar tekrar)
++ 忘れる|わすれる|unutmak|忘れ
+6 本{ほん}を棚{たな}に戻{もど}すそばから、子供{こども}がまた取{と}り出{だ}してしまう。
+= Kitap-lar-ı raf-a koy-ar koy-maz çocuk yine çıkar-ıyor.
++ 本|ほん|kitap
++ 棚|たな|raf
++ 戻す|もどす|geri koymak, iade etmek
++ そばから|そばから|…ır …maz hemen (tekrar tekrar)
++ 子供|こども|çocuk
++ 取り出す|とりだす|çıkarmak|取り出し
+7 料理{りょうり}を作{つく}るそばから、家族{かぞく}が食{た}べてしまう。
+= Yemeğ-i yap-ar yap-maz aile-m yi-yor.
++ 料理|りょうり|yemek yapma, yemek
++ 作る|つくる|yapmak
++ そばから|そばから|…ır …maz hemen (tekrar tekrar)
++ 家族|かぞく|aile
++ 食べる|たべる|yemek|食べ
+8 教{おし}えたそばから、学生{がくせい}が同{おな}じ間違{まちが}いをした。
+= Öğret-ir öğret-mez öğrenci aynı hata-yı yap-tı.
++ 教える|おしえる|öğretmek; söylemek|教え
++ そばから|そばから|…ır …maz hemen (tekrar tekrar)
++ 学生|がくせい|öğrenci
++ 同じ|おなじ|aynı
++ 間違い|まちがい|hata, yanlış
+9 買{か}ったそばから、子供{こども}が壊{こわ}してしまった。
+= Al-ır al-maz çocuk kır-dı.
++ 買う|かう|satın almak|買っ
++ そばから|そばから|…ır …maz hemen (tekrar tekrar)
++ 子供|こども|çocuk
++ 壊す|こわす|bozmak (体を壊す: sağlığını bozmak)|壊し
+10 私{わたし}はたくさん食{た}べるわりに、太{ふと}らない。
+= Çok ye-me-m-e göre kilo al-mı-yor-um.
++ 私|わたし|ben
++ 食べる|たべる|yemek
++ わりに|わりに|…e göre, …e kıyasla (beklenenden farklı)
++ 太る|ふとる|şişmanlamak|太ら
+11 あのレストランの料理{りょうり}は、値段{ねだん}のわりにおいしい。
+= O restoran-ın yemek-ler-i fiyat-ı-na göre lezzetli.
++ 料理|りょうり|yemek yapma, yemek
++ 値段|ねだん|fiyat
++ わりに|わりに|…e göre, …e kıyasla (beklenenden farklı)
+12 彼{かれ}は勉強{べんきょう}しないわりに、成績{せいせき}がいい。
+= O çalış-ma-ma-sı-na göre not-lar-ı iyi.
++ 彼|かれ|o (erkek)
++ 勉強|べんきょう|ders çalışma
++ わりに|わりに|…e göre, …e kıyasla (beklenenden farklı)
++ 成績|せいせき|notlar, başarı
+13 この品物{しなもの}は、高{たか}いわりに品質{ひんしつ}がよくない。
+= Bu ürün pahalı ol-ma-sı-na göre kalite-si iyi değil.
++ 品物|しなもの|mal, ürün
++ 高い|たかい|yüksek; pahalı
++ わりに|わりに|…e göre, …e kıyasla (beklenenden farklı)
++ 品質|ひんしつ|kalite
+14 この映画{えいが}は、思{おも}ったわりに面白{おもしろ}かったな。
+= Bu film san-dığ-ım-dan eğlenceli-y-di.
++ 映画|えいが|film
++ 思う|おもう|düşünmek, sanmak|思っ
++ わりに|わりに|…e göre, …e kıyasla (beklenenden farklı)
++ 面白い|おもしろい|ilginç, eğlenceli|面白かっ
+15 今日{きょう}の試験{しけん}は、わりに簡単{かんたん}だったね。
+= Bugün-kü sınav nispeten kolay-dı, değil mi?
++ 今日|きょう|bugün
++ 試験|しけん|sınav
++ わりに|わりに|…e göre, …e kıyasla (beklenenden farklı)
++ 簡単|かんたん|kolay, basit
+16 彼女{かのじょ}は年齢{ねんれい}のわりに、若{わか}く見{み}えます。
+= O yaş-ı-na göre genç görün-üyor.
++ 彼女|かのじょ|o (kadın); kız arkadaş
++ 年齢|ねんれい|yaş
++ わりに|わりに|…e göre, …e kıyasla (beklenenden farklı)
++ 若い|わかい|genç|若く
++ 見える|みえる|görünmek|見え
+17 昨日{きのう}の講演会{こうえんかい}は、思{おも}ったわりには人{ひと}が集{あつ}まらなかった。
+= Dün-kü konferans-a düşün-düğ-üm kadar insan gel-me-di.
++ 昨日|きのう|dün
++ 講演会|こうえんかい|konferans
++ 思う|おもう|düşünmek, sanmak|思っ
++ わりに|わりに|…e göre, …e kıyasla (beklenenden farklı)
++ 人|ひと|insan, kişi
++ 集まる|あつまる|toplanmak|集まら
+18 来年{らいねん}大地震{おおじしん}があるというのは、うわさに過{す}ぎない。
+= Gelecek yıl büyük deprem ol-acağ-ı bir söylenti-den ibaret.
++ 来年|らいねん|gelecek yıl
++ 大地震|おおじしん|büyük deprem
++ に過ぎない|にすぎない|…den ibaret, sadece …
+19 男女平等{だんじょびょうどう}がいわれているが、法律上{ほうりつじょう}平等{びょうどう}であるに過{す}ぎない。
+= Kadın-erkek eşitliğ-i dil-e getir-il-iyor ama, sadece hukuken eşit-ler.
++ 男女|だんじょ|kadın ve erkek
++ 平等|びょうどう|eşitlik
++ 法律上|ほうりつじょう|hukuk açısından
++ 平等|びょうどう|eşitlik|平等#2
++ に過ぎない|にすぎない|…den ibaret, sadece …
+20 これは少年犯罪{しょうねんはんざい}の一例{いちれい}に過{す}ぎない。
+= Bu, çocuk suçluluğ-u-nun sadece bir örneğ-i.
++ 少年犯罪|しょうねんはんざい|çocuk suçluluğu
++ 一例|いちれい|bir örnek
++ に過ぎない|にすぎない|…den ibaret, sadece …
+21 この問題{もんだい}について正{ただ}しく答{こた}えられた人{ひと}は、60人{にん}の中{なか}で3人{にん}に過{す}ぎなかった。
+= Bu soru-yu doğru cevapla-yabil-en, 60 kişi-den sadece 3 kişi-y-di.
++ 問題|もんだい|sorun, mesele
++ 正しい|ただしい|doğru|正しく
++ 答える|こたえる|cevap vermek|答え
++ 人|ひと|insan, kişi
++ 中|なか|iç, içi
++ に過ぎない|にすぎない|…den ibaret, sadece …|に過ぎなかっ
+22 「ギリシャ語{ご}ができますか。」「いいえ、ただちょっとギリシャ文字{もじ}が読{よ}めるに過{す}ぎません。」
+= “Yunanca bil-iyor mu-sun?” “Hayır, sadece biraz Yunan harf-ler-i-ni oku-yabil-iyor-um.”
++ ギリシャ語|ギリシャご|Yunanca
++ 文字|もじ|harf, yazı
++ 読む|よむ|okumak|読め
++ に過ぎない|にすぎない|…den ibaret, sadece …|に過ぎません
+23 彼{かれ}はただ父親{ちちおや}が有名{ゆうめい}であるに過{す}ぎない。彼{かれ}に実力{じつりょく}があるわけではない。
+= O-nun sadece baba-sı ünlü. Kendi-si-nin yeteneğ-i ol-duğ-u-ndan değil.
++ 彼|かれ|o (erkek)
++ 父親|ちちおや|baba
++ 有名|ゆうめい|ünlü
++ に過ぎない|にすぎない|…den ibaret, sadece …
++ 彼|かれ|o (erkek)|彼#2
++ 実力|じつりょく|gerçek güç

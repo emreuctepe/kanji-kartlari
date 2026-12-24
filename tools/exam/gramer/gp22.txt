@@ -1,0 +1,184 @@
+// Sınav cümleleri (日本語文法 33–70 例文); ayar: Sınav için
+@ gp22 2年文法 22 | もの・ものがある・際
+1 「一人{ひとり}で行{い}ける？」「うん、大丈夫{だいじょうぶ}。地図{ちず}を持{も}っているもの。」
+= “Yalnız gid-ebil-ir mi-sin?” “Evet, sorun yok. Harita-m var ya.”
++ 一人|ひとり|bir kişi; tek başına
++ 行く|いく|gitmek|行け
++ 大丈夫|だいじょうぶ|sorun yok, iyi
++ 地図|ちず|harita
++ 持つ|もつ|tutmak, sahip olmak|持っ
++ もの|もの|çünkü …ki (gerekçe, konuşma dili)
+2 「手伝{てつだ}ってあげようか。」「いいよ。一人{ひとり}でできるもん。」
+= “Yardım ed-eyim mi?” “Gerek yok. Kendi-m yap-abil-ir-im ki.”
++ 手伝う|てつだう|yardım etmek|手伝っ
++ 一人|ひとり|bir kişi; tek başına
++ もの|もの|çünkü …ki (gerekçe, konuşma dili)|もん
+3 電話{でんわ}は明日{あした}にしたほうがいいじゃない。もう遅{おそ}いもの。
+= Telefon-u yarın et-se-n daha iyi değil mi? Geç ol-du ya.
++ 電話|でんわ|telefon
++ 明日|あした|yarın
++ 遅い|おそい|geç
++ もの|もの|çünkü …ki (gerekçe, konuşma dili)
+4 「どうして遅刻{ちこく}したんですか。」「目覚{めざ}まし時計{どけい}が壊{こわ}れていたものですから。」
+= “Neden geç kal-dı-n?” “Çünkü çalar saat-im bozul-muş-tu.”
++ 遅刻|ちこく|geç kalma
++ 目覚まし時計|めざましどけい|çalar saat
++ 壊れる|こわれる|bozulmak, kırılmak|壊れ
++ もの|もの|çünkü …ki (gerekçe, konuşma dili)|ものですから
+5 今週{こんしゅう}は忙{いそが}しかったもので、お返事{へんじ}が遅{おそ}くなってしまいました。
+= Bu hafta meşgul ol-duğ-um için, cevab-ım gecik-ti.
++ 今週|こんしゅう|bu hafta
++ 忙しい|いそがしい|meşgul|忙しかっ
++ もの|もの|çünkü …ki (gerekçe, konuşma dili)|もので
++ 返事|へんじ|cevap
++ 遅い|おそい|geç|遅く
+6 私{わたし}は姉{あね}だもん、弟{おとうと}のことを心配{しんぱい}するのは当{あ}たり前{まえ}でしょ！
+= Ben abla-yım ya, kardeş-im için endişelen-me-m gayet doğal!
++ 私|わたし|ben
++ 姉|あね|(benim) ablam
++ もの|もの|çünkü …ki (gerekçe, konuşma dili)|もん
++ 弟|おとうと|erkek kardeş (küçük)
++ 心配|しんぱい|endişe, kaygı
++ 当たり前|あたりまえ|doğal, olağan
+7 道{みち}が混{こ}んでいたものですから、遅{おく}れてしまいました。
+= Yol kalabalık ol-duğ-u için geç kal-dı-m.
++ 道|みち|yol
++ 混む|こむ|kalabalık olmak|混ん
++ もの|もの|çünkü …ki (gerekçe, konuşma dili)|ものですから
++ 遅れる|おくれる|geç kalmak, gecikmek|遅れ
+8 初{はじ}めてだったもので、少{すこ}し緊張{きんちょう}しました。
+= İlk kez ol-duğ-u için biraz heyecanlan-dı-m.
++ 初めて|はじめて|ilk kez
++ もの|もの|çünkü …ki (gerekçe, konuşma dili)|もので
++ 少し|すこし|biraz
++ 緊張|きんちょう|gerginlik, heyecan
+9 急{きゅう}な用事{ようじ}ができたものですから、参加{さんか}できませんでした。
+= Acil bir iş-im çık-tığ-ı için katıl-a-ma-dı-m.
++ 急|きゅう|ani, acil
++ 用事|ようじ|iş, yapılacak iş
++ もの|もの|çünkü …ki (gerekçe, konuşma dili)|ものですから
++ 参加|さんか|katılım
+10 「どうして宿題{しゅくだい}をしなかったの？」「だって、時間{じかん}がなかったんだもん。」
+= “Neden ödev-in-i yap-ma-dı-n?” “Ama zaman-ım yok-tu ki.”
++ 宿題|しゅくだい|ödev
++ 時間|じかん|zaman, süre
++ もの|もの|çünkü …ki (gerekçe, konuşma dili)|もん
+11 だって、怖{こわ}いもの。
+= Ama kork-uyor-um ki.
++ 怖い|こわい|korkunç; korkmak
++ もの|もの|çünkü …ki (gerekçe, konuşma dili)
+12 だって、知{し}らなかったんだもん。
+= Ama bil-mi-yor-du-m ki.
++ 知る|しる|bilmek, öğrenmek|知ら
++ もの|もの|çünkü …ki (gerekçe, konuşma dili)|もん
+13 行{い}きたくないもん。
+= Git-mek iste-mi-yor-um ki.
++ 行く|いく|gitmek|行き
++ もの|もの|çünkü …ki (gerekçe, konuşma dili)|もん
+14 この絵{え}には人{ひと}をひきつけるものがある。
+= Bu resim-de insan-ı çek-en bir şey var.
++ 絵|え|resim
++ 人|ひと|insan, kişi
++ ものがある|ものがある|…bir yanı var, gerçekten …
+15 彼{かれ}の話{はなし}には、どこか納得{なっとく}できないものがある。
+= O-nun söz-ler-i-nde bir türlü ikna ol-un-a-ma-yan bir yan var.
++ 彼|かれ|o (erkek)
++ 話|はなし|söz, konuşma, hikâye
++ 納得|なっとく|ikna olma, kabullenme
++ ものがある|ものがある|…bir yanı var, gerçekten …
+16 彼{かれ}の話{はな}し方{かた}には、どこか強引{ごういん}なものがある。
+= O-nun konuşma tarz-ı-nda biraz dayatmacı bir yan var.
++ 彼|かれ|o (erkek)
++ 話し方|はなしかた|konuşma tarzı
++ 強引|ごういん|zorla, zorlayıcı
++ ものがある|ものがある|…bir yanı var, gerçekten …
+17 卒業後{そつぎょうご}は私{わたし}だけ村{むら}に残{のこ}って、友達{ともだち}はみんな都会{とかい}に出{で}て行{い}ってしまったので、ちょっと寂{さび}しいものがある。
+= Mezuniyet-ten sonra yalnız ben köy-de kal-dı-m, arkadaş-lar-ım-ın hep-si büyük şehr-e git-ti, bu biraz hüzün ver-iyor.
++ 卒業後|そつぎょうご|mezuniyet sonrası
++ 私|わたし|ben
++ 村|むら|köy
++ 残る|のこる|kalmak, artmak|残っ
++ 友達|ともだち|arkadaş
++ 都会|とかい|büyük şehir
++ 出る|でる|çıkmak|出
++ 行く|いく|gitmek|行っ
++ 寂しい|さびしい|ıssız; yalnız, hüzünlü
++ ものがある|ものがある|…bir yanı var, gerçekten …
+18 あの若{わか}さで、あのテクニック！彼{かれ}の演奏{えんそう}にはすごいものがある。
+= O genç yaş-ta, o teknik! O-nun icra-sı-nda müthiş bir şey var.
++ 若さ|わかさ|gençlik
++ 彼|かれ|o (erkek)
++ 演奏|えんそう|çalma, icra
++ ものがある|ものがある|…bir yanı var, gerçekten …
+19 彼{かれ}の作品{さくひん}には、人{ひと}の心{こころ}を動{うご}かすものがある。
+= O-nun eser-ler-i-nde insan-ın kalb-i-ni etkile-yen bir şey var.
++ 彼|かれ|o (erkek)
++ 作品|さくひん|eser
++ 人|ひと|insan, kişi
++ 心|こころ|kalp, gönül
++ 動かす|うごかす|hareket ettirmek
++ ものがある|ものがある|…bir yanı var, gerçekten …
+20 この小説{しょうせつ}には、どこか不思議{ふしぎ}なものがある。
+= Bu roman-da biraz gizemli bir yan var.
++ 小説|しょうせつ|roman
++ 不思議|ふしぎ|tuhaf, gizemli
++ ものがある|ものがある|…bir yanı var, gerçekten …
+21 彼女{かのじょ}の生{い}き方{かた}には、私{わたし}たちが学{まな}ぶべきものがある。
+= O-nun yaşama biçim-i-nde bizim öğren-me-miz gerek-en bir şey var.
++ 彼女|かのじょ|o (kadın); kız arkadaş
++ 生き方|いきかた|yaşama biçimi
++ 私|わたし|ben
++ 学ぶ|まなぶ|öğrenmek
++ ものがある|ものがある|…bir yanı var, gerçekten …
+22 この計画{けいかく}には、まだ納得{なっとく}できないものがある。
+= Bu plan-da hâlâ ikna ol-a-ma-dığ-ım bir yan var.
++ 計画|けいかく|plan
++ 納得|なっとく|ikna olma, kabullenme
++ ものがある|ものがある|…bir yanı var, gerçekten …
+23 長年研究{ながねんけんきゅう}を続{つづ}けてきた彼{かれ}の言葉{ことば}には、重{おも}みのあるものがある。
+= Uzun yıllar araştırma yap-mış ol-an o-nun söz-ler-i-nde bir ağırlık var.
++ 長年|ながねん|uzun yıllar
++ 研究|けんきゅう|araştırma
++ 続ける|つづける|sürdürmek|続け
++ 彼|かれ|o (erkek)
++ 言葉|ことば|söz, kelime
++ 重み|おもみ|ağırlık
++ ものがある|ものがある|…bir yanı var, gerçekten …
+24 帰国{きこく}の際{さい}、保証人{ほしょうにん}の家{いえ}にあいさつに行{い}った。
+= Ülke-m-e dön-er-ken, kefil-im-in ev-i-ne veda-ya git-ti-m.
++ 帰国|きこく|ülkeye dönüş
++ 際|さい|…ırken, …dığında (resmî)
++ 保証人|ほしょうにん|kefil
++ 家|いえ|ev
++ 行く|いく|gitmek|行っ
+25 カードをなくした際{さい}は、カード会社{かいしゃ}にすぐ知{し}らせなければならない。
+= Kart kaybedil-diğ-i-nde, kart şirket-i-ne hemen bildir-mek gerek.
++ 際|さい|…ırken, …dığında (resmî)
++ 会社|かいしゃ|şirket
++ 知らせる|しらせる|haber vermek, bildirmek|知らせ
+26 パスポートを申請{しんせい}する際{さい}に必要{ひつよう}なものを教{おし}えてください。
+= Pasaport başvuru-su-nda gerekli ol-an şey-ler-i söyle-r mi-siniz?
++ 申請|しんせい|başvuru
++ 際|さい|…ırken, …dığında (resmî)
++ 必要|ひつよう|gerekli
++ 教える|おしえる|öğretmek; söylemek|教え
+27 日本{にほん}へ行{い}く際{さい}、ビザが必要{ひつよう}かどうか確認{かくにん}してください。
+= Japonya-ya gid-er-ken, vize gerek-ip gerek-me-diğ-i-ni kontrol ed-in.
++ 日本|にほん|Japonya
++ 行く|いく|gitmek
++ 際|さい|…ırken, …dığında (resmî)
++ 必要|ひつよう|gerekli
++ 確認|かくにん|kontrol, teyit
+28 図書館{としょかん}を利用{りよう}する際{さい}は、学生証{がくせいしょう}を提示{ていじ}してください。
+= Kütüphane-yi kullan-ır-ken öğrenci kimliğ-iniz-i göster-in.
++ 図書館|としょかん|kütüphane
++ 利用|りよう|kullanma, yararlanma
++ 際|さい|…ırken, …dığında (resmî)
++ 学生証|がくせいしょう|öğrenci kimliği
++ 提示|ていじ|sunma, ortaya koyma
+29 ホテルを予約{よやく}する際{さい}、パスポート番号{ばんごう}を入力{にゅうりょく}してください。
+= Otel rezervasyon-u yap-ar-ken pasaport numara-nız-ı gir-in.
++ 予約|よやく|rezervasyon
++ 際|さい|…ırken, …dığında (resmî)
++ 番号|ばんごう|numara
++ 入力|にゅうりょく|veri girişi

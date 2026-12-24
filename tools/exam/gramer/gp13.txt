@@ -1,0 +1,141 @@
+// Sınav cümleleri (日本語文法 33–70 例文); ayar: Sınav için
+@ gp13 2年文法 13 | わけにはいかない・に関して・をめぐって
+1 絶対{ぜったい}にほかの人{ひと}に言{い}わないと約束{やくそく}したので、話{はな}すわけにもいかない。
+= Kesinlikle başka-sı-na söyle-me-yeceğ-im-e söz ver-diğ-im için, anlat-a-ma-m.
++ 絶対に|ぜったいに|kesinlikle
++ 人|ひと|insan, kişi
++ 言う|いう|söylemek, demek|言わ
++ 約束|やくそく|söz, randevu
++ 話す|はなす|konuşmak, anlatmak
++ わけにはいかない|わけにはいかない|…emem (yapmak doğru olmaz)|わけにもいかない
+2 帰{かえ}りたいけれども、この論文{ろんぶん}が完成{かんせい}するまで帰国{きこく}するわけにもいかない。
+= Dön-mek isti-yor-um ama, bu tez bit-ene kadar ülke-m-e de dön-e-me-m.
++ 帰る|かえる|dönmek (eve)|帰り
++ 論文|ろんぶん|makale, tez
++ 完成|かんせい|tamamlanma
++ 帰国|きこく|ülkeye dönüş
++ わけにはいかない|わけにはいかない|…emem (yapmak doğru olmaz)|わけにもいかない
+3 一人{ひとり}でやるのは大変{たいへん}ですが、みんな忙{いそが}しそうなので、手伝{てつだ}ってもらうわけにもいきません。
+= Tek başına yap-mak zor ama, herkes meşgul görün-düğ-ü için yardım da iste-ye-me-m.
++ 一人|ひとり|bir kişi; tek başına
++ 大変|たいへん|zor, zahmetli; çok
++ 忙しい|いそがしい|meşgul|忙し
++ 手伝う|てつだう|yardım etmek|手伝っ
++ わけにはいかない|わけにはいかない|…emem (yapmak doğru olmaz)|わけにもいきません
+4 先生{せんせい}に頼{たの}まれたから、断{ことわ}るわけにはいかない。
+= Hoca rica et-tiğ-i için reddet-e-me-m.
++ 先生|せんせい|öğretmen
++ 頼む|たのむ|rica etmek, istemek|頼ま
++ 断る|ことわる|reddetmek, geri çevirmek
++ わけにはいかない|わけにはいかない|…emem (yapmak doğru olmaz)
+5 これは死{し}んだ友人{ゆうじん}がくれた大切{たいせつ}なもので、あげるわけにはいかない。
+= Bu ölen arkadaş-ım-ın ver-diğ-i değerli bir şey, o yüzden ver-e-me-m.
++ 死ぬ|しぬ|ölmek|死ん
++ 友人|ゆうじん|arkadaş, dost
++ 大切|たいせつ|önemli, değerli
++ わけにはいかない|わけにはいかない|…emem (yapmak doğru olmaz)
+6 ちょっと熱{ねつ}があるが、今日{きょう}は大事{だいじ}な会議{かいぎ}があるので、仕事{しごと}を休{やす}むわけにはいかない。
+= Biraz ateş-im var ama, bugün önemli bir toplantı ol-duğ-u için iş-e git-me-mezlik ed-e-me-m.
++ 熱|ねつ|ateş (vücut)
++ 今日|きょう|bugün
++ 大事|だいじ|önemli
++ 会議|かいぎ|toplantı
++ 仕事|しごと|iş
++ 休む|やすむ|dinlenmek; (okula/işe) gitmemek
++ わけにはいかない|わけにはいかない|…emem (yapmak doğru olmaz)
+7 いくらお金{かね}をもらっても、お宅{たく}の息子{むすこ}さんを不正{ふせい}に入学{にゅうがく}させるわけにはいきません。
+= Ne kadar para al-sa-m da, oğl-unuz-u usulsüz-ce okul-a al-dır-a-ma-m.
++ お金|おかね|para
++ お宅|おたく|(başkasının) evi
++ 息子|むすこ|oğul
++ 不正|ふせい|usulsüz, haksız
++ 入学|にゅうがく|okula giriş, kayıt
++ わけにはいかない|わけにはいかない|…emem (yapmak doğru olmaz)|わけにはいきません
+8 明日{あした}試験{しけん}があるので、勉強{べんきょう}しないわけにはいきません。
+= Yarın sınav ol-duğ-u için, çalış-ma-mazlık ed-e-me-m.
++ 明日|あした|yarın
++ 試験|しけん|sınav
++ 勉強|べんきょう|ders çalışma
++ わけにはいかない|わけにはいかない|…emem (yapmak doğru olmaz)|わけにはいきません
+9 家族{かぞく}がいるから、働{はたら}かないわけにはいかない。
+= Aile-m ol-duğ-u için, çalış-ma-mazlık ed-e-me-m.
++ 家族|かぞく|aile
++ 働く|はたらく|çalışmak|働か
++ わけにはいかない|わけにはいかない|…emem (yapmak doğru olmaz)
+10 計画変更{けいかくへんこう}に関{かん}しては十分{じゅうぶん}検討{けんとう}する必要{ひつよう}がある。
+= Plan değişikliğ-i konu-su-nda yeterince değerlendirme yap-mak gerek.
++ 計画|けいかく|plan
++ 変更|へんこう|değişiklik
++ に関して|にかんして|…hakkında, …ile ilgili
++ 十分|じゅうぶん|yeterli
++ 検討|けんとう|inceleme, değerlendirme
++ 必要|ひつよう|gerekli
+11 経済{けいざい}に関{かん}する本{ほん}はたくさんある。
+= Ekonomi-yle ilgili kitap-lar çok.
++ 経済|けいざい|ekonomi
++ に関する|にかんする|…ile ilgili (isimden önce)
++ 本|ほん|kitap
+12 外国{がいこく}へ行{い}くなら、言葉{ことば}だけでなく、習慣{しゅうかん}に関{かん}しても知{し}っておいたほうがいい。
+= Yurt dışı-na gid-ecek-sen, sadece dil değil, âdet-ler hakkında da bilgi edin-me-n iyi ol-ur.
++ 外国|がいこく|yabancı ülke
++ 行く|いく|gitmek
++ 言葉|ことば|söz, kelime
++ 習慣|しゅうかん|alışkanlık, adet
++ に関して|にかんして|…hakkında, …ile ilgili
++ 知る|しる|bilmek, öğrenmek|知っ
+13 この問題{もんだい}に関{かん}しては、さまざまな方面{ほうめん}から意見{いけん}が寄{よ}せられた。
+= Bu sorun-la ilgili çeşitli çevre-ler-den görüş-ler iletil-di.
++ 問題|もんだい|sorun, mesele
++ に関して|にかんして|…hakkında, …ile ilgili
++ 方面|ほうめん|yön, taraf
++ 意見|いけん|görüş
++ 寄せる|よせる|göndermek, iletmek|寄せ
+14 この論文{ろんぶん}は、日本{にほん}の宗教史{しゅうきょうし}に関{かん}する部分{ぶぶん}の調査{ちょうさ}が少{すこ}し足{た}りない。
+= Bu makale-de, Japonya-nın din tarih-i-yle ilgili bölüm-ün araştırma-sı biraz yetersiz.
++ 論文|ろんぶん|makale, tez
++ 日本|にほん|Japonya
++ 宗教史|しゅうきょうし|dinler tarihi
++ に関する|にかんする|…ile ilgili (isimden önce)
++ 部分|ぶぶん|kısım
++ 調査|ちょうさ|araştırma, inceleme
++ 少し|すこし|biraz
++ 足りる|たりる|yetmek|足り
+15 「余暇{よか}の利用{りよう}」に関{かん}するアンケートはとても興味深{きょうみぶか}かった。
+= “Boş zaman-ın değerlendiril-me-si” ile ilgili anket çok ilgi çekici-y-di.
++ 余暇|よか|boş zaman
++ 利用|りよう|kullanma, yararlanma
++ に関する|にかんする|…ile ilgili (isimden önce)
++ 興味深い|きょうみぶかい|ilgi çekici|興味深かっ
+16 その問題{もんだい}に関{かん}して質問{しつもん}したいことがある。
+= O sorun-la ilgili sor-mak iste-diğ-im bir şey var.
++ 問題|もんだい|sorun, mesele
++ に関して|にかんして|…hakkında, …ile ilgili
++ 質問|しつもん|soru
+17 その事件{じけん}をめぐって、さまざまなうわさが流{なが}れている。
+= O olay-ın etrafı-nda çeşitli söylenti-ler dolaş-ıyor.
++ 事件|じけん|olay, vaka
++ をめぐって|をめぐって|…etrafında, …konusunda (tartışma)
++ 流れる|ながれる|akmak; (söylenti) yayılmak|流れ
+18 この小説{しょうせつ}は一人{ひとり}の女性{じょせい}をめぐって、５人{にん}の男性{だんせい}が戦{たたか}う話{はなし}です。
+= Bu roman, beş erkeğ-in bir kadın uğru-na mücadele et-tiğ-i bir hikâye.
++ 小説|しょうせつ|roman
++ 一人|ひとり|bir kişi; tek başına
++ 女性|じょせい|kadın
++ をめぐって|をめぐって|…etrafında, …konusunda (tartışma)
++ 男性|だんせい|erkek
++ 戦う|たたかう|savaşmak, mücadele etmek
++ 話|はなし|söz, konuşma, hikâye
+19 その法案{ほうあん}の賛否{さんぴ}をめぐって、活発{かっぱつ}な議論{ぎろん}が交{か}わされた。
+= O yasa tasarı-sı-nın lehi-nde ve aleyhi-nde canlı tartışma-lar yapıl-dı.
++ 法案|ほうあん|yasa tasarısı
++ 賛否|さんぴ|lehte ve aleyhte
++ をめぐって|をめぐって|…etrafında, …konusunda (tartışma)
++ 活発|かっぱつ|canlı, hareketli
++ 議論|ぎろん|tartışma
++ 交わす|かわす|karşılıklı yapmak|交わさ
+20 父親{ちちおや}の遺産{いさん}をめぐって、争{あらそ}いはだんだんひどくなりました。
+= Baba-nın miras-ı yüzünden çıkan kavga giderek kötüleş-ti.
++ 父親|ちちおや|baba
++ 遺産|いさん|miras
++ をめぐって|をめぐって|…etrafında, …konusunda (tartışma)
++ 争い|あらそい|kavga, çekişme

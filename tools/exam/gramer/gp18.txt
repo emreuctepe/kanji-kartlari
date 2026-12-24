@@ -1,0 +1,143 @@
+// Sınav cümleleri (日本語文法 33–70 例文); ayar: Sınav için
+@ gp18 2年文法 18 | ことに・くせに・を問わず
+1 驚{おどろ}いたことに、私{わたし}の祖父{そふ}と恋人{こいびと}のおじいさんは小学生{しょうがくせい}のころの友達{ともだち}だったそうです。
+= Şaşırtıcı-dır ki, dede-m-le sevgili-m-in dede-si ilkokul-dan arkadaş-mış.
++ 驚く|おどろく|şaşırmak|驚い
++ ことに|ことに|…dır ki (duygu: ne şaşırtıcı ki…)
++ 私|わたし|ben
++ 祖父|そふ|(benim) dedem
++ 恋人|こいびと|sevgili
++ 小学生|しょうがくせい|ilkokul öğrencisi
++ 友達|ともだち|arkadaş
+2 ありがたいことに、奨学金{しょうがくきん}をもらえることになった。
+= Ne mutlu ki, burs al-ma-ya hak kazan-dı-m.
++ ことに|ことに|…dır ki (duygu: ne şaşırtıcı ki…)
++ 奨学金|しょうがくきん|burs
+3 火事{かじ}が起{お}きたが、幸{さいわ}いなことに、火{ひ}はすぐ消{け}し止{と}められた。
+= Yangın çık-tı ama, neyse ki ateş hemen söndürül-dü.
++ 火事|かじ|yangın
++ 起きる|おきる|kalkmak, uyanmak; meydana gelmek|起き
++ 幸い|さいわい|neyse ki, şans eseri
++ ことに|ことに|…dır ki (duygu: ne şaşırtıcı ki…)
++ 火|ひ|ateş|火#2
++ 消し止める|けしとめる|(yangını) söndürmek|消し止め
+4 不思議{ふしぎ}なことに、何年{なんねん}も実{み}がならなかったりんごの木{き}に、今年{ことし}はたくさん実{み}がなった。
+= Tuhaf-tır ki, yıllar-ca meyve ver-me-yen elma ağac-ı bu yıl çok meyve ver-di.
++ 不思議|ふしぎ|tuhaf, gizemli
++ ことに|ことに|…dır ki (duygu: ne şaşırtıcı ki…)
++ 何年も|なんねんも|yıllarca
++ 実|み|meyve
++ 木|き|ağaç
++ 今年|ことし|bu yıl
++ 実|み|meyve|実#2
+5 悔{くや}しいことに、Aチームとのバスケットボールの試合{しあい}に一点差{いってんさ}で負{ま}けてしまった。
+= Ne yazık ki, A takım-ı-yla ol-an basketbol maç-ı-nı bir sayı fark-la kaybet-ti-k.
++ 悔しい|くやしい|hayıflandırıcı
++ ことに|ことに|…dır ki (duygu: ne şaşırtıcı ki…)
++ 試合|しあい|maç, karşılaşma
++ 一点差|いってんさ|bir sayı fark
++ 負ける|まける|yenilmek, kaybetmek|負け
+6 うれしいことに、来年{らいねん}カナダに留学{りゅうがく}できそうです。
+= Ne güzel ki, gelecek yıl Kanada-da oku-yabil-eceğ-im gibi.
++ ことに|ことに|…dır ki (duygu: ne şaşırtıcı ki…)
++ 来年|らいねん|gelecek yıl
++ 留学|りゅうがく|yurt dışında eğitim
+7 よく知{し}らないくせに、あの人{ひと}は何{なん}でも説明{せつめい}する。
+= O kişi iyi bil-me-diğ-i hâlde her şey-i açıkla-r.
++ 知る|しる|bilmek, öğrenmek|知ら
++ くせに|くせに|…dığı halde (kınama)
++ 人|ひと|insan, kişi
++ 何でも|なんでも|her şey, ne olursa
++ 説明|せつめい|açıklama
+8 父{ちち}は下手{へた}なくせに、カラオケが大好{だいす}きです。
+= Baba-m kötü söyle-diğ-i hâlde karaoke-ye bayıl-ır.
++ 父|ちち|(benim) babam
++ 下手|へた|beceriksiz, kötü
++ くせに|くせに|…dığı halde (kınama)
++ 大好き|だいすき|çok sevmek
+9 彼{かれ}は学生{がくせい}のくせに、高級車{こうきゅうしゃ}に乗{の}っている。
+= O öğrenci ol-duğ-u hâlde lüks araba-ya bin-iyor.
++ 彼|かれ|o (erkek)
++ 学生|がくせい|öğrenci
++ くせに|くせに|…dığı halde (kınama)
++ 高級車|こうきゅうしゃ|lüks araba
++ 乗る|のる|binmek|乗っ
+10 彼{かれ}は若{わか}いくせに、すぐ「疲{つか}れた」と言{い}う。
+= O genç ol-duğ-u hâlde hemen “yorul-du-m” de-r.
++ 彼|かれ|o (erkek)
++ 若い|わかい|genç
++ くせに|くせに|…dığı halde (kınama)
++ 疲れる|つかれる|yorulmak|疲れ
++ 言う|いう|söylemek, demek
+11 新人{しんじん}のくせに、あいさつもしない。
+= Yeni gel-miş ol-ma-sı-na rağmen selam bile ver-mi-yor.
++ 新人|しんじん|yeni gelen
++ くせに|くせに|…dığı halde (kınama)
+12 あの人{ひと}はお金{かね}がないくせに、旅行{りょこう}ばかりしている。
+= O kişi-nin para-sı ol-ma-dığ-ı hâlde hep seyahat ed-iyor.
++ 人|ひと|insan, kişi
++ お金|おかね|para
++ くせに|くせに|…dığı halde (kınama)
++ 旅行|りょこう|seyahat, gezi
+13 彼{かれ}はもう25歳{さい}になったくせに、まだ親{おや}に部屋{へや}の掃除{そうじ}をしてもらっている。
+= O 25 yaş-ı-na gel-diğ-i hâlde hâlâ oda-sı-nı anne-baba-sı-na temizlet-iyor.
++ 彼|かれ|o (erkek)
++ 歳|さい|yaş
++ くせに|くせに|…dığı halde (kınama)
++ 親|おや|ebeveyn, anne-baba
++ 部屋|へや|oda
++ 掃除|そうじ|temizlik
+14 留学生{りゅうがくせい}なら、国籍{こくせき}・年齢{ねんれい}・性別{せいべつ}を問{と}わず、どなたでも申{もう}し込{こ}めます。
+= Yabancı öğrenci ol-an herkes, uyruk, yaş ve cinsiyet fark et-meksizin başvur-abil-ir.
++ 留学生|りゅうがくせい|yabancı (yurt dışında okuyan) öğrenci
++ 国籍|こくせき|uyruk, vatandaşlık
++ 年齢|ねんれい|yaş
++ 性別|せいべつ|cinsiyet
++ を問わず|をとわず|…fark etmeksizin, …gözetmeksizin
++ 申し込む|もうしこむ|başvurmak|申し込め
+15 この病院{びょういん}では、昼夜{ちゅうや}を問{と}わず救急患者{きゅうきゅうかんじゃ}を受{う}け付{つ}けます。
+= Bu hastane, gece gündüz de-me-den acil hasta kabul ed-er.
++ 病院|びょういん|hastane
++ 昼夜|ちゅうや|gece gündüz
++ を問わず|をとわず|…fark etmeksizin, …gözetmeksizin
++ 救急|きゅうきゅう|acil (sağlık)
++ 患者|かんじゃ|hasta
++ 受け付ける|うけつける|kabul etmek (başvuru vb.)|受け付け
+16 学歴{がくれき}・経験{けいけん}を問{と}わず、やる気{き}のある社員{しゃいん}を募集{ぼしゅう}します。
+= Eğitim ve deneyim gözet-meksizin, istekli çalışan-lar arı-yor-uz.
++ 学歴|がくれき|eğitim geçmişi
++ 経験|けいけん|deneyim
++ を問わず|をとわず|…fark etmeksizin, …gözetmeksizin
++ やる気|やるき|istek, motivasyon
++ 社員|しゃいん|şirket çalışanı
++ 募集|ぼしゅう|eleman arama, alım
+17 方法{ほうほう}を問{と}わず、早{はや}く完成{かんせい}させてください。
+= Yöntem fark et-mez, çabuk bit-ir lütfen.
++ 方法|ほうほう|yöntem
++ を問わず|をとわず|…fark etmeksizin, …gözetmeksizin
++ 早く|はやく|erken, çabuk
++ 完成|かんせい|tamamlanma
+18 この会{かい}には、年齢{ねんれい}・性別{せいべつ}を問{と}わず、いろいろな人{ひと}を集{あつ}めたいです。
+= Bu topluluğ-a yaş ve cinsiyet fark et-meksizin, çeşitli insan-lar-ı topla-mak isti-yor-um.
++ 会|かい|topluluk, etkinlik
++ 年齢|ねんれい|yaş
++ 性別|せいべつ|cinsiyet
++ を問わず|をとわず|…fark etmeksizin, …gözetmeksizin
++ 人|ひと|insan, kişi
++ 集める|あつめる|toplamak|集め
+19 このあたりは若者{わかもの}に人気{にんき}がある町{まち}で、昼夜{ちゅうや}を問{と}わず、にぎわっています。
+= Bu çevre genç-ler-in sev-diğ-i bir yer, gece gündüz canlı.
++ 若者|わかもの|genç(ler)
++ 人気|にんき|popülerlik, rağbet
++ 町|まち|kasaba, şehir
++ 昼夜|ちゅうや|gece gündüz
++ を問わず|をとわず|…fark etmeksizin, …gözetmeksizin
+20 最近{さいきん}、男女{だんじょ}を問{と}わず、大学院{だいがくいん}に進学{しんがく}する学生{がくせい}が増{ふ}えています。
+= Son zaman-lar-da, kadın erkek fark et-meksizin lisansüstü-ne devam ed-en öğrenci-ler art-ıyor.
++ 最近|さいきん|son zamanlarda
++ 男女|だんじょ|kadın ve erkek
++ を問わず|をとわず|…fark etmeksizin, …gözetmeksizin
++ 大学院|だいがくいん|lisansüstü okul
++ 進学|しんがく|üst okula geçme
++ 学生|がくせい|öğrenci
++ 増える|ふえる|artmak|増え

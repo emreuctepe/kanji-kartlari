@@ -1,0 +1,132 @@
+// Sınav cümleleri (日本語文法 33–70 例文); ayar: Sınav için
+@ gp17 2年文法 17 | からといって・を込めて・てたまらない
+1 一度{いちど}や二度{にど}失敗{しっぱい}したからといって、あきらめてはいけない。
+= Bir iki kez başarısız ol-du-n diye vazgeç-me-meli-sin.
++ 一度|いちど|bir kez
++ 二度|にど|iki kez
++ 失敗|しっぱい|başarısızlık
++ からといって|からといって|…diye, …olsa da (her zaman değil)
+2 安{やす}いからといって、そんなにたくさん買{か}っても無駄{むだ}だ。
+= Ucuz diye o kadar çok al-sa-n da boşuna.
++ 安い|やすい|ucuz, düşük
++ からといって|からといって|…diye, …olsa da (her zaman değil)
++ 買う|かう|satın almak|買っ
++ 無駄|むだ|boşa, israf
+3 便利{べんり}だからといって、機械{きかい}に頼{たよ}りすぎないようにしたい。
+= Kullanışlı diye makine-ler-e aşırı güven-me-mek isti-yor-um.
++ 便利|べんり|kullanışlı
++ からといって|からといって|…diye, …olsa da (her zaman değil)
++ 機械|きかい|makine
++ 頼る|たよる|güvenmek, dayanmak|頼り
+4 子供{こども}だからといって、わがままを許{ゆる}すのは教育上{きょういくじょう}よくない。
+= Çocuk diye şımarıklığ-a göz yum-mak eğitim açısı-ndan iyi değil.
++ 子供|こども|çocuk
++ からといって|からといって|…diye, …olsa da (her zaman değil)
++ 許す|ゆるす|affetmek
++ 教育上|きょういくじょう|eğitim açısından
+5 アメリカに住{す}んでいたからといって、英語{えいご}がうまいとはいえない。
+= Amerika-da yaşa-mış diye İngilizce-si iyi de-n-e-mez.
++ 住む|すむ|yaşamak, oturmak|住ん
++ からといって|からといって|…diye, …olsa da (her zaman değil)
++ 英語|えいご|İngilizce
+6 幼{おさな}いからといって、油断{ゆだん}するな！
+= Küçük diye gaflet-e düş-me!
++ 幼い|おさない|küçük (yaşça), çocuksu
++ からといって|からといって|…diye, …olsa da (her zaman değil)
++ 油断|ゆだん|dikkatsizlik, gaflet
+7 お金持{かねも}ちだからといって、寄付{きふ}してくれるとは限{かぎ}らないよ！
+= Zengin diye bağış yap-acağ-ı kesin değil!
++ お金持ち|おかねもち|zengin
++ からといって|からといって|…diye, …olsa da (her zaman değil)
++ 寄付|きふ|bağış
++ とは限らない|とはかぎらない|her zaman …değildir
+8 母{はは}は私{わたし}のために心{こころ}を込{こ}めてセーターを編{あ}んでくれた。
+= Anne-m ben-im için gönül-den bir kazak ör-dü.
++ 母|はは|(benim) annem
++ 私|わたし|ben
++ 心|こころ|kalp, gönül
++ を込めて|をこめて|…katarak, …ile (duygu)
++ 編む|あむ|örmek|編ん
+9 病気{びょうき}の回復{かいふく}への祈{いの}りを込{こ}めて、みんなで鶴{つる}を折{お}った。
+= Hasta-nın iyileş-me-si için dua ed-erek, hep birlikte turna kuş-u katla-dı-k.
++ 病気|びょうき|hastalık
++ 回復|かいふく|toparlanma, iyileşme
++ 祈り|いのり|dua
++ を込めて|をこめて|…katarak, …ile (duygu)
++ 鶴|つる|turna
++ 折る|おる|katlamak; kırmak|折っ
+10 先生{せんせい}、ありがとうございました。私{わたし}たちの感謝{かんしゃ}を込{こ}めて、この文章{ぶんしょう}を書{か}きました。
+= Hoca-m, teşekkür ed-er-iz. Minnet-imiz-i kat-arak bu yazı-yı yaz-dı-k.
++ 先生|せんせい|öğretmen
++ 私|わたし|ben
++ 感謝|かんしゃ|teşekkür, minnet
++ を込めて|をこめて|…katarak, …ile (duygu)
++ 文章|ぶんしょう|yazı, metin
++ 書く|かく|yazmak|書き
+11 あなたに愛{あい}を込{こ}めて、指輪{ゆびわ}を贈{おく}ります。
+= San-a sevgi-m-le bir yüzük hediye ed-iyor-um.
++ 愛|あい|aşk, sevgi
++ を込めて|をこめて|…katarak, …ile (duygu)
++ 指輪|ゆびわ|yüzük
++ 贈る|おくる|hediye etmek|贈り
+12 彼女{かのじょ}は望郷{ぼうきょう}の思{おも}いを込{こ}めて、その歌{うた}を作{つく}ったそうです。
+= O şarkı-yı memleket hasret-i-yle yaz-mış.
++ 彼女|かのじょ|o (kadın); kız arkadaş
++ 望郷|ぼうきょう|memleket hasreti
++ 思い|おもい|duygu, düşünce
++ を込めて|をこめて|…katarak, …ile (duygu)
++ 歌|うた|şarkı
++ 作る|つくる|yapmak|作っ
+13 大学{だいがく}に合格{ごうかく}して、うれしくてたまらない。
+= Üniversite-yi kazan-dı-m, sevinç-ten yer-im-de dur-a-mı-yor-um.
++ 大学|だいがく|üniversite
++ 合格|ごうかく|sınavı geçme
++ てたまらない|てたまらない|dayanılmaz derecede, çok …
+14 買{か}ったばかりの時計{とけい}をなくしてしまって、残念{ざんねん}でたまらない。
+= Yeni al-dığ-ım saat-i kaybet-ti-m, çok ama çok üzgün-üm.
++ 買う|かう|satın almak|買っ
++ 時計|とけい|saat
++ 残念|ざんねん|ne yazık, üzücü
++ てたまらない|てたまらない|dayanılmaz derecede, çok …|でたまらない
+15 家族{かぞく}からの手紙{てがみ}を読{よ}んでいたら、家族{かぞく}の声{こえ}が聞{き}きたくてたまらなくなった。
+= Aile-m-in mektub-u-nu oku-r-ken, ses-ler-i-ni duy-ma-yı dayanılmaz derece-de iste-di-m.
++ 家族|かぞく|aile
++ 手紙|てがみ|mektup
++ 読む|よむ|okumak|読ん
++ 家族|かぞく|aile|家族#2
++ 声|こえ|ses
++ 聞く|きく|sormak; duymak|聞き
++ てたまらない|てたまらない|dayanılmaz derecede, çok …|てたまらなく
+16 頭{あたま}が痛{いた}くてたまらないので、近{ちか}くの病院{びょういん}へ行{い}った。
+= Baş-ım dayanılmaz ağrı-dığ-ı için, yakın-da-ki hastane-ye git-ti-m.
++ 頭|あたま|baş, kafa (頭がいい: akıllı)
++ 痛い|いたい|acıyan, ağrıyan|痛く
++ てたまらない|てたまらない|dayanılmaz derecede, çok …
++ 近く|ちかく|yakın, yakını
++ 病院|びょういん|hastane
++ 行く|いく|gitmek|行っ
+17 ビデオカメラがほしくてたまらない。
+= Video kamera-yı dayanılmaz derece-de isti-yor-um.
++ てたまらない|てたまらない|dayanılmaz derecede, çok …
+18 かぜ薬{ぐすり}のせいか、眠{ねむ}くてたまらないです。
+= Soğuk algınlığ-ı ilac-ı-ndan mı ne, dayanılmaz derece-de uyku-m var.
++ かぜ薬|かぜぐすり|soğuk algınlığı ilacı
++ 眠い|ねむい|uykulu|眠く
++ てたまらない|てたまらない|dayanılmaz derecede, çok …
+19 試験{しけん}のことが心配{しんぱい}でたまらず、夜{よる}もよく眠{ねむ}れない。
+= Sınav-ı o kadar merak ed-iyor-um ki, gece de iyi uyu-ya-mı-yor-um.
++ 試験|しけん|sınav
++ 心配|しんぱい|endişe, kaygı
++ てたまらない|てたまらない|dayanılmaz derecede, çok …|でたまらず
++ 夜|よる|gece
++ 眠る|ねむる|uyumak|眠れ
+20 若{わか}いころは親{おや}から離{はな}れたくてたまらなかったが、今{いま}は親{おや}のことが恋{こい}しくてたまらない。
+= Genç-ken aile-m-den uzaklaş-mak için can at-ıyor-du-m, ama şimdi on-lar-ı dayanılmaz özlü-yor-um.
++ 若い|わかい|genç
++ 親|おや|ebeveyn, anne-baba
++ 離れる|はなれる|ayrılmak, uzaklaşmak|離れ
++ てたまらない|てたまらない|dayanılmaz derecede, çok …|てたまらなかった
++ 今|いま|şimdi
++ 親|おや|ebeveyn, anne-baba|親#2
++ 恋しい|こいしい|özlenen|恋しく
++ てたまらない|てたまらない|dayanılmaz derecede, çok …

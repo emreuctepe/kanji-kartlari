@@ -1,0 +1,176 @@
+// Sınav cümleleri (日本語文法 33–70 例文); ayar: Sınav için
+@ gp15 2年文法 15 | 末に・べき・に限る
+1 いろいろ考{かんが}えた末{すえ}、会社{かいしゃ}を辞{や}めることにした。
+= Çok düşün-dük-ten sonra, şirket-ten ayrıl-ma-ya karar ver-di-m.
++ 考える|かんがえる|düşünmek|考え
++ 末に|すえに|(uzun süre …)sonunda|末
++ 会社|かいしゃ|şirket
++ 辞める|やめる|(işten) ayrılmak, bırakmak
+2 苦労{くろう}した末{すえ}の成功{せいこう}は、何{なに}よりうれしいものだ。
+= Zahmet çek-tik-ten sonra gel-en başarı, her şey-den çok sevindirici-dir.
++ 苦労|くろう|zahmet, sıkıntı
++ 末に|すえに|(uzun süre …)sonunda|末
++ 成功|せいこう|başarı
++ 何より|なにより|her şeyden çok
+3 AチームとBチームの激{はげ}しい戦{たたか}いの末{すえ}、Aチームが勝{か}った。
+= A takım-ı ile B takım-ı-nın çetin mücadele-si-nin sonu-nda A takım-ı kazan-dı.
++ 激しい|はげしい|şiddetli
++ 戦い|たたかい|mücadele, savaş
++ 末に|すえに|(uzun süre …)sonunda|末
++ 勝つ|かつ|kazanmak|勝っ
+4 長時間{ちょうじかん}の協議{きょうぎ}の末{すえ}に、やっと結論{けつろん}が出{で}た。
+= Uzun görüşme-ler-in sonu-nda, nihayet bir karar çık-tı.
++ 長時間|ちょうじかん|uzun süre
++ 協議|きょうぎ|görüşme, müzakere
++ 末に|すえに|(uzun süre …)sonunda
++ 結論|けつろん|sonuç, karar
++ 出る|でる|çıkmak|出
+5 大型{おおがた}トラックは1キロ暴走{ぼうそう}した末{すえ}に、ようやく止{と}まった。
+= Büyük kamyon, bir kilometre kontrolsüz git-tik-ten sonra nihayet dur-du.
++ 大型|おおがた|büyük boy
++ 暴走|ぼうそう|kontrolden çıkma
++ 末に|すえに|(uzun süre …)sonunda
++ 止まる|とまる|durmak|止まっ
+6 帰国{きこく}するというのは、さんざん迷{まよ}った末{すえ}に出{だ}した結論{けつろん}です。
+= Ülke-m-e dön-me kararı, uzun tereddüt-ler-in sonu-nda ver-diğ-im bir karar.
++ 帰国|きこく|ülkeye dönüş
++ 迷う|まよう|tereddüt etmek, kararsız kalmak; kaybolmak|迷っ
++ 末に|すえに|(uzun süre …)sonunda
++ 出す|だす|çıkarmak|出し
++ 結論|けつろん|sonuç, karar
+7 どんなに親{した}しい仲{なか}でも、借{か}りたものはきちんと返{かえ}すべきだ。
+= Ne kadar yakın ol-un-sa da, ödünç al-ın-an şey düzgün-ce geri veril-meli-dir.
++ 親しい|したしい|yakın, samimi
++ 仲|なか|ilişki, aralar (仲がいい: arası iyi)
++ 借りる|かりる|ödünç almak|借り
++ 返す|かえす|geri vermek
++ べき|べき|…meli, …mesi gerekir
+8 言{い}うべきことは遠慮{えんりょ}しないで、はっきり言{い}ったほうがいい。
+= Söylen-me-si gerek-en şey-i çekin-me-den, açık-ça söyle-mek daha iyi.
++ 言う|いう|söylemek, demek
++ べき|べき|…meli, …mesi gerekir
++ 遠慮|えんりょ|çekinme, çekingenlik
++ 言う|いう|söylemek, demek|言っ
+9 書{か}く前{まえ}に注意{ちゅうい}すべき点{てん}を説明{せつめい}します。
+= Yaz-ma-dan önce dikkat edil-me-si gerek-en nokta-lar-ı açıkla-yacağ-ım.
++ 書く|かく|yazmak
++ 前|まえ|ön; önce
++ 注意|ちゅうい|dikkat; uyarı
++ べき|べき|…meli, …mesi gerekir
++ 点|てん|nokta, açı
++ 説明|せつめい|açıklama
+10 若{わか}いうちに外国語{がいこくご}を勉強{べんきょう}しておくべきだった。
+= Genç-ken yabancı dil çalış-malı-y-dı-m.
++ 若い|わかい|genç
++ 外国語|がいこくご|yabancı dil
++ 勉強|べんきょう|ders çalışma
++ べき|べき|…meli, …mesi gerekir
+11 女性{じょせい}に年齢{ねんれい}を聞{き}くべきではない。
+= Kadın-lar-a yaş sor-ul-ma-malı.
++ 女性|じょせい|kadın
++ 年齢|ねんれい|yaş
++ 聞く|きく|sormak; duymak
++ べき|べき|…meli, …mesi gerekir
+12 一万円{いちまんえん}拾{ひろ}ったんだって。そりゃあ、すぐに警察{けいさつ}に届{とど}けるべきだよ。
+= On bin yen bul-muş-sun ha. E, hemen polis-e teslim et-meli-sin.
++ 一万|いちまん|on bin
++ 円|えん|yen
++ 拾う|ひろう|(yerden) bulmak, toplamak|拾っ
++ 警察|けいさつ|polis
++ 届ける|とどける|teslim etmek, bildirmek
++ べき|べき|…meli, …mesi gerekir
+13 おもちゃはまず安全{あんぜん}であるべきだ。
+= Oyuncak her şey-den önce güvenli ol-malı-dır.
++ 安全|あんぜん|güvenlik; güvenli
++ べき|べき|…meli, …mesi gerekir
+14 学生{がくせい}は勉強{べんきょう}すべきだ。
+= Öğrenci ders çalış-malı-dır.
++ 学生|がくせい|öğrenci
++ 勉強|べんきょう|ders çalışma
++ べき|べき|…meli, …mesi gerekir
+15 あんなひどいことを言{い}うべきではなかった。
+= Öyle kötü bir şey söyle-me-meli-y-di-m.
++ 言う|いう|söylemek, demek
++ べき|べき|…meli, …mesi gerekir
+16 参加者{さんかしゃ}は女性{じょせい}に限{かぎ}る。
+= Katılımcı-lar kadın-lar-la sınırlı-dır.
++ 参加者|さんかしゃ|katılımcı
++ 女性|じょせい|kadın
++ に限る|にかぎる|yalnızca …; en iyisi …mek
+17 本日{ほんじつ}に限{かぎ}って、全商品{ぜんしょうひん}２割引{わりびき}にさせていただきます。
+= Sadece bugün-e özel, tüm ürün-ler-de yüzde 20 indirim yapı-yor-uz.
++ 本日|ほんじつ|bugün (resmî)
++ に限って|にかぎって|tam da …de (beklenmedik biçimde)
++ 全商品|ぜんしょうひん|tüm ürünler
++ 割引|わりびき|indirim
+18 先着{せんちゃく}50名{めい}さまに限{かぎ}り、受{う}け付{つ}けます。
+= İlk gel-en 50 kişi-y-le sınırlı ol-arak kabul ed-iyor-uz.
++ 先着|せんちゃく|önce gelen
++ に限る|にかぎる|yalnızca …; en iyisi …mek|に限り
++ 受け付ける|うけつける|kabul etmek (başvuru vb.)|受け付け
+19 自分{じぶん}が悪{わる}いと思{おも}ったら、素直{すなお}に謝{あやま}るに限{かぎ}る。
+= Kendi-nin hatalı ol-duğ-u-nu düşün-ür-se-n, en iyi-si dürüst-çe özür dile-mek.
++ 自分|じぶん|kendi, kendisi
++ 悪い|わるい|kötü
++ 思う|おもう|düşünmek, sanmak|思っ
++ 素直|すなお|dürüst, içten
++ 謝る|あやまる|özür dilemek
++ に限る|にかぎる|yalnızca …; en iyisi …mek
+20 太{ふと}りたくなければ、とにかくカロリーの高{たか}いものを食{た}べないに限{かぎ}る。
+= Şişmanla-mak iste-mi-yor-sa-n, en iyi-si yüksek kalorili şey-ler ye-me-mek.
++ 太る|ふとる|şişmanlamak|太り
++ 高い|たかい|yüksek; pahalı
++ 食べる|たべる|yemek|食べ
++ に限る|にかぎる|yalnızca …; en iyisi …mek
+21 ハイキングに行{い}こうという日{ひ}に限{かぎ}って雨{あめ}が降{ふ}る。私{わたし}はいつも運{うん}が悪{わる}いなあ。
+= Tam yürüyüş-e gid-elim de-diğ-imiz gün yağmur yağ-ar. Şans-ım hep kötü ya.
++ 行く|いく|gitmek|行こ
++ 日|ひ|gün
++ に限って|にかぎって|tam da …de (beklenmedik biçimde)
++ 雨|あめ|yağmur
++ 降る|ふる|(yağmur/kar) yağmak
++ 私|わたし|ben
++ 運|うん|şans, talih
++ 悪い|わるい|kötü
+22 あの先生{せんせい}に限{かぎ}って、そんな叱{しか}り方{かた}はしないと思{おも}う。
+= O öğretmen öyle azarla-maz diye düşün-üyor-um, başka-sı neyse de.
++ 先生|せんせい|öğretmen
++ に限って|にかぎって|tam da …de (beklenmedik biçimde)
++ 叱り方|しかりかた|azarlama tarzı
++ 思う|おもう|düşünmek, sanmak
+23 駐車{ちゅうしゃ}は30分以内{ぷんいない}に限{かぎ}られています。
+= Park süre-si 30 dakika-yla sınırlı-dır.
++ 駐車|ちゅうしゃ|park etme
++ 以内|いない|içinde, -den fazla olmamak üzere
++ に限る|にかぎる|yalnızca …; en iyisi …mek|に限ら
+24 あの人{ひと}に限{かぎ}って、人{ひと}をだますようなことはしない。
+= O kişi insan-lar-ı kandır-acak bir şey yap-maz, başka-sı neyse de.
++ 人|ひと|insan, kişi
++ に限って|にかぎって|tam da …de (beklenmedik biçimde)
++ 人|ひと|insan, kişi|人#2
+25 かさを持{も}っていない日{ひ}に限{かぎ}って、雨{あめ}が降{ふ}る。
+= Tam da şemsiye-m ol-ma-dığ-ı gün yağmur yağ-ar.
++ 持つ|もつ|tutmak, sahip olmak|持っ
++ 日|ひ|gün
++ に限って|にかぎって|tam da …de (beklenmedik biçimde)
++ 雨|あめ|yağmur
++ 降る|ふる|(yağmur/kar) yağmak
+26 あのレストランは年中無休{ねんじゅうむきゅう}なのに、行{い}ってみたら、今日{きょう}に限{かぎ}って休{やす}みだった。
+= O restoran yıl boyu açık ol-duğ-u hâlde, git-tiğ-im-de tam da bugün kapalı-y-dı.
++ 年中無休|ねんじゅうむきゅう|yıl boyu açık
++ 行く|いく|gitmek|行っ
++ 今日|きょう|bugün
++ に限って|にかぎって|tam da …de (beklenmedik biçimde)
++ 休み|やすみ|dinlenme, tatil
+27 風邪{かぜ}をひいたときは、部屋{へや}を暖{あたた}かくして寝{ね}るに限{かぎ}る。
+= Soğuk al-dığ-ın-da en iyi-si oda-yı ısıt-ıp yat-mak.
++ 風邪|かぜ|soğuk algınlığı
++ 部屋|へや|oda
++ 暖かい|あたたかい|ılık, sıcak (hava, ortam)|暖かく
++ 寝る|ねる|uyumak, yatmak
++ に限る|にかぎる|yalnızca …; en iyisi …mek
+28 危険{きけん}なところには近寄{ちかよ}らないに限{かぎ}る。
+= Tehlikeli yer-ler-e yaklaş-ma-mak en iyi-si.
++ 危険|きけん|tehlikeli
++ 近寄る|ちかよる|yaklaşmak|近寄ら
++ に限る|にかぎる|yalnızca …; en iyisi …mek

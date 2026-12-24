@@ -1,0 +1,137 @@
+// Sınav cümleleri (日本語文法 33–70 例文); ayar: Sınav için
+@ gp12 2年文法 12 | たびに・わけではない・わけがない
+1 その歌{うた}を歌{うた}うたび、幼{おさな}い日{ひ}のことを思{おも}い出{だ}す。
+= O şarkı-yı her söyle-diğ-im-de, çocukluk gün-ler-i-m-i hatırla-r-ım.
++ 歌|うた|şarkı
++ 歌う|うたう|şarkı söylemek
++ たびに|たびに|her …dığında|たび
++ 幼い|おさない|küçük (yaşça), çocuksu
++ 日|ひ|gün
++ 思い出す|おもいだす|hatırlamak
+2 人{ひと}は新{あたら}しい経験{けいけん}をするたびに、何{なに}かを学{まな}ぶ。
+= İnsan her yeni deneyim yaşa-dığ-ı-nda bir şey öğren-ir.
++ 人|ひと|insan, kişi
++ 新しい|あたらしい|yeni
++ 経験|けいけん|deneyim
++ たびに|たびに|her …dığında
++ 何か|なにか|bir şey
++ 学ぶ|まなぶ|öğrenmek
+3 私{わたし}は旅行{りょこう}のたびに、絵葉書{えはがき}を買{か}います。
+= Ben her seyahat-te kartpostal al-ır-ım.
++ 私|わたし|ben
++ 旅行|りょこう|seyahat, gezi
++ たびに|たびに|her …dığında
++ 絵葉書|えはがき|kartpostal
++ 買う|かう|satın almak|買い
+4 その川{かわ}は大雨{おおあめ}のたびに、水{みず}があふれて被害{ひがい}が出{で}ている。
+= O nehir her şiddetli yağmur-da taş-ıp zarar-a yol aç-ıyor.
++ 川|かわ|nehir
++ 大雨|おおあめ|şiddetli yağmur
++ たびに|たびに|her …dığında
++ 水|みず|su
++ 被害|ひがい|zarar
++ 出る|でる|çıkmak|出
+5 あの人{ひと}は、会{あ}うたびに新{あたら}しい話題{わだい}を聞{き}かせてくれる。
+= O kişi her görüş-tüğ-ümüz-de yeni bir konu anlat-ır.
++ 人|ひと|insan, kişi
++ 会う|あう|buluşmak, görüşmek
++ たびに|たびに|her …dığında
++ 新しい|あたらしい|yeni
++ 話題|わだい|konu (sohbet)
++ 聞く|きく|sormak; duymak|聞か
+6 父{ちち}は外国{がいこく}に行{い}くたびに、珍{めずら}しいお土産{みやげ}を買{か}ってくれる。
+= Baba-m yurt dışı-na her git-tiğ-i-nde nadir hediye-ler al-ır.
++ 父|ちち|(benim) babam
++ 外国|がいこく|yabancı ülke
++ 行く|いく|gitmek
++ たびに|たびに|her …dığında
++ 珍しい|めずらしい|nadir
++ お土産|おみやげ|hediyelik, hediye
++ 買う|かう|satın almak|買っ
+7 生活{せいかつ}に困{こま}っているわけではないが、貯金{ちょきん}する余裕{よゆう}はない。
+= Geçim sıkıntı-sı çek-iyor değil-im ama, para biriktir-ecek imkân-ım yok.
++ 生活|せいかつ|yaşam, hayat
++ 困る|こまる|zor durumda kalmak|困っ
++ わけではない|わけではない|…değil, …anlamına gelmez
++ 貯金|ちょきん|birikim (para)
++ 余裕|よゆう|imkân, pay, rahatlık
+8 彼{かれ}の気持{きも}ちをわからないわけでもありませんが、やはり彼{かれ}の意見{いけん}には賛成{さんせい}できません。
+= O-nun duygu-lar-ı-nı anla-mı-yor değil-im ama, yine de görüş-ü-ne katıl-a-mı-yor-um.
++ 彼|かれ|o (erkek)
++ 気持ち|きもち|duygu, his
++ わけではない|わけではない|…değil, …anlamına gelmez|わけでもありません
++ 彼|かれ|o (erkek)|彼#2
++ 意見|いけん|görüş
++ 賛成|さんせい|onay, destek
+9 甘{あま}いものが嫌{きら}いなわけではありませんが、ダイエットしているんです。
+= Tatlı şey-ler-i sev-me-diğ-im-den değil ama, diyet yap-ıyor-um.
++ 甘い|あまい|tatlı
++ 嫌い|きらい|sevmemek, hoşlanmamak
++ わけではない|わけではない|…değil, …anlamına gelmez|わけではありません
+10 日本人{にほんじん}がみんな車{くるま}を持{も}っているわけではない。
+= Japon-lar-ın hep-si-nin araba-sı var de-mek değil.
++ 日本人|にほんじん|Japon
++ 車|くるま|araba
++ 持つ|もつ|tutmak, sahip olmak|持っ
++ わけではない|わけではない|…değil, …anlamına gelmez
+11 会社{かいしゃ}を辞{や}めたいという、あなたの今{いま}の気持{きも}ちもわからないわけではありませんが、将来{しょうらい}のことを考{かんが}えないといけません。
+= Şirket-ten ayrıl-mak iste-yen şu anki duygu-n-u anla-mı-yor değil-im ama, geleceğ-i düşün-me-n gerek.
++ 会社|かいしゃ|şirket
++ 辞める|やめる|(işten) ayrılmak, bırakmak|辞め
++ 今|いま|şimdi
++ 気持ち|きもち|duygu, his
++ わけではない|わけではない|…değil, …anlamına gelmez|わけではありません
++ 将来|しょうらい|gelecek
++ 考える|かんがえる|düşünmek|考え
+12 このレストランには客{きゃく}がたくさん来{く}るといっても、特{とく}においしいわけではない。
+= Bu restoran-a çok müşteri gel-se de, özellikle lezzetli ol-duğ-u anlam-ı-na gel-mez.
++ 客|きゃく|müşteri, misafir
++ 来る|くる|gelmek
++ 特に|とくに|özellikle
++ わけではない|わけではない|…değil, …anlamına gelmez
+13 あんな下手{へた}な絵{え}が売{う}れるわけがない。
+= Öyle kötü bir resm-in satıl-ma-sı imkânsız.
++ 下手|へた|beceriksiz, kötü
++ 絵|え|resim
++ 売れる|うれる|satılmak
++ わけがない|わけがない|…mesi imkânsız, …olamaz
+14 チャンさんは中国人{ちゅうごくじん}だから、漢字{かんじ}がかけないわけがありません。
+= Chan Çinli ol-duğ-u için, kanji yaz-a-ma-ma-sı imkânsız.
++ 中国人|ちゅうごくじん|Çinli
++ 漢字|かんじ|kanji
++ わけがない|わけがない|…mesi imkânsız, …olamaz|わけがありません
+15 あんなにやせた人{ひと}が力士{りきし}になれるわけがない。
+= O kadar zayıf bir-i-nin sumo güreşçi-si ol-ma-sı imkânsız.
++ 人|ひと|insan, kişi
++ 力士|りきし|sumo güreşçisi
++ わけがない|わけがない|…mesi imkânsız, …olamaz
+16 ここは海{うみ}から遠{とお}いので、魚{さかな}が新鮮{しんせん}なわけがない。
+= Burası deniz-den uzak, balığ-ın taze ol-ma-sı imkânsız.
++ 海|うみ|deniz
++ 遠い|とおい|uzak
++ 魚|さかな|balık
++ 新鮮|しんせん|taze
++ わけがない|わけがない|…mesi imkânsız, …olamaz
+17 こんな忙{いそが}しい時期{じき}にスキーに行{い}けるわけがない。
+= Böyle yoğun bir dönem-de kayağ-a gid-ebil-me-m imkânsız.
++ 忙しい|いそがしい|meşgul
++ 時期|じき|dönem, zaman
++ 行く|いく|gitmek|行け
++ わけがない|わけがない|…mesi imkânsız, …olamaz
+18 まだ習{なら}っていない問題{もんだい}を試験{しけん}に出{だ}されても、できるわけがない。
+= Henüz öğren-me-diğ-imiz bir soru sınav-da çık-sa da, yap-abil-me-miz imkânsız.
++ 習う|ならう|öğrenmek (birinden)|習っ
++ 問題|もんだい|sorun, mesele
++ 試験|しけん|sınav
++ 出す|だす|çıkarmak|出さ
++ わけがない|わけがない|…mesi imkânsız, …olamaz
+19 こんな漢字{かんじ}の多{おお}い本{ほん}を読{よ}むわけがない。彼{かれ}は漫画{まんが}しか読{よ}まないんだから。
+= Böyle kanji-si çok bir kitab-ı oku-ma-sı imkânsız. O manga-dan başka bir şey oku-maz ki.
++ 漢字|かんじ|kanji
++ 多い|おおい|çok
++ 本|ほん|kitap
++ 読む|よむ|okumak
++ わけがない|わけがない|…mesi imkânsız, …olamaz
++ 彼|かれ|o (erkek)
++ 漫画|まんが|manga, çizgi roman
++ 読む|よむ|okumak|読ま

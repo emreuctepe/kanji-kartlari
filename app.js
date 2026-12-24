@@ -82,18 +82,20 @@
   // ---------- model ----------
   var WORDS = new Map(); // "word|reading" -> {w, r, m, decks:[]}
   var CARD = new Map();  // "deck/word|reading" -> card
-  DECKS.forEach(function (d) {
+  function addCards(d) {
     d.cards = d.words.map(function (x, i) {
       var gk = x[0] + '|' + x[1];
       var c = { deck: d, i: i, w: x[0], r: x[1], m: x[2], occ: x[3], gk: gk, ck: d.id + '/' + gk };
       CARD.set(c.ck, c);
       if (!WORDS.has(gk)) WORDS.set(gk, { w: x[0], r: x[1], m: x[2], decks: [] });
-      WORDS.get(gk).decks.push(d.id);
+      var ds = WORDS.get(gk).decks;
+      if (ds.indexOf(d.id) < 0) ds.push(d.id);
       return c;
     });
-  });
+  }
+  DECKS.forEach(addCards);
 
-  // Sınav modu (ayar: Sınav kelimeleri): data/exam.js'teki destelerde (第12–23回, 第63–74回) yalnızca sınav listesindeki
+  // Sınav modu (ayar: Sınav için): data/exam.js'teki destelerde (第12–23回, 第63–74回) yalnızca sınav listesindeki
   // kelimelerin kartları kalır. Kayıtlar silinmez; ayar kapanınca bütün kartlar geri gelir. Ayar değişince sayfa yenilenir.
   if (lsGet('kk.prefs', {}).exam) {
     var EXAM = window.EXAM_DATA || {};
@@ -101,7 +103,18 @@
       if (!EXAM[d.id]) return;
       var keep = new Set(EXAM[d.id]);
       d.cards = d.cards.filter(function (c) { return keep.has(c.gk); });
-      d.exam = true;
+      d.exam = 'Sınav kelimeleri';
+    });
+    // Dilbilgisi: data/exam_gramer.js'teki 2年文法 destelerinde (11–24) yalnızca sınav cümleleri ve onların kelimeleri kalır.
+    // Destenin asıl cümleleri, Tüm kelimeler'deki kartlar bozulmasın diye listelerde görünmeyen bir kopyada durur.
+    var EXG = window.EXAM_GRAMMAR || {};
+    DECKS.forEach(function (d) {
+      var x = EXG[d.id];
+      if (!x) return;
+      var orig = Object.assign({}, d, { hidden: true });
+      orig.cards.forEach(function (c) { c.deck = orig; });
+      d.sents = x.sents; d.words = x.words; d.p = x.p; d.exam = 'Sınav cümleleri';
+      addCards(d);
     });
   }
 
@@ -692,7 +705,7 @@
       '<label class="toggle" title="Cümlelerin İngilizce çevirileri (şimdilik ' + TT('第61–69回').replace('. dersler', '. ders') + ' desteleri)"><input type="checkbox" id="opt-en"' + (prefs.en ? ' checked' : '') + '> İngilizce çeviriler</label>' +
       '<label class="toggle" title="Kart çevrildikten sonra sayfa sonuna kadar kaydırılmadan Öğrendim/Öğrenemedim basılamaz"><input type="checkbox" id="opt-gate"' + (prefs.scrollGate ? ' checked' : '') + '> Sonuna kadar kaydırmadan cevaplama</label>' +
       '<label class="toggle" title="Kart çevrilmeden önce ön yüzdeki cümlede bilmediğin kelimeye dokun: o kelimeye bir ✗ eklenir, tekrar dokununca geri alınır"><input type="checkbox" id="opt-tapred"' + (prefs.tapRed ? ' checked' : '') + '> Cümledeki kelimeye dokununca ✗</label>' +
-      '<label class="toggle" title="' + (TRUI ? '12–23. ve 63–74. ders' : '第12–23回 ve 第63–74回') + ' destelerinde yalnızca sınavda sorumlu olunan kelimelerin kartları gösterilir"><input type="checkbox" id="opt-exam"' + (prefs.exam ? ' checked' : '') + '> Sınav kelimeleri</label>' +
+      '<label class="toggle" title="' + (TRUI ? '12–23. ve 63–74. ders' : '第12–23回 ve 第63–74回') + ' destelerinde yalnızca sınav kelimeleri, ' + (TRUI ? '2. sınıf dilbilgisi' : '2年文法') + ' 11–24 destelerinde yalnızca sınav cümleleri sorulur"><input type="checkbox" id="opt-exam"' + (prefs.exam ? ' checked' : '') + '> Sınav için</label>' +
       '<label class="toggle" title="Klasör, deste ve ekran başlıkları Türkçe gösterilir; kartlardaki Japonca kelime ve cümleler değişmez"><input type="checkbox" id="opt-trui"' + (prefs.trui ? ' checked' : '') + '> Türkçe arayüz</label>' +
       '<span class="fsctl" role="group" aria-label="Cevap bekletme"><label class="toggle" title="Kart açıldıktan sonra Cevabı göster seçilen süre boyunca kapalı kalır"><input type="checkbox" id="opt-wait"' + (prefs.wait ? ' checked' : '') + '> Cevabı beklet</label>' +
       '<button class="iconbtn" id="wait-dn" aria-label="Süreyi azalt"' + (prefs.waitSec <= WAIT_MIN ? ' disabled' : '') + '>−</button>' +
@@ -1069,7 +1082,7 @@
     return '<li><button class="deck' + (d.folder ? ' folder' : '') + (locked ? ' locked' : '') + '" data-deck="' + d.id + '"' + (locked ? ' aria-disabled="true"' : '') + '>' +
       '<span class="t">' + esc(d.title) + '</span>' +
       '<span class="n tnum">' + (d.folder ? leaves(d).length + ' deste ›' : total + ' kart') + '</span>' +
-      (d.p ? '<span class="pat">' + esc(d.p) + '</span>' : '') + (d.exam ? '<span class="pat">Sınav kelimeleri</span>' : '') + barHTML(c, total) +
+      (d.p ? '<span class="pat">' + esc(d.p) + '</span>' : '') + (d.exam ? '<span class="pat">' + esc(d.exam) + '</span>' : '') + barHTML(c, total) +
       '<span class="meta tnum">' + meta + '</span></button></li>';
   }
   function bindDecks() {
@@ -1115,7 +1128,7 @@
     var sg = sentGroups(d.id === 'all' ? DECKS : d.ids ? d.ids.map(deckById) : [d]);
     var h = '<div class="wrap">';
     h += '<button class="back" id="back">← ' + (inFolder ? esc(inFolder.title) : 'Bölümler') + '</button>';
-    h += '<div class="deckhead"><h1>' + esc(d.title) + '</h1><span class="muted tnum">' + d.cards.length + ' kart · ' + (d.id === 'all' ? DECKS.length + ' desteden' : d.union ? d.ids.length + ' desteden' : d.sents.length + ' cümle') + '</span>' + (d.p ? '<span class="pat">' + esc(d.p) + '</span>' : '') + (d.exam ? '<span class="pat">Sınav kelimeleri</span>' : '') + '</div>';
+    h += '<div class="deckhead"><h1>' + esc(d.title) + '</h1><span class="muted tnum">' + d.cards.length + ' kart · ' + (d.id === 'all' ? DECKS.length + ' desteden' : d.union ? d.ids.length + ' desteden' : d.sents.length + ' cümle') + '</span>' + (d.p ? '<span class="pat">' + esc(d.p) + '</span>' : '') + (d.exam ? '<span class="pat">' + esc(d.exam) + '</span>' : '') + '</div>';
     h += '<div style="margin-top:.8rem">' + barHTML(c, d.cards.length) + '</div>';
     h += '<p class="sub tnum" style="margin-top:.4rem">' + c.g + ' öğrendim · ' + c.y + ' kısmen · ' + c.r + ' öğrenemedim · ' + c.n + ' yeni · ' + (d.union ? 'bu klasörde ' : 'bu destede ') + c.pg + ' yeşil, ' + c.pr + ' kırmızı basış</p>';
     h += '<div class="actions">' +
@@ -1465,6 +1478,7 @@
   function ctxSrc(d, si) {
     var s = d.sents[si];
     if (s.src) return s.src;            // Dilbilgisi uygulaması: cümlenin asıl destesi
+    if (d.hidden) return null;         // sınav modunda yerine sınav cümleleri gelen deste
     if (d === TATO || s.tid) return null; // Tatoeba: tek cümle, bağlamı yok
     return [d.id, si];
   }
