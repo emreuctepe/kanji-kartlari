@@ -97,11 +97,14 @@
 
   // Sınav modu (ayar: Sınav için): data/exam.js'teki destelerde (第12–23回, 第63–74回) yalnızca sınav listesindeki
   // kelimelerin kartları kalır. Kayıtlar silinmez; ayar kapanınca bütün kartlar geri gelir. Ayar değişince sayfa yenilenir.
+  var EXAM_POOL = null; // sınav modunda: sınav kelimelerinin kümesi (ortak kanjili kelimeler yalnızca bunlardan seçilir)
   if (lsGet('kk.prefs', {}).exam) {
+    EXAM_POOL = new Set();
     var EXAM = window.EXAM_DATA || {};
     DECKS.forEach(function (d) {
       if (!EXAM[d.id]) return;
       var keep = new Set(EXAM[d.id]);
+      keep.forEach(function (gk) { EXAM_POOL.add(gk); });
       d.cards = d.cards.filter(function (c) { return keep.has(c.gk); });
       d.exam = 'Sınav kelimeleri';
     });
@@ -115,6 +118,7 @@
       orig.cards.forEach(function (c) { c.deck = orig; });
       d.sents = x.sents; d.words = x.words; d.p = x.p; d.exam = 'Sınav cümleleri';
       addCards(d);
+      d.cards.forEach(function (c) { EXAM_POOL.add(c.gk); });
     });
   }
 
@@ -679,6 +683,7 @@
     else if (view.name === 'deck') renderDeck();
     else if (view.name === 'study') renderStudy();
     else if (view.name === 'read') renderRead();
+    else if (view.name === 'word') renderWord();
     else if (view.name === 'favs') renderFavs();
   }
 
@@ -1401,7 +1406,7 @@
         (s.tid ? ' · <a href="https://tatoeba.org/tr/sentences/show/' + encodeURIComponent(s.tid) + '" target="_blank" rel="noopener">#' + esc(s.tid) + '</a>' : '') + '</div><p class="ja' + tateC() + '" lang="ja">' + sentenceHTML(s.g, x.oc[1], x.oc[2], true) + '</p><p class="tr">' + esc(s.t) + '</p>' + enHTML(s, 'p') + '</div>';
     };
     var h = '<div class="exs">' + (list.length > 1 ? '<div class="exn">' + list.length + ' cümlede geçiyor</div>' : '');
-    h += list.slice(0, EX_OPEN).map(one).join('');
+    h += list.slice(0, 1).map(one).join('') + kanjiLinksHTML(card) + list.slice(1, EX_OPEN).map(one).join('');
     if (list.length > EX_OPEN) h += '<details class="more"><summary>' + (list.length - EX_OPEN) + ' cümle daha göster</summary>' + list.slice(EX_OPEN).map(one).join('') + '</details>';
     return h + '</div>';
   }
@@ -1459,21 +1464,110 @@
       document.getElementById('no').addEventListener('click', function () { answer(false); });
       document.getElementById('yes').addEventListener('click', function () { answer(true); });
       checkGate(); setTimeout(checkGate, 300);
-      app.querySelectorAll('.ctxlink').forEach(function (b) { b.addEventListener('click', function () { openRead(b.dataset.cd, +b.dataset.ci); }); });
-      app.querySelectorAll('.sfav').forEach(function (b) {
-        b.addEventListener('click', function () {
-          var p = b.dataset.p, on = !SFAVS[p];
-          if (!toggleSfav(p)) return;
-          app.querySelectorAll('.sfav').forEach(function (x) {
-            if (x.dataset.p !== p) return;
-            x.textContent = on ? '★' : '☆'; x.classList.toggle('on', on); x.setAttribute('aria-pressed', on);
-            x.title = on ? 'Beğendiklerimden çıkar' : 'Cümleyi beğendiklerime ekle';
-          });
-          toast(on ? '★ Cümle beğendiklerime eklendi' : 'Beğendiklerimden çıkarıldı');
-        });
-      });
+      bindExs();
     }
   }
+  // örnek cümle kutusundaki bağlantılar, yıldızlar ve ortak kanji düğmeleri (çalışma kartı ve kelime sayfası)
+  function bindExs() {
+    app.querySelectorAll('.ctxlink').forEach(function (b) { b.addEventListener('click', function () { openRead(b.dataset.cd, +b.dataset.ci); }); });
+    app.querySelectorAll('.sfav').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var p = b.dataset.p, on = !SFAVS[p];
+        if (!toggleSfav(p)) return;
+        app.querySelectorAll('.sfav').forEach(function (x) {
+          if (x.dataset.p !== p) return;
+          x.textContent = on ? '★' : '☆'; x.classList.toggle('on', on); x.setAttribute('aria-pressed', on);
+          x.title = on ? 'Beğendiklerimden çıkar' : 'Cümleyi beğendiklerime ekle';
+        });
+        toast(on ? '★ Cümle beğendiklerime eklendi' : 'Beğendiklerimden çıkarıldı');
+      });
+    });
+    app.querySelectorAll('.kw').forEach(function (b) { b.addEventListener('click', function () { openWord(b.dataset.gk, b.dataset.k); }); });
+    app.querySelectorAll('.kmore').forEach(function (b) {
+      b.addEventListener('click', function () {
+        (view.kopen || (view.kopen = {}))[view.name === 'study' ? view.pos + b.dataset.k : b.dataset.k] = true;
+        var row = b.parentNode, first = row.querySelector('.kw[hidden]');
+        row.querySelectorAll('.kw[hidden]').forEach(function (x) { x.hidden = false; });
+        b.remove(); if (first) first.focus({ preventScroll: true });
+        checkGate();
+      });
+    });
+  }
+
+  // ---------- ortak kanjili kelimeler ----------
+  // Kart arkasında ilk örnek cümleden sonra: kelimedeki her kanji için o kanjiyi içeren diğer kelimeler. Normalde yalnızca
+  // çalışılmış (en az bir ✓/✗) kelimeler; Sınav için açıkken yalnızca sınav kelimeleri, çalışılmamışlar da dahil.
+  // Sıra: kırmızı, sarı, yeni, yeşil. Dokununca kelime sayfası açılır (basış kaydedilmez), "Karta dön" oturuma döner.
+  var KW_OPEN = 6, KW_ORDER = { r: 0, y: 1, n: 2, g: 3 }, KIDX = null;
+  function kanjiOf(w) { return Array.from(new Set(w.match(/[\u3400-\u9fff\uf900-\ufaff]/g) || [])); }
+  function kanjiMates(k, gk) {
+    if (!KIDX) {
+      KIDX = new Map();
+      WORDS.forEach(function (w, g) {
+        if (EXAM_POOL && !EXAM_POOL.has(g)) return;
+        kanjiOf(w.w).forEach(function (c) { if (!KIDX.has(c)) KIDX.set(c, []); KIDX.get(c).push(g); });
+      });
+    }
+    return (KIDX.get(k) || []).filter(function (g) { return g !== gk && (EXAM_POOL || stats.has(g)); })
+      .map(function (g) { var s = stats.get(g); return { gk: g, st: status(g), d: s ? s.r - s.g : 0, at: s ? s.lastAt : 0 }; })
+      .sort(function (a, b) { return KW_ORDER[a.st] - KW_ORDER[b.st] || b.d - a.d || a.at - b.at; });
+  }
+  function kanjiLinksHTML(card) {
+    var rows = kanjiOf(card.w).map(function (k) {
+      var l = kanjiMates(k, card.gk);
+      if (!l.length) return '';
+      var all = l.length <= KW_OPEN || (view.kopen && view.kopen[view.name === 'study' ? view.pos + k : k]);
+      return '<div class="krow"><span class="kk" lang="ja">' + k + '</span><div class="kws">' + l.map(function (x, i) {
+        return '<button class="kw" data-gk="' + esc(x.gk) + '" data-k="' + k + '"' + (all || i < KW_OPEN ? '' : ' hidden') + ' title="' + STATUS_TR[x.st] + '"><i class="dot ' + x.st + '"></i><span lang="ja">' + esc(WORDS.get(x.gk).w) + '</span></button>';
+      }).join('') + (all ? '' : '<button class="kmore" data-k="' + k + '">+' + (l.length - KW_OPEN) + ' daha</button>') + '</div></div>';
+    }).join('');
+    return rows ? '<div class="klinks"><div class="exn">Ortak kanjili ' + (EXAM_POOL ? 'sınav kelimeleri' : 'kelimeler') + '</div>' + rows + '</div>' : '';
+  }
+  function openWord(gk, via) {
+    view.y = window.scrollY;
+    go({ name: 'word', card: CARD.get(WORDS.get(gk).decks[0] + '/' + gk), via: via, back: view });
+  }
+  function goBackTo(b) { go(b); window.scrollTo(0, b.y || 0); }
+  // karttan bu kelimeye kadar geçilen görünümler: [çalışma kartı, kelime, kelime, …, şimdiki]
+  function wordPath() {
+    var p = [view];
+    while (p[0].name === 'word') p.unshift(p[0].back);
+    return p;
+  }
+  // adımlar satranç notasyonu gibi tek satırda: 1 小学校  2 小説  3 説明; kelimeye hangi kanjiden geçildiği o kanjinin
+  // renginden anlaşılır. Adıma dokununca oraya dönülür, sonrası silinir. Uzayınca şerit yana kayar, son adım görünür.
+  function pathHTML(path) {
+    return '<nav class="wpath" aria-label="Geçtiğin kelimeler"><ol>' + path.map(function (x, i) {
+      var w = esc((x.card || x.queue[x.pos]).w), on = x === view;
+      if (x.via) w = w.replace(x.via, '<b>' + x.via + '</b>');
+      return '<li><button class="ps' + (on ? ' on" aria-current="step' : '') + '" data-i="' + i + '" title="' + (on ? 'Şu anki kelime' : i ? 'Bu kelimeye dön' : 'Karta dön') + '">' +
+        '<span class="pn tnum">' + (i + 1) + '</span><span lang="ja">' + w + '</span></button></li>';
+    }).join('') + '</ol></nav>';
+  }
+  function bindPath(path) {
+    var wp = app.querySelector('.wpath');
+    var fade = function () { // yalnızca devamı olan kenar solar
+      wp.classList.toggle('fl', wp.scrollLeft > 2);
+      wp.classList.toggle('fr', wp.scrollLeft + wp.clientWidth < wp.scrollWidth - 2);
+    };
+    wp.scrollLeft = wp.scrollWidth; fade();
+    wp.addEventListener('scroll', fade, { passive: true });
+    wp.addEventListener('wheel', function (e) { // fare tekerleği şeridi yana kaydırır
+      if (wp.scrollWidth <= wp.clientWidth || Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
+      e.preventDefault(); wp.scrollLeft += e.deltaY;
+    }, { passive: false });
+    wp.querySelectorAll('.ps:not(.on)').forEach(function (b) { b.addEventListener('click', function () { goBackTo(path[+b.dataset.i]); }); });
+  }
+  function renderWord() {
+    var c = view.card, path = wordPath();
+    app.innerHTML = '<div class="wrap wordpage"><div class="wordnav"><button class="back" id="tocard" aria-label="Karta dön" title="Karta dön">←</button>' + pathHTML(path) + '</div>' +
+      '<div class="front"><div class="bigword" lang="ja">' + esc(c.w) + '</div><div class="answer"><div class="reading" lang="ja">' + esc(c.r) + '</div><div class="meaning">' + esc(c.m) + '</div>' +
+      '<div class="counts">' + countsHTML(c.gk) + '</div></div></div>' + exsHTML(c) + '</div>';
+    document.getElementById('tocard').addEventListener('click', function () { goBackTo(path[0]); });
+    bindPath(path);
+    bindExs();
+  }
+  document.addEventListener('keydown', function (e) { if (view.name === 'word' && e.key === 'Escape') { e.stopImmediatePropagation(); goBackTo(view.back); } });
   // ---------- bağlamda oku ----------
   // Karttaki örnek cümlenin etiketine (ör. 第12回 · 7. cümle ↗) dokununca o cümlenin asıl destesi sırayla açılır,
   // cümle vurgulanır; "← Karta dön" çalışma oturumuna kaldığı yerden döner. Ayar: Bağlamda oku (prefs.ctxlink).
@@ -1485,7 +1579,7 @@
     return [d.id, si];
   }
   function openRead(id, si) {
-    var back = view.name === 'study' || view.name === 'favs' ? view : null;
+    var back = view.name === 'study' || view.name === 'word' || view.name === 'favs' ? view : null;
     if (back) back.y = window.scrollY;
     go({ name: 'read', deck: deckById(id), at: si, back: back, open: new Set([si]) });
     var el = document.getElementById('rd-' + si);
@@ -1498,7 +1592,7 @@
   function renderRead() {
     var v = view, d = v.deck;
     var h = '<div class="wrap">';
-    h += '<button class="back" id="back">← ' + (v.back ? (v.back.name === 'favs' ? 'Beğendiklerim' : 'Karta dön') : 'Bölümler') + '</button>';
+    h += '<button class="back" id="back">← ' + (v.back ? (v.back.name === 'favs' ? 'Beğendiklerim' : v.back.name === 'word' ? 'Kelimeye dön' : 'Karta dön') : 'Bölümler') + '</button>';
     h += '<div class="deckhead"><h1>' + esc(d.title) + '</h1><span class="muted tnum">' + d.sents.length + ' cümle · dokun: furigana ve çeviri</span>' + (d.p ? '<span class="pat">' + esc(d.p) + '</span>' : '') + '</div>';
     h += '<ul class="sents rd">' + d.sents.map(function (s, i) {
       var open = v.open.has(i);
@@ -1521,7 +1615,7 @@
     if (!b) { go({ name: 'home' }); return; }
     go(b); window.scrollTo(0, b.y || 0);
   }
-  document.addEventListener('keydown', function (e) { if (view.name === 'read' && e.key === 'Escape') readBack(); });
+  document.addEventListener('keydown', function (e) { if (view.name === 'read' && e.key === 'Escape') { e.stopImmediatePropagation(); readBack(); } });
   // ---------- ortak tekrar ----------
   var REV_MIN = 5;
   function reviewKeys() {
