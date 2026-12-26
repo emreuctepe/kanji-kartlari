@@ -188,7 +188,12 @@
   var FOLDERS = {}, PARENT = {};
   function makeFolder(id, title, kids) {
     var f = { id: id, title: TT(title), jt: title, folder: true, decks: kids, cards: [] };
-    kids.forEach(function (k) { PARENT[k.id] = f; f.cards = f.cards.concat(k.cards); });
+    // aynı kelime birden çok destede olsa da klasörde bir kez sayılır (klasörün içindeki toplamla aynı)
+    var seen = new Set();
+    kids.forEach(function (k) {
+      PARENT[k.id] = f;
+      k.cards.forEach(function (c) { if (!seen.has(c.gk)) { seen.add(c.gk); f.cards.push(c); } });
+    });
     FOLDERS[id] = f;
     return f;
   }
