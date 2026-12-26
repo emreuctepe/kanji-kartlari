@@ -1,0 +1,246 @@
+// kelime[|okunuş]: doğru TR=EN ; 4 çeldirici TR=EN
+貧乏: yoksulluk=poverty ; yalnızlık=loneliness ; açlık=hunger ; zenginlik=wealth ; hastalık=illness
+辛さ: zorluk=hardship ; değer=value ; utanç=shame ; korku=fear ; mutluluk=happiness
+現代: günümüz=modern times ; orta çağ=the Middle Ages ; gelecek=the future ; kırsal=the countryside ; antik çağ=antiquity
+物質的: maddi=material ; manevi=spiritual ; toplumsal=social ; bedensel=physical (bodily) ; kültürel=cultural
+豊か: zengin=rich ; özgür=free ; güvenli=safe ; sade=simple ; yoksul=poor
+反面: öte yandan=on the other hand ; bunun sonucunda=as a result ; aynı şekilde=likewise ; örneğin=for example ; üstelik=moreover
+心: gönül=heart ; beden=body ; akıl yürütme=reasoning ; alışkanlık=habit ; sağlık=health
+面: yön=aspect ; derece=degree ; biçim=form ; sınır=limit ; neden=cause
+貧しい: yoksul=poor ; soğuk=cold ; bencil=selfish ; meşgul=busy ; özgür=free
+欠乏: eksiklik=deficiency ; fazlalık=excess ; emilim=absorption ; takviye=supplementation ; birikim=buildup
+折れる: kırılmak=to break ; uzamak=to lengthen ; eğrilmek=to become crooked ; sertleşmek=to harden ; ağrımak=to ache
+下手: beceriksizce=unskilled ; ustaca=skillful ; küçük=small ; sahte=fake ; soluk=faded
+絵: resim=picture ; fotoğraf=photograph ; yazı=writing ; harita=map ; heykel=sculpture
+額: çerçeve=picture frame ; kutu=box ; dosya=folder ; albüm=album ; vitrin=display case
+入れる: içine koymak=to put in ; çıkarmak=to take out ; asmak=to hang ; yapıştırmak=to paste ; girmek=to enter
+立派: görkemli=splendid ; eski=old ; pahalı=expensive ; sevimli=cute ; gülünç=ridiculous
+見える: görünmek=to be visible ; göstermek=to show ; bakmak=to look at ; satılmak=to be sold ; duyulmak=to be heard
+利用: yararlanma=use ; iade=return ; kâr=profit ; kayıt=registration ; ödeme=payment
+金額: tutar=amount of money ; para birimi=currency ; faiz=interest ; son ödeme tarihi=payment deadline ; harcama yeri=place of purchase
+実施: uygulama=implementation ; planlama=planning ; sona erdirme=termination ; duyurma=announcement ; değerlendirme=evaluation
+税金: vergi=tax ; ceza=fine ; sigorta primi=insurance premium ; ücret=fee ; bağış=donation
+払う: ödemek=to pay ; hesaplamak=to calculate ; iade etmek=to refund ; borç almak=to borrow ; beyan etmek=to declare
+差額: aradaki fark=difference ; toplam tutar=total amount ; gecikme faizi=late interest ; indirim oranı=discount rate ; asgari tutar=minimum amount
+年末: yıl sonu=end of the year ; yıl başı=beginning of the year ; ay sonu=end of the month ; yıl ortası=middle of the year ; hafta sonu=weekend
+調整: ayarlama=adjustment ; denetleme=inspection ; tahsil etme=collection ; iptal=cancellation ; duyuru=announcement
+願う: dilemek=to wish ; hatırlamak=to remember ; teşekkür etmek=to thank ; bildirmek=to inform ; danışmak=to consult
+幸せ: mutluluk=happiness ; sağlık=health ; başarı=success ; güvenlik=safety ; dönüş=return
+高校生: lise öğrencisi=high school student ; ortaokul öğrencisi=junior high school student ; ilkokul öğrencisi=elementary school student ; üniversite öğrencisi=university student ; lise öğretmeni=high school teacher
+体: beden=body ; zihin=mind ; kişilik=personality ; duygu=emotion ; ses=voice
+成熟: olgunlaşma=maturity ; büyümenin durması=cessation of growth ; zayıflama=weakening ; ergenlik öncesi=preadolescence ; yaşlanma=aging
+精神面: ruhsal yön=mental aspect ; bedensel yön=physical aspect ; ekonomik yön=economic aspect ; akademik yön=academic aspect ; ruhsal bozukluk=mental disorder
+未熟: olgunlaşmamış=immature ; olgun=mature ; dengesiz=unbalanced ; sağlıksız=unhealthy ; aşırı gelişmiş=overdeveloped
+熟す: olgunlaşmak=to ripen ; çürümek=to rot ; çiçek açmak=to bloom ; filizlenmek=to sprout ; solmak=to wither
+問題: sorun=problem ; cevap=answer ; savaş=war ; öneri=proposal ; skandal=scandal
+起こる: meydana gelmek=to occur ; çözülmek=to be resolved ; tartışılmak=to be discussed ; unutulmak=to be forgotten ; yatışmak=to die down
+護憲派: anayasayı koruma yanlıları=pro-constitution camp ; anayasa değişikliği yanlıları=pro-revision camp ; silahlanma yanlıları=pro-armament camp ; imparator yanlıları=imperial loyalists ; tarafsızlar=neutral camp
+大勢|たいせい: genel eğilim=general trend ; azınlık=minority ; büyük kalabalık=large crowd ; iktidar koltuğu=seat of power ; muhalefet=opposition
+占める: kaplamak=to occupy ; kaybetmek=to lose ; bölmek=to divide ; aşmak=to exceed ; kapatmak=to close
+一度: bir kez=once ; her yıl=every year ; ilk önce=first of all ; iki kez=twice ; hiç=never
+国勢調査: nüfus sayımı=national census ; genel seçim=general election ; kamuoyu yoklaması=opinion poll ; vergi denetimi=tax audit ; uluslararası araştırma=international survey
+行う: yapmak=to carry out ; iptal etmek=to cancel ; yayımlamak=to publish ; gitmek=to go ; önermek=to propose
+夏: yaz=summer ; kış=winter ; ilkbahar=spring ; sonbahar=autumn ; öğle vakti=midday
+照りつける: yakıcı biçimde parlamak=to blaze down ; batmak=to set ; hafifçe aydınlatmak=to illuminate softly ; bulutların arkasına girmek=to go behind the clouds ; yansımak=to be reflected
+太陽: güneş=sun ; ay=moon ; yıldız=star ; gökyüzü=sky ; alev=flame
+熱: ısı=heat ; ışık=light ; nem=moisture ; rüzgâr=wind ; ağrı=pain
+燃える: yanmak=to burn ; erimek=to melt ; parlamak=to shine ; patlamak=to explode ; sönmek=to go out
+熱い: sıcak=hot ; parlak=shiny ; yumuşak=soft ; kuru=dry ; kalın=thick
+風邪: soğuk algınlığı=a cold ; rüzgâr=wind ; zatürre=pneumonia ; alerji=allergy ; öksürük=cough
+昨日: dün=yesterday ; evvelsi gün=the day before yesterday ; bugün=today ; geçen hafta=last week ; yarın=tomorrow
+夜: gece=night ; sabah=morning ; öğleden sonra=afternoon ; şafak=dawn ; öğlen=noon
+高熱: yüksek ateş=high fever ; hafif ateş=slight fever ; yüksek tansiyon=high blood pressure ; şiddetli baş ağrısı=severe headache ; sıcak hava dalgası=heat wave
+眠る: uyumak=to sleep ; uyanmak=to wake up ; uzanmak=to lie down ; nefes almak=to breathe ; dinlenmek=to rest
+熱湯: kaynar su=boiling water ; ılık su=lukewarm water ; sıcak çorba=hot soup ; soğuk su=cold water ; termal su=hot-spring water
+待つ: beklemek=to wait ; karıştırmak=to stir ; ısıtmak=to heat ; tutmak=to hold ; pişirmek=to boil
+息子: oğul=son ; kız evlat=daughter ; torun=grandchild ; küçük erkek kardeş=younger brother ; erkek yeğen=nephew
+熱中: kendini kaptırma=being absorbed in ; ilgisini yitirme=losing interest ; sıcak çarpması=heatstroke ; öfkelenme=getting angry ; ustalaşma=mastering
+昭和: Shōwa dönemi=Shōwa era ; Meiji dönemi=Meiji era ; Taishō dönemi=Taishō era ; Heisei dönemi=Heisei era ; Reiwa dönemi=Reiwa era
+連合国: Müttefik Devletler=Allied Powers ; Mihver Devletleri=Axis Powers ; Milletler Cemiyeti=League of Nations ; tarafsız ülkeler=neutral countries ; işgal ordusu=occupation army
+降伏: teslim olma=surrender ; savaş ilan etme=declaring war ; karşı saldırı=counterattack ; ittifak kurma=forming an alliance ; ateşkes önerme=proposing a truce
+第二次世界大戦: İkinci Dünya Savaşı=World War II ; Birinci Dünya Savaşı=World War I ; Soğuk Savaş=Cold War ; Rus-Japon Savaşı=Russo-Japanese War ; Kore Savaşı=Korean War
+終わる: bitmek=to end ; başlamak=to begin ; uzamak=to drag on ; yayılmak=to spread ; şiddetlenmek=to intensify
+隣: yan komşu=next door ; karşı=across ; üst kat=upstairs ; tanıdık=acquaintance ; arka sokak=back street
+夫婦: karı koca=married couple ; kardeşler=siblings ; anne ve oğul=mother and son ; nişanlılar=engaged couple ; dul kişiler=widowed people
+対照的: birbirine zıt=contrasting ; birbirine benzer=similar ; birbirine bağlı=attached to each other ; simetrik=symmetrical ; uyumlu=compatible
+ご主人: birinin kocası=someone's husband ; baba=father ; oğul=son ; ev sahibi kadın=landlady ; kayınpeder=father-in-law
+気が短い: sabırsız=short-tempered ; sabırlı=patient ; unutkan=forgetful ; korkak=timid ; dikkatsiz=careless
+怒りっぽい: çabuk sinirlenen=irritable ; çabuk ağlayan=quick to cry ; çabuk unutan=forgetful ; çabuk yorulan=easily tired ; çabuk âşık olan=quick to fall in love
+気が長い: sabırlı=patient ; sabırsız=impatient ; kinci=holding grudges ; kararsız=indecisive ; cömert=generous
+外観: dış görünüş=exterior appearance ; iç düzen=interior layout ; manzara=view ; konum=location ; dış duvar malzemesi=exterior wall material
+完成予想図: bitmiş hâlin çizimi=architectural rendering ; kat planı=floor plan ; inşaat takvimi=construction schedule ; tahminî maliyet tablosu=cost estimate ; yerleşim haritası=site map
+参照: kaynağa bakma=reference ; karşılaştırma=comparison ; ziyaret=visit ; onaylama=confirmation ; düzeltme=correction
+照明: aydınlatma=lighting ; ısıtma=heating ; duvar rengi=wall color ; havalandırma=ventilation ; kanıtlama=proof
+暗い: karanlık=dark ; dar=narrow ; soğuk=cold ; sessiz=quiet ; aydınlık=bright
+陰気: kasvetli=gloomy ; ferah=airy ; romantik=romantic ; ciddi=serious ; gizemli=mysterious
+雰囲気: atmosfer=atmosphere ; dekorasyon=decoration ; manzara=scenery ; sıcaklık=temperature ; düzen=layout
+方: yön=direction ; köşe=corner ; sınır=boundary ; sıra=order ; parça=piece
+百点: yüz puan=100 points ; on puan=10 points ; birincilik=first place ; bin puan=1,000 points ; sıfır=zero
+前: ön=front ; arka, sonra=back, after ; yan=side ; iç=inside ; orta=middle
+先生: öğretmen=teacher ; öğrenci=student ; müdür=principal ; veli=parent ; sınıf arkadaşı=classmate
+照れる: utanmak=to feel shy ; gururlanmak=to feel proud ; ağlamak=to cry ; şaşırmak=to be surprised ; kızmak=to get angry
+会議: toplantı=meeting ; sunum=presentation ; mola=break ; mülakat=interview ; ziyafet=banquet
+黙る: susmak=to fall silent ; uyuklamak=to doze off ; bağırmak=to shout ; ayrılmak=to leave ; kızarmak=to blush
+法律: kanun=law ; gelenek=tradition ; ahlak=morality ; sözleşme=contract ; okul kuralı=school rule
+二十歳: yirmi yaş=twenty years old ; on sekiz yaş=eighteen years old ; on iki yaş=twelve years old ; otuz yaş=thirty years old ; on altı yaş=sixteen years old
+大学生: üniversite öğrencisi=university student ; lise öğrencisi=high school student ; yüksek lisans öğrencisi=graduate student ; üniversite hocası=university professor ; üniversite mezunu=university graduate
+飲酒: içki içme=drinking alcohol ; sigara içme=smoking ; kumar oynama=gambling ; içki satma=selling alcohol ; araba kullanma=driving
+黙認: göz yumma=tacit approval ; açıkça izin verme=explicit permission ; yasaklama=prohibition ; teşvik etme=encouragement ; cezalandırma=punishment
+火: ateş=fire ; duman=smoke ; koku=smell ; ışık=light ; kıvılcım koruyucu=spark guard
+燃え移る: sıçramak=to spread ; sönmek=to die out ; tamamen yanıp bitmek=to burn down ; içten içe yanmak=to smolder ; yeniden alevlenmek=to flare up again
+火事: yangın=fire ; patlama=explosion ; gaz kaçağı=gas leak ; duman zehirlenmesi=smoke inhalation ; elektrik kesintisi=power outage
+焼ける: yanmak=to burn down ; yıkılmak=to collapse ; su altında kalmak=to be flooded ; boşaltılmak=to be evacuated ; kararmak=to darken
+辺り: civar=vicinity ; merkez=center ; sınır=border ; köşe=corner ; arsa=plot of land
+間|あいだ: ara=between ; önce=before ; sonra=after ; yan=side ; başlangıç=beginning
+畑: tarla=crop field ; çeltik tarlası=rice paddy ; orman=forest ; mera=pasture ; mezarlık=graveyard
+年: yıl=year ; ay=month ; hafta=week ; mevsim=season ; gün=day
+建つ: inşa edilmek=to be built ; yıkılmak=to be torn down ; satılmak=to be sold ; ayağa kalkmak=to stand up ; boşalmak=to become vacant
+歳: yaş=years old ; yıl önce=years ago ; kez=times ; kişi=people ; yıl süreyle=for years
+田畑: tarlalar=farmland ; ormanlar=woods ; meyve bahçeleri=orchards ; çiftlik hayvanları=livestock ; ev ve arsa=house and lot
+売る: satmak=to sell ; satın almak=to buy ; kiralamak=to rent ; miras almak=to inherit ; ekmek=to plant
+小さな: küçük=small ; ucuz=cheap ; yeni=new ; geleneksel=traditional ; sakin=quiet
+飛行機: uçak=airplane ; helikopter=helicopter ; havaalanı=airport ; gemi=ship ; hızlı tren=bullet train
+乗り遅れる: araca yetişememek=to miss a train ; yanlış araca binmek=to get on the wrong vehicle ; aktarma yapmak=to transfer ; ineceği yeri kaçırmak=to miss one's stop ; gecikmeli varmak=to arrive late
+災難: felaket=misfortune ; hastalık=illness ; borç=debt ; ceza=punishment ; tartışma=dispute
+逃れる: kurtulmak=to escape ; uğramak=to suffer ; sebep olmak=to cause ; önceden sezmek=to foresee ; atlatamamak=to fail to get over
+天災: doğal afet=natural disaster ; insan eliyle felaket=man-made disaster ; salgın=epidemic ; kötü hava=bad weather ; dâhilik=genius
+忘れる: unutmak=to forget ; hatırlamak=to remember ; hazırlanmak=to prepare ; beklemek=to expect ; rahatlamak=to relax
+普段: olağan zamanda=ordinarily ; olağanüstü durumda=in an emergency ; ara sıra=once in a while ; son anda=at the last minute ; özel günlerde=on special occasions
+十分: yeterli=sufficient ; asgari=minimum ; aşırı=excessive ; ortak=joint ; acil=urgent
+備え: hazırlık=preparation ; onarım=repair ; sigorta=insurance ; uyarı=warning ; yardım=relief
+大正: Taishō dönemi=Taishō era ; Meiji dönemi=Meiji era ; Shōwa dönemi=Shōwa era ; Heisei dönemi=Heisei era ; Edo dönemi=Edo period
+関東地方: Kantō bölgesi=Kantō region ; Kansai bölgesi=Kansai region ; Tōhoku bölgesi=Tōhoku region ; Chūgoku bölgesi=Chūgoku region ; Kyūshū bölgesi=Kyūshū region
+大きな: büyük=big ; ani=sudden ; art arda=successive ; hafif=slight ; yerel=local
+襲う: vurmak=to strike ; tehdit etmek=to threaten ; teğet geçmek=to narrowly miss ; uyarmak=to warn ; korumak=to protect
+火災: yangın=fire ; sel=flood ; tsunami=tsunami ; heyelan=landslide ; yanardağ patlaması=volcanic eruption
+万: on bin=ten thousand ; bin=thousand ; yüz bin=hundred thousand ; milyon=million ; yüz=hundred
+人|にん: kişi (sayma sözcüğü)=counter for people ; hayvan (sayma sözcüğü)=counter for animals ; hane (sayma sözcüğü)=counter for households ; kez (sayma sözcüğü)=counter for occurrences ; bina (sayma sözcüğü)=counter for buildings
+死亡: ölüm=death ; yaralanma=injury ; kaybolma=disappearance ; tahliye=evacuation ; evsiz kalma=becoming homeless
+関東大震災: Büyük Kantō Depremi=Great Kantō Earthquake ; Büyük Hanshin Depremi=Great Hanshin Earthquake ; Büyük Tōhoku Depremi=Great East Japan Earthquake ; Büyük Tokyo Hava Saldırısı=Great Tokyo Air Raid ; Büyük Edo Yangını=Great Fire of Edo
+盛ん: canlı=vigorous ; seyrek=infrequent ; zayıf=feeble ; tehlikeli=dangerous ; düzensiz=irregular
+活動: faaliyet=activity ; uyku evresi=dormancy ; büyüme=growth ; yaşam=life ; hareketsizlik=inactivity
+続ける: sürdürmek=to continue ; başlatmak=to start ; durdurmak=to stop ; hızlandırmak=to speed up ; tekrar etmek=to repeat
+大量: büyük miktar=large quantity ; az miktar=small quantity ; sabit miktar=fixed quantity ; yüksek sıcaklık=high temperature ; büyük boy=large size
+火山灰: volkanik kül=volcanic ash ; lav=lava ; volkanik gaz=volcanic gas ; volkanik kaya=volcanic rock ; sıcak su buharı=hot steam
+吹き上げる: püskürtmek=to blow up ; emmek=to suck in ; biriktirmek=to accumulate ; örtmek=to cover ; söndürmek=to blow out
+空: gökyüzü=sky ; deniz=sea ; toprak=ground ; bulut=cloud ; kent=city
+一面: baştan başa=the whole surface ; bir kısmı=a part ; öbür yüz=the other side ; alt taraf=the underside ; kenarı=the edge
+灰色: gri=gray ; kırmızı=red ; siyah=black ; kahverengi=brown ; mor=purple
+石炭: kömür=coal ; petrol=oil ; odun kömürü=charcoal ; doğal gaz=natural gas ; kireç taşı=limestone
+以前: önceden=formerly ; bundan sonra=from now on ; son zamanlarda=lately ; hâlâ=still ; o günden beri=since then
+貴重: değerli=precious ; ucuz=inexpensive ; tehlikeli=hazardous ; verimsiz=inefficient ; yaygın=common
+燃料: yakıt=fuel ; gübre=fertilizer ; ham madde=raw material ; patlayıcı=explosive ; ihraç ürünü=export item
+現在: şu anda=at present ; geçmişte=in the past ; gelecekte=in the future ; bir ara=at one time ; o zamanlar=at that time
+小学校: ilkokul=elementary school ; ortaokul=junior high school ; anaokulu=kindergarten ; lise=high school ; kreş=nursery school
+頃|ころ: zamanlar=the time when ; önce=before ; sonra=after ; ay=month ; süre sonu=end of a period
+体育: beden eğitimi=physical education ; müzik=music ; sağlık bilgisi=health education ; resim=art ; ev ekonomisi=home economics
+嫌い: sevmemek=to dislike ; sevmek=to like ; korkmak=to be afraid of ; başarısız olmak=to be bad at ; merak etmek=to be curious about
+お腹: karın=stomach ; baş=head ; boğaz=throat ; bacak=leg ; sırt=back
+痛い: ağrıyan=painful ; kaşınan=itchy ; aç=hungry ; şişmiş=swollen ; yorgun=tired
+言う: söylemek=to say ; yazmak=to write ; duymak=to hear ; düşünmek=to think ; inanmak=to believe
+授業: ders=class ; ev ödevi=homework ; sınav=exam ; teneffüs=recess ; ders kitabı=textbook
+見学: izleme=observing ; devamsızlık=absence ; erken çıkma=leaving early ; tekrar etme=reviewing ; katılım=participating
+近所: komşuluk=neighborhood ; akraba çevresi=relatives ; okul=school ; uzak bir yer=a distant place ; iş çevresi=work circle
+比べる: karşılaştırmak=to compare ; ayırt etmemek=to confuse ; yarışmak=to compete ; ölçüp biçmek=to deliberate ; birlikte oynatmak=to let play together
+発育: gelişim=physical growth ; konuşma=speech ; eğitim=education ; beslenme=nutrition ; ergenlik=puberty
+遅い: yavaş=slow ; hızlı=fast ; kötü=bad ; normal=normal ; düzensiz=irregular
+肥料: gübre=fertilizer ; böcek ilacı=insecticide ; tohum=seed ; yem=animal feed ; ot ilacı=herbicide
+生育: bitkinin büyümesi=plant growth ; hasat=harvest ; çiçeklenme=flowering ; çürüme=rotting ; tohum ekme=sowing
+速い: hızlı=fast ; yavaş=slow ; düzenli=steady ; erken=early ; güçlü=strong
+生まれる: doğmak=to be born ; yaşamak=to live ; büyümek=to grow up ; evlenmek=to get married ; ölmek=to die
+育つ: büyümek, yetişmek=to grow up ; büyütmek, yetiştirmek=to bring up ; okumak=to study ; yaşlanmak=to grow old ; doğmak=to be born
+絹: ipek=silk ; yün=wool ; keten=linen ; pamuk=cotton ; kadife=velvet
+着物: kimono=kimono ; yazlık kimono (yukata)=yukata ; kemer (obi)=obi sash ; üstlük (haori)=haori jacket ; takunya (geta)=geta clogs
+木綿: pamuklu kumaş=cotton cloth ; ipekli kumaş=silk cloth ; keten kumaş=linen cloth ; yünlü kumaş=woolen cloth ; sentetik kumaş=synthetic cloth
+綿: pamuk=cotton ; yün=wool ; keten=flax ; ipek kozası=silk cocoon ; kenevir=hemp
+綿糸: pamuk ipliği=cotton thread ; ipek ipliği=silk thread ; pamuk tohumu=cottonseed ; pamuk tarlası=cotton field ; yün ipliği=woolen yarn
+作る: yapmak=to make ; boyamak=to dye ; satmak=to sell ; yıkamak=to wash ; toplamak=to gather
+組織: örgüt=organization ; bina=building ; bütçe=budget ; proje=project ; toplum=society
+大きい: büyük=big ; eski=old ; karmaşık=complex ; ünlü=famous ; zengin=rich
+社内: şirket içi=within the company ; şirketler arası=between companies ; müşterilerle=with customers ; yurt dışı=overseas ; aile içi=within the family
+雑誌: dergi=magazine ; gazete=newspaper ; sözlük=dictionary ; ansiklopedi=encyclopedia ; çizgi roman=comic book
+編集: editörlük=editing ; matbaacılık=printing ; muhabirlik=reporting ; çevirmenlik=translation ; dağıtım=distribution
+編集長: yazı işleri müdürü=editor-in-chief ; yayınevi sahibi=publisher ; köşe yazarı=columnist ; bölüm şefi=section chief ; yardımcı editör=assistant editor
+親切: nazik=kind ; ünlü=famous ; titiz=meticulous ; tecrübeli=experienced ; konuşkan=talkative
+教える: öğretmek=to teach ; öğrenmek=to learn ; sormak=to ask ; övmek=to praise ; danışmak=to consult
+洗う: yıkamak=to wash ; kurutmak=to dry ; ütülemek=to iron ; giymek=to wear ; boyamak=to dye
+縮む: büzülmek=to shrink ; esnemek=to stretch ; solmak=to fade ; yırtılmak=to tear ; sertleşmek=to stiffen
+先に: önceden=beforehand ; sonradan=afterward ; aynı anda=simultaneously ; tekrar tekrar=repeatedly ; elle=by hand
+布: kumaş=cloth ; iplik=thread ; düğme=button ; dikiş=seam ; deri=leather
+縮める: küçültmek=to shrink ; esnetmek=to stretch ; yumuşatmak=to soften ; ağartmak=to bleach ; kalınlaştırmak=to thicken
+学校: okul=school ; şirket=company ; aile=family ; kasaba=town ; hastane=hospital
+社会: toplum=society ; şirket=company ; aile=family ; devlet=state ; doğa=nature
+縮図: küçük ölçekli örnek=microcosm ; taslak=draft ; temel=foundation ; karşıt=opposite ; aynadaki yansıma=mirror image
+人間関係: insan ilişkileri=human relations ; insan hakları=human rights ; kan bağı=blood ties ; iş bölümü=division of labor ; insan doğası=human nature
+存在: varlık=existence ; önem=importance ; yokluk=absence ; çatışma=conflict ; değişim=change
+学生時代: öğrencilik yılları=student days ; çocukluk yılları=childhood ; çıraklık dönemi=apprenticeship ; askerlik dönemi=military service ; mezuniyet sonrası=after graduation
+抜群: olağanüstü=outstanding ; ortalama=average ; ortalamanın altında=below average ; istikrarsız=inconsistent ; kabul edilebilir=acceptable
+成績: ders notu=grades ; devam durumu=attendance ; yetenek=ability ; davranış=conduct ; burs=scholarship
+不況: ekonomik durgunluk=recession ; ekonomik canlanma=economic boom ; enflasyon=inflation ; iş gücü açığı=labor shortage ; serbest rekabet=free competition
+社員: şirket çalışanı=company employee ; şirket müdürü=company president ; hissedar=shareholder ; müşteri=customer ; sendika temsilcisi=union representative
+積極的: aktif=proactive ; çekingen=passive ; tarafsız=impartial ; tutumlu=thrifty ; gizlice=secretly
+取り組む: üzerine eğilmek=to tackle ; başkasına devretmek=to hand over ; ertelemek=to put off ; denetlemek=to supervise ; tamamlamak=to complete
+実績: somut başarı=track record ; hedef=target ; deneyim belgesi=certificate of experience ; ücret=pay ; yetki=authority
+上げる: yükseltmek=to raise ; düşürmek=to lower ; ölçmek=to measure ; sürdürmek=to maintain ; açıklamak=to announce
+何とか: bir şekilde=somehow ; kolayca=easily ; tek başına=alone ; tesadüfen=by chance ; mümkünse hiç=preferably never
+全体: bütünü=the whole ; bir bölümü=a section ; yönetimi=the management ; dışı=the outside ; çoğunluğu=the majority
+業績: iş sonuçları=business performance ; iş kolu=line of business ; şirket itibarı=corporate reputation ; iş yükü=workload ; iş ahlakı=work ethic
+伸ばす: uzatmak=to extend ; düşürmek=to reduce ; korumak=to preserve ; kesmek=to cut ; hesaplamak=to calculate
+生き残る: ayakta kalmak=to survive ; büyümek=to expand ; rekabet etmek=to compete ; yeniden doğmak=to be reborn ; iflas etmek=to go bankrupt
+成績表: karne=report card ; diploma=diploma ; ders programı=class schedule ; öğrenci kimliği=student ID ; sınav kâğıdı=exam paper
+寒い: soğuk (hava)=cold (weather) ; soğuk (dokununca)=cold (to the touch) ; serin=cool ; rüzgârlı=windy ; nemli=damp
+毛布: battaniye=blanket ; yastık=pillow ; çarşaf=sheet ; yorgan=quilt ; havlu=towel
+枚: yassı nesne sayacı=counter for flat objects ; ince uzun nesne sayacı=counter for long objects ; kitap sayacı=counter for books ; makine sayacı=counter for machines ; küçük nesne sayacı=counter for small objects
+寝る: uyumak=to sleep ; kalkmak=to get up ; örtünmek=to cover oneself ; ısınmak=to warm up ; dinlenmek=to rest
+目白: gözlüklü kuş=white-eye ; serçe=sparrow ; kırlangıç=swallow ; bülbül=nightingale ; baykuş=owl
+鳥: kuş=bird ; böcek=insect ; balık=fish ; maymun=monkey ; kelebek=butterfly
+全国: bütün ülke=the whole country ; yurt dışı=overseas ; bütün dünya=the whole world ; her il merkezi=each prefectural capital ; adalar=islands
+分布: dağılım=distribution ; göç=migration ; üreme=breeding ; sınıflandırma=classification ; yok oluş=extinction
+目黒: Bonin gözlüklü kuşu=Bonin white-eye ; karga=crow ; Japon gözlüklü kuşu=Japanese white-eye ; karabatak=cormorant ; kara leylek=black stork
+小笠原諸島: Ogasawara Adaları=Ogasawara Islands ; Izu Adaları=Izu Islands ; Okinawa Adaları=Okinawa Islands ; Kuril Adaları=Kuril Islands ; Amami Adaları=Amami Islands
+日本国憲法: Japonya Anayasası=Constitution of Japan ; Meiji Anayasası=Meiji Constitution ; Japon Medeni Kanunu=Japanese Civil Code ; Japonya-ABD Güvenlik Antlaşması=US-Japan Security Treaty ; Potsdam Bildirisi=Potsdam Declaration
+公布: resmen ilan etme=promulgation ; yürürlüğe girme=entry into force ; tasarı hazırlama=drafting ; yürürlükten kaldırma=repeal ; oylama=voting
+翌年: ertesi yıl=the following year ; önceki yıl=the previous year ; aynı yıl=the same year ; iki yıl sonra=two years later ; her yıl=every year
+施行: yürürlüğe koyma=enforcement ; ilan etme=promulgation ; değiştirme=amendment ; ihlal etme=violation ; kabul oylaması=vote of approval
+失敗: başarısızlık=failure ; yorgunluk=fatigue ; hastalanma=falling ill ; başarı=success ; reddedilme=being rejected
+希望: umut=hope ; güç=strength ; hedef=goal ; cesaret=courage ; sabır=patience
+男: erkek=man ; kadın=woman ; genç=young person ; yabancı=foreigner ; yaşlı=elderly person
+少ない: az=few ; çok=many ; ucuz=cheap ; ünlü=well-known ; genç=young
+希少価値: nadirlik değeri=scarcity value ; piyasa değeri=market value ; tarihî değer=historical value ; manevi değer=sentimental value ; kullanım değeri=practical value
+家賃: kira=rent ; maaş=salary ; ev fiyatı=house price ; elektrik faturası=electricity bill ; depozito=deposit
+衣食住: giyim, yiyecek ve barınma=food, clothing and shelter ; kira, yemek ve faturalar=rent, meals and bills ; ulaşım, iletişim ve eğlence=transport, communications and leisure ; eğitim, sağlık ve güvenlik=education, healthcare and safety ; uyku, yemek ve temizlik=sleep, meals and hygiene
+満たす: doldurmak=to fill ; kısmak=to cut back ; paylaşmak=to share ; boşaltmak=to empty ; aşmak=to exceed
+引っ越し: taşınma=moving house ; seyahat=travel ; tadilat=renovation ; temizlik=cleaning ; ev arama=house hunting
+荷物: eşya=belongings ; masraf=expense ; mobilya=furniture ; araç=vehicle ; koli bandı=packing tape
+学生: öğrenci=student ; öğretmen=teacher ; memur=office worker ; bekâr=single person ; stajyer=trainee
+食器: sofra takımı=tableware ; yiyecek=food ; mobilya=furniture ; tencere tava=pots and pans ; elektrikli alet=electrical appliances
+衣類: giysiler=clothing ; ayakkabılar=footwear ; takılar=jewelry ; nevresim=bedding ; kırtasiye=stationery
+本: kitap=book ; defter=notebook ; gazete=newspaper ; bilgisayar=computer ; fotoğraf=photograph
+戦後: savaş sonrası=postwar ; savaş öncesi=prewar ; savaş sırası=wartime ; barış dönemi=peacetime ; iki savaş arası=interwar
+日本経済: Japon ekonomisi=Japanese economy ; Japon sanayisi=Japanese industry ; Japon siyaseti=Japanese politics ; Japon toplumu=Japanese society ; Japon ihracatı=Japanese exports
+発展: gelişme=development ; gerileme=decline ; istikrar=stability ; dışa açılma=opening up ; yapısal reform=structural reform
+輸出: ihracat=export ; ithalat=import ; iç tüketim=domestic consumption ; taşımacılık=transport ; dış yatırım=foreign investment
+依存: bağımlı olma=dependence ; katkıda bulunma=contribution ; karşı koyma=opposition ; bağımsızlık=independence ; yatırım yapma=investing
+経済大国: ekonomik süper güç=economic superpower ; askerî süper güç=military superpower ; gelişmekte olan ülke=developing country ; ticaret ortağı=trading partner ; tarım ülkesi=agricultural country
+引き起こす: yol açmak=to cause ; çözmek=to resolve ; önlemek=to prevent ; gizlemek=to conceal ; hafifletmek=to ease
+翻訳: yazılı çeviri=translation ; sözlü çeviri=interpreting ; metin yazarlığı=copywriting ; düzelti=proofreading ; redaksiyon=editing
+依頼: rica=request ; şikâyet=complaint ; teşekkür=thanks ; devretme=transfer ; iptal=cancellation
+勉強: ders çalışma=studying ; ev işi=housework ; yarı zamanlı iş=part-time job ; araştırma gezisi=field trip ; antrenman=training
+忙しい: meşgul=busy ; eğlenceli=fun ; zor=difficult ; sıkıcı=boring ; pahalı=costly
+断る: reddetmek=to decline ; kabul etmek=to accept ; ertelemek=to postpone ; devretmek=to pass on ; pazarlık etmek=to bargain
+電話: telefon=telephone ; telgraf=telegram ; mektup=letter ; radyo=radio ; bilgisayar=computer
+普及: yaygınlaşma=becoming widespread ; gerileme=falling out of use ; ucuzlama=becoming cheaper ; gelişme=technical improvement ; icat=invention
+電報: telgraf=telegram ; faks=fax ; telefon=telephone ; posta kartı=postcard ; ekspres posta=express mail
+結婚式: düğün=wedding ceremony ; nişan=engagement ; mezuniyet töreni=graduation ceremony ; cenaze=funeral ; evlilik yıl dönümü=wedding anniversary
+祝電: tebrik telgrafı=congratulatory telegram ; başsağlığı telgrafı=telegram of condolence ; davetiye=invitation ; tebrik kartı=greeting card ; para hediyesi=gift of money
+特別: özel=special ; resmî=official ; acil=urgent ; sıradan=ordinary ; gizli=confidential
+皇太子: veliaht prens=crown prince ; imparator=emperor ; imparatoriçe=empress ; başbakan=prime minister ; imparatorun torunu=emperor's grandson
+結婚: evlilik=marriage ; nişan=engagement ; boşanma=divorce ; tahta çıkma=enthronement ; doğum=birth
+報道: haber yapma=news coverage ; söylenti=rumor ; resmî duyuru=official announcement ; reklam=advertising ; sansür=censorship
+報道機関: basın kuruluşu=news organization ; devlet kurumu=government agency ; reklam ajansı=advertising agency ; kamuoyu araştırma şirketi=polling company ; ulaşım kurumu=transport authority
+自主規制: gönüllü kısıtlama=voluntary restraint ; yasal düzenleme=legal regulation ; devlet sansürü=government censorship ; özerk yönetim=self-government ; serbest rekabet=free competition
+大安: en uğurlu gün=most auspicious day ; en uğursuz gün=most inauspicious day ; resmî tatil=public holiday ; büyük indirim günü=big sale day ; yılın son günü=last day of the year
+吉日: uğurlu gün=lucky day ; uğursuz gün=unlucky day ; tatil günü=day off ; yağmurlu gün=rainy day ; yıl dönümü=anniversary
+結婚式場: düğün salonu=wedding hall ; tapınak=shrine ; restoran=restaurant ; nikâh dairesi=marriage registry office ; balayı oteli=honeymoon hotel
+予約: rezervasyon=reservation ; iptal=cancellation ; davet=invitation ; ödeme=payment ; bekleme listesi=waiting list
+間|ま: ara=interval ; sıra=turn ; ses=sound ; sınır=boundary ; sebep=reason

@@ -574,8 +574,9 @@
   // ---------- recording ----------
   // öğrenilmiş (yeşil) bir kelime unutulup ✗ basılırsa 3 kırmızı sayılır; dönen değer kırmızının ağırlığı
   var FORGOT_W = 3;
-  function record(card, res, ms, extraShown) {
-    var w = !res && status(card.gk) === 'g' ? FORGOT_W : 1;
+  // w0 verilirse ağırlık odur (çeviri testinde yanlış her zaman 1 kırmızı)
+  function record(card, res, ms, extraShown, w0) {
+    var w = w0 || (!res && status(card.gk) === 'g' ? FORGOT_W : 1);
     var idx = cur.kidx.get(card.ck);
     if (idx === undefined) { idx = cur.k.length; cur.k.push(card.ck); cur.kidx.set(card.ck, idx); }
     cur.e.push([Date.now() - cur.t0, idx, res ? 1 : 0, Math.min(Math.round(ms), 3600000), extraShown ? 1 : 0].concat(w > 1 ? [w] : []));
@@ -682,6 +683,7 @@
     else if (view.name === 'sents') renderSents();
     else if (view.name === 'deck') renderDeck();
     else if (view.name === 'study') renderStudy();
+    else if (view.name === 'quiz') renderQuiz();
     else if (view.name === 'read') renderRead();
     else if (view.name === 'word') renderWord();
     else if (view.name === 'favs') renderFavs();
@@ -1143,7 +1145,7 @@
       '<button class="btn" id="study-all">Hepsini çalış · ' + d.cards.length + '</button>' +
       (c.r ? '<button class="btn" id="study-red">Sadece kırmızılar · ' + c.r + '</button>' : '') +
       (sg.length ? '<button class="btn" id="study-sfk" title="Bütün kelimeleri yeşil olan cümleler · cümle cümle, karışık · ön yüzde cümledeki bilmediğin kelimeye dokununca ✗ eklenir">' + (TRUI ? 'Cümle tekrarı' : '文復習 Cümle fukushū') + ' · ' + sg.length + ' cümle</button>' : '') +
-      (d.id === 'all' ? '<button class="btn" id="study-rev"' + (seen.length ? '' : ' disabled') + ' title="Şimdiye kadar çalıştığın bütün kelimeler: yeşil, sarı ve kırmızı · karışık">' + (TRUI ? 'Tekrar' : '復習 Fukushū') + ' · ' + seen.length + '</button>' : '') + '</div>';
+      (d.id === 'all' ? '<button class="btn" id="study-rev"' + (seen.length ? '' : ' disabled') + ' title="Şimdiye kadar çalıştığın bütün kelimeler: yeşil, sarı ve kırmızı · karışık">' + (TRUI ? 'Tekrar' : '復習 Fukushū') + ' · ' + seen.length + '</button>' : '') + quizBtns(d.cards) + '</div>';
     h += '<p class="sub" style="margin:-.6rem 0 1.2rem">' + (prefs.more ? ROUND_MAX + ' kart cevaplayınca oturum tamamlanır; istersen listenin sonuna kadar devam edebilirsin.' : 'Her oturum en fazla ' + ROUND_MAX + ' kart; bitince ana ekrana dönersin.') + '</p>';
     h += '<ul class="words">';
     // Tüm kelimeler listesi: en çok ✗ alandan aşağı doğru (eşitler kendi sırasında)
@@ -1167,6 +1169,7 @@
     if (rev) rev.addEventListener('click', function () { startRound(d, shuffle(seen.slice()), true); });
     var sfk = document.getElementById('study-sfk');
     if (sfk) sfk.addEventListener('click', function () { startSentRound(d, sg); });
+    bindQuiz(function () { return d.cards; }, d.title);
   }
   // ---------- cümle fukushū ----------
   // Yalnızca içindeki bütün kelimeleri yeşil (öğrendim) olan cümleler girer. Oturum cümle cümle ilerler: her cümlenin
@@ -1241,6 +1244,7 @@
       '<button class="btn' + (red ? '' : ' on') + '" data-sort="abc" aria-pressed="' + !red + '">Alfabetik</button>' +
       '<button class="btn' + (red ? ' on' : '') + '" data-sort="red" aria-pressed="' + red + '">En çok yanlış</button></div>' +
       '<button class="btn" id="rand10" title="Arama varsa bulunan cümlelerden">Rastgele 10</button></div>';
+    h += '<div class="actions" id="squiz" style="margin:.2rem 0 .6rem"></div>';
     h += '<p class="sub tnum" id="scount" aria-live="polite"></p>';
     h += '<ul class="sents" id="slist"></ul></div>';
     app.innerHTML = h;
@@ -1280,6 +1284,9 @@
     list.sort(red ? function (a, b) { return b.sc[0] - a.sc[0] || b.sc[1] - a.sc[1] || a.abc - b.abc; } : function (a, b) { return a.abc - b.abc; });
     document.getElementById('scount').textContent = (terms.length ? list.length + ' / ' + SENTS.length + ' cümle bulundu' : SENTS.length + ' cümle') +
       ' · ' + (red ? 'en çok ✗ alan kelimenin cümlesi üstte' : 'okunuşa göre alfabetik') + ' · dokun: furigana ve çeviri';
+    var qc = sentCards(list);
+    document.getElementById('squiz').innerHTML = quizBtns(qc);
+    bindQuiz(function () { return qc; }, TT('すべての文'));
     document.getElementById('slist').innerHTML = list.length ? list.map(function (e) {
       var open = v.open.has(e.i);
       return '<li><div class="sent' + (open ? ' open' : '') + '" role="button" tabindex="0" aria-expanded="' + open + '" data-i="' + e.i + '">' + sentInner(e, open) + '</div></li>';
@@ -1485,7 +1492,7 @@
     app.querySelectorAll('.kw').forEach(function (b) { b.addEventListener('click', function () { openWord(b.dataset.gk, b.dataset.k); }); });
     app.querySelectorAll('.kmore').forEach(function (b) {
       b.addEventListener('click', function () {
-        (view.kopen || (view.kopen = {}))[view.name === 'study' ? view.pos + b.dataset.k : b.dataset.k] = true;
+        (view.kopen || (view.kopen = {}))[view.name === 'study' || view.name === 'quiz' ? view.pos + b.dataset.k : b.dataset.k] = true;
         var row = b.parentNode, first = row.querySelector('.kw[hidden]');
         row.querySelectorAll('.kw[hidden]').forEach(function (x) { x.hidden = false; });
         b.remove(); if (first) first.focus({ preventScroll: true });
@@ -1516,7 +1523,7 @@
     var rows = kanjiOf(card.w).map(function (k) {
       var l = kanjiMates(k, card.gk);
       if (!l.length) return '';
-      var all = l.length <= KW_OPEN || (view.kopen && view.kopen[view.name === 'study' ? view.pos + k : k]);
+      var all = l.length <= KW_OPEN || (view.kopen && view.kopen[view.name === 'study' || view.name === 'quiz' ? view.pos + k : k]);
       return '<div class="krow"><span class="kk" lang="ja">' + k + '</span><div class="kws">' + l.map(function (x, i) {
         return '<button class="kw" data-gk="' + esc(x.gk) + '" data-k="' + k + '"' + (all || i < KW_OPEN ? '' : ' hidden') + ' title="' + STATUS_TR[x.st] + '"><i class="dot ' + x.st + '"></i><span lang="ja">' + esc(WORDS.get(x.gk).w) + '</span></button>';
       }).join('') + (all ? '' : '<button class="kmore" data-k="' + k + '">+' + (l.length - KW_OPEN) + ' daha</button>') + '</div></div>';
@@ -1579,7 +1586,7 @@
     return [d.id, si];
   }
   function openRead(id, si) {
-    var back = view.name === 'study' || view.name === 'word' || view.name === 'favs' ? view : null;
+    var back = view.name === 'study' || view.name === 'quiz' || view.name === 'word' || view.name === 'favs' ? view : null;
     if (back) back.y = window.scrollY;
     go({ name: 'read', deck: deckById(id), at: si, back: back, open: new Set([si]) });
     var el = document.getElementById('rd-' + si);
@@ -1704,6 +1711,110 @@
     else if (view.flipped && (k === '2' || k === 'ArrowRight')) { e.preventDefault(); answer(false); }
     else if (k === 'z' || k === 'Z' || k === 'Backspace') { e.preventDefault(); undo(); }
     else if (k === 'Escape') { endRoundEarly(); }
+  });
+
+  // ---------- çeviri testi ----------
+  // Kelimenin çevirisi beş şıktan seçilir; Türkçe ve İngilizce ayrı testlerdir. İçerik data/quiz.js'te (tools/build_quiz.js),
+  // içeriği olmayan kelimeler sorulmaz (düğmede hazır / toplam yazar). Cevaptan önce cümle gösterilmez ki bağlamdan bulunmasın; yazımı aynı olup okunuşu
+  // farklı kart varsa hangisi olduğu belli olsun diye okunuş yazılır. Doğru = 1 yeşil, yanlış ya da Bilmiyorum = 1 kırmızı
+  // (yeşil kelimede de 1). Önce yeşil olmayan kelimeler gelir.
+  var QUIZ = window.QUIZ_DATA || {}, QLANG = { tr: 'Türkçe', en: 'İngilizce' }, HOMO = null;
+  function sameSpelling(card) {
+    if (!HOMO) { HOMO = new Map(); WORDS.forEach(function (w) { HOMO.set(w.w, (HOMO.get(w.w) || 0) + 1); }); }
+    return HOMO.get(card.w) > 1;
+  }
+  function quizCards(cards) { return cards.filter(function (c) { return QUIZ[c.gk]; }); }
+  // cümlelerdeki kelimelerin kartları, kelime başına bir kez
+  function sentCards(list) {
+    var seen = new Set(), out = [];
+    list.forEach(function (e) {
+      e.gks.forEach(function (gk) {
+        if (seen.has(gk) || !QUIZ[gk]) return;
+        for (var i = 0; i < e.ids.length; i++) { var c = CARD.get(e.ids[i] + '/' + gk); if (c) { seen.add(gk); out.push(c); return; } }
+      });
+    });
+    return out;
+  }
+  function quizBtns(cards) {
+    var n = quizCards(cards).length;
+    return n ? Object.keys(QLANG).map(function (l) {
+      return '<button class="btn" data-quiz="' + l + '" title="Kelimenin ' + QLANG[l] + ' çevirisini 5 şıktan seç · doğru 1 yeşil, yanlış 1 kırmızı">Çeviri testi: ' + QLANG[l] + ' · ' + n + (n < cards.length ? ' / ' + cards.length : '') + '</button>';
+    }).join('') : '';
+  }
+  function bindQuiz(cards, title) {
+    app.querySelectorAll('[data-quiz]').forEach(function (b) { b.addEventListener('click', function () { startQuiz(b.dataset.quiz, quizCards(cards()), title); }); });
+  }
+  function startQuiz(lang, cards, title) {
+    var rest = shuffle(cards.filter(function (c) { return status(c.gk) !== 'g'; }));
+    var q = rest.concat(shuffle(cards.filter(function (c) { return status(c.gk) === 'g'; })));
+    if (!prefs.more) q = q.slice(0, ROUND_MAX);
+    if (!q.length) return;
+    view.y = window.scrollY;
+    go({ name: 'quiz', lang: lang, title: title, from: view, font: takeFont(), pos: 0, pick: null, shownAt: Date.now(), hist: [], g: 0, r: 0,
+      queue: q.map(function (c) { return { c: c, o: shuffle(QUIZ[c.gk][lang === 'en' ? 1 : 0].map(function (_, i) { return i; })) }; }) });
+  }
+  function renderQuiz() {
+    var v = view, it = v.queue[v.pos], card = it.c, opts = QUIZ[card.gk][v.lang === 'en' ? 1 : 0], done = v.pick !== null;
+    var h = '<div class="study' + fontAttrs(v) + '">';
+    h += '<div class="studytop"><button class="iconbtn" id="quit" aria-label="Testten çık">✕</button>' +
+      '<span class="title">' + esc(v.title) + '</span><span class="muted tnum">' + (v.pos + 1) + ' / ' + v.queue.length + '</span>' +
+      '<span class="spacer"></span><span class="tally"><span class="g">✓ ' + v.g + '</span><span class="r">✗ ' + v.r + '</span></span>' +
+      '<button class="iconbtn" id="undo"' + (v.hist.length ? '' : ' disabled') + ' title="Son cevabı geri al">↶ Geri al</button></div>';
+    h += '<div class="progress"><i style="width:' + ((v.pos + (done ? 1 : 0)) / v.queue.length * 100) + '%"></i></div>' + fontTag(v);
+    h += '<div class="card quiz' + (done ? ' revealed' : '') + '"><div class="front"><div class="bigword" lang="ja">' + esc(card.w) + '</div>' +
+      (done || sameSpelling(card) ? '<div class="reading" lang="ja">' + esc(card.r) + '</div>' : '') +
+      (done ? '<div class="meaning">' + esc(card.m) + '</div><div class="counts">' + countsHTML(card.gk) + '</div>' : '<div class="hint">' + QLANG[v.lang] + ' çevirisi hangisi?</div>') + '</div>';
+    h += '<div class="opts" role="group" aria-label="' + QLANG[v.lang] + ' çevirisi">' + it.o.map(function (oi, i) {
+      var cls = !done ? '' : oi === 0 ? ' ok' : oi === v.pick ? ' no' : ' off';
+      return '<button class="opt' + cls + '" data-o="' + oi + '"' + (done ? ' disabled' : '') + '><span class="k tnum">' + (i + 1) + '</span><span' + (v.lang === 'en' ? ' lang="en"' : '') + '>' + esc(opts[oi]) + '</span>' +
+        (done && oi === 0 ? '<b aria-label="doğru cevap">✓</b>' : done && oi === v.pick ? '<b aria-label="senin cevabın, yanlış">✗</b>' : '') + '</button>';
+    }).join('') + '</div>' + (done ? exsHTML(card) : '') + '</div>';
+    h += '<div class="answerbar one">' + (done
+      ? '<button class="big reveal" id="qnext">' + (v.pos + 1 < v.queue.length ? 'Sonraki' : 'Testi bitir') + '<small class="kbd">Boşluk</small></button>'
+      : '<button class="big" id="qskip">Bilmiyorum<small class="kbd">6 veya 0</small></button>') + '</div></div>';
+    app.innerHTML = h;
+    document.getElementById('quit').addEventListener('click', endQuiz);
+    document.getElementById('undo').addEventListener('click', undoQuiz);
+    if (done) { document.getElementById('qnext').addEventListener('click', nextQuiz); bindExs(); return; }
+    document.getElementById('qskip').addEventListener('click', function () { pickQuiz(-1); });
+    app.querySelectorAll('.opt').forEach(function (b) { b.addEventListener('click', function () { pickQuiz(+b.dataset.o); }); });
+  }
+  function pickQuiz(oi) {
+    var v = view; if (v.name !== 'quiz' || v.pick !== null) return;
+    var ok = oi === 0;
+    record(v.queue[v.pos].c, ok, Date.now() - v.shownAt, false, 1);
+    v.hist.push({ pos: v.pos, ok: ok, ev: cur.e[cur.e.length - 1] });
+    if (ok) v.g++; else v.r++;
+    v.pick = oi; renderQuiz();
+    document.getElementById('qnext').focus({ preventScroll: true });
+  }
+  function nextQuiz() {
+    var v = view; if (v.name !== 'quiz' || v.pick === null) return;
+    if (v.pos + 1 >= v.queue.length) { endQuiz(); return; }
+    v.pos++; v.pick = null; v.shownAt = Date.now();
+    renderQuiz(); window.scrollTo(0, 0);
+  }
+  function undoQuiz() {
+    var v = view; if (v.name !== 'quiz' || !v.hist.length) return;
+    var last = v.hist.pop();
+    unrecord(last.ev);
+    if (last.ok) v.g--; else v.r--;
+    v.pos = last.pos; v.pick = null; v.shownAt = Date.now();
+    renderQuiz(); window.scrollTo(0, 0); toast('Son cevap geri alındı');
+  }
+  function endQuiz() {
+    var v = view;
+    flushNow(); goBackTo(v.from);
+    if (v.hist.length) toast('Çeviri testi · ✓ ' + v.g + ' · ✗ ' + v.r);
+  }
+  document.addEventListener('keydown', function (e) {
+    if (e.metaKey || e.ctrlKey || e.altKey || view.name !== 'quiz' || e.repeat) return;
+    var k = e.key, v = view, onBtn = e.target.closest && e.target.closest('button, a, summary');
+    if (k === 'Escape') { e.stopImmediatePropagation(); endQuiz(); }
+    else if (k === 'z' || k === 'Z' || k === 'Backspace') { e.preventDefault(); undoQuiz(); }
+    else if (v.pick === null && /^[1-5]$/.test(k)) { e.preventDefault(); pickQuiz(v.queue[v.pos].o[+k - 1]); }
+    else if (v.pick === null && (k === '6' || k === '0')) { e.preventDefault(); pickQuiz(-1); }
+    else if (v.pick !== null && (k === ' ' || k === 'Enter') && !onBtn) { e.preventDefault(); nextQuiz(); } // odaktaki düğme kendi tıklamasını yapar
   });
 
   // ---------- export ----------
