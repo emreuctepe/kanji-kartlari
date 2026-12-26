@@ -1145,7 +1145,7 @@
       '<button class="btn" id="study-all">Hepsini çalış · ' + d.cards.length + '</button>' +
       (c.r ? '<button class="btn" id="study-red">Sadece kırmızılar · ' + c.r + '</button>' : '') +
       (sg.length ? '<button class="btn" id="study-sfk" title="Bütün kelimeleri yeşil olan cümleler · cümle cümle, karışık · ön yüzde cümledeki bilmediğin kelimeye dokununca ✗ eklenir">' + (TRUI ? 'Cümle tekrarı' : '文復習 Cümle fukushū') + ' · ' + sg.length + ' cümle</button>' : '') +
-      (d.id === 'all' ? '<button class="btn" id="study-rev"' + (seen.length ? '' : ' disabled') + ' title="Şimdiye kadar çalıştığın bütün kelimeler: yeşil, sarı ve kırmızı · karışık">' + (TRUI ? 'Tekrar' : '復習 Fukushū') + ' · ' + seen.length + '</button>' : '') + quizBtns(d.cards) + '</div>';
+      (d.id === 'all' ? '<button class="btn" id="study-rev"' + (seen.length ? '' : ' disabled') + ' title="Şimdiye kadar çalıştığın bütün kelimeler: yeşil, sarı ve kırmızı · karışık · ✓ sayısı ✗ sayısından en az ' + WELL_D + ' fazla olanlar seyrek çıkar">' + (TRUI ? 'Tekrar' : '復習 Fukushū') + ' · ' + seen.length + '</button>' : '') + quizBtns(d.cards) + '</div>';
     h += '<p class="sub" style="margin:-.6rem 0 1.2rem">' + (prefs.more ? ROUND_MAX + ' kart cevaplayınca oturum tamamlanır; istersen listenin sonuna kadar devam edebilirsin.' : 'Her oturum en fazla ' + ROUND_MAX + ' kart; bitince ana ekrana dönersin.') + '</p>';
     h += '<ul class="words">';
     // Tüm kelimeler listesi: en çok ✗ alandan aşağı doğru (eşitler kendi sırasında)
@@ -1166,13 +1166,13 @@
     var red = document.getElementById('study-red');
     if (red) red.addEventListener('click', function () { startRound(d, d.cards.filter(function (x) { return status(x.gk) === 'r'; })); });
     var rev = document.getElementById('study-rev');
-    if (rev) rev.addEventListener('click', function () { startRound(d, shuffle(seen.slice()), true); });
+    if (rev) rev.addEventListener('click', function () { startRound(d, seen, true); });
     var sfk = document.getElementById('study-sfk');
     if (sfk) sfk.addEventListener('click', function () { startSentRound(d, sg); });
     bindQuiz(function () { return d.cards; }, d.title);
   }
   // ---------- cümle fukushū ----------
-  // Yalnızca içindeki bütün kelimeleri yeşil (öğrendim) olan cümleler girer. Oturum cümle cümle ilerler: her cümlenin
+  // Yalnızca içindeki bütün kelimeleri yeşil (öğrendim) olan cümleler girer; bütün kelimeleri iyi bilinen cümle seyrek gelir (fkOrder). Oturum cümle cümle ilerler: her cümlenin
   // kelimeleri (cümledeki sırasıyla) art arda gelir, ön yüzde hep o cümle gösterilir. Cümledeki diğer kelimelere dokunma
   // (✗) bu oturumda ayardan bağımsız hep açıktır; ✗ alan kelime kırmızıya döner, cümle bir sonraki fukushūya girmez.
   // Aynı cümle birden çok destede geçiyorsa bir kez alınır; Tatoeba (tek kelimelik ek cümleler) dahil değildir.
@@ -1199,7 +1199,7 @@
     return out;
   }
   function startSentRound(d, groups) {
-    var gs = shuffle(groups.slice()), q = [], so = [], sn = [], n = 0;
+    var gs = fkOrder(groups, function (g) { return g.every(function (x) { return wellKnown(x.c.gk); }); }), q = [], so = [], sn = [], n = 0;
     for (var i = 0; i < gs.length; i++) {
       if (!prefs.more && q.length >= ROUND_MAX) break;
       n++;
@@ -1366,9 +1366,19 @@
     for (var t = 0; out.length < cards.length; t++) groups.forEach(function (g) { if (t < g.length) out.push(g[t]); });
     return out;
   }
+  // Fukushū sırası: iyi bilinen (✓ sayısı ✗ sayısından en az WELL_D fazla) kelimeler seyrek gelir; her 20'lik dilimde
+  // rastgele yerlerde en çok WELL_N tane, gerisi diğer kelimeler. Diğerleri biterse kalan yerler iyi bilinenlerle dolar.
+  // Liste düğmeye basınca bir kez kurulur, oturum boyunca değişmez.
+  var WELL_D = 3, WELL_N = 2;
+  function wellKnown(gk) { var s = stats.get(gk); return !!s && s.g - s.r >= WELL_D; }
+  function fkOrder(items, isWell) {
+    var well = shuffle(items.filter(isWell)), rest = shuffle(items.filter(function (x) { return !isWell(x); })), out = [];
+    while (rest.length) out = out.concat(shuffle(rest.splice(0, ROUND_MAX - Math.min(WELL_N, well.length)).concat(well.splice(0, WELL_N))));
+    return out.concat(well);
+  }
   function startRound(d, cards, fk) {
     if (!cards.length) return;
-    var q = prefs.shuffle ? shuffle(cards.slice()) : bySentenceTurns(cards);
+    var q = fk ? fkOrder(cards, function (c) { return wellKnown(c.gk); }) : prefs.shuffle ? shuffle(cards.slice()) : bySentenceTurns(cards);
     if (!prefs.more) q = q.slice(0, ROUND_MAX);
     go({ name: 'study', deck: d, queue: q, goal: Math.min(ROUND_MAX, q.length), pos: 0, flipped: false, shownAt: Date.now(), hist: [], g: 0, r: 0, font: takeFont(), fk: !!fk });
   }
@@ -1633,7 +1643,7 @@
   // Kartlar kelimenin ilk destesindeki kartıdır; ✓/✗ basışları normal kaydedilir (durum kelimeyle ortak)
   var REV = { id: 'rev', title: TT('共通復習'), jt: '共通復習', sents: [], cards: [] };
   function startReview() {
-    var ks = shuffle(reviewKeys());
+    var ks = fkOrder(reviewKeys(), wellKnown);
     if (!prefs.more) ks = ks.slice(0, ROUND_MAX);
     if (!ks.length) return;
     go({ name: 'study', deck: REV, queue: ks.map(function (gk) { return CARD.get(WORDS.get(gk).decks[0] + '/' + gk); }), goal: Math.min(ROUND_MAX, ks.length), pos: 0, flipped: false, shownAt: Date.now(), hist: [], g: 0, r: 0, font: takeFont(), fk: false });
