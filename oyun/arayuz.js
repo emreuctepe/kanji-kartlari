@@ -14,7 +14,7 @@
   function basla(kayit) {
     try { oyun = new Oyun(sozluk, BASLANGIC[Math.floor(Math.random() * BASLANGIC.length)], kayit); oyun.kelime(oyun.secili); }
     catch { oyun = new Oyun(sozluk, BASLANGIC[0]); }
-    konum = konumOku(kayit); kamera.x = kamera.y = 0; kamera.o = 1; takip = true;
+    konum = konumOku(kayit); isinan = konum.length; isi = 0; kamera.x = kamera.y = 0; kamera.o = 1; takip = true;
     ciz(); mesaj(kayit ? '' : 'Bu kanjilerden birini içeren başka bir kelime yaz.');
   }
   // Harita yerleşimi de saklanır: büyük harita açılışta baştan hesaplanmaz, hep aynı görünür.
@@ -23,8 +23,13 @@
     return k.length <= oyun.dugumler.length ? k.map(([x, y]) => ({ x, y, vx: 0, vy: 0 })) : [];
   }
   const konumSakla = () => yaz('kb-sinav-konum', konum.map(p => [Math.round(p.x * 10) / 10, Math.round(p.y * 10) / 10]));
-  addEventListener('pagehide', konumSakla);
+  // Her hamlede hemen değil, kısa süre sonra bir kez yazılır; sayfa gizlenirse beklemeden.
+  let saklaBekler = 0;
+  const saklaIste = () => { saklaBekler ||= setTimeout(sakla, 250); };
+  addEventListener('pagehide', () => { sakla(); konumSakla(); });
+  document.addEventListener('visibilitychange', () => { if (document.hidden) { sakla(); konumSakla(); } });
   function sakla() {
+    clearTimeout(saklaBekler); saklaBekler = 0;
     yaz('kb-sinav-oyun', oyun.kayit()); yaz('kb-sinav-bilinen', [...bilinen]); yaz('kb-sinav-bilinmeyen', [...bilinmeyen]);
   }
 
@@ -45,7 +50,7 @@
     const ipuclu = oyun.bitti ? oyun.kelime(oyun.secili).k.filter(k => oyun.kalanKanji.has(k)) : oyun.aciklar(), y = oyun.aktifYardim;
     $('bilmem').replaceChildren(...[...new Set(y ? [y.k, ...ipuclu] : ipuclu)].map(k => dugme(`${k} ipucu`, () => yardimIste(k))));
     $('sayac').textContent = `${oyun.puan} puan · ${oyun.dugumler.length} / ${sozluk.yazi.size} kelime` + (oyun.halka ? ` · ${oyun.halka} halka` : '');
-    kartlariCiz(); sakla(); uyan();
+    kartlariCiz(); saklaIste(); uyan();
   }
 
   // ---- kartlar ----
@@ -117,6 +122,23 @@
     if (!dolu) { isaret.style.width = `${e - s + .2}em`; isaret.setAttribute('aria-label', 'boşluk'); }
     return l;
   }
+  // Açık pencere ve özet, telefonun geri tuşuyla kapanır (sayfadan çıkılmaz).
+  let katman = false, atla = 0;
+  const katmanAc = () => { if (!katman) { katman = true; history.pushState({ katman: 1 }, ''); } };
+  const katmanKapat = () => { if (katman) { katman = false; atla++; history.back(); } };
+  addEventListener('popstate', () => {
+    if (atla) { atla--; if (katman) history.pushState({ katman: 1 }, ''); return; }
+    if (!katman) return;
+    if (kilit) return history.pushState({ katman: 1 }, '');
+    katman = false;
+    if (pencere.open) pencere.close(); else if (nasil.open) nasil.close(); else izleBitir();
+  });
+  const nasil = $('nasil');
+  const nasilAc = () => { if (kilit || nasil.open) return; kartSec(-1); nasil.showModal(); katmanAc(); };
+  $('nasildugme').onclick = nasilAc;
+  $('nasilkapat').onclick = () => nasil.close();
+  nasil.onclick = e => { if (e.target === nasil) nasil.close(); };
+  nasil.onclose = () => { katmanKapat(); $('girdi').focus(); };
   const buyuk = (yazi, alt, is, ad = '') => { const b = dugme(yazi, () => { if (!kilit) is(); }); b.className = 'big ' + ad; if (alt) b.append(yap('small', '', alt)); return b; };
   // b: kart açılışında gösterilecek basamak (düğmesiz)
   function yardimCiz(b) {
@@ -137,7 +159,7 @@
   function pencereAc() {
     if (!oyun.aktifYardim) return;
     cevapta = false; $('pgirdi').value = ''; $('pmesaj').replaceChildren();
-    if (!pencere.open) pencere.showModal();
+    if (!pencere.open) { pencere.showModal(); katmanAc(); }
     yardimCiz(); $('pgirdi').focus();
   }
   $('pform').onsubmit = e => { e.preventDefault(); dene($('pgirdi').value); };
@@ -146,7 +168,7 @@
   pencere.onclick = e => { if (e.target === pencere && !kilit) pencere.close(); }; // dışına dokununca
   pencere.onclose = () => {
     if (pencere.open) return;
-    $('girdi').focus();
+    katmanKapat(); $('girdi').focus();
     if (cevapta) { cevapta = false; bittiMi(); }
   };
   function yardimIste(k) {
@@ -163,8 +185,10 @@
     const devam = buyuk('Devam', '', () => pencere.close(), 'reveal'); $('pcubuk').replaceChildren(devam); devam.focus();
   }
 
+  let cizilenKartlar = null;
   function kartlariCiz() {
-    $('kartlar').replaceChildren(...oyun.kartlar.map((k, n, l) => kartYap(k, n, l.length)));
+    const dizi = oyun.kartlar.join(); // değişmediyse yeniden kurma: canlandırma baştan oynamasın, sürüklenen kart kopmasın
+    if (dizi !== cizilenKartlar) { cizilenKartlar = dizi; $('kartlar').replaceChildren(...oyun.kartlar.map((k, n, l) => kartYap(k, n, l.length))); }
     kartSec(kartSecili < oyun.kartlar.length ? kartSecili : -1);
     yardimCiz();
   }
@@ -177,7 +201,7 @@
   async function kelimeleriAc(yeni) {
     kilitle(true); takip = true; kartlariCiz(); sakla(); $('bilmem').replaceChildren();
     for (const [n, i] of yeni.entries()) {
-      acilan = i; acilanBas = performance.now(); uyan();
+      acilan = i; acilanBas = performance.now(); isit();
       mesaj(yeni.length > 1 ? `Kelimeler açılıyor… ${n + 1}/${yeni.length}` : 'Yeni bir nokta açılıyor…');
       await bekle(ACILIS * .4); baslik(i); await bekle(ACILIS * .6);
     }
@@ -217,14 +241,13 @@
   function izleBasla(yazi) {
     if (yazi) $('izleozet').textContent = yazi;
     const eski = izle || { kamera: { ...kamera }, takip };
-    cancelAnimationFrame(eski.kare);
     izle = { kamera: eski.kamera, takip: eski.takip, n: 1, p: 0, bas: performance.now(), sure: Math.max(150, Math.min(800, 15000 / oyun.dugumler.length)) };
     document.body.classList.add('izleme');
-    izleKamera(1); izleKare(izle.bas); $('izlebitir').focus();
+    izleKamera(1); iste(); katmanAc(); $('izlebitir').focus();
   }
   function izleBitir() {
     if (!izle) return;
-    cancelAnimationFrame(izle.kare); Object.assign(kamera, izle.kamera); takip = izle.takip; izle = null;
+    katmanKapat(); Object.assign(kamera, izle.kamera); takip = izle.takip; izle = null;
     document.body.classList.remove('izleme'); uyan(); $('girdi').focus();
   }
   function izleKare(t) {
@@ -234,13 +257,13 @@
     const w = oyun.kelime(izle.n - 1);
     $('izlekelime').textContent = `${izle.n}/${son} · ${w.t} (${w.ok[0]})`;
     izleKamera(.1); resim();
-    if (adim < son + 1500 / izle.sure) izle.kare = requestAnimationFrame(izleKare); // sonda kamera otursun
+    return adim < son + 1500 / izle.sure; // sonda kamera otursun
   }
   // görünen kelimelerin hepsini ekrana sığdır
   function izleKamera(hiz) {
     const l = konum.slice(0, izle.n), xs = l.map(p => p.x), ys = l.map(p => p.y);
     const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
-    const o = Math.min(1.3, innerWidth / (x1 - x0 + 140), Math.max(100, innerHeight - $('alt').offsetHeight - 50) / (y1 - y0 + 90));
+    const o = Math.min(1.3, W / (x1 - x0 + 140), Math.max(100, H - altBoy - 50) / (y1 - y0 + 90));
     kamera.x += ((x0 + x1) / 2 - kamera.x) * hiz; kamera.y += ((y0 + y1) / 2 + 8 - kamera.y) * hiz; kamera.o += (o - kamera.o) * hiz;
   }
   $('izletekrar').onclick = () => izleBasla();
@@ -252,7 +275,7 @@
     ortak: k => `${k ? k + ': ' : ''}Ortak kanji yok.`, kullanildi: k => `${k} zaten haritada.`, gosterildi: k => `${k} az önce gösterildi. Başka bir tane bul; bu birazdan yeniden sorulacak.`,
   };
   function dene(g) {
-    if (kilit) return;
+    if (kilit || !g.trim()) return; // boş Enter (ör. ikinci basış) son mesajı silmesin
     kartSec(-1);
     const onceki = oyun.kelime(oyun.secili), r = oyun.dene(g);
     if (r.tur === 'hata') { $(pencere.open ? 'pgirdi' : 'girdi').select(); return mesaj(NEDEN[r.neden](r.kelime)); }
@@ -275,13 +298,34 @@
       if (!r) { $('mesaj').append(' Bağlanabilecek sınav kelimesi kalmadı! ', dugme('özet', ozet)); return; }
     }
     const eski = [...$('mesaj').childNodes]; takip = true; ciz();
-    mesaj(...eski, { ada: ' · Bu parça bitti, yeni bir ada açıldı.', geri: ' · Burada hâlâ sınav kelimesi var.', tekrar: ' · Tekrar zamanı!' }[r.tur]);
+    const bos = !$('mesaj').textContent;
+    mesaj(...eski, { ada: ' · Bu parça bitti, yeni bir ada açıldı.', geri: ' · Burada hâlâ sınav kelimesi var.', tekrar: ' · Tekrar zamanı!' }[r.tur].slice(bos ? 3 : 0));
     // önce kazanılan puan görünsün, sonra tekrar kartı açılsın
     if (r.tur === 'tekrar') setTimeout(() => { if (oyun.aktifYardim?.tekrar && !pencere.open && !kilit && !izle && !$('girdi').value) pencereAc(); }, 1200);
   }
 
   $('form').onsubmit = e => { e.preventDefault(); dene($('girdi').value); };
-  $('girdi').onkeydown = e => { if (e.key === 'Enter' && (e.isComposing || e.keyCode === 229)) e.stopPropagation(); };
+  // Japonca klavye: yazıyı onaylayan Enter göndermez. Ama onaylanan yazı buraya uyan bir kelimeyse ve daha uzun bir
+  // kelimenin başı değilse ikinci Enter'ı beklemeden gönderilir. Basılı tutulan Enter bir kez sayılır.
+  const dokunmatik = matchMedia('(pointer: coarse)');
+  function tamKelime(g) {
+    if (!g || new Oyun(sozluk, null, JSON.parse(JSON.stringify(oyun.kayit()))).dene(g).tur !== 'eklendi') return false;
+    const benim = oyun.kelime(oyun.secili).k, var_ = new Set(oyun.dugumler.map(d => d.t)), uzun = x => x.length > g.length && x.startsWith(g);
+    return ![...sozluk.yazi.values()].some(w => !var_.has(w.t) && w.k.some(k => benim.includes(k)) && (uzun(w.t) || w.ok.some(uzun)));
+  }
+  for (const id of ['girdi', 'pgirdi']) {
+    const kutu = $(id); let onay = false;
+    kutu.addEventListener('keydown', e => {
+      if (e.key !== 'Enter') { if (e.keyCode !== 229) onay = false; return; }
+      if (e.isComposing || e.keyCode === 229) { onay = e.isComposing; e.preventDefault(); e.stopPropagation(); }
+      else if (e.repeat) e.preventDefault();
+    });
+    kutu.addEventListener('compositionend', () => {
+      const gonder = onay || dokunmatik.matches; onay = false;
+      if (gonder) setTimeout(() => { if (document.activeElement === kutu && !kilit && tamKelime(kutu.value.trim())) dene(kutu.value); });
+    });
+  }
+  addEventListener('keydown', e => { if (e.key === 'Enter' && e.repeat && e.target.closest?.('button')) e.preventDefault(); });
   $('ozetdugme').onclick = ozet;
   $('yeni').onclick = () => { // iki tıkla: yanlışlıkla haritayı silmesin
     if (kilit) return;
@@ -292,28 +336,54 @@
 
   // ---- harita ----
   const tuval = $('harita'), c = tuval.getContext('2d'), kamera = { x: 0, y: 0, o: 1 };
-  let takip = true, isi = 1, calisiyor = false;
-  const boy = () => { const d = devicePixelRatio || 1; tuval.width = innerWidth * d; tuval.height = innerHeight * d; uyan(); };
-  const merkezY = () => (innerHeight - $('alt').offsetHeight + 50) / 2;
-  function uyan() { isi = 1; if (!calisiyor) { calisiyor = true; requestAnimationFrame(kare); } }
+  let takip = true, isi = 0, isinan = -1; // isi: yerleşim hareketi; isinan: en son kaç kelimeyle ısındı
+  let W = innerWidth, H = innerHeight, ustBos = 0, altBoy = 0; // haritanın ölçüleri; çizerken sayfa ölçülmez (takılma yapar)
+  function boy() {
+    const d = devicePixelRatio || 1, q = tuval.getBoundingClientRect(); W = q.width; H = q.height; ustBos = q.top; altBoy = $('alt').offsetHeight;
+    const w = Math.round(W * d), h = Math.round(H * d);
+    if (tuval.width !== w || tuval.height !== h) { tuval.width = w; tuval.height = h; resim(); } // boyut değişince tuval silinir: hemen çiz
+    iste();
+  }
+  // Klavye açılınca görünen alan küçülür: yazı alanı klavyenin üstünde kalır, yer azsa sıkışık düzene geçilir.
+  function gorunenAlan() {
+    const v = window.visualViewport, buyuk_ = !v || v.scale > 1.01, vt = buyuk_ ? 0 : Math.max(0, Math.round(v.offsetTop));
+    const vb = buyuk_ ? 0 : Math.max(0, Math.round(innerHeight - v.height - v.offsetTop)), k = document.documentElement.style;
+    k.setProperty('--vt', `${vt}px`); k.setProperty('--vb', `${vb}px`); k.setProperty('--gh', `${innerHeight - vt - vb}px`);
+    document.body.classList.toggle('kisa', innerHeight - vt - vb < 620); boy();
+  }
+  const merkezY = () => (H - altBoy + 50) / 2;
+  // Tek çizim döngüsü: kim isterse istesin karede bir kez çizilir.
+  let bekleyenKare = 0;
+  const iste = () => { bekleyenKare ||= requestAnimationFrame(kare); };
+  const isit = () => { isi = 1; iste(); };
+  // Harita yalnızca kelime sayısı değişince yeniden yerleşir; seçimde yalnızca kamera kayar.
+  function uyan() { if (isinan !== oyun.dugumler.length) { isinan = oyun.dugumler.length; isi = 1; } iste(); }
 
-  function kare() {
+  function kare(t) {
+    bekleyenKare = 0;
     const sayi = acilan < 0 ? oyun.dugumler.length : acilan + 1, baglar = oyun.baglar.filter(b => Math.max(b.a, b.b) < sayi);
-    tamamla(konum, baglar, sayi); adim(konum, baglar, isi); isi *= .985;
-    const s = konum[acilan < 0 ? oyun.secili : acilan];
-    if (izle) izleKamera(1); else if (takip) { kamera.x += (s.x - kamera.x) * .12; kamera.y += (s.y - kamera.y) * .12; }
-    resim();
-    if (isi > .02) requestAnimationFrame(kare); else { calisiyor = false; konumSakla(); }
+    tamamla(konum, baglar, sayi);
+    if (izle) { if (izleKare(t)) iste(); return; }
+    let surer = acilan >= 0;
+    if (isi > .02) { adim(konum, baglar, isi); isi *= konum.length > 100 ? .97 : .985; surer = true; if (isi <= .02) konumSakla(); }
+    if (takip) {
+      const s = konum[acilan < 0 ? oyun.secili : acilan], dx = s.x - kamera.x, dy = s.y - kamera.y;
+      if (Math.hypot(dx, dy) > .3) { kamera.x += dx * .12; kamera.y += dy * .12; surer = true; }
+    }
+    resim(); if (surer) iste();
   }
   const sakin = matchMedia('(prefers-reduced-motion: reduce)');
+  const enler = new Map(); // harf genişliği her karede yeniden ölçülmesin (c.font ayarlıyken çağrılır)
+  const harfEni = (h, b) => { const a = b + h; let e = enler.get(a); if (e === undefined) enler.set(a, e = c.measureText(h).width); return e; };
   function resim() {
     // son: çizilen son kelimenin sırası, one: öne çıkan, oranP: son kelimenin çizgisi ne kadar uzadı
     const son = izle ? izle.n - 1 : acilan < 0 ? konum.length - 1 : Math.min(acilan, konum.length - 1), sirali = izle || acilan >= 0;
     const one = sirali ? son : oyun.secili, oranP = izle ? izle.p : acilan < 0 || sakin.matches ? 1 : Math.min(1, (performance.now() - acilanBas) / (ACILIS * .4));
     const d = devicePixelRatio || 1, o = kamera.o;
-    c.setTransform(d, 0, 0, d, 0, 0); c.clearRect(0, 0, innerWidth, innerHeight);
-    c.setTransform(d * o, 0, 0, d * o, d * (innerWidth / 2 - kamera.x * o), d * (merkezY() - kamera.y * o));
-    c.textAlign = 'center'; c.textBaseline = 'middle';
+    c.setTransform(d, 0, 0, d, 0, 0); c.clearRect(0, 0, W + 1, H + 1);
+    c.setTransform(d * o, 0, 0, d * o, d * (W / 2 - kamera.x * o), d * (merkezY() - kamera.y * o));
+    c.textAlign = 'center'; c.textBaseline = 'middle'; c.lineJoin = 'round';
+    const yarimX = W / 2 / o + 90, ustY = kamera.y - merkezY() / o - 50, altY = kamera.y + (H - merkezY()) / o + 50; // ekran dışı çizilmez
     // halkalar: altta, soluk, sade çizgi. Kanjisi yalnızca uçlarından biri seçiliyken yazar.
     for (const { a, b, k, halka } of [...oyun.baglar].sort((x, y) => y.halka - x.halka)) {
       const yeni = Math.max(a, b);
@@ -331,12 +401,15 @@
     }
     oyun.dugumler.forEach((n, i) => {
       if (i > son || (sirali && i === son && i && oranP < 1)) return;
-      const p = konum[i], secili = i === one, acik = !izle && oyun.aciklar(i).length, yardim = oyun.yardimli(i);
+      const p = konum[i]; if (Math.abs(p.x - kamera.x) > yarimX || p.y < ustY || p.y > altY) return;
+      const secili = i === one, acik = !izle && oyun.aciklar(i).length, yardim = oyun.yardimli(i);
       c.fillStyle = yardim ? RENK.yardim : secili ? RENK.yazi : acik ? RENK.acik : RENK.soluk;
       c.beginPath(); c.arc(p.x, p.y, secili ? 7 : 4.5, 0, 7); c.fill();
       if (secili) { c.strokeStyle = RENK.yazi; c.lineWidth = 1; c.beginPath(); c.arc(p.x, p.y, 12, 0, 7); c.stroke(); }
       c.font = `${secili ? 19 : 16}px "Noto Sans CJK JP","Noto Sans JP",sans-serif`;
-      const harf = [...n.t], en = harf.map(h => c.measureText(h).width); let x = p.x - en.reduce((a, b) => a + b) / 2;
+      const harf = [...n.t], en = harf.map(h => harfEni(h, secili ? 19 : 16)); let x = p.x - en.reduce((a, b) => a + b) / 2;
+      // önce zemin renginde kalın kenar: yazı çizgilerle ve komşu yazılarla iç içe geçmesin
+      c.strokeStyle = '#14161a'; c.lineWidth = 5; let kx = x; harf.forEach((h, j) => { c.strokeText(h, kx + en[j] / 2, p.y + (secili ? 27 : 19)); kx += en[j]; });
       harf.forEach((h, j) => {
         c.fillStyle = !izle && n.uc[h] === 'acik' ? RENK.acik : !izle && n.uc[h] === 'bilinmedi' ? RENK.kotu : yardim ? RENK.yardim : secili ? RENK.yazi : RENK.soluk;
         c.fillText(h, x + en[j] / 2, p.y + (secili ? 27 : 19)); x += en[j];
@@ -364,10 +437,11 @@
   // sürükle: kaydır, tıkla: kelime seç, tekerlek / iki parmak: yakınlaş
   const parmak = new Map(); let oynadi = 0;
   const yakinlas = (k, ex, ey) => {
-    const o = Math.min(3, Math.max(.15, kamera.o * k)), dx = ex - innerWidth / 2, dy = ey - merkezY();
+    const o = Math.min(3, Math.max(.15, kamera.o * k)), dx = ex - W / 2, dy = ey - ustBos - merkezY();
     if (!takip) { kamera.x += dx / kamera.o - dx / o; kamera.y += dy / kamera.o - dy / o; }
-    kamera.o = o; resim();
+    kamera.o = o; iste();
   };
+  tuval.onmousedown = e => e.preventDefault(); // dokununca yazı kutusu bırakılmasın
   tuval.onpointerdown = e => { if (!parmak.size) oynadi = 0; parmak.set(e.pointerId, [e.clientX, e.clientY]); tuval.setPointerCapture(e.pointerId); };
   tuval.onpointermove = e => {
     const p = parmak.get(e.pointerId); if (!p) return;
@@ -375,20 +449,23 @@
     if (parmak.size === 2) {
       const q = [...parmak].find(([id]) => id !== e.pointerId)[1];
       yakinlas(Math.hypot(e.clientX - q[0], e.clientY - q[1]) / (Math.hypot(p[0] - q[0], p[1] - q[1]) || 1), q[0], q[1]);
-    } else if (oynadi > 5) { takip = false; kamera.x -= dx / kamera.o; kamera.y -= dy / kamera.o; resim(); }
+    } else if (oynadi > 5) { takip = false; kamera.x -= dx / kamera.o; kamera.y -= dy / kamera.o; iste(); }
     parmak.set(e.pointerId, [e.clientX, e.clientY]);
   };
   tuval.onpointercancel = e => parmak.delete(e.pointerId);
   tuval.onpointerup = e => {
     parmak.delete(e.pointerId); if (oynadi > 5) return;
-    const x = (e.clientX - innerWidth / 2) / kamera.o + kamera.x, y = (e.clientY - merkezY()) / kamera.o + kamera.y;
+    const x = (e.clientX - W / 2) / kamera.o + kamera.x, y = (e.clientY - ustBos - merkezY()) / kamera.o + kamera.y;
     let en = 34 / Math.min(1, kamera.o), hedef = -1;
     konum.forEach((p, i) => { const d = Math.hypot(p.x - x, p.y + 10 - y); if (d < en) { en = d; hedef = i; } });
     if (hedef >= 0) git(hedef);
-    $('girdi').focus();
+    if (hedef >= 0 || e.pointerType === 'mouse') $('girdi').focus(); // boşluğa dokunmak telefonda klavye açmasın
   };
   tuval.addEventListener('wheel', e => { e.preventDefault(); yakinlas(Math.exp(-e.deltaY * .0015), e.clientX, e.clientY); }, { passive: false });
-  addEventListener('resize', boy);
+  addEventListener('resize', gorunenAlan);
+  window.visualViewport?.addEventListener('resize', gorunenAlan); window.visualViewport?.addEventListener('scroll', gorunenAlan);
+  new ResizeObserver(() => { const y = $('alt').offsetHeight; if (y !== altBoy) { altBoy = y; iste(); } }).observe($('alt'));
 
-  basla(oku('kb-sinav-oyun', null)); boy(); $('girdi').focus(); bittiMi(); // cevap kartı açıkken sayfa kapandıysa oyun kaldığı yerden sürsün
+  basla(oku('kb-sinav-oyun', null)); gorunenAlan(); $('girdi').focus(); bittiMi(); // cevap kartı açıkken sayfa kapandıysa oyun kaldığı yerden sürsün
+  if (!oku('kb-sinav-nasil', 0)) { yaz('kb-sinav-nasil', 1); if (oyun.dugumler.length < 2) nasilAc(); } // ilk açılışta bir kez
 })();
