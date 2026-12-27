@@ -14,4 +14,17 @@ hatırlanan kelime 6 (`oyun/oyun.js` içinde `PUAN`). Test: `node --test tools/o
 **Çeviri testi** (destelerde ve すべての文 içinde): kelimenin Türkçe ya da İngilizce çevirisi beş şıktan seçilir. Şıklar
 `tools/quiz/*.txt` dosyalarında; şimdilik 60–70. desteler dolu. Değişiklikten sonra: `node tools/build_quiz.js`
 
+**Kayıt biçimi** ("JSON yükle" bunu okur; başka uygulamalar da aynı biçimde dosya üretebilir). Yeterli en küçük dosya:
+
+```json
+{ "events": [{ "at": "2026-12-27T10:00:00.000Z", "word": "会社", "reading": "かいしゃ", "result": "green", "ms": 3200, "source": "oyun" }] }
+```
+
+- `result`: `green` ya da `red`. Yüklenen her basış ✓/✗ sayılarına girer. Aynı an + aynı kelime ikinci kez yüklenmez.
+- `source`: basışın kaynağı. Bu uygulama `kart`, `cümle fukushū`, `cümlede dokunma`, `çeviri testi (Türkçe)` ve
+  `çeviri testi (İngilizce)` yazar; başka uygulama kendi adını yazabilir (`oyun`, `okuma`…). Yoksa kaynak bilinmiyordur.
+- `sentence`: o an ön yüzde görünen cümlenin özeti (`app.js` içinde `hashOf`); metni dosyadaki `sentences` içinde.
+- `sentenceHidden`: `hidden` cümle gizliydi, `opened` gizliydi ama açıldı.
+- `picked`: çeviri testinde seçilen yanlış şık; boş metin "Bilmiyorum".
+
 Ek örnek cümleler [Tatoeba](https://tatoeba.org)'dan (CC BY 2.0 FR).

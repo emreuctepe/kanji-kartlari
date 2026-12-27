@@ -383,7 +383,17 @@
     return v.font ? '<span class="fontname" title="Bu oturumun yazı tipi">' + esc(v.font.f) + ' · ' + v.font.k + '</span>' : '';
   }
 
-  // sessions: id -> {t0, k:[cardKey], e:[[dtMs, keyIndex, 1|0, responseMs, extraShown, redWeight?]]}
+  // sessions: id -> {t0, k:[cardKey], e:[[dtMs, keyIndex, 1|0, responseMs, extraShown, redWeight?, kaynak?, cümle?, gizli?, şık?]]}
+  // kaynak: SRC kodu (dışarıdan yüklenen kayıtta başka bir ad da olabilir: oyun, okuma…); cümle: o an ön yüzde görünen cümlenin
+  // hashOf özeti; gizli: 1 cümle gizliydi, 2 gizliydi ama açıldı; şık: testte seçilen yanlış şıkkın metni ('' = Bilmiyorum).
+  // Sondaki boş alanlar yazılmaz; eski basışlarda bu alanlar yoktur (kaynağı bilinmiyor demektir).
+  var SRC = { k: 'kart', c: 'cümle fukushū', d: 'cümlede dokunma', tr: 'çeviri testi (Türkçe)', en: 'çeviri testi (İngilizce)' };
+  function evRow(dt, idx, a) {
+    var e = [dt, idx, a.res ? 1 : 0, a.ms, a.x ? 1 : 0, a.w > 1 ? a.w : 1, a.src || 0, a.sent || 0, a.hid || 0];
+    if (typeof a.pick === 'string') e.push(a.pick);
+    else { while (e.length > 6 && !e[e.length - 1]) e.pop(); if (e.length === 6 && e[5] === 1) e.pop(); }
+    return e;
+  }
   var sessions = new Map();
   var MAX_EVENTS = 2500;
   var cur = null;
@@ -401,7 +411,7 @@
     function push(s) {
       for (var i = 0; i < s.e.length; i++) {
         var e = s.e[i];
-        out.push({ t: s.t0 + e[0], ck: s.k[e[1]], res: e[2], ms: e[3], x: e[4] === 1, w: e[5] || 1 });
+        out.push({ t: s.t0 + e[0], ck: s.k[e[1]], res: e[2], ms: e[3], x: e[4] === 1, w: e[5] || 1, src: e[6] || '', sent: e[7] || '', hid: e[8] || 0, pick: e[9] });
       }
     }
     sessions.forEach(function (s, id) { if (id !== cur.id) push(s); });
@@ -515,7 +525,10 @@
       if (!t || !x.word || !x.reading || have.has(t + ' ' + gk)) return;
       have.add(t + ' ' + gk);
       var deckId = byTitle[x.deck] || (WORDS.has(gk) ? WORDS.get(gk).decks[0] : 'x');
-      add.push({ t: t, ck: deckId + '/' + gk, res: x.result === 'green' ? 1 : 0, ms: x.ms || 0, x: x.extraShown ? 1 : 0, w: x.weight > 1 ? x.weight : 1 });
+      var src = typeof x.source === 'string' ? x.source.slice(0, 40) : '';
+      add.push({ t: t, ck: deckId + '/' + gk, res: x.result === 'green' ? 1 : 0, ms: x.ms || 0, x: x.extraShown ? 1 : 0, w: x.weight > 1 ? x.weight : 1,
+        src: Object.keys(SRC).find(function (c) { return SRC[c] === src; }) || src, sent: typeof x.sentence === 'string' ? x.sentence.slice(0, 12) : '',
+        hid: x.sentenceHidden ? (x.sentenceHidden === 'opened' ? 2 : 1) : 0, pick: typeof x.picked === 'string' ? x.picked.slice(0, 80) : undefined });
     });
     if (!add.length) return 0;
     add.sort(function (a, b) { return a.t - b.t; });
@@ -523,7 +536,7 @@
     add.forEach(function (a) {
       var i = kidx.get(a.ck);
       if (i === undefined) { i = s.k.length; s.k.push(a.ck); kidx.set(a.ck, i); }
-      s.e.push([a.t - s.t0, i, a.res, a.ms, a.x].concat(a.w > 1 ? [a.w] : []));
+      s.e.push(evRow(a.t - s.t0, i, a));
     });
     var id = 'imp' + Date.now().toString(36);
     sessions.set(id, s);
@@ -580,11 +593,12 @@
   // öğrenilmiş (yeşil) bir kelime unutulup ✗ basılırsa 3 kırmızı sayılır; dönen değer kırmızının ağırlığı
   var FORGOT_W = 3;
   // w0 verilirse ağırlık odur (çeviri testinde yanlış her zaman 1 kırmızı)
-  function record(card, res, ms, extraShown, w0) {
+  // from: { src, sent, hid, pick } (bkz. sessions açıklaması)
+  function record(card, res, ms, extraShown, w0, from) {
     var w = w0 || (!res && status(card.gk) === 'g' ? FORGOT_W : 1);
     var idx = cur.kidx.get(card.ck);
     if (idx === undefined) { idx = cur.k.length; cur.k.push(card.ck); cur.kidx.set(card.ck, idx); }
-    cur.e.push([Date.now() - cur.t0, idx, res ? 1 : 0, Math.min(Math.round(ms), 3600000), extraShown ? 1 : 0].concat(w > 1 ? [w] : []));
+    cur.e.push(evRow(Date.now() - cur.t0, idx, Object.assign({}, from, { res: res, ms: Math.min(Math.round(ms), 3600000), x: extraShown, w: w })));
     recompute(); markDirty(); rotateIfNeeded();
     return w;
   }
@@ -646,13 +660,18 @@
     }
     return out;
   }
+  // karttaki ön yüz: hangi cümle görünüyordu, gizli miydi (basışla birlikte kaydedilir)
+  function frontInfo(v) {
+    var cx = v.cx && v.cx[v.pos];
+    return { src: v.so ? 'c' : 'k', sent: cx ? hashOf(plainOf(cx.c.deck.sents[cx.o[0]].g)) : '', hid: v.hid && v.hid[v.pos] || 0 };
+  }
   // ön yüzdeki cümlede kelimeye dokunma: kart başına kelime başına bir ✗; ikinci dokunuş o basışı siler. Yalnızca istatistik.
   function tapWord(btn) {
     var v = view; if (v.name !== 'study' || v.flipped) return;
     var c = CARD.get(btn.dataset.ck); if (!c) return;
     var taps = v.taps || (v.taps = {});
     if (taps[c.gk]) { unrecord(taps[c.gk]); delete taps[c.gk]; }
-    else { record(c, false, 0, false); taps[c.gk] = cur.e[cur.e.length - 1]; }
+    else { record(c, false, 0, false, 0, Object.assign(frontInfo(v), { src: 'd', hid: 0 })); taps[c.gk] = cur.e[cur.e.length - 1]; }
     var on = !!taps[c.gk];
     app.querySelectorAll('.ctx .tw').forEach(function (b) {
       if (CARD.get(b.dataset.ck).gk === c.gk) { b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); }
@@ -1475,6 +1494,7 @@
     var cxs = v.cx || (v.cx = {}), hide = !v.so && prefs.ctx && prefs.ctxhide && !cxs[v.pos] && wellKnown(card.gk);
     if (!cxs[v.pos] && !v.flipped && !hide && (prefs.ctx || v.so)) cxs[v.pos] = v.so ? { c: card, o: v.so[v.pos] } : pickCtx(card);
     var cx = cxs[v.pos];
+    if (hide && !v.flipped) (v.hid || (v.hid = {}))[v.pos] = 1;
     var h = '<div class="study' + fontAttrs(v) + '">';
     h += '<div class="studytop"><button class="iconbtn" id="quit" aria-label="Desteye dön">✕</button>' +
       '<span class="title">' + esc(d0.title) + '</span><span class="muted tnum">' + (v.done ? '✓ ' + (v.pos + 1) + ' / ' + v.queue.length : (v.pos + 1) + ' / ' + v.goal) + (v.sn ? ' · cümle ' + v.sn[v.pos] + '/' + v.sk : '') + '</span>' +
@@ -1520,7 +1540,7 @@
       document.getElementById('card').addEventListener('click', function (e) {
         var tw = e.target.closest('.tw');
         if (tw) { e.stopPropagation(); tapWord(tw); return; }
-        if (e.target.closest('#ctxshow')) { v.cx[v.pos] = pickCtx(card); renderStudy(); return; }
+        if (e.target.closest('#ctxshow')) { v.cx[v.pos] = pickCtx(card); v.hid[v.pos] = 2; renderStudy(); return; }
         flip();
       });
       document.getElementById('reveal').addEventListener('click', flip);
@@ -1731,7 +1751,7 @@
     var v = view; if (v.name !== 'study' || !v.flipped) return;
     if (gated()) { toast('Önce kartı sonuna kadar kaydır'); return; }
     var card = v.queue[v.pos];
-    var w = record(card, ok, Date.now() - v.shownAt, v.extraShown);
+    var w = record(card, ok, Date.now() - v.shownAt, v.extraShown, 0, frontInfo(v));
     v.hist.push({ pos: v.pos, ok: ok, ev: cur.e[cur.e.length - 1] });
     v.taps = {};
     if (ok) v.g++; else v.r++;
@@ -1840,7 +1860,8 @@
   function pickQuiz(oi) {
     var v = view; if (v.name !== 'quiz' || v.pick !== null) return;
     var ok = oi === 0;
-    record(v.queue[v.pos].c, ok, Date.now() - v.shownAt, false, 1);
+    var it = v.queue[v.pos];
+    record(it.c, ok, Date.now() - v.shownAt, false, 1, { src: v.lang, pick: ok ? undefined : oi < 0 ? '' : QUIZ[it.c.gk][v.lang === 'en' ? 1 : 0][oi] });
     v.hist.push({ pos: v.pos, ok: ok, ev: cur.e[cur.e.length - 1] });
     if (ok) v.g++; else v.r++;
     v.pick = oi; renderQuiz();
@@ -1877,6 +1898,16 @@
 
   // ---------- export ----------
   function iso(t) { return new Date(t).toISOString(); }
+  // basışlardaki cümle özetlerinin metni (yalnızca kullanılanlar); metni artık bulunmayan özet listede yer almaz
+  function sentenceTexts(evs) {
+    var need = new Set(evs.map(function (e) { return e.sent; }).filter(Boolean)), out = {}, decks = new Set();
+    function add(s) { var p = plainOf(s.g), h = hashOf(p); if (need.has(h)) out[h] = p; }
+    if (!need.size) return out;
+    CARD.forEach(function (c) { decks.add(c.deck); });
+    decks.forEach(function (d) { d.sents.forEach(add); });
+    Object.keys(window.EXAM_GRAMMAR || {}).forEach(function (id) { EXAM_GRAMMAR[id].sents.forEach(add); });
+    return out;
+  }
   function buildExport() {
     recompute();
     var evs = allEvents();
@@ -1905,7 +1936,7 @@
       rounds: lsGet('kk.rounds', []),
       userDecks: lsGet('kk.userdecks', []),
       favoriteSentences: SFAVS,
-      notes: 'status = kelimenin son cevabı (kırmızı=öğrenemedim; yeşil ise toplam yeşil > toplam kırmızı → öğrendim, değilse kısmen). Aynı kelime birden çok bölümde geçiyorsa sayaçlar kelime başına toplanır, byDeck bölüm kırılımını verir. events[].ms = kart gösterildikten cevaba kadar geçen süre. events[].extraShown = cevap verilirken kartta Tatoeba ek cümlesi görünüyordu (yalnızca daha önce kırmızı basılmış kelimelerde gösterilir). events[].weight = 3: öğrenilmiş (yeşil) kelime unutulup kırmızıya basıldı, kırmızı sayaçlarına 3 olarak eklendi; summary.redPresses basış sayısıdır, words[].red ve decks[].redPresses ağırlıklı toplamdır.',
+      notes: 'status = kelimenin son cevabı (kırmızı=öğrenemedim; yeşil ise toplam yeşil > toplam kırmızı → öğrendim, değilse kısmen). Aynı kelime birden çok bölümde geçiyorsa sayaçlar kelime başına toplanır, byDeck bölüm kırılımını verir. events[].ms = kart gösterildikten cevaba kadar geçen süre. events[].extraShown = cevap verilirken kartta Tatoeba ek cümlesi görünüyordu (yalnızca daha önce kırmızı basılmış kelimelerde gösterilir). events[].weight = 3: öğrenilmiş (yeşil) kelime unutulup kırmızıya basıldı, kırmızı sayaçlarına 3 olarak eklendi; summary.redPresses basış sayısıdır, words[].red ve decks[].redPresses ağırlıklı toplamdır. events[].source = basışın kaynağı (yoksa eski kayıt, bilinmiyor); events[].sentence = cevaplanırken ön yüzde görünen cümlenin özeti, metni sentences içinde; events[].sentenceHidden = hidden: cümle gizliydi, opened: gizliydi ama açıldı; events[].picked = çeviri testinde seçilen yanlış şık (boş metin = Bilmiyorum).',
       summary: {
         words: WORDS.size, cards: CARD.size, learned: tot.g, partial: tot.y, notLearned: tot.r, new: tot.n,
         greenPresses: evs.filter(function (e) { return e.res; }).length,
@@ -1923,8 +1954,13 @@
         var slash = ev.ck.indexOf('/'), gk = ev.ck.slice(slash + 1), d = deckById(liveDeckId(ev.ck.slice(0, slash), gk)), bar = gk.indexOf('|');
         var o = { at: iso(ev.t), deck: d ? rawT(d) : ev.ck.slice(0, slash), word: gk.slice(0, bar), reading: gk.slice(bar + 1), result: ev.res ? 'green' : 'red', ms: ev.ms, extraShown: !!ev.x };
         if (ev.w > 1) o.weight = ev.w;
+        if (ev.src) o.source = SRC[ev.src] || ev.src;
+        if (ev.sent) o.sentence = ev.sent;
+        if (ev.hid) o.sentenceHidden = ev.hid === 2 ? 'opened' : 'hidden';
+        if (typeof ev.pick === 'string') o.picked = ev.pick;
         return o;
       }),
+      sentences: sentenceTexts(evs),
       furiganaFixes: FIXES
     };
   }
