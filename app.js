@@ -1438,7 +1438,7 @@
   }
 
   // kelimenin geçtiği tüm cümleler: (varsa) ön yüzde görülen cümle, destenin asıl cümlesi, destenin diğer cümleleri, diğer
-  // desteler; ilk EX_OPEN açık, kalanı katlanır. Destenin asıl cümlesi, ön yüzde başka cümle çıksa da hep üstte ve işaretli.
+  // desteler; ilk EX_OPEN açık, kalanı katlanır. Destenin asıl cümlesi, ön yüzde başka cümle çıksa da hep üstte ve etiketli.
   var EX_OPEN = 5;
   function exsHTML(card, front) {
     var list = [], seenG = new Set(), mainG = view.name === 'word' ? null : card.deck.sents[card.occ[0][0]].g;
@@ -1460,9 +1460,8 @@
       if (cs) lbl = '<button class="ctxlink" data-cd="' + esc(cs[0]) + '" data-ci="' + cs[1] + '" title="Bu cümleyi destesinde önü ve arkasıyla oku">' + lbl + ' ↗</button>';
       var sp = plainOf(s.g), sf = SFAVS[sp];
       var star = '<button class="iconbtn sfav' + (sf ? ' on' : '') + '" data-p="' + esc(sp) + '" aria-pressed="' + !!sf + '" title="' + (sf ? 'Beğendiklerimden çıkar' : 'Cümleyi beğendiklerime ekle') + '">' + (sf ? '★' : '☆') + '</button>';
-      var tag = (frontG && s.g === frontG ? '<span class="extag">Ön yüzdeki cümle</span>' : '') +
-        (s.g === mainG ? '<span class="extag main">' + (view.deck === card.deck ? 'Bu destenin cümlesi' : 'Kartın destesindeki cümle') + '</span>' : '');
-      return '<div class="ex' + (s.g === mainG ? ' main' : '') + '">' + (tag ? '<div class="extags">' + tag + '</div>' : '') + '<div class="no">' + star + lbl +
+      var tag = s.g === mainG ? '<div class="extag">' + (view.deck === card.deck ? 'Bu destenin cümlesi' : 'Kartın destesindeki cümle') + '</div>' : '';
+      return '<div class="ex">' + tag + '<div class="no">' + star + lbl +
         (s.tid ? ' · <a href="https://tatoeba.org/tr/sentences/show/' + encodeURIComponent(s.tid) + '" target="_blank" rel="noopener">#' + esc(s.tid) + '</a>' : '') + '</div><p class="ja' + tateC() + '" lang="ja">' + sentenceHTML(s.g, x.oc[1], x.oc[2], true) + '</p><p class="tr">' + esc(s.t) + '</p>' + enHTML(s, 'p') + '</div>';
     };
     var h = '<div class="exs">' + (list.length > 1 ? '<div class="exn">' + list.length + ' cümlede geçiyor</div>' : '');
