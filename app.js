@@ -302,7 +302,7 @@
   function lsGet(k, def) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : def; } catch (e) { return def; } }
   function lsSet(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; } }
 
-  var prefs = Object.assign({ ctx: true, shuffle: true, lock: false, recent: false, rfont: false, tr: true, en: false, tate: false, fs: 1, sentSort: 'abc', goal: 60, wait: true, waitSec: 3, scrollGate: true, tapRed: true, exam: false, trui: false, more: true, ctxlink: true }, lsGet('kk.prefs', {}));
+  var prefs = Object.assign({ ctx: true, shuffle: true, lock: false, recent: false, rfont: false, tr: true, en: false, tate: false, fs: 1, sentSort: 'abc', goal: 60, wait: true, waitSec: 3, scrollGate: true, tapRed: true, exam: false, trui: false, more: true, ctxlink: true, ctxrot: true, ctxhide: true }, lsGet('kk.prefs', {}));
   if (!(prefs.goal >= 60)) prefs.goal = 60;
   var WAIT_MIN = 1, WAIT_MAX = 30;
   prefs.waitSec = Math.min(WAIT_MAX, Math.max(WAIT_MIN, Math.round(+prefs.waitSec) || 3));
@@ -707,6 +707,8 @@
     h += '<div class="settings" id="settings"' + (settingsOpen ? '' : ' hidden') + '>' +
       '<label class="toggle"><input type="checkbox" id="opt-shuffle"' + (prefs.shuffle ? ' checked' : '') + '> Karıştır</label>' +
       '<label class="toggle"><input type="checkbox" id="opt-ctx"' + (prefs.ctx ? ' checked' : '') + '> Ön yüzde cümle</label>' +
+      '<label class="toggle" title="Ön yüzde her seferinde kelimenin cümlelerinden bir başkası çıkar (diğer desteler ve Tatoeba dahil); yeni kelimede önce destenin kendi cümlesi. Destenin cümlesi kartın arkasında hep işaretli durur"><input type="checkbox" id="opt-ctxrot"' + (prefs.ctxrot ? ' checked' : '') + '> Ön yüzdeki cümleyi değiştir</label>' +
+      '<label class="toggle" title="✓ sayısı ✗ sayısından en az ' + WELL_D + ' fazla olan kelimeler önce cümlesiz çıkar; Cümleyi göster ile açılır"><input type="checkbox" id="opt-ctxhide"' + (prefs.ctxhide ? ' checked' : '') + '> İyi bilinen kelimede cümleyi gizle</label>' +
       '<label class="toggle" title="' + ROUND_MAX + ' kart cevaplanınca oturum tamamlanmış sayılır; açıkken listenin sonuna kadar devam edilir, kapalıyken ana ekrana dönülür"><input type="checkbox" id="opt-more"' + (prefs.more ? ' checked' : '') + '> ' + ROUND_MAX + ' karttan sonra devam</label>' +
       '<label class="toggle" title="Karttaki örnek cümlenin etiketine dokununca cümle destesinde önü ve arkasıyla açılır"><input type="checkbox" id="opt-ctxlink"' + (prefs.ctxlink ? ' checked' : '') + '> Bağlamda oku</label>' +
       '<label class="toggle" title="Desteler sırayla açılır: bir destenin tamamı yeşil olunca sıradaki açılır"><input type="checkbox" id="opt-lock"' + (prefs.lock ? ' checked' : '') + '> Kilit</label>' +
@@ -774,6 +776,8 @@
     if (prefs.rfont && !nextFont) pickNextFont();
     document.getElementById('opt-shuffle').addEventListener('change', function (e) { prefs.shuffle = e.target.checked; savePrefs(); });
     document.getElementById('opt-ctx').addEventListener('change', function (e) { prefs.ctx = e.target.checked; savePrefs(); });
+    document.getElementById('opt-ctxrot').addEventListener('change', function (e) { prefs.ctxrot = e.target.checked; savePrefs(); });
+    document.getElementById('opt-ctxhide').addEventListener('change', function (e) { prefs.ctxhide = e.target.checked; savePrefs(); });
     document.getElementById('opt-more').addEventListener('change', function (e) { prefs.more = e.target.checked; savePrefs(); });
     document.getElementById('opt-ctxlink').addEventListener('change', function (e) { prefs.ctxlink = e.target.checked; savePrefs(); });
     document.getElementById('opt-exam').addEventListener('change', function (e) { prefs.exam = e.target.checked; savePrefs(); location.reload(); });
@@ -1404,10 +1408,42 @@
     toast((early ? 'Oturum yarıda bitti' : 'Oturum bitti') + ' · ✓ ' + v.g + ' · ✗ ' + v.r + (lastW > 1 ? ' · son kelimeye ' + lastW + ' kırmızı eklendi' : ''));
   }
 
-  // kelimenin geçtiği tüm cümleler: önce kartın kendi destesi, sonra diğer desteler; ilk EX_OPEN açık, kalanı katlanır
+  // ---------- ön yüzdeki cümle ----------
+  // prefs.ctxrot: kelimenin bütün destelerdeki cümlelerinden (Tatoeba dahil) biri; son gösterilen CTX_KEEP cümle hemen
+  // tekrar gelmez (kk.ctxseen: kelime -> cümle özetleri). Yeni kelimede önce destenin kendi cümlesi gelir. Dilbilgisi
+  // uygulaması ve sınav cümleleri destelerinde yalnızca destenin kendi cümleleri. Seçim kart başına bir kez yapılır.
+  var CTX_KEEP = 4;
+  function hashOf(t) { var h = 5381; for (var i = 0; i < t.length; i++) h = ((h * 33) ^ t.charCodeAt(i)) >>> 0; return h.toString(36); }
+  function ctxPool(card) {
+    var out = [], seen = new Set(), own = card.deck.virtual || EXAM_POOL && window.EXAM_GRAMMAR && EXAM_GRAMMAR[card.deck.id];
+    [card].concat(own ? [] : WORDS.get(card.gk).decks.map(function (id) { return CARD.get(id + '/' + card.gk); })).forEach(function (c) {
+      c.occ.forEach(function (o) {
+        var p = plainOf(c.deck.sents[o[0]].g);
+        if (!seen.has(p)) { seen.add(p); out.push({ c: c, o: o, h: hashOf(p) }); }
+      });
+    });
+    return out;
+  }
+  function pickCtx(card) {
+    var own = { c: card, o: card.occ[0] };
+    if (!prefs.ctxrot) return own;
+    var pool = ctxPool(card);
+    if (pool.length < 2) return own;
+    var all = lsGet('kk.ctxseen', {}), last = (all[card.gk] || []).slice(-Math.min(CTX_KEEP, pool.length - 1));
+    var free = pool.filter(function (x) { return last.indexOf(x.h) < 0; });
+    var x = status(card.gk) === 'n' ? pool[0] : free[Math.floor(Math.random() * free.length)];
+    all[card.gk] = last.filter(function (h) { return h !== x.h; }).concat(x.h).slice(-CTX_KEEP);
+    lsSet('kk.ctxseen', all);
+    return x;
+  }
+
+  // kelimenin geçtiği tüm cümleler: (varsa) ön yüzde görülen cümle, destenin asıl cümlesi, destenin diğer cümleleri, diğer
+  // desteler; ilk EX_OPEN açık, kalanı katlanır. Destenin asıl cümlesi, ön yüzde başka cümle çıksa da hep üstte ve işaretli.
   var EX_OPEN = 5;
-  function exsHTML(card) {
-    var list = [], seenG = new Set();
+  function exsHTML(card, front) {
+    var list = [], seenG = new Set(), mainG = view.name === 'word' ? null : card.deck.sents[card.occ[0][0]].g;
+    var frontG = front ? front.c.deck.sents[front.o[0]].g : null, head = frontG && frontG !== mainG ? 2 : 1;
+    if (head === 2) [front, { c: card, o: card.occ[0] }].forEach(function (x) { seenG.add(x.c.deck.sents[x.o[0]].g); list.push({ d: x.c.deck, oc: x.o }); });
     // Tatoeba cümlesi başka destelerde ayrı "Ek örnek" kutusunda (yalnızca kırmızı basılmışsa) çıkar, burada tekrar edilmez
     [card.deck.id].concat(WORDS.get(card.gk).decks.filter(function (id) { return id !== card.deck.id && id !== TATO.id; })).forEach(function (id) {
       var c = CARD.get(id + '/' + card.gk);
@@ -1424,17 +1460,22 @@
       if (cs) lbl = '<button class="ctxlink" data-cd="' + esc(cs[0]) + '" data-ci="' + cs[1] + '" title="Bu cümleyi destesinde önü ve arkasıyla oku">' + lbl + ' ↗</button>';
       var sp = plainOf(s.g), sf = SFAVS[sp];
       var star = '<button class="iconbtn sfav' + (sf ? ' on' : '') + '" data-p="' + esc(sp) + '" aria-pressed="' + !!sf + '" title="' + (sf ? 'Beğendiklerimden çıkar' : 'Cümleyi beğendiklerime ekle') + '">' + (sf ? '★' : '☆') + '</button>';
-      return '<div class="ex"><div class="no">' + star + lbl +
+      var tag = (frontG && s.g === frontG ? '<span class="extag">Ön yüzdeki cümle</span>' : '') +
+        (s.g === mainG ? '<span class="extag main">' + (view.deck === card.deck ? 'Bu destenin cümlesi' : 'Kartın destesindeki cümle') + '</span>' : '');
+      return '<div class="ex' + (s.g === mainG ? ' main' : '') + '">' + (tag ? '<div class="extags">' + tag + '</div>' : '') + '<div class="no">' + star + lbl +
         (s.tid ? ' · <a href="https://tatoeba.org/tr/sentences/show/' + encodeURIComponent(s.tid) + '" target="_blank" rel="noopener">#' + esc(s.tid) + '</a>' : '') + '</div><p class="ja' + tateC() + '" lang="ja">' + sentenceHTML(s.g, x.oc[1], x.oc[2], true) + '</p><p class="tr">' + esc(s.t) + '</p>' + enHTML(s, 'p') + '</div>';
     };
     var h = '<div class="exs">' + (list.length > 1 ? '<div class="exn">' + list.length + ' cümlede geçiyor</div>' : '');
-    h += list.slice(0, 1).map(one).join('') + kanjiLinksHTML(card) + list.slice(1, EX_OPEN).map(one).join('');
+    h += list.slice(0, head).map(one).join('') + kanjiLinksHTML(card) + list.slice(head, EX_OPEN).map(one).join('');
     if (list.length > EX_OPEN) h += '<details class="more"><summary>' + (list.length - EX_OPEN) + ' cümle daha göster</summary>' + list.slice(EX_OPEN).map(one).join('') + '</details>';
     return h + '</div>';
   }
   function renderStudy() {
     var v = view, d0 = v.deck, card = v.queue[v.pos], d = card.deck;
-    var o = (v.so && v.so[v.pos]) || card.occ[0];
+    // cx: bu kartın ön yüz cümlesi (çevirince, geri alınca aynı kalır); gizliyken seçilmez
+    var cxs = v.cx || (v.cx = {}), hide = !v.so && prefs.ctx && prefs.ctxhide && !cxs[v.pos] && wellKnown(card.gk);
+    if (!cxs[v.pos] && !v.flipped && !hide && (prefs.ctx || v.so)) cxs[v.pos] = v.so ? { c: card, o: v.so[v.pos] } : pickCtx(card);
+    var cx = cxs[v.pos];
     var h = '<div class="study' + fontAttrs(v) + '">';
     h += '<div class="studytop"><button class="iconbtn" id="quit" aria-label="Desteye dön">✕</button>' +
       '<span class="title">' + esc(d0.title) + '</span><span class="muted tnum">' + (v.done ? '✓ ' + (v.pos + 1) + ' / ' + v.queue.length : (v.pos + 1) + ' / ' + v.goal) + (v.sn ? ' · cümle ' + v.sn[v.pos] + '/' + v.sk : '') + '</span>' +
@@ -1445,18 +1486,20 @@
     var tf = prefs.tate; // 縦書き: kelime, cümle ve okunuş sağdan sola dikey sütunlarda
     h += '<div class="front">' + (tf ? '<div class="tatebox">' : '') + '<div class="bigword" lang="ja">' + esc(card.w) + '</div>';
     if (!v.flipped) {
-      if (prefs.ctx || v.so) h += '<div class="ctx" lang="ja">' + ctxHTML(card, o, v.taps || {}) + '</div>';
+      if (cx) h += '<div class="ctx" lang="ja">' + ctxHTML(cx.c, cx.o, v.taps || {}) + '</div>';
       if (tf) h += '</div>';
+      if (hide) h += '<button class="btn" id="ctxshow">Cümleyi göster</button>';
       h += '<div class="hint">' + (v.so ? 'Cümledeki bilmediğin kelimeye dokun (✗), sonra kartı çevir' : 'Okunuşu ve anlamı düşün, sonra kartı çevir') + '</div>';
     } else {
-      h += (tf ? '<div class="reading" lang="ja">' + esc(card.r) + '</div></div><div class="answer">' : '<div class="answer"><div class="reading" lang="ja">' + esc(card.r) + '</div>') + '<div class="meaning">' + esc(card.m) + '</div>' +
+      h += (tf ? '<div class="reading" lang="ja">' + esc(card.r) + '</div></div><div class="answer">' : '<div class="answer"><div class="reading" lang="ja">' + esc(card.r) + '</div>') + '<div class="meaning">' + esc(cx ? cx.c.m : card.m) + '</div>' +
+        (cx && cx.c.m !== card.m ? '<div class="meaning alt">bu kartta: ' + esc(card.m) + '</div>' : '') +
         '<div class="counts">' + countsHTML(card.gk) + (d0 === REV ? '<br><span>Deste: ' + esc(WORDS.get(card.gk).decks.map(function (id) { return deckById(id).title; }).join(', ')) + '</span>' : '') + '</div></div>';
     }
     h += '</div>';
     if (v.flipped) {
-      h += exsHTML(card);
+      h += exsHTML(card, cx);
       var st = stats.get(card.gk), ex = EXTRA[card.gk];
-      v.extraShown = !!(ex && st && st.r > 0) && d !== TATO;
+      v.extraShown = !!(ex && st && st.r > 0) && d !== TATO && !(cx && cx.c.deck === TATO);
       if (v.extraShown) {
         h += '<div class="extra"><div class="no"><span>Ek örnek · daha önce kırmızı bastığın için</span>' +
           '<a href="https://tatoeba.org/tr/sentences/show/' + encodeURIComponent(ex.id) + '" target="_blank" rel="noopener">Tatoeba #' + esc(ex.id) + '</a></div>' +
@@ -1478,6 +1521,7 @@
       document.getElementById('card').addEventListener('click', function (e) {
         var tw = e.target.closest('.tw');
         if (tw) { e.stopPropagation(); tapWord(tw); return; }
+        if (e.target.closest('#ctxshow')) { v.cx[v.pos] = pickCtx(card); renderStudy(); return; }
         flip();
       });
       document.getElementById('reveal').addEventListener('click', flip);
@@ -1720,7 +1764,7 @@
     if (e.metaKey || e.ctrlKey || e.altKey) return;
     if (view.name !== 'study') return;
     var k = e.key;
-    if ((k === ' ' || k === 'Enter') && e.target.closest && e.target.closest('.tw')) return; // kelime düğmesi kendi tıklamasını yapar
+    if ((k === ' ' || k === 'Enter') && e.target.closest && e.target.closest('.tw, #ctxshow')) return; // kelime düğmesi kendi tıklamasını yapar
     if (!view.flipped && (k === ' ' || k === 'Enter')) { e.preventDefault(); flip(); }
     else if (view.flipped && (k === '1' || k === 'ArrowLeft')) { e.preventDefault(); answer(true); }
     else if (view.flipped && (k === '2' || k === 'ArrowRight')) { e.preventDefault(); answer(false); }
