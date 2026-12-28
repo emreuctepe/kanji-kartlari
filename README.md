@@ -11,6 +11,10 @@ Kanji kelime kartları. Her basış tarayıcıda saklanır; internetsiz de çal�
 gösterilen kelime 6 kelime sonra yeniden sorulur. Puan: kelime 10, her ek bağlantı +5, her ipucu basamağı −2, tekrarda
 hatırlanan kelime 6 (`oyun/oyun.js` içinde `PUAN`). Test: `node --test tools/oyun-test/*.test.js`
 
+**Kanji Kare oyunu** `kare/` klasöründe: 5×5 tahtada bota karşı 3 dakika. Karedeki kanjiyi içeren bir kelime yazan kareyi alır;
+yalnızca kendi karene (çapraz dahil) değen kareler alınabilir, bir kelime aynı karede ikinci kez kullanılamaz. Kelimeler bütün
+destelerden, "Sınav için" açıksa sınav listesinden gelir. Botun hızı `kare/oyun.js` içinde `SEVIYE`. Test: `node --test tools/kare-test/*.test.js`
+
 **Çeviri testi** (destelerde ve すべての文 içinde): kelimenin Türkçe ya da İngilizce çevirisi beş şıktan seçilir. Şıklar
 `tools/quiz/*.txt` dosyalarında; şimdilik 60–70. desteler dolu. Değişiklikten sonra: `node tools/build_quiz.js`
 
