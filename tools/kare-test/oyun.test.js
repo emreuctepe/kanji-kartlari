@@ -26,3 +26,8 @@ test('sınav kelimeleriyle de tahta kurulur', t => {
   const e = new Set(Object.values(window.EXAM_DATA).flat()), z = sozlukKur(satir.filter(w => e.has(w[0] + '|' + w[1]))), o = new Oyun(z, rnd(3));
   a.equal(o.kareler.length, 25); const n = Math.min(...o.kareler.map((_, i) => o.kalan(i).length)); a.ok(n >= 2); t.diagnostic('en az ' + n + ' kelime');
 });
+test('botsuz: botun karesi yok, tahta dolunca biter', () => {
+  const o = new Oyun(s, rnd(4), romajidenKana, false); a.equal(o.sayi(BOT), 0); a.equal(o.bitti, false); a.equal(o.botOyna('zor'), null);
+  while (!o.bitti) { const i = o.kareler.findIndex((_, i) => o.alabilir(BEN, i)); a.ok(o.yaz(BEN, i, o.kalan(i)[0].t).w); }
+  a.equal(o.sayi(BEN), 25);
+});
