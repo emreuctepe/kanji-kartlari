@@ -773,6 +773,8 @@
       '<span class="meta">Ara · alfabetik ya da en çok yanlış yapılan kelimeye göre sırala · cümleye dokununca furigana ve çeviri</span></button></li>';
     h += '<li><a class="deck" href="oyun/"><span class="t">Kanji Bağlantı</span><span class="n">oyun</span>' +
       '<span class="meta">Ortak kanjiyle kelimeleri birbirine bağla · yalnızca sınav kelimeleri</span></a></li>';
+    h += '<li><a class="deck" href="kare/"><span class="t">Kanji Kare</span><span class="n">oyun</span>' +
+      '<span class="meta">5×5 tahtada bota karşı 3 dakika · kanjiyi içeren kelimeyi yaz, kareyi al</span></a></li>';
     h += '</ul>';
     h += '<p class="to-top-row"><button class="btn jump" id="to-top" aria-label="En üste git" title="En üste git">↑</button></p>';
     h += '</div>';
