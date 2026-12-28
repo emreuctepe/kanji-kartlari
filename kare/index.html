@@ -36,6 +36,7 @@
   #mesaj { flex:none; min-height:26px; padding-top:5px; text-align:center; font-size:14px; color:var(--soluk); }
   .liste { flex:1; min-height:0; overflow:auto; margin:4px 0 0; padding:0; list-style:none; }
   .liste li { display:flex; align-items:baseline; gap:9px; padding:5px 2px; } .liste li::before { content:""; flex:none; width:9px; height:9px; border-radius:3px; background:var(--ben); } .liste li.r::before { background:var(--bot); border-radius:50%; }
+  .liste .bas { padding-top:12px; font-size:14px; color:var(--soluk); } .liste .bas::before { display:none; }
   .liste b { flex:none; font-size:18px; font-weight:500; } .liste span { font-size:14px; color:var(--soluk); min-width:0; overflow-wrap:anywhere; }
   /* klavye açık ya da ekran kısa: kelimeler yana kayan tek satır */
   .kisa #ust { margin-bottom:6px; } .kisa #tahta { width:min(100%, max(150px, calc(var(--gh) - 184px))); gap:5px; } .kisa #alt { padding-top:4px; } .kisa #girdi { height:40px; } .kisa #mesaj { min-height:24px; padding-top:3px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
@@ -46,7 +47,7 @@
   .ana { width:min(310px,100%); min-height:54px; border-radius:27px; background:var(--ben); color:var(--kare); font-weight:600; }
   .yan { min-height:44px; padding:0 16px; color:var(--soluk); display:inline-grid; place-items:center; text-decoration:none; }
   #seviye { display:flex; gap:6px; } #seviye button { min-height:44px; padding:0 14px; border-radius:22px; background:var(--bos); } #seviye [aria-pressed="true"] { background:var(--bot); color:var(--kare); font-weight:600; }
-  #son { flex:none; display:grid; justify-items:center; gap:8px; } #son h2 { margin:2px 0 4px; font-size:26px; font-weight:600; }
+  #son { flex:none; display:grid; justify-items:center; gap:8px; } #zayif { margin:-4px 0 4px; color:var(--soluk); } #son h2 { margin:2px 0 4px; font-size:26px; font-weight:600; }
 </style>
 </head>
 <body>
@@ -56,7 +57,7 @@
   <div id="alt">
     <input id="girdi" lang="ja" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" placeholder="kare seç" aria-label="Kelime">
     <div id="mesaj" role="status"></div>
-    <div id="son" hidden><h2 id="sonuc"></h2><button class="ana" id="yeniden" type="button">Yeniden oyna</button><span><button class="yan" id="kelimeler" type="button">Kelimeleri gör</button><button class="yan" id="menu" type="button">Menü</button></span></div>
+    <div id="son" hidden><h2 id="sonuc"></h2><p id="zayif" hidden></p><button class="ana" id="yeniden" type="button">Yeniden oyna</button><span><button class="yan" id="kelimeler" type="button">Kelimeleri gör</button><button class="yan" id="menu" type="button">Menü</button></span></div>
     <ul class="liste" id="liste" lang="ja"></ul>
   </div>
   <div class="perde" id="giris">

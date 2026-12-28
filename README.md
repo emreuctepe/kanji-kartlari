@@ -13,7 +13,9 @@ hatırlanan kelime 6 (`oyun/oyun.js` içinde `PUAN`). Test: `node --test tools/o
 
 **Kanji Kare oyunu** `kare/` klasöründe: 5×5 tahtada 3 dakika, bota karşı ya da botsuz. Karedeki kanjiyi içeren bir kelime yazan kareyi alır;
 yalnızca kendi karene (çapraz dahil) değen kareler alınabilir, bir kelime aynı karede ikinci kez kullanılamaz. Kelimeler bütün
-destelerden, "Sınav için" açıksa sınav listesinden gelir. Botun hızı `kare/oyun.js` içinde `SEVIYE`. Test: `node --test tools/kare-test/*.test.js`
+destelerden, "Sınav için" açıksa sınav listesinden gelir. Tahtadaki kanjiler ve botun
+kelimeleri kart renklerine göre seçilir; renkler her oyunun başında kayıttan yeniden okunur, oyun kayda yazmaz. Botun hızı
+`kare/oyun.js` içinde `SEVIYE`, tahta oranları `KOTA`. Test: `node --test tools/kare-test/*.test.js`
 
 **Çeviri testi** (destelerde ve すべての文 içinde): kelimenin Türkçe ya da İngilizce çevirisi beş şıktan seçilir. Şıklar
 `tools/quiz/*.txt` dosyalarında; şimdilik 60–70. desteler dolu. Değişiklikten sonra: `node tools/build_quiz.js`

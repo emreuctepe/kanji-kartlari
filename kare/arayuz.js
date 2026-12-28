@@ -1,16 +1,18 @@
 (() => {
-  const { Oyun, sozlukKur, SEVIYE, SURE, BEN, BOT } = KanjiKare, $ = id => document.getElementById(id);
+  const { Oyun, sozlukKur, renkler, SEVIYE, SURE, BEN, BOT } = KanjiKare, $ = id => document.getElementById(id);
   const oku = (a, v) => { try { return JSON.parse(localStorage.getItem(a)) ?? v; } catch { return v; } };
   const yaz = (a, v) => { try { localStorage.setItem(a, JSON.stringify(v)); } catch {} };
 
-  // Bütün desteler; sitedeki "Sınav için" ayarı açıksa yalnızca sınav kelimeleri
+  // Bütün desteler ve bu tarayıcıdaki kişisel desteler; sitedeki "Sınav için" ayarı açıksa yalnızca sınav kelimeleri
   function kelimeHavuzu() {
-    const hepsi = DECK_DATA.flatMap(d => d.words);
+    const var_ = new Set(DECK_DATA.map(d => d.id)), kisisel = oku('kk.userdecks', []).filter(d => d?.id && !var_.has(d.id) && Array.isArray(d.words));
+    const hepsi = [...DECK_DATA, ...kisisel].flatMap(d => d.words);
     if (!oku('kk.prefs', {}).exam) return hepsi;
     const sinav = new Set(Object.values(EXAM_DATA).flat()), gr = Object.values(EXAM_GRAMMAR).flatMap(d => d.words);
     return [...hepsi.filter(w => sinav.has(w[0] + '|' + w[1])), ...gr];
   }
-  const sozluk = sozlukKur(kelimeHavuzu());
+  // Her oyunun başında yeniden okunur: kart çalışınca ya da JSON yükleyince bir sonraki oyun yeni renklere göre kurulur
+  const sozlukOku = () => sozlukKur(kelimeHavuzu(), renkler(oku('kk.sessions', {})));
   let oyun = null, sec = -1, kalan = SURE, botaKalan = 0, durum = 'giris', son = 0; // durum: giris | oyun | durdu | bitti
   let seviye = oku('kare-seviye', 'orta'); if (seviye !== 'yok' && !SEVIYE[seviye]) seviye = 'orta'; // 'yok': botsuz
 
@@ -97,7 +99,7 @@
   let katman = false; const katmanAc = () => { if (!katman) { katman = true; history.pushState({ kare: 1 }, ''); } };
   addEventListener('popstate', () => { katman = false; if (durum === 'oyun') { durdur(); katmanAc(); } else if (durum !== 'giris') menu(); });
   function basla() {
-    oyun = new Oyun(sozluk, Math.random, KanjiOyun.romajidenKana, seviye !== 'yok'); sec = -1; kalan = SURE; botaKalan = oyun.botlu ? oyun.botBekle(seviye) : 0; $('botsayi').style.visibility = oyun.botlu ? '' : 'hidden'; durum = 'oyun'; son = performance.now();
+    oyun = new Oyun(sozlukOku(), Math.random, KanjiOyun.romajidenKana, seviye !== 'yok'); sec = -1; kalan = SURE; botaKalan = oyun.botlu ? oyun.botBekle(seviye) : 0; $('botsayi').style.visibility = oyun.botlu ? '' : 'hidden'; durum = 'oyun'; son = performance.now();
     $('giris').hidden = $('durdu').hidden = $('son').hidden = true; $('girdi').hidden = $('mesaj').hidden = false; $('girdi').value = '';
     listele([]); mesaj('Çerçeveli bir kareye dokun.'); sureYaz(); ciz(); katmanAc();
   }
@@ -106,11 +108,17 @@
   function bitir() {
     durum = 'bitti'; sec = -1; $('girdi').blur(); ciz();
     const a = oyun.sayi(BEN), b = oyun.sayi(BOT); $('sonuc').textContent = !oyun.botlu ? (oyun.bitti ? 'Tahtayı doldurdun' : `${a} / 25 kare`) : a > b ? 'Kazandın' : a < b ? 'Bot kazandı' : 'Berabere';
+    const z = oyun.zayiflar(BEN).length; $('zayif').textContent = z ? `${z} zayıf kelimeni hatırladın` : ''; $('zayif').hidden = !z;
     $('girdi').hidden = $('mesaj').hidden = true; $('son').hidden = false; listele([]);
   }
   function menu() { durum = 'giris'; $('durdu').hidden = true; $('giris').hidden = false; $('girdi').blur(); }
   $('basla').onclick = $('yeniden').onclick = basla; $('devam').onclick = devam; $('bitir').onclick = $('menu').onclick = menu; $('sure').onclick = durdur;
-  $('kelimeler').onclick = () => { sec = -1; ciz(); listele(oyun.kareler.flatMap(q => q.kelimeler).sort((a, b) => (a.kim > b.kim) - (a.kim < b.kim))); };
+  $('kelimeler').onclick = () => { sec = -1; ciz(); // sarı ve kırmızılar ayrı ve önde
+    const ben = oyun.zayiflar(BEN), bot = oyun.zayiflar(BOT).filter(w => !ben.includes(w)), gor = new Set([...ben, ...bot]), kalan = [];
+    for (const x of oyun.kareler.flatMap(q => q.kelimeler)) if (!gor.has(x.w)) { gor.add(x.w); kalan.push(x); }
+    const grup = (ad, l) => l.length ? [Object.assign(document.createElement('li'), { className: 'bas', lang: 'tr', textContent: ad }), ...l.map(satir)] : [];
+    $('liste').replaceChildren(...grup('Hatırladığın sarı ve kırmızılar', ben.map(w => ({ w, kim: BEN }))), ...grup('Botun yazdığı sarı ve kırmızıların', bot.map(w => ({ w, kim: BOT }))), ...grup('Diğer kelimeler', kalan.sort((a, b) => (a.kim > b.kim) - (a.kim < b.kim)))); $('liste').scrollTop = 0;
+  };
   document.addEventListener('visibilitychange', () => { if (document.hidden) durdur(); });
   addEventListener('keydown', e => { if (e.key === 'Escape' && !e.isComposing) { if (durum === 'oyun') durdur(); else if (durum === 'durdu') devam(); } });
 
