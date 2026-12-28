@@ -22,13 +22,13 @@
   const karistir = (l, r) => { l = [...l]; for (let i = l.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [l[i], l[j]] = [l[j], l[i]]; } return l; };
 
   class Oyun {
-    // kana: romaji → hiragana çevirici (isteğe bağlı)
-    constructor(sozluk, r = Math.random, kana = x => x) {
-      Object.assign(this, { s: sozluk, r, kana });
+    // kana: romaji → hiragana çevirici (isteğe bağlı); botlu: false ise tek başına oynanır
+    constructor(sozluk, r = Math.random, kana = x => x, botlu = true) {
+      Object.assign(this, { s: sozluk, r, kana, botlu });
       let enAz = EN_AZ, l; // kelimesi bol kanjiler; küçük havuzda (sınav) sınır iner
       do l = [...sozluk.kanji].filter(([, w]) => w.length >= enAz).map(([k]) => k); while (l.length < 60 && --enAz > 1);
       this.kareler = karistir(l, r).slice(0, EN * EN).map(k => ({ k, sahip: '', kelimeler: [] })); // kelimeler: [{ w, kim }], sonuncusu en yeni
-      this.kareler[EN * (EN - 1)].sahip = BEN; this.kareler[EN - 1].sahip = BOT;
+      this.kareler[EN * (EN - 1)].sahip = BEN; if (botlu) this.kareler[EN - 1].sahip = BOT;
     }
     // çapraz dahil temas eden kareler
     komsular(i) {
@@ -65,8 +65,8 @@
       const h = !bos.length || (dolu.length && this.r() < SEVIYE[sv].saldiri) ? dolu : bos, i = h[Math.floor(this.r() * h.length)], k = this.kalan(i);
       return { i, ...this.yaz(BOT, i, k[Math.floor(this.r() * k.length)].t) };
     }
-    // Karesi kalmayan oynayamaz: oyun erken biter
-    get bitti() { return !this.sayi(BEN) || !this.sayi(BOT); }
+    // Karesi kalmayan oynayamaz, botsuz oyunda tahta dolunca yapacak iş kalmaz: oyun erken biter
+    get bitti() { return this.botlu ? !this.sayi(BEN) || !this.sayi(BOT) : this.sayi(BEN) === EN * EN; }
   }
   const api = { Oyun, sozlukKur, SEVIYE, SURE, EN, BEN, BOT };
   if (typeof module !== 'undefined') module.exports = api; else root.KanjiKare = api;

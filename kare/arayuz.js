@@ -12,7 +12,7 @@
   }
   const sozluk = sozlukKur(kelimeHavuzu());
   let oyun = null, sec = -1, kalan = SURE, botaKalan = 0, durum = 'giris', son = 0; // durum: giris | oyun | durdu | bitti
-  let seviye = oku('kare-seviye', 'orta'); if (!SEVIYE[seviye]) seviye = 'orta';
+  let seviye = oku('kare-seviye', 'orta'); if (seviye !== 'yok' && !SEVIYE[seviye]) seviye = 'orta'; // 'yok': botsuz
 
   // ---- tahta ----
   const kutular = Array.from({ length: 25 }, (_, i) => {
@@ -84,7 +84,7 @@
     const t = performance.now(), dt = Math.min(1, (t - son) / 1000); son = t; // telefon uyursa süre atlamasın
     if (durum !== 'oyun') return;
     kalan = Math.max(0, kalan - dt); sureYaz(); if (!kalan) return bitir();
-    if ((botaKalan -= dt) > 0) return;
+    if (!oyun.botlu || (botaKalan -= dt) > 0) return;
     botaKalan = oyun.botBekle(seviye);
     const r = oyun.botOyna(seviye); if (!r) return;
     parla(r.i); ciz();
@@ -97,7 +97,7 @@
   let katman = false; const katmanAc = () => { if (!katman) { katman = true; history.pushState({ kare: 1 }, ''); } };
   addEventListener('popstate', () => { katman = false; if (durum === 'oyun') { durdur(); katmanAc(); } else if (durum !== 'giris') menu(); });
   function basla() {
-    oyun = new Oyun(sozluk, Math.random, KanjiOyun.romajidenKana); sec = -1; kalan = SURE; botaKalan = oyun.botBekle(seviye); durum = 'oyun'; son = performance.now();
+    oyun = new Oyun(sozluk, Math.random, KanjiOyun.romajidenKana, seviye !== 'yok'); sec = -1; kalan = SURE; botaKalan = oyun.botlu ? oyun.botBekle(seviye) : 0; $('botsayi').style.visibility = oyun.botlu ? '' : 'hidden'; durum = 'oyun'; son = performance.now();
     $('giris').hidden = $('durdu').hidden = $('son').hidden = true; $('girdi').hidden = $('mesaj').hidden = false; $('girdi').value = '';
     listele([]); mesaj('Çerçeveli bir kareye dokun.'); sureYaz(); ciz(); katmanAc();
   }
@@ -105,7 +105,7 @@
   function devam() { durum = 'oyun'; son = performance.now(); $('durdu').hidden = true; if (sec >= 0) $('girdi').focus(); }
   function bitir() {
     durum = 'bitti'; sec = -1; $('girdi').blur(); ciz();
-    const a = oyun.sayi(BEN), b = oyun.sayi(BOT); $('sonuc').textContent = a > b ? 'Kazandın' : a < b ? 'Bot kazandı' : 'Berabere';
+    const a = oyun.sayi(BEN), b = oyun.sayi(BOT); $('sonuc').textContent = !oyun.botlu ? (oyun.bitti ? 'Tahtayı doldurdun' : `${a} / 25 kare`) : a > b ? 'Kazandın' : a < b ? 'Bot kazandı' : 'Berabere';
     $('girdi').hidden = $('mesaj').hidden = true; $('son').hidden = false; listele([]);
   }
   function menu() { durum = 'giris'; $('durdu').hidden = true; $('giris').hidden = false; $('girdi').blur(); }
@@ -114,7 +114,7 @@
   document.addEventListener('visibilitychange', () => { if (document.hidden) durdur(); });
   addEventListener('keydown', e => { if (e.key === 'Escape' && !e.isComposing) { if (durum === 'oyun') durdur(); else if (durum === 'durdu') devam(); } });
 
-  $('seviye').append(...Object.entries(SEVIYE).map(([k, { ad }]) => {
+  $('seviye').append(...Object.entries({ yok: { ad: 'Botsuz' }, ...SEVIYE }).map(([k, { ad }]) => {
     const b = document.createElement('button'); b.type = 'button'; b.textContent = ad; b.setAttribute('aria-pressed', k === seviye);
     b.onclick = () => { seviye = k; yaz('kare-seviye', k); [...$('seviye').children].forEach(x => x.setAttribute('aria-pressed', x === b)); }; return b;
   }));

@@ -45,7 +45,7 @@
   .perde h1, .perde h2 { margin:0; font-size:28px; font-weight:600; } .perde p { margin:0 0 6px; color:var(--soluk); max-width:320px; }
   .ana { width:min(310px,100%); min-height:54px; border-radius:27px; background:var(--ben); color:var(--kare); font-weight:600; }
   .yan { min-height:44px; padding:0 16px; color:var(--soluk); display:inline-grid; place-items:center; text-decoration:none; }
-  #seviye { display:flex; gap:8px; } #seviye button { min-height:44px; padding:0 18px; border-radius:22px; background:var(--bos); } #seviye [aria-pressed="true"] { background:var(--bot); color:var(--kare); font-weight:600; }
+  #seviye { display:flex; gap:6px; } #seviye button { min-height:44px; padding:0 14px; border-radius:22px; background:var(--bos); } #seviye [aria-pressed="true"] { background:var(--bot); color:var(--kare); font-weight:600; }
   #son { flex:none; display:grid; justify-items:center; gap:8px; } #son h2 { margin:2px 0 4px; font-size:26px; font-weight:600; }
 </style>
 </head>
@@ -61,7 +61,7 @@
   </div>
   <div class="perde" id="giris">
     <h1>Kanji Kare</h1>
-    <p>Kendi karene değen bir kare seç, kanjisini içeren bir kelime yaz: kare senin olur. 3 dakika sonunda çok karesi olan kazanır.</p>
+    <p>Kendi karene değen bir kare seç, kanjisini içeren bir kelime yaz: kare senin olur. 3 dakikada en çok kareyi al.</p>
     <div id="seviye" role="group" aria-label="Botun seviyesi"></div>
     <button class="ana" id="basla" type="button">Başla</button>
     <span><a class="yan" href="../">kartlar</a><button class="yan" id="tema" type="button"></button></span>
