@@ -277,7 +277,7 @@ ruby { ruby-position: over; } rt { font-size: max(.55em, 11px); color: var(--rub
 .sheet { position: fixed; inset: 0; z-index: 30; background: rgba(0, 0, 0, .4); display: flex; align-items: flex-end; justify-content: center; padding: 16px; }
 .sheet .panel { background: var(--surface); color: var(--text); border-radius: 14px; width: min(40rem, 100%); max-height: 80vh; display: flex; flex-direction: column; gap: .7rem; padding: 1rem; }
 .sheet textarea { width: 100%; flex: 1; min-height: 12rem; font: .78rem/1.4 ui-monospace, Menlo, Consolas, monospace; background: var(--bg); color: var(--text); border: 1px solid var(--rule); border-radius: 8px; padding: .6rem; }
-.toast { position: fixed; left: 50%; bottom: calc(1.2rem + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); z-index: 40; background: var(--text); color: var(--bg); padding: .55rem 1rem; border-radius: 999px; font-size: .9rem; box-shadow: var(--shadow); max-width: calc(100% - 32px); }
+.toast { position: fixed; left: 50%; bottom: calc(1.2rem + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); z-index: 40; background: var(--text); color: var(--bg); padding: .55rem 1rem; border-radius: 999px; font-size: .9rem; box-shadow: var(--shadow); max-width: calc(100% - 32px); pointer-events: none; }
 .kbd { display: none; }
 @media (hover: hover) and (pointer: fine) { .kbd { display: inline; } }
 @media (max-width: 30rem) {
@@ -366,6 +366,13 @@ ruby { ruby-position: over; } rt { font-size: max(.55em, 11px); color: var(--rub
 .ctx .tw { font: inherit; color: inherit; background: none; border: 0; padding: 0; margin: 0; cursor: pointer;
   text-decoration: underline dotted; text-underline-offset: .25em; -webkit-tap-highlight-color: transparent; }
 .ctx .tw.on { color: var(--bad); text-decoration: underline solid; font-weight: 700; }
+/* adaptif furigana: cümledeki her kelime dokunulabilir; okunuşu gizli olanın altı çizilmez */
+.aw { cursor: pointer; -webkit-tap-highlight-color: transparent; border-radius: 3px; }
+.aw.gz:not(.on) ruby:not(.hep) rt { display: none; }
+.ctx .aw.tw.gz:not(.on) { text-decoration: none; }
+.aw.on:not(.self) { color: var(--bad); font-weight: 700; }
+.ctx:has(.aw) { line-height: 2.3; }
+.tatebox .aw.tw:not(.on) { text-decoration: none; } /* dikeyde çizgi okunuşun üstüne biner */
 /* bağlamda oku: karttaki cümle etiketi bağlantı; okuma sayfasında hedef cümle vurgulu */
 .ctxlink { background: none; border: 0; padding: .15rem 0; margin: 0; font: inherit; color: var(--ruby); cursor: pointer; text-align: left; letter-spacing: inherit; }
 .ctxlink:hover { text-decoration: underline; }

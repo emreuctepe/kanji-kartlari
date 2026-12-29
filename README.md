@@ -6,6 +6,10 @@ Kanji kelime kartları. Her basış tarayıcıda saklanır; internetsiz de çal�
 hesaba girilen cihazlar birleşir; eşitleme basış silmez (`bulut.js`, testi `tools/kare-test/bulut.test.js`). Hesapsız yol: JSON indir / JSON yükle.
 Ayarlar (`kk.prefs`) ve süren oyunlar cihazda kalır.
 
+**Adaptif furigana** (Ayarlar, `prefs.adapt`): yeşil kelimelerin ve ✗ sayısı ✓ sayısını en az `HARD_D` geçenlerin okunuşu cümlelerde gizlenir.
+Kelimeye dokununca okunuşu açılır ve ✗ eklenir (yeşilse `FORGOT_W`, değilse 1); tekrar dokununca geri alınır. Kartlardaki ✓/✗ satırı gizlenir.
+Cümledeki kelimeleri kartlarla `furigana.js` eşleştirir (testi `tools/kare-test/furigana.test.js`).
+
 **Telefona kurmak için** sayfayı aç:
 - iPhone (Safari): Paylaş → Ana Ekrana Ekle
 - Android (Chrome): ⋮ → Uygulamayı yükle

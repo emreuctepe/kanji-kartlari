@@ -340,7 +340,7 @@
   function lsGet(k, def) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : def; } catch (e) { return def; } }
   function lsSet(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; } }
 
-  var prefs = Object.assign({ ctx: true, shuffle: true, lock: false, recent: false, rfont: false, tr: true, en: false, tate: false, fs: 1, sentSort: 'abc', goal: 60, wait: true, waitSec: 3, scrollGate: true, tapRed: true, exam: false, trui: false, more: true, ctxlink: true, ctxrot: true, ctxhide: true }, lsGet('kk.prefs', {}));
+  var prefs = Object.assign({ ctx: true, shuffle: true, lock: false, recent: false, rfont: false, tr: true, en: false, tate: false, fs: 1, sentSort: 'abc', goal: 60, wait: true, waitSec: 3, scrollGate: true, tapRed: true, exam: false, trui: false, more: true, ctxlink: true, ctxrot: true, ctxhide: true, adapt: false }, lsGet('kk.prefs', {}));
   if (!(prefs.goal >= 60)) prefs.goal = 60;
   var WAIT_MIN = 1, WAIT_MAX = 30;
   prefs.waitSec = Math.min(WAIT_MAX, Math.max(WAIT_MIN, Math.round(+prefs.waitSec) || 3));
@@ -702,10 +702,83 @@
     });
     return out.replace(/<\/mark><mark>/g, '');
   }
+  // ---------- adaptif furigana ----------
+  // prefs.adapt: bilinen (yeşil) ve ✗ sayısı ✓ sayısını en az HARD_D geçen kelimelerin cümledeki okunuşu gizlenir; kartlarda olan her kelimeye
+  // dokunulabilir: ✗ eklenir (yeşilse FORGOT_W), okunuşu açılır, tekrar dokununca geri alınır. Kartlarda olmayan kelimenin okunuşu hep görünür.
+  var HARD_D = 8, OCC = null, bulKelime = null;
+  function hideFuri(gk) { var s = stats.get(gk); return !!s && (status(gk) === 'g' || s.r - s.g >= HARD_D); }
+  // cümle (g) -> içindeki kelimelerin yerleri [{ id: gk, a, b }]
+  function wordsIn(g) {
+    if (!OCC) {
+      OCC = new Map(); bulKelime = KKFurigana.kur(Array.from(WORDS, function (x) { return [x[0], x[1].w, x[1].r]; }));
+      CARD.forEach(function (c) { (c.occ || []).forEach(function (o) {
+        var s = c.deck.sents[o[0]], l = s && OCC.get(s.g); if (!s) return;
+        if (!l) OCC.set(s.g, l = []);
+        if (WORDS.has(c.gk) && !l.some(function (x) { return x.id === c.gk && x.a === o[1]; })) l.push({ id: c.gk, a: o[1], b: o[2] });
+      }); });
+    }
+    var l = OCC.get(g) || [];
+    if (!l.hazir) { l = bulKelime(g, l); l.hazir = true; OCC.set(g, l); }
+    return l;
+  }
+  // a–b: kartın kendi kelimesi (<mark>). own: kartın gk'si; front: ön yüz, kendi kelimesinin okunuşu verilmez ve dokununca kart çevrilir.
+  // Arkada kendi kelimesine dokunmak yalnız okunuşu açar: cevabı zaten Öğrendim/Öğrenemedim ile veriliyor.
+  function adaptHTML(g, a, b, own, front) {
+    var ws = wordsIn(g), taps = view.taps || {}, out = '', pos = 0, wi = 0, open = null, mk = false;
+    function close() { if (mk) { out += '</mark>'; mk = false; } if (open) { out += '</span>'; open = null; } }
+    function put(html, from, to) {
+      while (wi < ws.length && ws[wi].b <= from) wi++;
+      var w = wi < ws.length && ws[wi].a < to ? ws[wi] : null, m = from < b && to > a;
+      if (w !== open || (mk && !m)) close();
+      if (w && !open) {
+        var hid = hideFuri(w.id), self = w.id === own, on = !!taps[w.id];
+        out += front && self ? '<span>' : '<span class="aw' + (front ? ' tw' : '') + (hid ? ' gz' : '') + (self ? ' self' : '') + (on ? ' on' : '') + '" role="button" tabindex="0" data-gk="' + esc(w.id) + '" data-h="' + hashOf(plainOf(g)) + '"' + (self ? '' : ' aria-pressed="' + on + '"') + '>';
+        open = w;
+      }
+      if (m && !mk) { out += '<mark>'; mk = true; }
+      out += html;
+    }
+    g.forEach(function (seg) {
+      var t = typeof seg === 'string' ? seg : seg[0], end = pos + t.length;
+      if (typeof seg === 'string') {
+        var cuts = [pos, end, a, b]; ws.forEach(function (w) { cuts.push(w.a, w.b); });
+        cuts = cuts.filter(function (x, i) { return x >= pos && x <= end && cuts.indexOf(x) === i; }).sort(function (x, y) { return x - y; });
+        for (var i = 0; i + 1 < cuts.length; i++) put(esc(t.slice(cuts[i] - pos, cuts[i + 1] - pos)), cuts[i], cuts[i + 1]);
+      } else {
+        // parça kelimeden uzunsa (ör. 研究計画 içinde 研究) okunuş birleşiğindir, gizlenmez
+        var w = ws.find(function (x) { return x.a < end && x.b > pos; }), whole = w && w.a <= pos && w.b >= end, mine = front && (w && w.id === own || pos < b && end > a);
+        put(mine ? esc(t) : '<ruby' + (w && !whole ? ' class="hep"' : '') + '>' + esc(t) + '<rt>' + esc(seg[1]) + '</rt></ruby>', pos, end);
+      }
+      pos = end;
+    });
+    close();
+    return out;
+  }
+  function furiHTML(g, a, b, own) { return prefs.adapt ? adaptHTML(g, a, b, own, false) : sentenceHTML(g, a, b, true); }
+  function tapAny(el) {
+    var gk = el.dataset.gk, taps = view.taps || (view.taps = {});
+    if (el.classList.contains('self') && (view.name === 'study' || view.name === 'quiz')) { el.classList.toggle('on'); return; }
+    if (taps[gk]) { unrecord(taps[gk]); delete taps[gk]; toast('✗ geri alındı'); }
+    else {
+      var dk = view.deck && view.deck.id + '/' + gk, w = record(CARD.get(dk) || CARD.get(WORDS.get(gk).decks[0] + '/' + gk), false, 0, false, 0, { src: 'd', sent: el.dataset.h });
+      taps[gk] = cur.e[cur.e.length - 1]; toast(w + ' kırmızı eklendi');
+    }
+    var on = !!taps[gk];
+    app.querySelectorAll('.aw').forEach(function (x) { if (x.dataset.gk === gk) { x.classList.toggle('on', on); if (x.hasAttribute('aria-pressed')) x.setAttribute('aria-pressed', on); } });
+  }
+  // yakalama aşamasında: kelimeye dokunmak kartı çevirmesin, listede cümleyi kapatmasın
+  function onAw(e) {
+    var el = e.target.closest && e.target.closest('.aw'); if (!el) return;
+    if (e.type === 'keydown' ? e.key !== 'Enter' && e.key !== ' ' : false) return;
+    var sel = window.getSelection && window.getSelection();
+    if (e.type === 'click' && sel && !sel.isCollapsed && el.parentNode.contains(sel.anchorNode)) return;
+    e.preventDefault(); e.stopPropagation(); if (!e.repeat) tapAny(el);
+  }
   // ön yüzdeki cümle, ayar açıksa: cümlede geçen diğer kartların kelimeleri dokunulabilir düğme olur (dokununca ✗,
   // tekrar dokununca geri). Furigana yok; çakışan aralıklarda uzun kelime öncelikli, kartın kendi kelimesi <mark>.
   function ctxHTML(card, o, taps) {
     var d = card.deck, g = d.sents[o[0]].g;
+    if (prefs.adapt) return adaptHTML(g, o[1], o[2], card.gk, true);
     if (!prefs.tapRed && !view.so) return sentenceHTML(g, o[1], o[2], false);
     var txt = g.map(function (seg) { return typeof seg === 'string' ? seg : seg[0]; }).join('');
     var own = new Array(txt.length).fill(null), MARK = {};
@@ -768,6 +841,7 @@
 
   // ---------- views ----------
   var app = document.getElementById('app');
+  app.addEventListener('click', onAw, true); app.addEventListener('keydown', onAw, true);
   var view = { name: 'home' };
   function go(v) { view = v; if (v.name === 'home' && decksCame) reloadSoon(); render(); window.scrollTo(0, 0); }
 
@@ -814,6 +888,7 @@
       '<label class="toggle" title="Bütün kartlarda Japonca kelime, okunuş ve cümleler yukarıdan aşağı, sağdan sola yazılır' + (TRUI ? '' : ' (縦書き)') + '"><input type="checkbox" id="opt-tate"' + (prefs.tate ? ' checked' : '') + '> Dikey yazı' + (TRUI ? '' : ' <span lang="ja">縦書き</span>') + '</label>' +
       '<label class="toggle" title="Cümlelerin İngilizce çevirileri (şimdilik ' + TT('第61–69回').replace('. dersler', '. ders') + ' desteleri)"><input type="checkbox" id="opt-en"' + (prefs.en ? ' checked' : '') + '> İngilizce çeviriler</label>' +
       '<label class="toggle" title="Kart çevrildikten sonra sayfa sonuna kadar kaydırılmadan Öğrendim/Öğrenemedim basılamaz"><input type="checkbox" id="opt-gate"' + (prefs.scrollGate ? ' checked' : '') + '> Sonuna kadar kaydırmadan cevaplama</label>' +
+      '<label class="toggle" title="Bildiğin (yeşil) ve ✗ sayısı ✓ sayısını en az ' + HARD_D + ' geçen kelimelerin okunuşu cümlelerde gizlenir. Okuyamadığın kelimeye dokun: okunuşu açılır, yeşilse ' + FORGOT_W + ', değilse 1 kırmızı eklenir; tekrar dokununca geri alınır. Kartlardaki ✓/✗ sayıları da gizlenir"><input type="checkbox" id="opt-adapt"' + (prefs.adapt ? ' checked' : '') + '> Adaptif furigana</label>' +
       '<label class="toggle" title="Kart çevrilmeden önce ön yüzdeki cümlede bilmediğin kelimeye dokun: o kelimeye bir ✗ eklenir, tekrar dokununca geri alınır"><input type="checkbox" id="opt-tapred"' + (prefs.tapRed ? ' checked' : '') + '> Cümledeki kelimeye dokununca ✗</label>' +
       '<label class="toggle" title="' + (TRUI ? '12–23. ve 63–74. ders' : '第12–23回 ve 第63–74回') + ' destelerinde yalnızca sınav kelimeleri, ' + (TRUI ? '2. sınıf dilbilgisi' : '2年文法') + ' 11–24 destelerinde yalnızca sınav cümleleri sorulur"><input type="checkbox" id="opt-exam"' + (prefs.exam ? ' checked' : '') + '> Sınav için</label>' +
       '<label class="toggle" title="Klasör, deste ve ekran başlıkları Türkçe gösterilir; kartlardaki Japonca kelime ve cümleler değişmez"><input type="checkbox" id="opt-trui"' + (prefs.trui ? ' checked' : '') + '> Türkçe arayüz</label>' +
@@ -879,6 +954,7 @@
     document.getElementById('opt-ctxlink').addEventListener('change', function (e) { prefs.ctxlink = e.target.checked; savePrefs(); });
     document.getElementById('opt-exam').addEventListener('change', function (e) { prefs.exam = e.target.checked; savePrefs(); location.reload(); });
     document.getElementById('opt-trui').addEventListener('change', function (e) { prefs.trui = e.target.checked; savePrefs(); location.reload(); });
+    document.getElementById('opt-adapt').addEventListener('change', function (e) { prefs.adapt = e.target.checked; savePrefs(); });
     document.getElementById('opt-tapred').addEventListener('change', function (e) { prefs.tapRed = e.target.checked; savePrefs(); });
     document.getElementById('opt-gate').addEventListener('change', function (e) { prefs.scrollGate = e.target.checked; savePrefs(); });
     document.getElementById('opt-wait').addEventListener('change', function (e) { prefs.wait = e.target.checked; savePrefs(); });
@@ -1055,7 +1131,7 @@
       '<span class="meta">' + (n ? 'Beğendiğin cümleler · dokun: furigana ve çeviri · not al' : 'Kart çevrilince örnek cümlenin yanındaki ☆ ile cümle ekle') + '</span></button></li>';
   }
   function favInner(e, open) {
-    return '<span class="ja" lang="ja">' + (open ? sentenceHTML(e.g, 0, 0, true) : esc(e.p)) + '</span><span></span>' +
+    return '<span class="ja" lang="ja">' + (open ? furiHTML(e.g, 0, 0) : esc(e.p)) + '</span><span></span>' +
       (open ? '<span class="tr">' + esc(e.t) + '</span>' + enHTML(e, 'span') : '');
   }
   function renderFavs() {
@@ -1432,7 +1508,7 @@
     });
   }
   function sentInner(e, open) {
-    var h = '<span class="ja" lang="ja">' + (open ? sentenceHTML(e.g, 0, 0, true) : esc(e.p)) + '</span>';
+    var h = '<span class="ja" lang="ja">' + (open ? furiHTML(e.g, 0, 0) : esc(e.p)) + '</span>';
     h += e.sc && e.sc[0] ? '<span class="sx tnum" title="Cümledeki kelimelerin en yüksek ✗ sayısı">✗' + e.sc[0] + '</span>' : '<span></span>';
     if (!open) return h;
     h += '<span class="tr">' + esc(e.t) + '</span>' + enHTML(e, 'span');
@@ -1556,7 +1632,7 @@
       var star = '<button class="iconbtn sfav' + (sf ? ' on' : '') + '" data-p="' + esc(sp) + '" aria-pressed="' + !!sf + '" title="' + (sf ? 'Beğendiklerimden çıkar' : 'Cümleyi beğendiklerime ekle') + '">' + (sf ? '★' : '☆') + '</button>';
       var tag = s.g === mainG ? '<div class="extag">' + (view.deck === card.deck ? 'Bu destenin cümlesi' : 'Kartın destesindeki cümle') + '</div>' : '';
       return '<div class="ex">' + tag + '<div class="no">' + star + lbl +
-        (s.tid ? ' · <a href="https://tatoeba.org/tr/sentences/show/' + encodeURIComponent(s.tid) + '" target="_blank" rel="noopener">#' + esc(s.tid) + '</a>' : '') + '</div><p class="ja' + tateC() + '" lang="ja">' + sentenceHTML(s.g, x.oc[1], x.oc[2], true) + '</p><p class="tr">' + esc(s.t) + '</p>' + enHTML(s, 'p') + '</div>';
+        (s.tid ? ' · <a href="https://tatoeba.org/tr/sentences/show/' + encodeURIComponent(s.tid) + '" target="_blank" rel="noopener">#' + esc(s.tid) + '</a>' : '') + '</div><p class="ja' + tateC() + '" lang="ja">' + furiHTML(s.g, x.oc[1], x.oc[2], card.gk) + '</p><p class="tr">' + esc(s.t) + '</p>' + enHTML(s, 'p') + '</div>';
     };
     var h = '<div class="exs">' + (list.length > 1 ? '<div class="exn">' + list.length + ' cümlede geçiyor</div>' : '');
     h += list.slice(0, head).map(one).join('') + kanjiLinksHTML(card) + list.slice(head, EX_OPEN).map(one).join('');
@@ -1587,7 +1663,7 @@
     } else {
       h += (tf ? '<div class="reading" lang="ja">' + esc(card.r) + '</div></div><div class="answer">' : '<div class="answer">') + '<div class="meaning">' + esc(cx ? cx.c.m : card.m) + '</div>' +
         (cx && cx.c.m !== card.m ? '<div class="meaning alt">bu kartta: ' + esc(card.m) + '</div>' : '') +
-        '<div class="counts">' + countsHTML(card.gk) + (d0 === REV ? '<br><span>Deste: ' + esc(WORDS.get(card.gk).decks.map(function (id) { return deckById(id).title; }).join(', ')) + '</span>' : '') + '</div></div>';
+        '<div class="counts">' + (prefs.adapt ? '' : countsHTML(card.gk)) + (d0 === REV ? (prefs.adapt ? '' : '<br>') + '<span>Deste: ' + esc(WORDS.get(card.gk).decks.map(function (id) { return deckById(id).title; }).join(', ')) + '</span>' : '') + '</div></div>';
     }
     h += '</div>';
     if (v.flipped) {
@@ -1597,7 +1673,7 @@
       if (v.extraShown) {
         h += '<div class="extra"><div class="no"><span>Ek örnek · daha önce kırmızı bastığın için</span>' +
           '<a href="https://tatoeba.org/tr/sentences/show/' + encodeURIComponent(ex.id) + '" target="_blank" rel="noopener">Tatoeba #' + esc(ex.id) + '</a></div>' +
-          '<p class="ja' + tateC() + '" lang="ja">' + sentenceHTML(ex.g, ex.h[0], ex.h[1], true) + '</p><p class="tr">' + esc(ex.t) + '</p></div>';
+          '<p class="ja' + tateC() + '" lang="ja">' + furiHTML(ex.g, ex.h[0], ex.h[1], card.gk) + '</p><p class="tr">' + esc(ex.t) + '</p></div>';
       }
     }
     h += '</div>';
@@ -1724,7 +1800,7 @@
     var c = view.card, path = wordPath();
     app.innerHTML = '<div class="wrap wordpage"><div class="wordnav"><button class="back" id="tocard" aria-label="Karta dön" title="Karta dön">←</button>' + pathHTML(path) + '</div>' +
       '<div class="front"><div class="bigword" lang="ja">' + rubyW(c.w, c.r) + '</div><div class="answer"><div class="meaning">' + esc(c.m) + '</div>' +
-      '<div class="counts">' + countsHTML(c.gk) + '</div></div></div>' + exsHTML(c) + '</div>';
+      (prefs.adapt ? '' : '<div class="counts">' + countsHTML(c.gk) + '</div>') + '</div></div>' + exsHTML(c) + '</div>';
     document.getElementById('tocard').addEventListener('click', function () { goBackTo(path[0]); });
     bindPath(path);
     bindExs();
@@ -1749,7 +1825,7 @@
     if (el) el.scrollIntoView({ block: 'center' });
   }
   function readInner(s, open) {
-    return '<span class="ja" lang="ja"><span class="rn tnum">' + s.n + '</span>' + (open ? sentenceHTML(s.g, 0, 0, true) : esc(plainOf(s.g))) + '</span><span></span>' +
+    return '<span class="ja" lang="ja"><span class="rn tnum">' + s.n + '</span>' + (open ? furiHTML(s.g, 0, 0) : esc(plainOf(s.g))) + '</span><span></span>' +
       (open ? '<span class="tr">' + esc(s.t) + '</span>' + enHTML(s, 'span') : '');
   }
   function renderRead() {
@@ -1918,7 +1994,7 @@
       '<button class="iconbtn" id="undo"' + (v.hist.length ? '' : ' disabled') + ' title="Son cevabı geri al">↶ Geri al</button></div>';
     h += '<div class="progress"><i style="width:' + ((v.pos + (done ? 1 : 0)) / v.queue.length * 100) + '%"></i></div>' + fontTag(v);
     h += '<div class="card quiz' + (done ? ' revealed' : '') + '"><div class="front"><div class="bigword" lang="ja">' + (done || sameSpelling(card) ? rubyW(card.w, card.r) : esc(card.w)) + '</div>' +
-      (done ? '<div class="meaning">' + esc(card.m) + '</div><div class="counts">' + countsHTML(card.gk) + '</div>' : '<div class="hint">' + QLANG[v.lang] + ' çevirisi hangisi?</div>') + '</div>';
+      (done ? '<div class="meaning">' + esc(card.m) + '</div>' + (prefs.adapt ? '' : '<div class="counts">' + countsHTML(card.gk) + '</div>') : '<div class="hint">' + QLANG[v.lang] + ' çevirisi hangisi?</div>') + '</div>';
     h += '<div class="opts" role="group" aria-label="' + QLANG[v.lang] + ' çevirisi">' + it.o.map(function (oi, i) {
       var cls = !done ? '' : oi === 0 ? ' ok' : oi === v.pick ? ' no' : ' off';
       return '<button class="opt' + cls + '" data-o="' + oi + '"' + (done ? ' disabled' : '') + '><span class="k tnum">' + (i + 1) + '</span><span' + (v.lang === 'en' ? ' lang="en"' : '') + '>' + esc(opts[oi]) + '</span>' +
@@ -1947,7 +2023,7 @@
   function nextQuiz() {
     var v = view; if (v.name !== 'quiz' || v.pick === null) return;
     if (v.pos + 1 >= v.queue.length) { endQuiz(); return; }
-    v.pos++; v.pick = null; v.shownAt = Date.now();
+    v.pos++; v.pick = null; v.taps = {}; v.shownAt = Date.now();
     renderQuiz(); window.scrollTo(0, 0);
   }
   function undoQuiz() {
@@ -1955,7 +2031,7 @@
     var last = v.hist.pop();
     unrecord(last.ev);
     if (last.ok) v.g--; else v.r--;
-    v.pos = last.pos; v.pick = null; v.shownAt = Date.now();
+    v.pos = last.pos; v.pick = null; v.taps = {}; v.shownAt = Date.now();
     renderQuiz(); window.scrollTo(0, 0); toast('Son cevap geri alındı');
   }
   function endQuiz() {
