@@ -19,7 +19,7 @@
       const parca = [3, 2, 1].map(n => s.slice(i, i + n)).find(p => R[p]);
       if (parca) { o += R[parca]; i += parca.length; }
       else if (s[i] === 'n') { o += 'ん'; i += s[i + 1] === "'" ? 2 : 1; }
-      else if (s[i] === s[i + 1] || s.startsWith('tch', i)) { o += 'っ'; i++; }
+      else if ((s[i] === s[i + 1] && /[a-z]/.test(s[i])) || s.startsWith('tch', i)) { o += 'っ'; i++; }
       else { o += s[i]; i++; }
     }
     return o;

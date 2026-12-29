@@ -1,12 +1,12 @@
 // Çevrimdışı çalışma: uygulama dosyaları ilk açılışta önbelleğe alınır, sonraki açılışlarda önbellekten
 // gelir ve arka planda yenilenir (yeni sürüm bir sonraki açılışta görünür). FILES değişirse CACHE'i artır.
-var CACHE = 'kk-v69';
+var CACHE = 'kk-v70';
 var FONT_CACHE = 'kk-fonts-v1';
 var FILES = [
   './', 'index.html', 'style.css', 'app.js', 'bulut.js', 'furigana.js', 'manifest.webmanifest',
   'data/decks.js', 'data/extra.js', 'data/progress.js', 'data/exam.js', 'data/exam_gramer.js', 'data/quiz.js',
   'kare/', 'kare/index.html', 'kare/sozluk.js', 'kare/kana.js', 'kare/oyun.js', 'kare/oda.js', 'kare/arayuz.js',
-  'kare/banka.js', 'kare/cizim.js', 'kare/kanji-kalip.bin', 'kare/cumleler.js',
+  'kare/banka.js', 'kare/cizim.js', 'kare/klavye.js', 'kare/kanji-kalip.bin', 'kare/cumleler.js',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png', 'icons/favicon-32.png'
 ];
 

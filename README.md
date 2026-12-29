@@ -23,7 +23,9 @@ kez kullanılamaz. Kelimeler bütün destelerden, "Sınav için" açıksa sınav
 seçilir; renkler her oyunun başında kayıttan okunur, oyun kart kaydına yazmaz. Kaçırılan üç kelime (`kare-geri` anahtarı) sonraki oyunun
 tahtasına gelir, yazılırsa +`GERI_GUC`; `GERI_HAK` oyunda yazılmayan bırakılır. Oyun sonunda analiz: kaçırılan, botun ve oyuncunun kelimeleri;
 "Deste oluştur" kaçırılanları ve botunkileri ana sayfadaki "Kanji Kare" klasörüne deste olarak koyar (`kk.karedecks`, JSON indir/yükle ile taşınır).
-"Cümleler": çizilen kanjinin geçtiği cümleler, kırmızı ve sarı kelimeler önce (`banka.js`; `cizim.js` ve `kanji-kalip.bin` doomreader'daki Kanji Bağlantı'nın aynısı).
+"Cümleler": çizilen kanjinin geçtiği cümleler, kırmızı ve sarı kelimeler önce (`banka.js`; `cizim.js` doomreader'daki Kanji Bağlantı'nın aynısı; `kanji-kalip.bin` ona ek olarak bu sözlüğün eksik kanjilerini de içerir).
+Telefonda gömülü klavye (`klavye.js`): kolay, botsuz ve odada çizim, kana, QWERTY ya da telefonun klavyesi; ortada çizim ve kana; zorda yalnız çizim (`arayuz.js`: `TUSLAR`). Boyu duraklatma ekranından seçilir (`TUSBOY`).
+Yalnız kanjisi çizilen kelime kabul edilir (食 → 食べる). Bilgisayarda klavye her seviyede açıktır.
 Sınav kelimeleri seçeneği: yalnız Kanji in Context destelerinin (`data/exam.js`) sınav kelimeleri; ✓ sayısı ✗ sayısından en az `BILINEN` fazla olanlar yazılmaz, bot da yazmaz; cümle bankası da yalnız bu kelimelerin sınav destelerindeki cümlelerini gösterir.
 
 Ayarlar `kare/oyun.js` içinde: `SEVIYE`, `KOTA`, `KOLAY`, `TUR`, `NADIR`, `KOSE`. Süren oyun `kare-oyun` anahtarında saklanır. Test: `node --test tools/kare-test/*.test.js`

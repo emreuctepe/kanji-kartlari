@@ -6,7 +6,7 @@
   // tek sefer iner; olmazsa sonraki açılışta yeniden denenir
   let inis = null;
   const indir = () => inis ??= Promise.all([
-    fetch('kanji-kalip.bin').then(y => { if (!y.ok) throw 0; return y.arrayBuffer(); }).then(b => { kalip = KanjiCizim.ac(b); }),
+    KareKlavye.kalipIndir().then(k => { kalip = k; }),
     new Promise((ok, hata) => { const s = document.createElement('script'); s.src = 'cumleler.js'; s.onload = ok; s.onerror = hata; document.head.append(s); }).then(() => {
       cumleler = KARE_CUMLE.map(([g, tr, sira, kic]) => { const parca = g.split('\u200b').map(x => x.match(/^(.+)\[(.+)\]$/)?.slice(1) || [x]); return { parca, duz: parca.map(p => p[0]).join(''), tr, kic, sozler: sira.map(n => KARE_SOZLUK.kelimeler[n][0]) }; });
       kanjiler = new Set(cumleler.flatMap(c => c.duz.match(KANJI) || []));
