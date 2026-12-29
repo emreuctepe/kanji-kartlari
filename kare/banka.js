@@ -8,7 +8,7 @@
   const indir = () => inis ??= Promise.all([
     KareKlavye.kalipIndir().then(k => { kalip = k; }),
     new Promise((ok, hata) => { const s = document.createElement('script'); s.src = 'cumleler.js'; s.onload = ok; s.onerror = hata; document.head.append(s); }).then(() => {
-      cumleler = KARE_CUMLE.map(([g, tr, sira, kic]) => { const parca = g.split('\u200b').map(x => x.match(/^(.+)\[(.+)\]$/)?.slice(1) || [x]); return { parca, duz: parca.map(p => p[0]).join(''), tr, kic, sozler: sira.map(n => KARE_SOZLUK.kelimeler[n][0]) }; });
+      cumleler = KARE_CUMLE.map(([g, tr, sira, kic]) => { const parca = g.split('\u200b').map(x => x.match(/^(.+)\[(.+)\]$/)?.slice(1) || [x]); return { parca: parca.flatMap(p => p[1] ? KKOkunus.bol(...p) : [p]), duz: parca.map(p => p[0]).join(''), tr, kic, sozler: sira.map(n => KARE_SOZLUK.kelimeler[n][0]) }; });
       kanjiler = new Set(cumleler.flatMap(c => c.duz.match(KANJI) || []));
     })]).catch(e => { inis = null; throw e; });
 

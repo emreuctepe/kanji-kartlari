@@ -48,3 +48,7 @@ Ayarlar `kare/oyun.js` içinde: `SEVIYE`, `KOTA`, `KOLAY`, `TUR`, `NADIR`, `KOSE
 - `picked`: çeviri testinde seçilen yanlış şık; boş metin "Bilmiyorum".
 
 Ek örnek cümleler [Tatoeba](https://tatoeba.org)'dan (CC BY 2.0 FR).
+
+Kanji çizgileri [KanjiVG](https://kanjivg.tagaini.net)'den (© Ulrich Apel, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.tr));
+çizim tanımanın kalıp dosyası `kare/kanji-kalip.bin` de aynı lisansladır (`tools/build_kalip.js` üretir).
+Furiganayı kanji kanji bölen `okunus.js`'i `tools/build_okunus.js` üretir.

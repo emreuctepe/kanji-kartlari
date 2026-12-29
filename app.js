@@ -683,6 +683,10 @@
 
   // ---------- rendering helpers ----------
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  // okunuş kanjilerin üstünde, kanji kanji (okunus.js); bölünemeyen (今日) bütün kalır
+  function rubyHTML(t, ok, sinif) {
+    return KKOkunus.bol(t, ok).map(function (p) { return p[1] ? '<ruby' + (sinif ? ' class="' + sinif + '"' : '') + '>' + esc(p[0]) + '<rt>' + esc(p[1]) + '</rt></ruby>' : esc(p[0]); }).join('');
+  }
   function sentenceHTML(g, a, b, furi) {
     var out = '', pos = 0;
     g.forEach(function (seg) {
@@ -695,7 +699,7 @@
         pos = e;
       } else {
         var base = seg[0], rt = seg[1], e2 = pos + base.length;
-        var inner = furi ? '<ruby>' + esc(base) + '<rt>' + esc(rt) + '</rt></ruby>' : esc(base);
+        var inner = furi ? rubyHTML(base, rt) : esc(base);
         out += (pos < b && e2 > a) ? '<mark>' + inner + '</mark>' : inner;
         pos = e2;
       }
@@ -747,7 +751,7 @@
       } else {
         // parça kelimeden uzunsa (ör. 研究計画 içinde 研究) okunuş birleşiğindir, gizlenmez
         var w = ws.find(function (x) { return x.a < end && x.b > pos; }), whole = w && w.a <= pos && w.b >= end, mine = front && (w && w.id === own || pos < b && end > a);
-        put(mine ? esc(t) : '<ruby' + (w && !whole ? ' class="hep"' : '') + '>' + esc(t) + '<rt>' + esc(seg[1]) + '</rt></ruby>', pos, end);
+        put(mine ? esc(t) : rubyHTML(t, seg[1], w && !whole ? 'hep' : ''), pos, end);
       }
       pos = end;
     });
@@ -1749,7 +1753,7 @@
       .sort(function (a, b) { return KW_ORDER[a.st] - KW_ORDER[b.st] || b.d - a.d || a.at - b.at; });
   }
   // okunuş kelimenin üstünde (furigana); kanasıyla aynı yazılan kelimede tekrar edilmez
-  function rubyW(w, r) { return w === r ? esc(w) : '<ruby>' + esc(w) + '<rt>' + esc(r) + '</rt></ruby>'; }
+  function rubyW(w, r) { return w === r ? esc(w) : rubyHTML(w, r); }
   function kanjiLinksHTML(card) {
     var rows = kanjiOf(card.w).map(function (k) {
       var l = kanjiMates(k, card.gk);

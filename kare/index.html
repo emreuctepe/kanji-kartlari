@@ -51,7 +51,7 @@
   #mesaj { flex:1; min-width:0; display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:2; overflow:hidden; font-size:14px; line-height:20px; color:var(--soluk); }
   #bilgi button { flex:none; height:40px; padding:0 12px; border:1px solid var(--cizgi); border-radius:6px; font-size:15px; }
   #mesaj.kotu { color:var(--kotu); } #mesaj.iyi strong { color:var(--iyi); } #mesaj strong { font-weight:600; color:var(--yazi); }
-  #mesaj.sozlu { display:flex; align-items:center; gap:10px; } #mesaj.sozlu b { flex:none; font-size:19px; line-height:1.2; font-weight:500; color:var(--yazi); } #mesaj.sozlu rt { font-size:10px; } #mesaj.sozlu span { flex:1; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; } #mesaj.sozlu strong { flex:none; max-width:46%; line-height:1.2; }
+  #mesaj.sozlu { display:flex; align-items:center; gap:10px; } #mesaj.sozlu b { flex:none; font-size:19px; line-height:1.2; font-weight:500; color:var(--yazi); } #mesaj.sozlu rt { font-size:11px; top:-1px; } #mesaj.sozlu span { flex:1; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; } #mesaj.sozlu strong { flex:none; max-width:46%; line-height:1.2; }
   #oneri { flex:1; min-width:0; display:flex; gap:6px; overflow-x:auto; scrollbar-width:none; overscroll-behavior:contain; } #oneri:not([hidden]) ~ * { display:none; } #oneri p { align-self:center; color:var(--soluk); }
   #oneri button { min-width:46px; padding:0 8px; font-size:24px; line-height:1; } #oneri .soz { display:block; width:auto; min-height:0; font-size:19px; text-align:center; white-space:nowrap; } #oneri .ilk { border-color:var(--yazi); }
 
@@ -64,13 +64,14 @@
   #tusciz { display:grid; grid-template:minmax(0,1fr) / minmax(0,1fr) 76px; min-height:0; gap:8px; } #tustuval { width:100%; height:100%; min-height:0; border-radius:6px; background:var(--yuz); touch-action:none; } #tusciz > div { display:grid; grid-template-rows:minmax(0,1fr) minmax(0,1fr) minmax(0,1.4fr); gap:6px; min-height:0; }
   #tuskana { display:grid; grid-template:repeat(4,minmax(0,1fr)) / repeat(4,minmax(0,1fr)); gap:6px; } #tuskana .ana { grid-row:span 2; }
   #tusqwerty { display:flex; flex-direction:column; gap:6px; } #tusqwerty > div { flex:1; min-height:0; display:flex; gap:4px; } #tusqwerty .tus { flex:1; font-size:20px; } #tusqwerty .islem { font-size:15px; } #tusqwerty .ana { flex:2; }
+  .kunye { font-size:12px; color:var(--soluk); } .kunye a { color:inherit; }
   #balon { position:fixed; z-index:5; width:132px; height:132px; transform:translate(-50%,-100%); display:grid; grid-template:repeat(3,1fr) / repeat(3,1fr); border:1px solid var(--cizgi); border-radius:8px; background:var(--zemin); pointer-events:none; box-shadow:0 4px 14px rgb(0 0 0 / .25); }
   #balon span { display:grid; place-items:center; border-radius:6px; font-size:22px; } #balon .sec { background:var(--yazi); color:var(--zemin); }
   #balon :nth-child(1) { grid-area:2/2; } #balon :nth-child(2) { grid-area:2/1; } #balon :nth-child(3) { grid-area:1/2; } #balon :nth-child(4) { grid-area:2/3; } #balon :nth-child(5) { grid-area:3/2; }
   #tusboy { display:grid; gap:6px; } #tusboy p { color:var(--soluk); } #tusboy .secim { grid-template-columns:repeat(3,1fr); }
 
   #kelimeler { flex:1; min-height:0; display:flex; flex-direction:column; margin-top:16px; } #kelimeler h2 { flex:none; font-size:15px; font-weight:600; color:var(--soluk); padding-bottom:4px; border-bottom:1px solid var(--cizgi); }
-  #karede { flex:1; min-height:0; overflow:auto; margin:0; padding:0; list-style:none; } .liste li { display:grid; grid-template-columns:minmax(96px,40%) 1fr auto; align-items:center; gap:12px; min-height:60px; padding:8px 0; border-bottom:1px solid var(--cizgi); } .liste b { font-size:26px; font-weight:500; line-height:1.25; white-space:nowrap; } .liste b.uzun { white-space:normal; } .liste b.uzun { font-size:19px; }
+  #karede { flex:1; min-height:0; overflow:auto; margin:0; padding:0; list-style:none; } .liste li { display:grid; grid-template-columns:fit-content(56%) 1fr auto; align-items:center; gap:14px; min-height:66px; padding:8px 0; border-bottom:1px solid var(--cizgi); } .liste b, .soz b { min-width:88px; } .liste b { font-size:26px; font-weight:500; line-height:1.25; white-space:nowrap; } .liste b.uzun { white-space:normal; } .liste b.uzun { font-size:19px; }
   #geriler { flex:none; margin-bottom:20px; } #geriler ul { margin:0; padding:0; list-style:none; } .liste#karede, #geriler .liste { list-style:none; } #geriler em { background:none; color:var(--vurgu); }
   #karede:empty::before { content:"Henüz kelime yok."; display:block; padding:14px 0; color:var(--soluk); }
   .liste em { font-style:normal; font-size:14px; font-weight:600; padding:2px 8px; border-radius:4px; background:var(--ben); color:var(--koyu); white-space:nowrap; } .liste em.r { background:var(--bot); }
@@ -111,7 +112,7 @@
   .bas { flex:none; display:flex; align-items:center; gap:12px; padding:8px 8px 8px 16px; border-bottom:1px solid var(--cizgi); } .bas h2 { flex:1; font-size:20px; white-space:nowrap; } .bas button { min-width:44px; height:44px; border-radius:6px; font-size:15px; padding:0 10px; }
   .govde { flex:1; min-height:0; overflow:auto; overscroll-behavior:contain; padding:0 16px 20px; }
   .govde h3 { margin:22px 0 2px; font-size:17px; } .govde h3 + p { color:var(--soluk); font-size:14px; } .govde > ul { margin:6px 0 0; padding:0; list-style:none; } .govde li { border-bottom:1px solid var(--cizgi); }
-  .soz { display:grid; grid-template-columns:minmax(96px,36%) 1fr auto; align-items:center; gap:12px; width:100%; min-height:58px; padding:8px 0; text-align:left; } .soz b { font-size:22px; font-weight:500; line-height:1.25; } .soz b.uzun { font-size:17px; } rt { font-size:12px; font-weight:400; color:var(--soluk); }
+  .soz { display:grid; grid-template-columns:fit-content(52%) 1fr auto; align-items:center; gap:14px; width:100%; min-height:58px; padding:8px 0; text-align:left; } .soz b { font-size:22px; font-weight:500; line-height:1.25; } .soz b.uzun { font-size:17px; } rt { position:relative; top:-.25em; font-size:13px; font-weight:400; color:var(--soluk); }
   #analizalt { flex:none; display:grid; grid-template-columns:2fr 3fr; gap:10px; padding:10px 16px; border-top:1px solid var(--cizgi); } #analizalt button { padding:0 8px; line-height:1.2; } #analizalt:has(#desteyap[hidden]) .yeniden { grid-column:1/-1; }
   .renk { font-size:13px; } .renk.r { color:var(--kotu); } .renk.y { color:var(--sari); }
   .cumle { padding:18px 0 12px; } .cumle p:first-child { font-size:20px; line-height:2; } .cumle p + p { color:var(--soluk); font-size:15px; } .cumle mark { background:none; color:inherit; font-weight:700; } .cumle .r { color:var(--kotu); } .cumle .y { color:var(--sari); }
@@ -147,6 +148,7 @@
     <div id="seviye" role="group" aria-label="Rakip"></div>
     <button class="dugme" id="odaac" type="button">Arkadaşla oyna</button>
     <span><a class="yan" href="../">kartlar</a><button class="yan" id="tema" type="button"></button></span>
+    <p class="kunye">Kanji çizgileri: <a href="https://kanjivg.tagaini.net" target="_blank" rel="noopener">KanjiVG</a>, Ulrich Apel, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.tr" target="_blank" rel="noopener">CC BY-SA 3.0</a></p>
   </div>
   <div class="perde" id="oda" hidden></div>
   <div class="perde" id="durdu" hidden><h2 id="durdubas">Oyun durdu</h2><button class="dugme ana" id="devam" type="button">Devam et</button><button class="dugme" id="pas" type="button" hidden>Bu turu pas geç</button><div id="tusboy" hidden></div><button class="dugme" id="bitir" type="button">Oyunu bırak</button></div>
@@ -162,6 +164,7 @@
   <div class="govde" id="sozler"></div>
   <div id="analizalt"><button class="dugme yeniden" type="button">Yeniden oyna</button><button class="dugme ana" id="desteyap" type="button"></button></div>
 </dialog>
+<script src="../okunus.js"></script>
 <script src="sozluk.js"></script>
 <script src="kana.js"></script>
 <script src="oyun.js"></script>

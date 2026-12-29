@@ -61,7 +61,7 @@
     satirCiz(); kelimeCiz(); if (gomulu()) KareKlavye.tazele();
   }
   // Yazılan kelimeler, yenisi önce: seçili karede geçenler, seçim yoksa oyundakilerin hepsi (botun gizli karelere yazdıkları görünmez)
-  const yaziKutu = w => { const b = el('b', { lang: 'ja' }, el('ruby', {}, w.t, el('rt', { textContent: w.ok[0] }))); if (Math.max([...w.t].length * 2, [...w.ok[0]].length) > 9) b.className = 'uzun'; return b; };
+  const yaziKutu = w => { const b = el('b', { lang: 'ja' }, ...KKOkunus.bol(w.t, w.ok[0]).map(([y, o]) => o ? el('ruby', {}, y, el('rt', { textContent: o })) : y)); if ([...w.t].length > 5) b.className = 'uzun'; return b; };
   // Geri gelen kelimenin yalnız anlamı ve biçimi görünür: yazısını oyuncu hatırlasın. Kanjisinin karesi açılınca o kanji de yazılır.
   function geriCiz() {
     const l = sec >= 0 || durum === 'bitti' ? [] : [...oyun.geri].filter(([w]) => !oyun.yazdi(BEN, w)); $('geriler').hidden = !l.length;
