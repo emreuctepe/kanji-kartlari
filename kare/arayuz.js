@@ -1,5 +1,5 @@
 (() => {
-  const { Oyun, sozlukKur, sinavSozluk, renkler, bilinenler, BILINEN, SEVIYE, SURE, TUR, ZAYIF, GERI_GUC, BEN, BOT } = KanjiKare, $ = id => document.getElementById(id);
+  const { Oyun, sozlukKur, sinavSozluk, renkler, bilinenler, BILINEN, SEVIYE, SURE, TUR, ZAYIF, GERI_GUC, BEN, BOT, tahtaSec } = KanjiKare, $ = id => document.getElementById(id);
   const dokunmatik = matchMedia('(pointer: coarse)');
   const oku = (a, v) => { try { return JSON.parse(localStorage.getItem(a)) ?? v; } catch { return v; } };
   const yaz = (a, v) => { try { localStorage.setItem(a, JSON.stringify(v)); } catch {} };
@@ -22,6 +22,8 @@
   let seviye = oku('kare-seviye', 'orta'); if (seviye !== 'yok' && !SEVIYE[seviye]) seviye = 'orta'; // 'yok': botsuz
   let mod = oku('kare-mod', 'sure'); if (mod !== 'sira') mod = 'sure'; // sure: 3 dakika, sıra beklenmez | sira: iki taraf sırayla TUR hamle
   let tur = 1, sira = BEN; // yalnız sıralı modda
+  let cevrim = false; // arkadaşla, odada (oda.js); BOT o zaman rakip oyuncudur
+  const rk = (bot, rakip) => cevrim ? rakip : bot;
   const el = (ad, ozellik = {}, ...ic) => { const e = Object.assign(document.createElement(ad), ozellik); e.append(...ic); return e; };
   const renk = t => oyun?.s.yazi.get(t)?.renk || '';
 
@@ -40,7 +42,7 @@
       b.querySelector('i').textContent = gor ? q.k : ''; const k = b.querySelector('small'); k.textContent = w; k.style.setProperty('--n', [...w].length || 1);
       b.querySelector('em').textContent = !gor || !(g[0] + g[1]) ? '' : g[0] === g[1] ? `${g[0]}=${g[1]}` : Math.max(...g);
       const geri = !bitik && gor && oyun.geriBekleyen(i); b.querySelector('u').textContent = geri ? `+${GERI_GUC}` : '';
-      b.setAttribute('aria-label', gor ? `${q.k}, ${q.sahip === BEN ? 'senin' : q.sahip === BOT ? 'botun' : 'boş'}${g[0] + g[1] ? `, sen ${g[0]}, bot ${g[1]}` : ''}${al ? ', alabilirsin' : ''}${geri ? ', geri gelen kelime var' : ''}` : 'kapalı'); b.setAttribute('aria-pressed', i === sec);
+      b.setAttribute('aria-label', gor ? `${q.k}, ${q.sahip === BEN ? 'senin' : q.sahip === BOT ? rk('botun', 'rakibin') : 'boş'}${g[0] + g[1] ? `, sen ${g[0]}, ${rk('bot', 'rakip')} ${g[1]}` : ''}${al ? ', alabilirsin' : ''}${geri ? ', geri gelen kelime var' : ''}` : 'kapalı'); b.setAttribute('aria-pressed', i === sec);
     });
     $('bensayi').textContent = oyun.sayi(BEN); $('botsayi').textContent = oyun.sayi(BOT);
     $('hedef').hidden = sec < 0; if (sec >= 0) $('hedef').textContent = oyun.kareler[sec].k;
@@ -57,16 +59,17 @@
   }
   function kelimeCiz() {
     const l = sec >= 0 ? oyun.kareler[sec].kelimeler : oyun.hamleler.filter(h => h.kim === BEN || durum === 'bitti' || oyun.gorur(BEN, h.i)), yer = $('karede').scrollTop;
-    $('kelimebaslik').textContent = sec >= 0 ? `${oyun.kareler[sec].k} · sen ${oyun.guc(BEN, sec)}, bot ${oyun.guc(BOT, sec)}` : 'Yazılan kelimeler'; $('kelimeler').hidden = !geriCiz() && sec < 0 && !l.length && !genis.matches; $('kelimebaslik').hidden = $('karede').hidden = sec < 0 && !l.length && !genis.matches; // yanda hep durur, yoksa tahta sebepsiz solda kalır
-    $('karede').replaceChildren(...[...l].reverse().map(({ w, kim, guc }) => el('li', {}, yaziKutu(w), el('span', { textContent: w.anlam }), el('em', { className: kim, textContent: `${kim === BEN ? 'sen' : 'bot'} +${guc}` })))); $('karede').scrollTop = yer;
+    $('kelimebaslik').textContent = sec >= 0 ? `${oyun.kareler[sec].k} · sen ${oyun.guc(BEN, sec)}, ${rk('bot', 'rakip')} ${oyun.guc(BOT, sec)}` : 'Yazılan kelimeler'; $('kelimeler').hidden = !geriCiz() && sec < 0 && !l.length && !genis.matches; $('kelimebaslik').hidden = $('karede').hidden = sec < 0 && !l.length && !genis.matches; // yanda hep durur, yoksa tahta sebepsiz solda kalır
+    $('karede').replaceChildren(...[...l].reverse().map(({ w, kim, guc }) => el('li', {}, yaziKutu(w), el('span', { textContent: w.anlam }), el('em', { className: kim, textContent: `${kim === BEN ? 'sen' : rk('bot', 'rakip')} +${guc}` })))); $('karede').scrollTop = yer;
   }
   function parla(i) { const b = kutular[i]; b.classList.remove('yeni'); void b.offsetWidth; b.classList.add('yeni'); }
   // Yazı kutusunun altındaki satır: seçili karenin o anki durumu. Kalıcıdır, bot kareye yazınca da güncellenir.
   function satir() {
+    if (cevrim && KareOda.kopuk) return 'Bağlantı koptu, yeniden deneniyor.';
     if (adaylar.length) return 'Birden çok kareye uyuyor. Birine dokun.';
     if (sec < 0) return '';
     const a = oyun.guc(BEN, sec), b = oyun.guc(BOT, sec), geri = oyun.geriBekleyen(sec);
-    return geri ? `Geri gelen kelime: “${geri.anlam}”. Yazarsan +${GERI_GUC}.` : oyun.kareler[sec].sahip === BEN ? `Senin karen, gücü ${a}. Yazarsan güçlenir.` : a + b ? `Sen ${a}, bot ${b}. Almak için ${b - a + 1} güç yaz.` : 'Boş kare. Her kelime alır.';
+    return geri ? `Geri gelen kelime: “${geri.anlam}”. Yazarsan +${GERI_GUC}.` : oyun.kareler[sec].sahip === BEN ? `Senin karen, gücü ${a}. Yazarsan güçlenir.` : a + b ? `Sen ${a}, ${rk('bot', 'rakip')} ${b}. Almak için ${b - a + 1} güç yaz.` : 'Boş kare. Her kelime alır.';
   }
   // Oyuncunun yaptığının sonucu tahtanın üstünde belirir, kendiliğinden gider; dokunmayı engellemez ve ilgili kareyi (i) örtmez.
   // Botun hamlesi üst satırda (haber).
@@ -92,7 +95,7 @@
 
   // ---- kelime yazma ----
   function oyna(i, g) {
-    if (mod === 'sira' && sira !== BEN) return mesaj('Sıra botta.');
+    if (mod === 'sira' && sira !== BEN) return mesaj(rk('Sıra botta.', 'Sıra rakipte.'));
     const r = oyun.yaz(BEN, i, g), k = oyun.kareler[i].k;
     if (r.neden) {
       mesaj({ uzak: 'Bu kare artık sana değmiyor.', yok: 'Bu kelime destelerde yok.', kanji: `${r.w?.t} içinde ${k} yok.`, kullanildi: `${r.w?.t} bu karede kullanıldı.`, bilinen: `${r.w?.t} iyi bildiğin bir kelime, sınavda yazılmaz.`, sinavdisi: `${r.w?.t} sınav kelimesi değil.` }[r.neden], 'kotu', i);
@@ -101,6 +104,7 @@
     const a = oyun.guc(BEN, i), b = oyun.guc(BOT, i), al = r.yeni === BEN;
     kutuBosalt(); sec = al ? -1 : i; adaylar = []; parla(i); ciz(); // kare alınamadıysa seçili kalır: savaş sürüyor
     mesaj(`+${r.guc}${r.guc > r.w.guc ? ' (geri gelen)' : r.w.nadir ? ' (nadir)' : ''}, ${al ? r.eski === BEN ? `kare ${a} oldu.` : 'kare senin.' : a === b ? `${a}–${b} eşit, kare boşta.` : `${b - a + 1} güç daha gerek.`}`, al ? 'iyi' : '', i, r.w);
+    if (cevrim) return odaHamle(i, r.w.t);
     siraBitti(BEN);
   }
   function gonder() {
@@ -138,8 +142,8 @@
 
   // ---- süre, sıra ve bot ----
   const sureYaz = () => {
-    const s = Math.ceil(kalan), m = mod === 'sira' ? `Tur ${Math.min(tur, TUR)}/${TUR}` : `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
-    document.querySelectorAll('.saat').forEach(x => { x.textContent = m; }); $('sure').classList.toggle('az', mod === 'sure' && s <= 15);
+    const s = Math.ceil(kalan), m = mod === 'sira' ? `Tur ${Math.min(tur, TUR)}/${TUR}${cevrim && s <= 20 ? ` · ${s}` : ''}` : `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+    document.querySelectorAll('.saat').forEach(x => { x.textContent = m; }); $('sure').classList.toggle('az', mod === 'sure' ? s <= 15 : cevrim && sira === BEN && s <= 20);
   };
   // Hamleden (ya da pastan) sonra: oyun bitti mi, sıra kimde
   function siraBitti(kim) {
@@ -148,7 +152,7 @@
     sakla();
   }
   $('pas').onclick = () => { if (durum !== 'durdu' || sira !== BEN) return; devam(); // yanlışlıkla basılmasın diye duraklatma ekranında
-    sec = -1; adaylar = []; ciz(); mesaj('Pas geçtin.'); siraBitti(BEN); };
+    sec = -1; adaylar = []; ciz(); mesaj('Pas geçtin.'); if (cevrim) odaHamle(-1, ''); else siraBitti(BEN); };
   function botOyna() {
     const r = oyun.botOyna(seviye);
     if (r) {
@@ -161,6 +165,7 @@
   }
   setInterval(() => {
     const t = performance.now(), dt = Math.min(1, (t - son) / 1000); son = t; // telefon uyursa süre atlamasın
+    if (cevrim) return odaTik();
     if (durum !== 'oyun') return;
     if (mod === 'sira') { if (sira === BOT && (botaKalan -= dt) <= 0) botOyna(); return; }
     kalan = Math.max(0, kalan - dt); sureYaz(); if (!kalan) return bitir();
@@ -172,11 +177,11 @@
   let katman = false; const katmanAc = () => { if (!katman) { katman = true; history.pushState({ kare: 1 }, ''); } };
   addEventListener('popstate', () => { katman = false; const p = document.querySelector('dialog[open]'); if (p) { p.close(); katmanAc(); } else if (durum === 'oyun') { durdur(); katmanAc(); } else if (durum !== 'giris') menu(); });
   // Süren oyun saklanır: telefon sekmeyi kapatsa da sayfa açılınca kaldığı yerden devam eder.
-  const sakla = () => yaz('kare-oyun', { ...oyun.kaydet(), seviye, kalan, bota: botaKalan, mod, tur, sira, ...(sinav && { sinav: [...bilinen] }) });
-  const sil = () => { try { localStorage.removeItem('kare-oyun'); } catch {} };
+  const sakla = () => cevrim || yaz('kare-oyun', { ...oyun.kaydet(), seviye, kalan, bota: botaKalan, mod, tur, sira, ...(sinav && { sinav: [...bilinen] }) });
+  const sil = () => { if (!cevrim) try { localStorage.removeItem('kare-oyun'); } catch {} };
   const pencereKapat = () => document.querySelectorAll('dialog[open]').forEach(d => d.close());
   function ekranAc() {
-    pencereKapat(); $('giris').hidden = $('durdu').hidden = $('sonra').hidden = true; $('yazi').hidden = $('bilgi').hidden = $('sure').hidden = false; $('girdi').value = '';
+    pencereKapat(); $('giris').hidden = $('oda').hidden = $('durdu').hidden = $('sonra').hidden = true; document.body.classList.toggle('cevrim', cevrim); $('sure').setAttribute('aria-label', cevrim ? 'Oyun menüsü' : 'Durdur'); $('yazi').hidden = $('bilgi').hidden = $('sure').hidden = false; $('girdi').value = '';
     sec = -1; adaylar = []; $('bottaraf').style.visibility = oyun.botlu ? '' : 'hidden'; haber(''); cikanKapat(); $('yazi').classList.remove('kotu'); sureYaz(); ciz(); tahtaOlc();
   }
   const geriAnahtar = () => sinav ? 'kare-geri-sinav' : 'kare-geri';
@@ -189,13 +194,13 @@
     ekranAc(); if (oyun.geri.size) mesaj(`${oyun.geri.size} kelime geri geldi. Kareleri açılınca +${GERI_GUC} yazar.`); $('girdi').focus({ preventScroll: true }); katmanAc(); sakla();
   }
   function durdur() { if (durum !== 'oyun') return; durum = 'durdu'; sakla(); pencereKapat(); $('girdi').blur(); durduAc(); $('devam').focus(); }
-  const durduAc = () => { $('pas').hidden = mod !== 'sira' || sira !== BEN; $('durdu').hidden = false; };
+  const durduAc = () => { $('durdubas').textContent = cevrim ? 'Oyun sürüyor' : 'Oyun durdu'; $('devam').textContent = cevrim ? 'Oyuna dön' : 'Devam et'; $('bitir').textContent = cevrim ? 'Oyundan ayrıl' : 'Oyunu bırak'; $('pas').hidden = mod !== 'sira' || sira !== BEN; $('durdu').hidden = false; };
   function devam() { durum = 'oyun'; son = performance.now(); $('durdu').hidden = true; $('girdi').focus({ preventScroll: true }); katmanAc(); }
-  function menu() { durum = 'giris'; pencereKapat(); $('durdu').hidden = true; $('giris').hidden = false; $('girdi').blur(); girisCiz(); }
+  function menu() { if (cevrim) { KareOda.ayril(); cevrim = false; oyun = null; } durum = 'giris'; pencereKapat(); $('durdu').hidden = $('oda').hidden = true; $('giris').hidden = false; $('girdi').blur(); girisCiz(); }
   function bitir(birakti) {
-    durum = 'bitti'; cikanKapat(); sec = -1; adaylar = []; sil(); $('girdi').blur(); pencereKapat(); $('durdu').hidden = $('yazi').hidden = $('bilgi').hidden = $('sure').hidden = true; $('sonra').hidden = false; haber('Bot');
+    durum = 'bitti'; cikanKapat(); sec = -1; adaylar = []; sil(); $('girdi').blur(); pencereKapat(); $('durdu').hidden = $('yazi').hidden = $('bilgi').hidden = $('sure').hidden = true; $('sonra').hidden = false; haber(rk('Bot', 'Rakip')); $('odadancik').hidden = !cevrim; yenidenYaz();
     const a = oyun.sayi(BEN), b = oyun.sayi(BOT); ciz(); tahtaOlc();
-    $('sonuc').textContent = !oyun.botlu ? (oyun.bitti ? 'Tahtayı doldurdun' : `${a} / 25 kare`) : `${birakti ? 'Oyunu bıraktın' : a > b ? 'Kazandın' : a < b ? 'Bot kazandı' : 'Berabere'} · ${a}–${b}`;
+    $('sonuc').textContent = !oyun.botlu ? (oyun.bitti ? 'Tahtayı doldurdun' : `${a} / 25 kare`) : `${birakti === 'rakip' ? 'Rakip ayrıldı' : birakti ? 'Oyunu bıraktın' : a > b ? 'Kazandın' : a < b ? rk('Bot kazandı', 'Rakip kazandı') : 'Berabere'} · ${a}–${b}`;
     analizYaz(); $('analiz').showModal(); $('sozler').scrollTop = 0;
   }
 
@@ -205,10 +210,10 @@
     const zayif = w => ({ r: 0, y: 1 })[w.renk] ?? 2, yazan = kim => [...new Set(oyun.hamleler.filter(h => h.kim === kim).map(h => h.w))].sort((a, b) => zayif(a) - zayif(b));
     const grup = (ad, not, l) => l.length ? [el('h3', { textContent: ad }), el('p', { textContent: not }), el('ul', {}, ...l.map(soz))] : [];
     // Üç kaçan kelime sonraki oyunun tahtasına gider; hiç hamle yapılmadan bırakılan oyun sırayı bozmaz
-    const oynandi = oyun.hamleler.some(h => h.kim === BEN), onceki = geriOku(); if (oynandi) yaz(geriAnahtar(), oyun.sonrakiGeri(onceki));
-    const gelecek = geriOku().map(x => oyun.s.yazi.get(x[0])).filter(Boolean), yazilan = [...oyun.geri.keys()].filter(w => oyun.yazdi(BEN, w)).length;
+    const oynandi = oyun.hamleler.some(h => h.kim === BEN), onceki = cevrim ? [] : geriOku(); if (oynandi && !cevrim) yaz(geriAnahtar(), oyun.sonrakiGeri(onceki));
+    const gelecek = (cevrim ? [] : geriOku()).map(x => oyun.s.yazi.get(x[0])).filter(Boolean), yazilan = [...oyun.geri.keys()].filter(w => oyun.yazdi(BEN, w)).length;
     const kacan = oyun.kacanlar().filter(w => !gelecek.includes(w)), bot = yazan(BOT), ben = yazan(BEN);
-    $('sozler').replaceChildren(...grup('Sonraki oyunda geri gelecek', `Kanjileri tahtada olacak, yazarsan +${GERI_GUC} güç.${oyun.geri.size ? ` Bu oyunda gelen ${oyun.geri.size} kelimenin ${yazilan} tanesini yazdın.` : ''}`, gelecek), ...grup('Gözden kaçırdıkların', 'Önündeki kanjilerle bunları da yazabilirdin.', kacan), ...grup('Botun yazdıkları', `${bot.length} kelime`, bot), ...grup('Senin yazdıkların', `${ben.length} kelime`, ben)); desteKur([...gelecek, ...kacan, ...bot]);
+    $('sozler').replaceChildren(...grup('Sonraki oyunda geri gelecek', `Kanjileri tahtada olacak, yazarsan +${GERI_GUC} güç.${oyun.geri.size ? ` Bu oyunda gelen ${oyun.geri.size} kelimenin ${yazilan} tanesini yazdın.` : ''}`, gelecek), ...grup('Gözden kaçırdıkların', 'Önündeki kanjilerle bunları da yazabilirdin.', kacan), ...grup(rk('Botun yazdıkları', 'Rakibin yazdıkları'), `${bot.length} kelime`, bot), ...grup('Senin yazdıkların', `${ben.length} kelime`, ben)); desteKur([...gelecek, ...kacan, ...bot]);
   }
   // Deste: kaçırılanlar ve botun yazdıkları. Yalnız kelime listesi saklanır (kk.karedecks); kartları ve cümleleri Kartlar kendi destelerinden bulur.
   function desteKur(sozler) {
@@ -235,10 +240,106 @@
   const genis = matchMedia('(min-width:960px) and (min-height:500px) and (pointer:fine)'); genis.onchange = () => { $('banka').close(); if (oyun) ciz(); };
   document.querySelectorAll('.kapat').forEach(b => { b.onclick = () => b.closest('dialog').close(); });
   document.querySelectorAll('dialog').forEach(d => d.addEventListener('click', e => { if (e.target === d && d.matches(':modal')) d.close(); })); // dışına dokununca kapanır
-  document.querySelectorAll('.yeniden').forEach(b => { b.onclick = basla; });
-  $('devam').onclick = devam; $('bitir').onclick = () => bitir(true); $('sure').onclick = durdur;
-  document.addEventListener('visibilitychange', () => { if (document.hidden) durdur(); });
+  document.querySelectorAll('.yeniden').forEach(b => { b.onclick = yeniden; });
+  $('devam').onclick = devam; $('bitir').onclick = () => { if (cevrim) KareOda.ayril(); bitir(true); }; $('odadancik').onclick = menu; $('sure').onclick = durdur;
+  document.addEventListener('visibilitychange', () => { if (document.hidden && !cevrim) durdur(); });
   addEventListener('keydown', e => { if (e.key === 'Escape' && !e.isComposing && $('banka').matches('[open]:not(:modal)')) return $('banka').close(); if (e.key === 'Escape' && !e.isComposing && !document.querySelector('dialog[open]')) { if (durum === 'oyun') durdur(); else if (durum === 'durdu') devam(); } });
+
+  // ---- arkadaşla ----
+  // Kareler sunucuda kuranın tahtasına göre numaralıdır; katılan tahtayı ters görür, yani herkes kendi köşesinden (sol alt) başlar.
+  // Kişisel desteler, sınav modu ve geri gelen kelimeler odada yok: iki tarafın sözlüğü ve güçleri aynı kalmalı.
+  let kolayTahta = oku('kare-oda-kolay', true) !== false, odaTur = 0, uygulanan = [], sureSoruldu = '';
+  const odaSozluk = () => KARE_SOZLUK.kelimeler.filter(w => w[3] !== 2);
+  const odaSurum = () => { let h = 7; for (const w of odaSozluk()) for (const c of `${w[0]}|${w[1]}`) h = (h * 31 + c.codePointAt(0)) | 0; return `1-${(h >>> 0).toString(36)}`; }; // baştaki sayı: oyun.js'te kural değişirse artır
+  const odaTahta = kolay => tahtaSec(sozlukKur(odaSozluk()).kanji, Math.random, kolay);
+  const cevir = i => i < 0 || !KareOda.hal.kim ? i : 24 - i;
+  const kodYaz = k => k.replace(/\D/g, '').slice(0, 6).replace(/\d\d(?=\d)/g, '$&-');
+  const modAdi = m => m === 'sira' ? `Sıralı · ${TUR} tur` : 'Süreli · 3 dk';
+  const secim = (ad, l, secili, sec_) => { const k = el('div', { className: 'secim' }, ...l.map(([d, yazi]) => { const b = el('button', { type: 'button', textContent: yazi, onclick: () => { sec_(d); for (const x of k.children) x.setAttribute('aria-pressed', x === b); } }); b.setAttribute('aria-pressed', d === secili); return b; })); k.setAttribute('role', 'group'); k.setAttribute('aria-label', ad); return k; };
+  const dugme = (yazi, sinif, onclick) => el('button', { type: 'button', className: sinif, textContent: yazi, onclick });
+  let odaEkran = '';
+  function odaGoster(ad, ...ic) { durum = 'oda'; odaEkran = ad; pencereKapat(); $('giris').hidden = $('durdu').hidden = true; $('oda').hidden = false; $('oda').replaceChildren(...ic); katmanAc(); }
+  const odaHata = m => { const d = $('odadurum'); if (d) d.textContent = m; };
+  async function odaDene(b, is) { b.disabled = true; odaHata(''); try { await is(); } catch (e) { odaHata(e.message); } b.disabled = false; }
+  function odaGiris(kod = '', not = '') {
+    const g = el('input', { id: 'odakod', value: kodYaz(kod), placeholder: '00-00-00', inputMode: 'numeric', autocomplete: 'off' }), k = el('button', { className: 'dugme ana', textContent: 'Katıl' }), f = el('form', {}, el('label', { htmlFor: 'odakod', textContent: 'Oda kodu' }), g, k);
+    g.oninput = () => { if (g.selectionStart === g.value.length) g.value = kodYaz(g.value); };
+    g.onbeforeinput = e => { if (e.inputType === 'deleteContentBackward' && g.value.endsWith('-') && g.selectionStart === g.value.length) g.value = g.value.slice(0, -1); };
+    const katil = () => odaDene(k, async () => { const r = g.value.replace(/\D/g, ''); if (r.length !== 6) { g.focus(); throw new Error('Oda kodu 6 rakam.'); } await KareOda.katil(r, odaSurum()); });
+    f.onsubmit = e => { e.preventDefault(); katil(); };
+    odaGoster('giris', el('h2', { textContent: 'Arkadaşla oyna' }), f, el('p', { id: 'odadurum', role: 'status', textContent: not }),
+      el('div', { className: 'bol' }, el('p', { textContent: 'ya da yeni oda' }), secim('Oyun modu', [['sure', modAdi('sure')], ['sira', modAdi('sira')]], mod, m => { mod = m; yaz('kare-mod', m); }), secim('Tahta', [[true, 'Kolay kanjiler'], [false, 'Karışık']], kolayTahta, k => { kolayTahta = k; yaz('kare-oda-kolay', k); }),
+        dugme('Oda kur', 'dugme', e => odaDene(e.currentTarget, () => KareOda.kur({ mod, kolay: kolayTahta, surum: odaSurum(), kareler: odaTahta(kolayTahta) })))),
+      dugme('vazgeç', 'yan', menu));
+    if (kod.length === 6) katil();
+  }
+  async function davet(e) {
+    const b = e.currentTarget, kod = KareOda.hal.kod, url = `${location.origin}${location.pathname}?oda=${kod}`;
+    if (navigator.share && dokunmatik.matches) return navigator.share({ title: 'Kanji Kare', text: `Kanji Kare odama katıl: ${kodYaz(kod)}`, url }).catch(() => {});
+    try { await navigator.clipboard.writeText(url); b.textContent = 'Bağlantı kopyalandı'; } catch { b.textContent = url; }
+  }
+  function odaBekle() {
+    const h = KareOda.hal, ad = `bekle${h.katildi}`; if (odaEkran === ad && durum === 'oda') return;
+    odaGoster(ad, ...(h.kim ? [el('h2', { textContent: 'Odaya girdin' }), el('p', { className: 'not', textContent: 'Arkadaşın oyuna dönünce başlayacak.' })]
+      : [el('p', { textContent: 'Oda kodu' }), el('div', { className: 'buyuk', textContent: kodYaz(h.kod) }), dugme('Davet bağlantısı gönder', 'dugme ana', davet), el('p', { className: 'not', textContent: 'Arkadaşın katılınca oyun başlar.' })]),
+      el('p', { className: 'not', textContent: `${modAdi(h.mod)} · ${h.kolay ? 'kolay kanjiler' : 'karışık kanjiler'}` }), dugme('odadan ayrıl', 'yan', menu));
+  }
+  function odaSayim() {
+    const h = KareOda.hal, ad = `sayim${h.tur}`, n = Math.max(1, Math.ceil((h.basla - KareOda.simdi()) / 1000));
+    if (odaEkran !== ad) odaGoster(ad, el('p', { textContent: 'Oyun başlıyor' }), el('div', { className: 'buyuk' }), el('p', { className: 'not', textContent: h.mod === 'sira' ? ((h.tur - 1) % 2 === h.kim ? 'İlk hamle senin.' : 'İlk hamle rakibin.') : 'Kareler ikinize de açık, sıra beklenmez.' }));
+    $('oda').querySelector('.buyuk').textContent = n;
+  }
+  // Tahtayı günlükten kurar; geri: süren oyun yeniden kuruluyorsa seçim ve yazılan kelime kalsın
+  function odaKur() {
+    const h = KareOda.hal, k = h.kim ? [...h.kareler].reverse() : h.kareler;
+    const y = Oyun.ac({ k, botlu: true, h: [] }, sozlukKur(odaSozluk(), renkler(oku('kk.sessions', {}))), Math.random, KareKana.romajidenKana); uygulanan = []; return y;
+  }
+  const odaSiralar = () => { const h = KareOda.hal, n = KareOda.hamleler().length; tur = Math.floor(n / 2) + 1; sira = (h.tur - 1 + n) % 2 === h.kim ? BEN : BOT; };
+  function odaHamle(i, t) { KareOda.hamle(cevir(i), t); uygulanan = KareOda.hamleler().map(String); odaSiralar(); if (mod === 'sira') haber('düşünüyor…'); ciz(); odaBittiMi(); }
+  function odaBittiMi() { const h = KareOda.hal; if (h && !KareOda.bekleyen && (durum === 'oyun' || durum === 'durdu') && (oyun.bitti || h.doldu)) { bitir(); return true; } }
+  // Günlüğe yeni hamle geldi: sona ekleniyorsa oynat, araya rakibin hamlesi girdiyse baştan kur
+  function odaIsle() {
+    const h = KareOda.hal, l = KareOda.hamleler(), s = l.map(String), ek = uygulanan.every((x, i) => x === s[i]), eskiSayi = ek ? uygulanan.length : 0, rakipten = oyun.hamleler.filter(x => x.kim === BOT).length, benden = oyun.hamleler.filter(x => x.kim === BEN).length;
+    if (ek && s.length === uygulanan.length) return;
+    if (!ek) oyun = odaKur();
+    let son = null, pas = 0, n = 0;
+    for (const [kim, i, t] of l.slice(eskiSayi)) {
+      if (oyun.bitti) break; const k = kim === h.kim ? BEN : BOT; if (i < 0) { pas = k; continue; }
+      const r = oyun.uygula(k, cevir(i), t); pas = 0; if (r && k === BOT) { n++; if (ek || n > rakipten) { son = r; parla(r.i); } }
+    }
+    uygulanan = s; odaSiralar(); if (durum === 'bitti') return ciz();
+    if (sec >= 0 && !oyun.yazilir(BEN, sec)) { mesaj('Seçtiğin kare artık sana değmiyor.'); sec = -1; }
+    adaylar = adaylar.filter(i => oyun.alabilir(BEN, i)); ciz();
+    if (!ek && durum === 'oyun' && oyun.hamleler.filter(x => x.kim === BEN).length < benden) mesaj('Rakip önce davrandı, son kelimen sayılmadı.', 'kotu', -1);
+    if (son) { haber(oyun.gorur(BEN, son.i) || son.eski === BEN ? `${son.w.t} +${son.guc}` : 'gizli'); if (son.eski === BEN && son.yeni !== BEN) navigator.vibrate?.(30); } else if (pas === BOT) haber('pas'); else if (pas === BEN && mod === 'sira') { mesaj('Süren doldu, sıra geçti.'); haber('düşünüyor…'); }
+  }
+  function odaDegisti() {
+    const h = KareOda.hal; if (!h) return; cevrim = true;
+    if (odaTur !== `${h.kod}/${h.tur}` && h.basla) { odaTur = `${h.kod}/${h.tur}`; mod = h.mod; oyun = odaKur(); durum = 'oda'; odaEkran = ''; }
+    if (!h.basla) return h.ayrilan !== null && h.ayrilan !== h.kim ? odaBitti('Arkadaşın odadan ayrıldı.') : odaBekle();
+    if (durum === 'bitti') return yenidenYaz();
+    odaTik(); if (durum !== 'oyun' && durum !== 'durdu') return;
+    odaIsle(); if (h.uzak) haber('uzakta'); else if ($('haber').textContent === 'uzakta') haber(''); $('mesaj').textContent = satir();
+    if (odaBittiMi()) return; if (h.ayrilan !== null) bitir('rakip');
+  }
+  function odaTik() {
+    const h = KareOda.hal; if (!h?.basla || !oyun) return; const an = KareOda.simdi();
+    if (durum === 'oda') { if (an < h.basla) return odaSayim(); durum = 'oyun'; odaSiralar(); kalan = SURE; ekranAc(); odaIsle(); if (mod === 'sira' && sira === BOT) haber('düşünüyor…'); $('girdi').focus({ preventScroll: true }); }
+    if (durum !== 'oyun' && durum !== 'durdu') return;
+    if (mod === 'sure') kalan = Math.max(0, (h.basla + SURE * 1000 - an) / 1000);
+    else { kalan = Math.max(0, (Math.max(h.son, h.basla) + KareOda.SIRA_SURESI - an) / 1000); const s = `${odaTur}/${uygulanan.length}`; if (!kalan && !KareOda.bekleyen && an > h.son + KareOda.SIRA_SURESI + 500 && sureSoruldu !== s) { sureSoruldu = s; KareOda.sureDoldu(); setTimeout(() => { sureSoruldu = ''; }, 3000); } }
+    sureYaz(); $('pas').hidden = mod !== 'sira' || sira !== BEN;
+    if (mod === 'sure' && !kalan && durum === 'oyun') { durum = 'durdu'; $('girdi').blur(); mesaj('Süre doldu.', '', -1); } // son hamleler toplanırken yazılmaz; sonucu sunucu açar
+  }
+  // Oda artık yok (kapandı ya da davet boş çıktı)
+  function odaBitti(m) { if (cevrim && durum === 'bitti') return yenidenYaz(); KareOda.ayril(); cevrim = false; durum = 'giris'; $('sonra').hidden = true; odaGiris('', m); }
+  function yeniden(e) { if (!cevrim) return basla(); if (!KareOda.odada || KareOda.hal?.ayrilan !== null) return menu(); const b = e.currentTarget; b.disabled = true; KareOda.yeniden(odaTahta(KareOda.hal.kolay)).catch(() => { b.disabled = false; b.textContent = 'Olmadı, yeniden dene'; }); }
+  function yenidenYaz() {
+    const h = KareOda.hal, gitti = cevrim && (!h || h.ayrilan !== null), bekliyor = cevrim && !gitti && h.hazir === h.kim;
+    document.querySelectorAll('.yeniden').forEach(b => { b.disabled = bekliyor; b.textContent = !cevrim ? 'Yeniden oyna' : gitti ? 'Ana menü' : bekliyor ? 'Rakip bekleniyor…' : h.hazir !== null ? 'Rakip hazır, oyna' : 'Yeniden oyna'; });
+    $('odadancik').hidden = !cevrim || gitti;
+  }
+  KareOda.baglan(odaDegisti, odaBitti); $('odaac').onclick = () => odaGiris();
 
   // ---- giriş ----
   function girisCiz() {
@@ -289,8 +390,10 @@
   addEventListener('resize', alan); window.visualViewport?.addEventListener('resize', alan); window.visualViewport?.addEventListener('scroll', alan); alan();
 
   // Yarım kalan oyun varsa durdurulmuş olarak açılır
-  const kayit = oku('kare-oyun', null);
-  if (kayit && (kayit.kalan > 0 || kayit.mod === 'sira') && (kayit.seviye === 'yok' || SEVIYE[kayit.seviye])) {
+  const davetKod = (new URLSearchParams(location.search).get('oda') || '').replace(/\D/g, '').slice(0, 6), eskiOda = oku('kare-oda', null)?.kod;
+  if (davetKod) history.replaceState(history.state, '', location.pathname);
+  const odada = davetKod && davetKod !== eskiOda ? (odaGiris(davetKod), true) : KareOda.don(), kayit = oku('kare-oyun', null);
+  if (!odada && kayit && (kayit.kalan > 0 || kayit.mod === 'sira') && (kayit.seviye === 'yok' || SEVIYE[kayit.seviye])) {
     const sinavdi = Array.isArray(kayit.sinav), secili = sinav; sinav = sinavdi; if (sinavdi) bilinen = new Set(kayit.sinav);
     oyun = Oyun.ac(kayit, sinavdi ? sinavOku() : sozlukOku(), Math.random, KareKana.romajidenKana);
     if (oyun && !oyun.bitti) { seviye = kayit.seviye; mod = kayit.mod === 'sira' ? 'sira' : 'sure'; tur = kayit.tur || 1; sira = kayit.sira === BOT ? BOT : BEN; kalan = kayit.kalan; botaKalan = kayit.bota || 0; durum = 'durdu'; ekranAc(); durduAc(); } else { sinav = secili; sil(); }

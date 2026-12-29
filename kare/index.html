@@ -25,6 +25,7 @@
   .taraf.bot { grid-column:3; justify-content:flex-end; } .taraf.bot b { background:var(--bot); } #haber { min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; color:var(--soluk); }
   #sure { position:relative; display:flex; align-items:center; gap:8px; height:36px; padding:0 10px; border:1px solid var(--cizgi); border-radius:6px; font-size:18px; font-weight:600; font-variant-numeric:tabular-nums; } #sure::after { content:""; position:absolute; inset:-5px; } #sure.az { color:var(--kotu); border-color:currentColor; }
   #sure i { width:9px; height:12px; border:solid currentColor; border-width:0 3px; }
+  .cevrim #sure i { width:auto; height:auto; border:0; font-style:normal; line-height:1; } .cevrim #sure i::before { content:"⋮"; } /* odada saat durmaz: düğme menü açar */
   #tahta { position:relative; isolation:isolate; flex:none; width:var(--tahtaen,100%); height:var(--tahta,300px); margin:0 auto; display:grid; grid-template:repeat(5,minmax(0,1fr)) / repeat(5,minmax(0,1fr)); gap:4px; }
   /* Kare: renk = sahibi, ince çerçeve = alabilirsin, kalın çerçeve = seçili, boş = kapalı; köşedeki sayı karenin gücü */
   .kare { position:relative; container-type:size; min-width:0; min-height:0; border-radius:4px; background:var(--yuz); color:var(--uzak); }
@@ -58,7 +59,7 @@
   #geriler { flex:none; margin-bottom:20px; } #geriler ul { margin:0; padding:0; list-style:none; } .liste#karede, #geriler .liste { list-style:none; } #geriler em { background:none; color:var(--vurgu); }
   #karede:empty::before { content:"Henüz kelime yok."; display:block; padding:14px 0; color:var(--soluk); }
   .liste em { font-style:normal; font-size:14px; font-weight:600; padding:2px 8px; border-radius:4px; background:var(--ben); color:var(--koyu); white-space:nowrap; } .liste em.r { background:var(--bot); }
-  #sonra { flex:none; display:flex; gap:10px; } #sonra button { flex:2; } #sonra .ana { flex:3; }
+  #sonra { flex:none; display:flex; flex-wrap:wrap; gap:10px; } #sonra .yan { flex:1 0 100%; } #sonra button { flex:2; } #sonra .ana { flex:3; }
 
   .dar { --ara:6px; } .dar #ust { height:34px; } .dar #sure { height:32px; } .dar #yazi { height:46px; } .dar #bilgi { height:42px; padding-top:4px; } .dar #bilgi button { height:38px; }
   @container (max-height:38px) and (max-width:64px) { .kare small { display:none; } } /* okunmayacak kadar küçükse yazma: kareye dokununca kelimeler altta */
@@ -73,6 +74,11 @@
   .secim { display:grid; grid-template-columns:1fr 1fr; border:1px solid var(--cizgi); border-radius:6px; overflow:hidden; } .secim button { min-height:48px; } .secim [aria-pressed="true"] { background:var(--yazi); color:var(--zemin); font-weight:600; }
   #sinavnot { color:var(--soluk); font-size:15px; } #seviye button:disabled { opacity:.45; cursor:default; }
   #seviye { display:grid; gap:8px; } #seviye button { display:flex; align-items:center; justify-content:space-between; gap:12px; text-align:left; } #seviye b { font-size:18px; } #seviye span { font-size:14px; color:var(--soluk); }
+
+  /* arkadaşla oyna */
+  #oda form { display:grid; grid-template-columns:1fr auto; gap:8px 10px; } #oda label { grid-column:1/-1; } #oda .not { color:var(--soluk); } #odadurum:empty { display:none; } #odadurum { color:var(--kotu); }
+  #odakod { min-width:0; height:50px; padding:0 12px; font:inherit; font-size:24px; letter-spacing:.06em; font-variant-numeric:tabular-nums; color:var(--yazi); background:none; border:2px solid var(--cizgi); border-radius:6px; } #odakod:focus { border-color:var(--yazi); outline:0; } #odakod::placeholder { color:var(--uzak); }
+  #oda .bol { display:grid; gap:12px; padding-top:22px; border-top:1px solid var(--cizgi); } .buyuk { font-size:52px; line-height:1.1; font-weight:600; font-variant-numeric:tabular-nums; }
 
   /* yüzen pencereler: cümle bankası ve analiz; arkada tahta görünür */
   dialog { width:min(560px,100% - 20px); height:min(720px,100dvh - 60px); max-height:calc(100dvh - 16px); padding:0; border:1px solid var(--cizgi); border-radius:8px; background:var(--zemin); color:var(--yazi); overflow:hidden; } dialog[open] { display:flex; flex-direction:column; } dialog::backdrop { background:rgb(0 0 0 / .5); }
@@ -109,7 +115,7 @@
     <div id="yazi"><span id="hedef" lang="ja" hidden></span><input id="girdi" lang="ja" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go" aria-label="Kelime"><button id="gonder" type="button">Yaz</button></div>
     <div id="bilgi"><div id="mesaj"></div><button id="bankaac" type="button">Cümleler</button></div>
     <section id="kelimeler" aria-labelledby="kelimebaslik"><div id="geriler" hidden><h2>Geri gelen kelimeler</h2><ul class="liste"></ul></div><h2 id="kelimebaslik"></h2><ul id="karede" class="liste"></ul></section>
-    <div id="sonra" hidden><button class="dugme yeniden" type="button">Yeniden oyna</button><button class="dugme ana" id="analizac" type="button">Analiz ve deste</button></div>
+    <div id="sonra" hidden><button class="dugme yeniden" type="button">Yeniden oyna</button><button class="dugme ana" id="analizac" type="button">Analiz ve deste</button><button class="yan" id="odadancik" type="button" hidden>odadan ayrıl</button></div>
   </div>
   <div class="perde" id="giris">
     <h1>Kanji Kare</h1>
@@ -122,9 +128,11 @@
     <p id="sinavnot" role="status" hidden></p>
     <div class="secim" id="mod" role="group" aria-label="Oyun modu"></div>
     <div id="seviye" role="group" aria-label="Rakip"></div>
+    <button class="dugme" id="odaac" type="button">Arkadaşla oyna</button>
     <span><a class="yan" href="../">kartlar</a><button class="yan" id="tema" type="button"></button></span>
   </div>
-  <div class="perde" id="durdu" hidden><h2>Oyun durdu</h2><button class="dugme ana" id="devam" type="button">Devam et</button><button class="dugme" id="pas" type="button" hidden>Bu turu pas geç</button><button class="dugme" id="bitir" type="button">Oyunu bırak</button></div>
+  <div class="perde" id="oda" hidden></div>
+  <div class="perde" id="durdu" hidden><h2 id="durdubas">Oyun durdu</h2><button class="dugme ana" id="devam" type="button">Devam et</button><button class="dugme" id="pas" type="button" hidden>Bu turu pas geç</button><button class="dugme" id="bitir" type="button">Oyunu bırak</button></div>
 </main>
 <dialog id="banka" aria-labelledby="bankabaslik">
   <div class="bas"><h2 id="bankabaslik">Kanjiyi çiz</h2><span class="saat" id="bankasaat"></span><button type="button" id="yenidenciz" hidden>Yeniden çiz</button><button type="button" class="kapat">Kapat</button></div>
@@ -142,6 +150,7 @@
 <script src="cizim.js"></script>
 <script src="banka.js"></script>
 <script src="../bulut.js"></script>
+<script src="oda.js"></script>
 <script src="arayuz.js"></script>
 </body>
 </html>

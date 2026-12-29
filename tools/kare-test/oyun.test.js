@@ -125,3 +125,13 @@ test('cümle bankası: her sınav kelimesinin sınav destelerinden cümlesi var'
   require('../../kare/sozluk.js'); require('../../kare/cumleler.js'); const { sinav, kelimeler } = window.KARE_SOZLUK, var_ = new Set(window.KARE_CUMLE.filter(c => c[3]).flatMap(c => c[2]));
   a.ok(sinav.length > 500); a.deepEqual(sinav.filter(i => !var_.has(i)).map(i => kelimeler[i][0]), []);
 });
+test('oda: aynı günlük iki tarafta aynı sonucu verir, geçersiz hamleler ikisinde de atlanır', () => {
+  for (let t = 1; t < 25; t++) {
+    const k = kur(t).kareler.map(q => q.k), r = rnd(t * 7), ac = l => Oyun.ac({ k: l, botlu: true, h: [] }, s, r, romajidenKana), x = ac(k), y = ac([...k].reverse()), kul = [];
+    for (let n = 0; n < 80 && !x.bitti; n++) {
+      const kim = Math.floor(r() * 2), i = Math.floor(r() * 25), w = r() < .1 && kul.length ? kul[Math.floor(r() * kul.length)] : x.s.kanji.get(k[i])[Math.floor(r() * x.s.kanji.get(k[i]).length)].t; kul.push(w);
+      const p = x.uygula(kim ? BOT : BEN, i, w), q = y.uygula(kim ? BEN : BOT, 24 - i, w); a.equal(!!p, !!q); a.equal(p?.guc, q?.guc);
+    }
+    const ters = { [BEN]: BOT, [BOT]: BEN, '': '' }; a.deepEqual(x.kareler.map(q => q.sahip), y.kareler.map(q => ters[q.sahip]).reverse()); a.equal(x.sayi(BEN), y.sayi(BOT)); a.equal(x.bitti, y.bitti);
+  }
+});

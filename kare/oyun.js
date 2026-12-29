@@ -147,6 +147,12 @@
       const s = this.bak(kim, i, girdi); if (s.neden) return s;
       s.eski = this.kareler[i].sahip; this._koy(kim, i, s.w); s.yeni = this.kareler[i].sahip; s.guc = this.hamleler.at(-1).guc; return s;
     }
+    // Odadaki günlükten gelen hamle: kelime yazıldığı gibi aranır; kurala uymuyorsa null, iki tarafta da atlanır
+    uygula(kim, i, t) {
+      const w = this.s.yazi.get(t), q = this.kareler[i];
+      if (!w || !q || !this.yazilir(kim, i) || !w.k.includes(q.k) || q.kelimeler.some(x => x.w === w)) return null;
+      const eski = q.sahip; this._koy(kim, i, w); return { i, w, eski, yeni: q.sahip, guc: this.hamleler.at(-1).guc };
+    }
     // Kare seçilmeden yazılan kelimenin alabileceği kareler
     adaylar(kim, girdi) { return this.kareler.map((_, i) => i).filter(i => this.alabilir(kim, i) && !this.bak(kim, i, girdi).neden); }
     kaydet() { return { k: this.kareler.map(q => q.k), botlu: this.botlu, h: this.hamleler.map(h => [h.i, h.w.t, h.kim]), geri: [...this.geri].map(([w, g]) => [w.t, g.k, g.n]) }; }
