@@ -1,7 +1,7 @@
 const test = require('node:test'), a = require('node:assert');
-const { Oyun, sozlukKur, renkler, tahtaSec, SEVIYE, BEN, BOT } = require('../../kare/oyun.js');
+const { Oyun, sozlukKur, renkler, tahtaSec, KOLAY, SEVIYE, BEN, BOT } = require('../../kare/oyun.js');
 global.window = {}; require('../../data/decks.js'); require('../../data/exam.js');
-const { romajidenKana } = require('../../oyun/oyun.js');
+const { romajidenKana } = require('../../kare/kana.js');
 const satir = window.DECK_DATA.flatMap(d => d.words), s = sozlukKur(satir);
 const rnd = t => () => (t = (t * 1103515245 + 12345) % 2147483648) / 2147483648;
 const kur = t => new Oyun(s, rnd(t), romajidenKana);
@@ -49,4 +49,79 @@ test('bot önce sarı ve kırmızıları yazar; kolayda zayıf kanjileri bırak�
   const r = rnd(9), z = sozlukKur(satir, new Map(gkler.slice(0, 900).map(g => [g, 'ggyr'[Math.floor(r() * 4)]]))), ort = {};
   for (const sv of ['kolay', 'zor']) { let t = 0, n = 0; for (let x = 0; x < 80; x++) { const o = new Oyun(z, r); for (let h = 0; h < 5; h++) { const vardi = o.kareler.map((_, i) => o.kalan(i).some(w => 'yr'.includes(w.renk || '-'))), s = o.botOyna(sv); a.equal('yr'.includes(s.w.renk || '-'), vardi[s.i]); t += o.zayiflik(s.i); n++; } a.ok(o.zayiflar(BOT).every(w => 'yr'.includes(w.renk))); } ort[sv] = t / n; }
   a.ok(ort.zor > ort.kolay + .1, JSON.stringify(ort));
+});
+test('kare/sozluk.js ve cumleler.js güncel (değilse: node tools/build_kare.js)', () => {
+  const oku = f => require('fs').readFileSync(require('path').join(__dirname, '../../kare', f), 'utf8'), y = require('../build_kare.js');
+  a.ok(oku('sozluk.js') === y.yazi); a.ok(oku('cumleler.js') === y.cumleYazi);
+});
+test('görüş: herkes yalnız kendi karelerini ve onlara değenleri görür', () => {
+  const o = kur(5), gor = kim => o.kareler.map((_, i) => i).filter(i => o.gorur(kim, i));
+  a.deepEqual(gor(BEN), [15, 16, 20, 21]); a.deepEqual(gor(BOT), [3, 4, 8, 9]);
+  o.yaz(BEN, 16, o.kalan(16)[0].t); a.ok(o.gorur(BEN, 12)); o.kareler[16].sahip = BOT; a.ok(!o.gorur(BEN, 12) && o.gorur(BEN, 16));
+});
+test('kolay: tahta 1. ve 2. sınıf kanjilerinden kurulur, sınav kelimeleriyle de', () => {
+  const e = new Set(Object.values(window.EXAM_DATA).flat()), r = rnd(11), m = new Map(gkler.slice(0, 900).map(g => [g, 'ggyr'[Math.floor(r() * 4)]]));
+  for (const z of [s, sozlukKur(satir, m), sozlukKur(satir.filter(w => e.has(w[0] + '|' + w[1])))]) for (let t = 1; t < 30; t++) {
+    const k = tahtaSec(z.kanji, rnd(t), true); a.equal(new Set(k).size, 25); a.ok(k.every(c => KOLAY.has(c)), k.join(''));
+  }
+});
+test('kare seçmeden yazma: kelimenin uyduğu alınabilir kareler', () => {
+  const o = kur(2); o.kareler[15].k = '日'; o.kareler[16].k = '本'; o.kareler[21].k = '学'; o.kareler[0].k = '生';
+  a.deepEqual(o.adaylar(BEN, '日本'), [15, 16]); a.deepEqual(o.adaylar(BEN, 'gakusei'), [21]); a.deepEqual(o.adaylar(BEN, 'ぬぬぬ'), []); a.deepEqual(o.adaylar(BEN, ''), []);
+  o.yaz(BEN, 15, '日本'); a.deepEqual(o.adaylar(BEN, '日本'), [16]);
+});
+test('kayıt: oyun aynen açılır, bozuk kayıt açılmaz', () => {
+  const o = kur(6), n8 = 8;
+  for (let n = 0; n < n8; n++) { if (n % 2) o.botOyna('zor'); else { const i = o.kareler.findIndex((_, i) => o.alabilir(BEN, i)); o.yaz(BEN, i, o.kalan(i)[0].t); } }
+  const d = JSON.parse(JSON.stringify(o.kaydet())), y = Oyun.ac(d, s, rnd(1), romajidenKana);
+  a.deepEqual(y.kareler, o.kareler); a.deepEqual(y.hamleler, o.hamleler); a.deepEqual(y.gorulen, o.gorulen);
+  a.equal(Oyun.ac(null, s), null); a.equal(Oyun.ac({ ...d, h: [[1, 'ぬぬ', BEN]] }, s), null);
+});
+test('güç: kanji sayısı + nadir; güçlü alır, eşitlik kareyi boşa düşürür, kendi karesi güçlendirilir', () => {
+  const o = kur(2), w = t => s.yazi.get(t); a.equal(w('日本').guc, 2); a.ok(w('一人一人').guc >= 4);
+  a.ok([...s.yazi.values()].every(x => x.guc >= 1 && (x.nadir === x.k.some(c => s.kanji.get(c).length <= 2))));
+  o.kareler[16].k = '日'; const k = (kim, t) => { o._koy(kim, 16, w(t)); return o.kareler[16].sahip; };
+  a.equal(k(BOT, '日本'), BOT); a.equal(k(BEN, '日'), BOT); a.equal(o.guc(BEN, 16), 1);
+  a.equal(k(BEN, '日'), ''); a.equal(k(BEN, '日'), BEN); // 2-2 boşa düşer, 3-2 alır
+  a.ok(o.yazilir(BEN, 16) && !o.alabilir(BEN, 16)); a.ok(!o.adaylar(BEN, '毎日').includes(16)); const r = o.yaz(BEN, 16, '毎日'); a.equal(r.yeni, BEN); a.equal(o.guc(BEN, 16), 5);
+  a.equal(o.guc(BEN, 20), 2); a.equal(o.guc(BOT, 4), 2);
+});
+test('kaçanlar: yalnız önüne gelen kanjiler; yazılan ve yeşil girmez, kırmızı ve sarılar önde', () => {
+  const r = rnd(3), z = sozlukKur(satir, new Map(gkler.slice(0, 1500).map(g => [g, 'ggyr'[Math.floor(r() * 4)]]))), o = new Oyun(z, r); for (let n = 0; n < 5; n++) { const i = o.kareler.findIndex((_, i) => o.alabilir(BEN, i)); o.yaz(BEN, i, o.kalan(i)[0].t); }
+  const l = o.kacanlar(), k = new Set([...o.gorulen].map(i => o.kareler[i].k)), yaz = new Set(o.hamleler.map(h => h.w)); a.ok(l.length > 3 && l.length <= 12);
+  a.ok(l.every(w => w.renk !== 'g' && !yaz.has(w) && w.k.some(c => k.has(c)))); a.deepEqual(l.map(w => 'ry'.indexOf(w.renk || '-') < 0 ? 2 : 'ry'.indexOf(w.renk)), l.map(w => 'ry'.indexOf(w.renk || '-') < 0 ? 2 : 'ry'.indexOf(w.renk)).sort());
+});
+test('bot: kolayda zayıf, zorda güçlü kelimeler yazar', () => {
+  const ort = {}; for (const sv of ['kolay', 'zor']) { let t = 0, n = 0; for (let x = 1; x < 60; x++) { const o = kur(x); for (let h = 0; h < 4; h++) { t += o.botOyna(sv).w.guc; n++; } } ort[sv] = t / n; }
+  a.ok(ort.zor > ort.kolay + 1, JSON.stringify(ort));
+});
+test('geri gelen: kanjisi tahtada, ilk yazışta +2, bot yazmaz, kayıttan aynı açılır', () => {
+  const g = [['方針', '針', 0], ['政府', '府', 1], ['日本', '本', 0]];
+  for (let t = 1; t < 30; t++) {
+    const o = new Oyun(s, rnd(t), romajidenKana, true, false, g); a.equal(o.geri.size, 3); a.equal(new Set(o.kareler.map(q => q.k)).size, 25);
+    for (const [, k] of g) a.ok(o.kareler.some(q => q.k === k));
+    for (let n = 0; n < 6; n++) o.botOyna('zor'); a.ok(!o.hamleler.some(h => o.geri.has(h.w)));
+  }
+  const o = new Oyun(s, rnd(5), romajidenKana, true, false, g), w = s.yazi.get('日本'); o.kareler[15].k = '日'; const i = o.kareler.findIndex(q => q.k === '本'); a.equal(o.geriBekleyen(i), w);
+  a.equal(o.yaz(BEN, 15, '日本').guc, w.guc + 2); a.equal(o.geriBekleyen(i), null); o._koy(BEN, i, w); a.equal(o.hamleler.at(-1).guc, w.guc);
+  const y = Oyun.ac(JSON.parse(JSON.stringify(o.kaydet())), s, rnd(9), romajidenKana); a.deepEqual(y.kareler, o.kareler); a.deepEqual(y.geri, o.geri);
+  const l = o.sonrakiGeri(g); a.deepEqual(l.slice(0, 2), [['方針', '針', 1], ['政府', '府', 2]]); a.equal(l.length, 3); a.ok(!l.some(x => x[0] === '日本')); a.equal(new Set(l.map(x => x[1])).size, 3);
+  a.ok(!o.sonrakiGeri([['政府', '府', 2]]).some(x => x[0] === '政府')); // üç oyunda yazılmadı: bırakılır
+  a.equal(new Oyun(s, rnd(1), romajidenKana, true, true, g).geri.size, 1); // kolay tahta: yalnız 本
+  a.equal(new Oyun(s, rnd(1), romajidenKana, true, false, [['yok', '本', 0]]).geri.size, 0);
+});
+test('sınav modu: yalnız iyi bilinmeyen sınav kelimeleri yazılır, dışarıdakinin nedeni söylenir, güç değişmez', () => {
+  const { sinavSozluk, bilinenler } = require('../../kare/oyun.js'), e = new Set(Object.values(window.EXAM_DATA).flat()), sl = satir.filter(w => e.has(w[0] + '|' + w[1])), gk = w => w[0] + '|' + w[1];
+  const [p, q] = sl.filter(w => w[0].length === 2), bas = (w, g, r) => ({ t0: 1, k: ['1/' + gk(w)], e: [...Array(r).fill([0, 0, 0]), ...Array(g).fill([1, 0, 1])] });
+  const b = bilinenler({ a: bas(p, 4, 1), b: bas(q, 3, 1) }); a.ok(b.has(gk(p))); a.ok(!b.has(gk(q)));
+  const z = sinavSozluk(s, sl, b), o = new Oyun(z, rnd(5), romajidenKana), k = w => [...w[0]].find(c => /[㐀-鿿]/.test(c)); a.ok(z.yeter); a.ok(!z.yazi.has(p[0]));
+  for (const w of z.yazi.values()) a.equal(w.guc, s.yazi.get(w.t).guc);
+  o.kareler[16].k = k(p); a.equal(o.yaz(BEN, 16, p[0]).neden, 'bilinen'); o.kareler[16].k = k(q); a.equal(o.yaz(BEN, 16, q[0]).w.t, q[0]);
+  const dis = [...s.yazi.values()].find(w => !e.has(w.t + '|' + w.ok[0]) && !sl.some(x => x[0] === w.t)); o.kareler[15].k = dis.k[0]; a.equal(o.yaz(BEN, 15, dis.t).neden, 'sinavdisi'); a.equal(o.yaz(BEN, 15, 'ぬぬぬ').neden, 'yok');
+  for (let t = 1; t < 20; t++) { const x = new Oyun(z, rnd(t), romajidenKana); for (let n = 0; n < 40 && !x.bitti; n++) { const r = x.botOyna('zor'); if (!r) break; a.ok(z.yazi.has(r.w.t)); } }
+  a.equal(sinavSozluk(s, sl, new Set(sl.slice(5).map(gk))).yeter, false);
+});
+test('cümle bankası: her sınav kelimesinin sınav destelerinden cümlesi var', () => {
+  require('../../kare/sozluk.js'); require('../../kare/cumleler.js'); const { sinav, kelimeler } = window.KARE_SOZLUK, var_ = new Set(window.KARE_CUMLE.filter(c => c[3]).flatMap(c => c[2]));
+  a.ok(sinav.length > 500); a.deepEqual(sinav.filter(i => !var_.has(i)).map(i => kelimeler[i][0]), []);
 });

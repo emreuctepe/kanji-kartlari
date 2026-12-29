@@ -183,6 +183,43 @@
     return { w: wk.w, t: wk.t, kids: kids };
   });
 
+  // Kanji Kare desteleri: oyun sonunda kaçırılan ve botun yazdığı kelimelerden oluşturulur (kk.karedecks: [{ id, t, k: [kelime|okunuş] }]).
+  // Dilbilgisi uygulaması gibi yönlendirmedir: yalnızca kelime listesi saklanır, kartlar ve cümleler asıl destelerden gelir, basışlar ortaktır.
+  // Her kelimenin en kısa KARE_SENT cümlesi alınır; artık hiçbir destede olmayan kelime atlanır.
+  var KARE_SENT = 3;
+  function kareList() { var l = lsGet('kk.karedecks', []); return (Array.isArray(l) ? l : []).filter(function (x) { return x && /^kare\w+$/.test(x.id) && Array.isArray(x.k); }); }
+  var KARE_DECKS = kareList().sort(function (a, b) { return b.t - a.t; }).map(function (x) {
+    var d = { id: x.id, title: new Date(x.t).toLocaleString('tr', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' }), sents: [], words: [], virtual: true, kare: true };
+    var at = new Map();
+    Array.from(new Set(x.k)).forEach(function (gk) {
+      var w = WORDS.get(gk), occ = [];
+      if (!w) return;
+      w.decks.forEach(function (id) {
+        if (id === TATO.id) return;
+        var c = CARD.get(id + '/' + gk);
+        c.occ.forEach(function (o) { occ.push({ d: c.deck, o: o, p: plainG(c.deck.sents[o[0]].g) }); });
+      });
+      var seen = new Set();
+      occ = occ.sort(function (a, b) { return a.p.length - b.p.length; }).filter(function (a) { return !seen.has(a.p) && seen.add(a.p); }).slice(0, KARE_SENT);
+      if (!occ.length) return;
+      d.words.push([w.w, w.r, w.m, occ.map(function (a) {
+        if (!at.has(a.p)) {
+          var s = a.d.sents[a.o[0]];
+          at.set(a.p, d.sents.length);
+          d.sents.push({ n: d.sents.length + 1, g: s.g, t: s.t, from: s.from || a.d.title + ' · ' + s.n + '. cümle', src: s.src || (a.d.hidden ? null : [a.d.id, a.o[0]]) });
+        }
+        return [at.get(a.p), a.o[1], a.o[2]];
+      })]);
+    });
+    d.cards = d.words.map(function (x, i) {
+      var gk = x[0] + '|' + x[1], c = { deck: d, i: i, w: x[0], r: x[1], m: x[2], occ: x[3], gk: gk, ck: d.id + '/' + gk };
+      CARD.set(c.ck, c);
+      return c;
+    });
+    VDECKS.push(d);
+    return d;
+  }).filter(function (d) { return d.cards.length; });
+
   // 2年文法 kalıp desteleri ana listede tek bir klasör olarak görünür; desteler aynı kalır
   // klasörler iç içe olabilir (JLPT › N5–N4 › desteler); decks = alt desteler ya da alt klasörler
   var FOLDERS = {}, PARENT = {};
@@ -255,7 +292,8 @@
   var FIELD = makeFolder('alanf', '専門用語', FIELD_DECKS);
   var SONGS = USER_DECKS.length ? makeFolder('songs', '歌', USER_DECKS) : null;
   var GU = makeFolder('guf', '文法演習', GU_WEEK_FOLDERS.map(function (x) { return makeFolder('guw' + x.w, x.w + '. hafta · ' + x.t, x.kids); }));
-  var HOME = [GU].concat(JLPT ? [JLPT] : []);
+  var KAREF = KARE_DECKS.length ? makeFolder('karef', 'Kanji Kare', KARE_DECKS) : null;
+  var HOME = (KAREF ? [KAREF] : []).concat([GU], JLPT ? [JLPT] : []);
   DECKS.forEach(function (d) {
     if (PARENT[d.id]) {
       var f0 = FIRST[d.id];
@@ -275,7 +313,7 @@
   if (ARCHIVE.decks.length) HOME.push(ARCHIVE);
   // kilit sırası: ana listede yukarıdan aşağı, klasörün içindekiler kendi sırasıyla; JLPT kendi zinciri (ana listeyi kilitlemez)
   var ORDER = [];
-  HOME.forEach(function (x) { if (FREE.indexOf(x.id) < 0 && x !== JLPT && x !== WAKAKO && x !== ARCHIVE && x !== GU && x !== SONGS && x !== FIELD && x !== DEMIR) ORDER = ORDER.concat(leaves(x)); });
+  HOME.forEach(function (x) { if (FREE.indexOf(x.id) < 0 && x !== JLPT && x !== WAKAKO && x !== ARCHIVE && x !== GU && x !== KAREF && x !== SONGS && x !== FIELD && x !== DEMIR) ORDER = ORDER.concat(leaves(x)); });
   var CHAINS = [ORDER].concat(JL_LEVELS.map(leaves));
 
   // tüm cümleler: aynı metin birden çok destede geçiyorsa tek satır; gks = cümlede geçen kartların kelimeleri
@@ -411,13 +449,17 @@
     function push(s) {
       for (var i = 0; i < s.e.length; i++) {
         var e = s.e[i];
-        out.push({ t: s.t0 + e[0], ck: s.k[e[1]], res: e[2], ms: e[3], x: e[4] === 1, w: e[5] || 1, src: e[6] || '', sent: e[7] || '', hid: e[8] || 0, pick: e[9] });
+        out.push({ t: s.t0 + e[0], ck: s.k[e[1]], res: e[2], ms: e[3], x: e[4] === 1, w: e[5] || 1, src: e[6] || '', sent: e[7] || '', hid: e[8] || 0, pick: e[9], s: s });
       }
     }
     sessions.forEach(function (s, id) { if (id !== cur.id) push(s); });
     push(cur);
     out.sort(function (a, b) { return a.t - b.t; });
-    return out;
+    // iki oturumda aynı an + aynı kelime tek basıştır: JSON yüklenmiş cihaz sonra buluta bağlanırsa ikisinde de durur
+    return out.filter(function (x, i) {
+      for (var j = i - 1; j >= 0 && out[j].t === x.t; j--) if (out[j].s !== x.s && out[j].ck.slice(out[j].ck.indexOf('/')) === x.ck.slice(x.ck.indexOf('/'))) return false;
+      return true;
+    });
   }
   // eski 2年文法 desteleri (gr1–gr11) kalıp destelerine (gp1–gp9) bölündü; eski basışlar kelimenin yeni destesine sayılır
   function liveDeckId(deckId, gk) {
@@ -487,7 +529,7 @@
     if (!cur.e.length) delete all[cur.id];
     if (!lsSet('kk.sessions', all)) toast('Kayıt alanı doldu. JSON indirip yedek al.');
   }
-  function markDirty() { localSave(); }
+  function markDirty() { localSave(); KKBulut.degisti(); }
   function rotateIfNeeded() {
     if (cur.e.length >= MAX_EVENTS) {
       localSave();
@@ -496,6 +538,24 @@
     }
   }
   function flushNow() { localSave(); }
+
+  // Buluttan gelen kayıt (bulut.js) localStorage'a yazıldı: bellektekiler tazelenir. Yeni deste gelirse ana ekranda sayfa yenilenir.
+  var decksCame = false;
+  KKBulut.acikOturum(function () { return cur.id; });
+  document.addEventListener('kk:bulut-geldi', function (e) {
+    if (e.detail.has('oturum')) {
+      sessions = new Map();
+      var all = lsGet('kk.sessions', {});
+      Object.keys(all).forEach(function (id) { if (id !== cur.id) sessions.set(id, all[id]); });
+      recompute();
+    }
+    if (e.detail.has('begeni')) SFAVS = lsGet('kk.sfavs', {});
+    if (e.detail.has('deste') || e.detail.has('kare')) decksCame = true;
+    if (view.name === 'home') { if (decksCame) reloadSoon(); else render(); }
+  });
+  function reloadSoon() { clearTimeout(reloadSoon.t); reloadSoon.t = setTimeout(function () { if (view.name === 'home' && !KKBulut.durum.calisiyor) location.reload(); else if (view.name === 'home') reloadSoon(); }, 400); }
+  // öteki sekmede değişen beğeniler: buradaki eski liste üstüne yazmasın
+  window.addEventListener('storage', function (e) { if (e.key === 'kk.sfavs') SFAVS = lsGet('kk.sfavs', {}); });
 
   function initStore() {
     var all = lsGet('kk.sessions', {});
@@ -560,10 +620,21 @@
     if (n && !lsSet('kk.userdecks', cur)) { toast('Kayıt alanı doldu.'); return 0; }
     return n;
   }
+  // Kanji Kare desteleri: bu cihazda olmayanlar eklenir
+  function importKare(list) {
+    if (!Array.isArray(list)) return 0;
+    var cur = kareList(), n = 0;
+    list.forEach(function (d) {
+      if (!d || !/^kare\w+$/.test(d.id) || !Array.isArray(d.k) || cur.some(function (x) { return x.id === d.id; })) return;
+      cur.push({ id: d.id, t: +d.t || Date.now(), k: d.k.filter(function (k) { return typeof k === 'string'; }) }); n++;
+    });
+    if (n && !lsSet('kk.karedecks', cur)) { toast('Kayıt alanı doldu.'); return 0; }
+    return n;
+  }
   function importFile(f) {
     f.text().then(function (txt) {
       var data = JSON.parse(txt);
-      var nd = importDecks(data && data.userDecks);
+      var nd = importDecks(data && data.userDecks) + importKare(data && data.kareDecks);
       if (!data || (!Array.isArray(data.events) && !nd)) throw new Error('events yok');
       var n = Array.isArray(data.events) ? importEvents(data.events) : 0;
       if (data.favoriteSentences && typeof data.favoriteSentences === 'object') {
@@ -580,6 +651,7 @@
         data.rounds.forEach(function (r) { if (r && r.t && Array.isArray(r.d) && !have.has(r.t + ' ' + r.d.join(','))) { rs.push(r); have.add(r.t + ' ' + r.d.join(',')); } });
         lsSet('kk.rounds', rs);
       }
+      if (KKBulut.durum.eposta) KKBulut.esitle().catch(function () {});
       if (nd) { flushNow(); toast(nd + ' deste eklendi' + (n ? ', ' + n + ' yeni basış' : '')); setTimeout(function () { location.reload(); }, 900); return; }
       render();
       toast(n ? n + ' yeni basış eklendi' : 'Yeni basış yok; hepsi zaten bu cihazda');
@@ -697,7 +769,7 @@
   // ---------- views ----------
   var app = document.getElementById('app');
   var view = { name: 'home' };
-  function go(v) { view = v; render(); window.scrollTo(0, 0); }
+  function go(v) { view = v; if (v.name === 'home' && decksCame) reloadSoon(); render(); window.scrollTo(0, 0); }
 
   // dikey kutular her çizimde (kart çevirme dahil) yeniden işlenir
   new MutationObserver(function () { tateFix(app); }).observe(app, { childList: true, subtree: true });
@@ -714,15 +786,20 @@
   }
 
   var settingsOpen = false;
+  function icon(p) { return '<svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + p + '</svg>'; }
+  var ICON = {
+    save: icon('<path d="M7 18.5a4.5 4.5 0 0 1-.6-8.96 6 6 0 0 1 11.5 1.02A4 4 0 0 1 17.5 18.5z"/>'),
+    set: icon('<path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.6"/><circle cx="8" cy="17" r="2.6"/>')
+  };
   function renderHome() {
     var tot = { g: 0, y: 0, r: 0, n: 0 }, presses = { g: 0, r: 0 };
     WORDS.forEach(function (w, gk) { tot[status(gk)]++; var s = stats.get(gk); if (s) { presses.g += s.g; presses.r += s.r; } });
     var loading = !store.ready;
     var h = '<div class="wrap">';
-    // başlık satırı: sağda ⚙ Ayarlar ve en alta atlama; ayarlar paneli başlığın altında açılır
+    // başlık satırı: sağda Kayıt ve Ayarlar; ayarlar paneli başlığın altında açılır, kaydın durumu alt satırda yazar
     h += '<div class="hd"><h1>' + (TRUI ? 'Kanji dersi' : '<span class="jp">漢字の授業</span>') + ' · Kelime kartları</h1><span class="hd-act">' +
-      '<button class="btn" id="settings-btn" aria-expanded="' + settingsOpen + '" aria-controls="settings" aria-label="Ayarlar">⚙<span class="btn-lbl"> Ayarlar</span></button>' +
-      '<button class="btn jump" id="to-bottom" aria-label="En alta git" title="En alta git">↓</button></span></div>';
+      '<button class="rbtn" id="save-btn" aria-label="Kayıt" title="Kayıt">' + ICON.save + '</button>' +
+      '<button class="rbtn" id="settings-btn" aria-expanded="' + settingsOpen + '" aria-controls="settings" aria-label="Ayarlar" title="Ayarlar">' + ICON.set + '</button></span></div>';
     h += '<div class="settings" id="settings"' + (settingsOpen ? '' : ' hidden') + '>' +
       '<label class="toggle"><input type="checkbox" id="opt-shuffle"' + (prefs.shuffle ? ' checked' : '') + '> Karıştır</label>' +
       '<label class="toggle"><input type="checkbox" id="opt-ctx"' + (prefs.ctx ? ' checked' : '') + '> Ön yüzde cümle</label>' +
@@ -750,10 +827,8 @@
       '<button class="iconbtn" id="fs-up" aria-label="Büyüt"' + (prefs.fs >= FS_MAX - 1e-9 ? ' disabled' : '') + '>A+</button>' +
       '<button class="iconbtn" id="fs-reset"' + (prefs.fs === 1 ? ' hidden' : '') + '>Sıfırla</button></span>' +
       '<p class="fsdemo" lang="ja">' + sentenceHTML([['漢字', 'かんじ'], 'を', ['勉強', 'べんきょう'], 'する。'], 0, 0, true) + '</p>' +
-      '<div class="setio"><span>İlerleme</span><button class="btn" id="dl">JSON indir</button>' +
-      '<input type="file" id="ul-file" class="vh"><label class="btn" for="ul-file">JSON yükle</label></div>' +
       '</div>';
-    h += '<p class="sub">' + DECKS.length + ' bölüm · ' + WORDS.size + ' kelime · cümlelerdeki kanjili kelimeler</p>';
+    h += '<p class="sub">' + DECKS.length + ' bölüm · ' + WORDS.size + ' kelime · <span id="save-line" role="status"></span></p>';
     h += '<div class="summary">' +
       '<div class="stat g"><b>' + (loading ? '…' : tot.g) + '</b><span>Öğrendim</span></div>' +
       '<div class="stat y"><b>' + (loading ? '…' : tot.y) + '</b><span>Kısmen</span></div>' +
@@ -766,13 +841,14 @@
       '<span class="t">' + esc(REV.title) + '</span><span class="n tnum">' + rk.length + ' kart</span>' +
       '<span class="meta">' + (loading ? 'yükleniyor…' : 'Tüm destelerden en az ' + REV_MIN + ' kez kırmızı basılmış ve son cevabı kırmızı olan kelimeler · karışık · ✓/✗ kaydedilir, ✓ basınca listeden çıkar') + '</span></button></li></ul>';
     var lk = locks();
+    h += '<p class="to-top-row"><button class="btn jump" id="to-bottom" aria-label="En alta git" title="En alta git">↓</button></p>';
     h += '<ul class="decks">';
     h += favHomeHTML();
     byRecent(HOME).concat([ALL]).forEach(function (d) { h += deckItemHTML(d, lk, loading); });
     h += '<li><button class="deck" data-deck="sents"><span class="t">' + TT('すべての文') + '</span><span class="n tnum">' + SENTS.length + ' cümle</span>' +
       '<span class="meta">Ara · alfabetik ya da en çok yanlış yapılan kelimeye göre sırala · cümleye dokununca furigana ve çeviri</span></button></li>';
-    h += '<li><a class="deck" href="oyun/"><span class="t">Kanji Bağlantı</span><span class="n">oyun</span>' +
-      '<span class="meta">Ortak kanjiyle kelimeleri birbirine bağla · yalnızca sınav kelimeleri</span></a></li>';
+    h += '<li><a class="deck" href="https://doomreader.com/oyunlar/baglanti/"><span class="t">Kanji Bağlantı</span><span class="n">oyun</span>' +
+      '<span class="meta">Ortak kanjiyle kelimeleri birbirine bağla · doomreader\'da açılır, internet gerekir</span></a></li>';
     h += '<li><a class="deck" href="kare/"><span class="t">Kanji Kare</span><span class="n">oyun</span>' +
       '<span class="meta">5×5 tahtada 3 dakika, bota karşı ya da tek başına · kanjiyi içeren kelimeyi yaz, kareyi al</span></a></li>';
     h += '</ul>';
@@ -837,9 +913,8 @@
       prefs.recent = e.target.checked; savePrefs(); render();
       document.getElementById('opt-recent').focus({ preventScroll: true });
     });
-    document.getElementById('dl').addEventListener('click', downloadJSON);
-    var ul = document.getElementById('ul-file');
-    ul.addEventListener('change', function () { if (ul.files[0]) importFile(ul.files[0]); ul.value = ''; });
+    document.getElementById('save-btn').addEventListener('click', openSave);
+    saveLine();
   }
   // ---------- günlük çalışma (streak) ----------
   // Kutular hedefin yüzdesine göre renklenir (kırmızı → turuncu → amber → açık yeşil → yeşil) ve süre oranında
@@ -903,7 +978,7 @@
       ' · ort. <b class="' + (avg < prefs.goal ? 'neg' : 'pos') + '">' + avg + ' dk</b>/gün' +
       ' · <b class="' + (miss ? 'neg' : '') + '">' + miss + '</b> kayıp gün' +
       ' · <b class="' + (low ? 'neg' : '') + '">' + low + '</b> gün yarı altı</p>';
-    h += tripHTML() + tasksHTML() + '</div>';
+    h += summaryHTML() + tasksHTML() + '</div>';
     return h;
   }
   // ---------- günlük görevler ----------
@@ -961,7 +1036,7 @@
   var SFAVS = lsGet('kk.sfavs', {});
   var SENT_BY_P = new Map();
   SENTS.forEach(function (e) { SENT_BY_P.set(e.p, e); });
-  function saveSfavs() { lsSet('kk.sfavs', SFAVS); }
+  function saveSfavs() { lsSet('kk.sfavs', SFAVS); KKBulut.degisti(); }
   function favList() {
     return Object.keys(SFAVS).filter(function (p) { return SENT_BY_P.has(p); })
       .sort(function (a, b) { return SFAVS[b].t - SFAVS[a].t; });
@@ -1026,51 +1101,43 @@
       });
     });
   }
-  // ---------- Japonya geri sayımı ----------
-  // Ölçü: アーカイブ dışındaki destelerdeki kelimelerin ne kadarı öğrenildi (yeşil); yalnızca Arşiv'de geçen kelimeler sayılmaz. 🏃 = şu anki oran.
-  // 🐇 = senin gerçek hızınla, her gün tam hedef süre (prefs.goal dk) çalışsaydın bugünün sonunda olacağın yer.
-  //   hız = son RAB_DAYS tam günde (bugün hariç) net yeşile dönen kelime / o günlerde çalışılan dakika
-  //   adım = hız × hedef dk (hedef değişince tavşan da değişir); tavşan RAB_DAYS gün önceki senin seviyenden başlar,
-  //   o günlerden ve bugünden her biri için bir adım atar. Hız her gün yeniden hesaplanır.
-  var TRIP = new Date(2027, 0, 15), RAB_DAYS = 10;
-  var ARCH_IDS = leaves(ARCHIVE).map(function (d) { return d.id; });
-  var TRIP_WORDS = new Set();
-  WORDS.forEach(function (w, gk) { if (w.decks.some(function (id) { return ARCH_IDS.indexOf(id) < 0; })) TRIP_WORDS.add(gk); });
-  function greenAt(cut) {
-    var st = new Map(), n = 0;
-    allEvents().forEach(function (ev) {
-      if (ev.t >= cut) return;
-      var gk = ev.ck.slice(ev.ck.indexOf('/') + 1), s = st.get(gk) || { g: 0, r: 0, last: 1 };
-      if (ev.res) s.g++; else s.r += ev.w;
-      s.last = ev.res; st.set(gk, s);
+  // ---------- özet ----------
+  var TRIP = new Date(2027, 0, 15); // Japonya; daraltılmış görünümde kalan gün
+  // Üstte bugünün sayıları, altta son STRIP_DAYS günün ✓/✗ cevapları (sütun boyu = o günkü cevap sayısı)
+  function summaryHTML() {
+    var now = Date.now(), today = dayKey(now), evs = allEvents().map(function (ev) {
+      return { t: ev.t, ok: !!ev.res, w: ev.w, gk: ev.ck.slice(ev.ck.indexOf('/') + 1) };
+    }).filter(function (e) { return WORDS.has(e.gk); }).sort(function (x, y) { return x.t - y.t; });
+    var days = {}, st = new Map(), before = new Map(), words = new Set(), kanji = new Set(), wrong = new Map(), ok = 0, n = 0, run = 0, best = 0;
+    function green(s) { return !!s && s.last && s.g > s.r; }
+    evs.forEach(function (e) {
+      var k = dayKey(e.t), d = days[k] || (days[k] = { g: 0, r: 0 }), s = st.get(e.gk) || { g: 0, r: 0, last: false };
+      if (k === today) {
+        if (!words.has(e.gk)) { words.add(e.gk); before.set(e.gk, green(s)); }
+        var ks = new Set(e.gk.split('|')[0].match(/[㐀-䶿一-鿿]/g) || []);
+        ks.forEach(function (c) { kanji.add(c); if (!e.ok) wrong.set(c, (wrong.get(c) || 0) + 1); });
+        n++; if (e.ok) { ok++; best = Math.max(best, ++run); } else run = 0;
+      }
+      if (e.ok) { d.g++; s.g++; } else { d.r++; s.r += e.w; }
+      s.last = e.ok; st.set(e.gk, s);
     });
-    st.forEach(function (s, gk) { if (TRIP_WORDS.has(gk) && s.last && s.g > s.r) n++; });
-    return n;
-  }
-  function tripHTML() {
-    var now = Date.now(), today = new Date(now - DAY_SHIFT); today.setHours(0, 0, 0, 0);
-    var left = Math.round((TRIP - today) / 86400000);
-    if (left < 0) return '';
-    var total = TRIP_WORDS.size, mine = 0;
-    TRIP_WORDS.forEach(function (gk) { if (status(gk) === 'g') mine++; });
-    var dayStart = today.getTime() + DAY_SHIFT, from = dayStart - RAB_DAYS * 86400000;
-    var g0 = greenAt(from), g1 = greenAt(dayStart), days = dailyActivity(), mins = 0;
-    for (var i = 1; i <= RAB_DAYS; i++) { var a = days[dayKey(dayStart - i * 86400000 + 3600000)]; if (a) mins += a.ms / 60000; }
-    var rate = mins > 0 ? Math.max(0, g1 - g0) / mins : 0, step = rate * prefs.goal;
-    var ideal = Math.min(total, Math.round(g0 + step * (RAB_DAYS + 1)));
-    var proj = Math.min(total, Math.round(mine + step * left));
-    function bar(emo, n, cls) {
-      var pct = n / total * 100;
-      return '<div class="trip-row"><div class="trip-bar ' + cls + '"><i style="width:' + pct + '%"></i>' +
-        '<span class="trip-emo" style="left:' + pct + '%">' + emo + '</span></div><span class="tnum">%' + pct.toFixed(1) + ' · ' + n + '</span></div>';
+    var learned = 0, worst = '';
+    words.forEach(function (gk) { if (status(gk) === 'g' && !before.get(gk)) learned++; });
+    wrong.forEach(function (c, k) { if (!worst || c > wrong.get(worst)) worst = k; });
+    function cell(v, ad) { return '<div><dd>' + v + '</dd><dt>' + ad + '</dt></div>'; }
+    var h = '<div class="ozet"><div class="tasks-head"><b>Bugünün özeti</b></div><dl class="tnum">' +
+      cell(words.size, 'kelime') + cell(learned, 'yeni öğrenilen') + cell(n ? '%' + Math.round(ok / n * 100) : '–', 'doğru') +
+      cell(best, 'en uzun doğru serisi') + cell(kanji.size, 'kanji') + cell(worst ? '<span lang="ja">' + worst + '</span> ' + wrong.get(worst) : '–', 'en çok yanıltan') + '</dl>';
+    var list = [], max = 1, g = 0, r = 0;
+    for (var i = STRIP_DAYS - 1; i >= 0; i--) {
+      var t = now - i * 86400000, d = days[dayKey(t)] || { g: 0, r: 0 };
+      list.push({ g: d.g, r: d.r, ad: dayLabel(t) }); max = Math.max(max, d.g + d.r); g += d.g; r += d.r;
     }
-    var diff = mine - ideal;
-    return '<div class="trip"><div class="tasks-head"><b>' + (left ? 'Son ' + left + ' gün' : 'Son gün') + '</b>' +
-      '<span class="muted tnum">' + (diff >= 0 ? 'tavşanın ' + diff + ' kelime önünde' : 'tavşanın ' + (-diff) + ' kelime gerisinde') + '</span></div>' +
-      bar('🏃', mine, 'me') + bar('🐇', ideal, 'rab') +
-      '<p class="trip-note muted tnum">Son ' + RAB_DAYS + ' gün: ' + Math.round(mins) + ' dk · net ' + (g1 - g0) + ' kelime · 10 dk\'da ' + (rate * 10).toFixed(1) +
-      ' · günde ' + prefs.goal + ' dk ile ~' + step.toFixed(1) + ' kelime/gün · 15 Ocak\'ta ~' + proj + '</p>' +
-      '</div>';
+    h += '<p>Gün gün cevapların</p><div class="ozet-bars" role="img" aria-label="Son ' + STRIP_DAYS + ' günde ' + g + ' doğru, ' + r + ' yanlış cevap">' + list.map(function (d) {
+      return '<span title="' + esc(d.ad + ' · ' + d.g + ' doğru · ' + d.r + ' yanlış') + '"><i class="r" style="height:' + (d.r / max * 100).toFixed(1) + '%"></i><i class="g" style="height:' + (d.g / max * 100).toFixed(1) + '%"></i></span>';
+    }).join('') + '</div><ul class="tnum"><li><i class="g"></i><b>' + g + '</b> doğru</li><li><i class="r"></i><b>' + r + '</b> yanlış</li></ul>' +
+      '<p class="tnum">' + (st.size ? 'Bugüne kadar ' + st.size + ' kelime çalıştın.' : 'İlk kartını cevaplayınca burası dolmaya başlar.') + '</p></div>';
+    return h;
   }
   function tasksHTML() {
     var t = Date.now(), wd = new Date(t - DAY_SHIFT).getDay(), keys = dayTasks(t);
@@ -1109,7 +1176,7 @@
 
   function storageNote() {
     if (!store.ready) return 'İlerleme yükleniyor…';
-    return 'Her basış bu tarayıcıda saklanıyor. Başka cihaza taşımak için burada JSON indir, orada JSON yükle; aynı basışlar iki kez sayılmaz. Kart durumu kelimenin son cevabıdır, bir kelime birden çok bölümde geçiyorsa durumu hepsinde ortaktır. Öğrenilmiş (yeşil) bir kelimeye ✗ basarsan ' + FORGOT_W + ' kırmızı sayılır. Kilit açıkken 共通復習, アーカイブ, すべての単語 ve すべての文 hep açıktır; 日本語能力試験 seviyeleri kendi içinde sırayla açılır, diğer destelerin kilidini etkilemez.';
+    return 'Her basış bu tarayıcıda saklanıyor. Başka cihazda sürdürmek için sağ üstteki bulut düğmesinden iki cihazda da aynı hesaba gir ya da JSON dosyasıyla taşı; aynı basışlar iki kez sayılmaz. Kart durumu kelimenin son cevabıdır, bir kelime birden çok bölümde geçiyorsa durumu hepsinde ortaktır. Öğrenilmiş (yeşil) bir kelimeye ✗ basarsan ' + FORGOT_W + ' kırmızı sayılır. Kilit açıkken 共通復習, アーカイブ, すべての単語 ve すべての文 hep açıktır; 日本語能力試験 seviyeleri kendi içinde sırayla açılır, diğer destelerin kilidini etkilemez.';
   }
   function deckById(id) { if (id === 'all') return ALL; for (var i = 0; i < DECKS.length; i++) if (DECKS[i].id === id) return DECKS[i]; for (i = 0; i < VDECKS.length; i++) if (VDECKS[i].id === id) return VDECKS[i]; return null; }
 
@@ -1185,11 +1252,16 @@
     }) : d.cards;
     list.forEach(function (card) {
       var st = status(card.gk), s = stats.get(card.gk);
-      h += '<li><i class="dot ' + st + '"></i><span><span class="w">' + esc(card.w) + '</span><span class="r">' + esc(card.r) + '</span><span class="m">' + esc(card.m) + '</span></span>' +
+      h += '<li><i class="dot ' + st + '"></i><span class="wm"><span class="w" lang="ja">' + rubyW(card.w, card.r) + '</span><span class="m">' + esc(card.m) + '</span></span>' +
         '<span class="c">' + (s ? '<span class="cg">✓' + s.g + '</span><span class="cr">✗' + s.r + '</span>' : '') + '</span></li>';
     });
-    h += '</ul></div>';
+    h += '</ul>' + (d.kare ? '<p><button class="btn" id="kare-del">Desteyi kaldır</button></p>' : '') + '</div>';
     app.innerHTML = h;
+    var del = document.getElementById('kare-del');
+    if (del) del.addEventListener('click', function () {
+      if (!confirm('Bu deste listeden kaldırılsın mı? Kelimelerdeki ilerlemen kalır.')) return;
+      flushNow(); lsSet('kk.karedecks', kareList().filter(function (x) { return x.id !== d.id; })); location.reload();
+    });
     document.getElementById('back').addEventListener('click', function () { go(inFolder ? { name: 'folder', f: inFolder } : { name: 'home' }); });
     document.getElementById('study-due').addEventListener('click', function () { startRound(d, due); });
     document.getElementById('study-all').addEventListener('click', function () { startRound(d, d.cards.slice()); });
@@ -1420,6 +1492,7 @@
     if (v.fk) rec.fk = 1;
     rs.push(rec);
     lsSet('kk.rounds', rs.filter(function (r) { return Date.now() - r.t < 400 * 86400000; }));
+    KKBulut.degisti();
   }
   function endRound(v, early, lastW) {
     if (v.done) early = false;
@@ -1505,14 +1578,14 @@
     h += '<div class="progress' + (v.done ? ' done' : '') + '"><i style="width:' + (v.done ? (v.pos / v.queue.length * 100) : (v.pos / v.goal * 100)) + '%"></i></div>' + fontTag(v);
     h += '<div class="card' + (v.flipped ? ' revealed' : '') + '" id="card"' + (v.flipped ? '' : ' role="button" tabindex="0" aria-label="Cevabı göster"') + '>';
     var tf = prefs.tate; // 縦書き: kelime, cümle ve okunuş sağdan sola dikey sütunlarda
-    h += '<div class="front">' + (tf ? '<div class="tatebox">' : '') + '<div class="bigword" lang="ja">' + esc(card.w) + '</div>';
+    h += '<div class="front">' + (tf ? '<div class="tatebox">' : '') + '<div class="bigword" lang="ja">' + (v.flipped && !tf ? rubyW(card.w, card.r) : esc(card.w)) + '</div>';
     if (!v.flipped) {
       if (cx) h += '<div class="ctx" lang="ja">' + ctxHTML(cx.c, cx.o, v.taps || {}) + '</div>';
       if (tf) h += '</div>';
       if (hide) h += '<button class="btn" id="ctxshow">Cümleyi göster</button>';
       h += '<div class="hint">' + (v.so ? 'Cümledeki bilmediğin kelimeye dokun (✗), sonra kartı çevir' : 'Okunuşu ve anlamı düşün, sonra kartı çevir') + '</div>';
     } else {
-      h += (tf ? '<div class="reading" lang="ja">' + esc(card.r) + '</div></div><div class="answer">' : '<div class="answer"><div class="reading" lang="ja">' + esc(card.r) + '</div>') + '<div class="meaning">' + esc(cx ? cx.c.m : card.m) + '</div>' +
+      h += (tf ? '<div class="reading" lang="ja">' + esc(card.r) + '</div></div><div class="answer">' : '<div class="answer">') + '<div class="meaning">' + esc(cx ? cx.c.m : card.m) + '</div>' +
         (cx && cx.c.m !== card.m ? '<div class="meaning alt">bu kartta: ' + esc(card.m) + '</div>' : '') +
         '<div class="counts">' + countsHTML(card.gk) + (d0 === REV ? '<br><span>Deste: ' + esc(WORDS.get(card.gk).decks.map(function (id) { return deckById(id).title; }).join(', ')) + '</span>' : '') + '</div></div>';
     }
@@ -1599,6 +1672,8 @@
       .map(function (g) { var s = stats.get(g); return { gk: g, st: status(g), d: s ? s.r - s.g : 0, at: s ? s.lastAt : 0 }; })
       .sort(function (a, b) { return KW_ORDER[a.st] - KW_ORDER[b.st] || b.d - a.d || a.at - b.at; });
   }
+  // okunuş kelimenin üstünde (furigana); kanasıyla aynı yazılan kelimede tekrar edilmez
+  function rubyW(w, r) { return w === r ? esc(w) : '<ruby>' + esc(w) + '<rt>' + esc(r) + '</rt></ruby>'; }
   function kanjiLinksHTML(card) {
     var rows = kanjiOf(card.w).map(function (k) {
       var l = kanjiMates(k, card.gk);
@@ -1648,7 +1723,7 @@
   function renderWord() {
     var c = view.card, path = wordPath();
     app.innerHTML = '<div class="wrap wordpage"><div class="wordnav"><button class="back" id="tocard" aria-label="Karta dön" title="Karta dön">←</button>' + pathHTML(path) + '</div>' +
-      '<div class="front"><div class="bigword" lang="ja">' + esc(c.w) + '</div><div class="answer"><div class="reading" lang="ja">' + esc(c.r) + '</div><div class="meaning">' + esc(c.m) + '</div>' +
+      '<div class="front"><div class="bigword" lang="ja">' + rubyW(c.w, c.r) + '</div><div class="answer"><div class="meaning">' + esc(c.m) + '</div>' +
       '<div class="counts">' + countsHTML(c.gk) + '</div></div></div>' + exsHTML(c) + '</div>';
     document.getElementById('tocard').addEventListener('click', function () { goBackTo(path[0]); });
     bindPath(path);
@@ -1660,7 +1735,8 @@
   // cümle vurgulanır; "← Karta dön" çalışma oturumuna kaldığı yerden döner. Ayar: Bağlamda oku (prefs.ctxlink).
   function ctxSrc(d, si) {
     var s = d.sents[si];
-    if (s.src) return s.src;            // Dilbilgisi uygulaması: cümlenin asıl destesi
+    if (s.src) return s.src;            // Dilbilgisi uygulaması ve Kanji Kare: cümlenin asıl destesi
+    if (d.kare) return null;
     if (d.hidden) return null;         // sınav modunda yerine sınav cümleleri gelen deste
     if (d === TATO || s.tid) return null; // Tatoeba: tek cümle, bağlamı yok
     return [d.id, si];
@@ -1841,8 +1917,7 @@
       '<span class="spacer"></span><span class="tally"><span class="g">✓ ' + v.g + '</span><span class="r">✗ ' + v.r + '</span></span>' +
       '<button class="iconbtn" id="undo"' + (v.hist.length ? '' : ' disabled') + ' title="Son cevabı geri al">↶ Geri al</button></div>';
     h += '<div class="progress"><i style="width:' + ((v.pos + (done ? 1 : 0)) / v.queue.length * 100) + '%"></i></div>' + fontTag(v);
-    h += '<div class="card quiz' + (done ? ' revealed' : '') + '"><div class="front"><div class="bigword" lang="ja">' + esc(card.w) + '</div>' +
-      (done || sameSpelling(card) ? '<div class="reading" lang="ja">' + esc(card.r) + '</div>' : '') +
+    h += '<div class="card quiz' + (done ? ' revealed' : '') + '"><div class="front"><div class="bigword" lang="ja">' + (done || sameSpelling(card) ? rubyW(card.w, card.r) : esc(card.w)) + '</div>' +
       (done ? '<div class="meaning">' + esc(card.m) + '</div><div class="counts">' + countsHTML(card.gk) + '</div>' : '<div class="hint">' + QLANG[v.lang] + ' çevirisi hangisi?</div>') + '</div>';
     h += '<div class="opts" role="group" aria-label="' + QLANG[v.lang] + ' çevirisi">' + it.o.map(function (oi, i) {
       var cls = !done ? '' : oi === 0 ? ' ok' : oi === v.pick ? ' no' : ' off';
@@ -1937,6 +2012,7 @@
       storage: 'tarayıcı',
       rounds: lsGet('kk.rounds', []),
       userDecks: lsGet('kk.userdecks', []),
+      kareDecks: kareList(),
       favoriteSentences: SFAVS,
       notes: 'status = kelimenin son cevabı (kırmızı=öğrenemedim; yeşil ise toplam yeşil > toplam kırmızı → öğrendim, değilse kısmen). Aynı kelime birden çok bölümde geçiyorsa sayaçlar kelime başına toplanır, byDeck bölüm kırılımını verir. events[].ms = kart gösterildikten cevaba kadar geçen süre. events[].extraShown = cevap verilirken kartta Tatoeba ek cümlesi görünüyordu (yalnızca daha önce kırmızı basılmış kelimelerde gösterilir). events[].weight = 3: öğrenilmiş (yeşil) kelime unutulup kırmızıya basıldı, kırmızı sayaçlarına 3 olarak eklendi; summary.redPresses basış sayısıdır, words[].red ve decks[].redPresses ağırlıklı toplamdır. events[].source = basışın kaynağı (yoksa eski kayıt, bilinmiyor); events[].sentence = cevaplanırken ön yüzde görünen cümlenin özeti, metni sentences içinde; events[].sentenceHidden = hidden: cümle gizliydi, opened: gizliydi ama açıldı; events[].picked = çeviri testinde seçilen yanlış şık (boş metin = Bilmiyorum).',
       summary: {
@@ -1972,7 +2048,7 @@
     // telefonda paylaşım menüsü (Dosyalar'a kaydet, AirDrop, mesaj…); ana ekran uygulamasında indirme bağlantısı takılabiliyor
     var file = typeof File === 'function' ? new File([data], name, { type: 'application/json' }) : null;
     if (file && matchMedia('(pointer: coarse)').matches && navigator.canShare && navigator.canShare({ files: [file] })) {
-      navigator.share({ files: [file] }).then(function () { toast('JSON paylaşıldı'); }, function (e) {
+      navigator.share({ files: [file] }).then(function () { fileSaved(); toast('JSON paylaşıldı'); }, function (e) {
         if (!e || e.name !== 'AbortError') saveBlob(data, name);
       });
       return;
@@ -1984,7 +2060,7 @@
       var a = document.createElement('a');
       a.href = URL.createObjectURL(new Blob([data], { type: 'application/json' }));
       a.download = name; document.body.appendChild(a); a.click(); a.remove();
-      toast('JSON indirildi');
+      fileSaved(); toast('JSON indirildi');
     } catch (e) { showJson(data); }
   }
   function showJson(data) {
@@ -2001,6 +2077,89 @@
     });
   }
 
+  // ---------- kayıt penceresi: bulut (bulut.js) ve dosya ----------
+  function fileSaved() { lsSet('kk.indirme', Date.now()); if (saveDlg) drawSave(); }
+  function ago(t) {
+    var m = Math.round((Date.now() - t) / 60000);
+    return m < 1 ? 'az önce' : m < 60 ? m + ' dakika önce' : m < 1440 ? Math.round(m / 60) + ' saat önce' : new Date(t).toLocaleDateString('tr-TR', { day: 'numeric', month: 'long' });
+  }
+  function cloudText(d) {
+    if (!d.eposta) return 'Yalnız bu cihazda';
+    if (d.bitti) return 'Bulut oturumu kapandı · yeniden gir';
+    if (d.calisiyor) return 'Buluta kaydediliyor…';
+    if (d.hata) return 'Buluta kaydedilemedi · bu cihazda duruyor';
+    if (d.bekliyor) return 'Birazdan buluta kaydedilecek';
+    return d.saat ? 'Bulutta · ' + ago(d.saat) : 'Bulut bekleniyor';
+  }
+  function saveLine() {
+    var el = document.getElementById('save-line'), d = KKBulut.durum; if (!el) return;
+    el.textContent = cloudText(d).replace(/^./, function (c) { return c.toLocaleLowerCase('tr'); });
+    document.getElementById('save-btn').className = 'rbtn' + (!d.eposta ? '' : d.bitti || d.hata ? ' bad' : ' ok'); // simgedeki nokta
+  }
+  var saveDlg = null, saveMail = '', saveMsg = '';
+  function openSave() {
+    if (saveDlg) return;
+    saveDlg = document.createElement('dialog');
+    saveDlg.className = 'save'; saveDlg.setAttribute('aria-labelledby', 'save-h');
+    saveDlg.innerHTML = '<div class="hd"><h2 id="save-h">Kayıt</h2><button class="iconbtn" id="save-x" aria-label="Kapat">✕</button></div>' +
+      '<section id="save-cloud"></section>' +
+      '<section><h3>Dosya</h3><p>Hesap gerektirmez. İndirdiğin dosya sende kalır; yükleyince eksik basışlar eklenir, var olanlar silinmez.</p>' +
+      '<div class="acts"><button class="btn" id="dl">JSON indir</button><input type="file" id="ul-file" class="vh"><label class="btn" for="ul-file">JSON yükle</label></div>' +
+      '<p class="sub" id="save-file"></p></section>';
+    document.body.appendChild(saveDlg);
+    saveMsg = ''; saveMail = '';
+    saveDlg.addEventListener('close', function () { saveDlg.remove(); saveDlg = null; });
+    saveDlg.addEventListener('click', function (e) { if (e.target === saveDlg) saveDlg.close(); });
+    saveDlg.querySelector('#save-x').addEventListener('click', function () { saveDlg.close(); });
+    saveDlg.querySelector('#dl').addEventListener('click', downloadJSON);
+    var ul = saveDlg.querySelector('#ul-file');
+    ul.addEventListener('change', function () { if (ul.files[0]) importFile(ul.files[0]); ul.value = ''; if (saveDlg) saveDlg.close(); });
+    drawSave(); saveDlg.showModal();
+  }
+  function saveTry(btn, fn) {
+    saveMsg = ''; btn.disabled = true;
+    fn().then(function () { drawSave(true); }, function (e) { saveMsg = e.message; drawSave(true); });
+  }
+  // form yazılırken eşitleme haberi gelirse kutu yeniden çizilmez (force: adım değişti)
+  function drawSave(force) {
+    if (!saveDlg) return;
+    var t = lsGet('kk.indirme', 0), box = saveDlg.querySelector('#save-cloud'), d = KKBulut.durum;
+    saveDlg.querySelector('#save-file').textContent = t ? 'Son indirme: ' + ago(t) : 'Bu cihazdan henüz dosya indirilmedi.';
+    if (!force && box.querySelector('form')) return;
+    var h = '<h3>Bulut</h3>', inn = d.eposta && !d.bitti;
+    if (inn) h += '<p><b>' + esc(d.eposta) + '</b></p><p id="save-state">' + esc(d.hata || cloudText(d)) + '</p>' +
+      '<p class="sub">Çalıştıkça kendiliğinden kaydedilir. Aynı hesapla girdiğin cihazlarda sürer; Kanji Kare ve Kanji Bağlantı da bu kaydı okur.</p>' +
+      '<div class="acts"><button class="btn primary" id="save-now"' + (d.calisiyor ? ' disabled' : '') + '>Şimdi kaydet</button><button class="btn" id="save-out">Çıkış yap</button></div>';
+    else if (saveMail) h += '<p><b>' + esc(saveMail) + '</b> adresine altı haneli bir kod gönderildi. Gelmediyse istenmeyen klasörüne bak.</p>' +
+      '<form><input id="save-in" inputmode="numeric" autocomplete="one-time-code" maxlength="9" required aria-label="Altı haneli kod" placeholder="000000"><button class="btn primary">Gir</button></form>' +
+      '<div class="acts"><button class="btn" id="save-back">Başka adres ya da yeni kod</button></div>';
+    else h += (d.bitti ? '<p>Oturumun kapanmış. Bu cihazdaki kaydın duruyor; yeniden girince eşitlenir.</p>' : '<p>doomreader hesabınla gir: ilerlemen buluta da kaydedilir, öteki cihazlarında ve oyunlarda dosya yüklemeden sürer. Bu cihazdaki kayıt silinmez, buluttakiyle birleşir.</p>') +
+      '<form><input id="save-in" type="email" autocomplete="email" maxlength="254" required aria-label="E-posta" placeholder="e-posta adresin" value="' + esc(d.eposta) + '"><button class="btn primary">Kod gönder</button></form>' +
+      '<p class="sub">Şifre yok; e-postana kod gelir. Kodu Resend gönderir, adresinin kendisi sunucuda saklanmaz.</p>';
+    h += '<p class="err" role="alert">' + esc(saveMsg) + '</p>';
+    box.innerHTML = h;
+    var q = function (s) { return box.querySelector(s); }, f = q('form'), inp = q('#save-in');
+    if (f && force) inp.focus();
+    if (f) f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var v = inp.value.trim(), b = f.querySelector('button');
+      if (!saveMail) { saveTry(b, function () { return KKBulut.kodIste(v).then(function () { saveMail = v.toLowerCase(); }); }); return; }
+      var son = KKBulut.onceki();
+      if (son && son !== saveMail && cur.e.length + sessions.size && !confirm('Bu cihaz daha önce ' + son + ' hesabına bağlıydı. Buradaki ilerleme ' + saveMail + ' hesabına da eklensin mi?')) return;
+      saveTry(b, function () { return KKBulut.gir(saveMail, v).then(function () { saveMail = ''; }, function (e) { if (KKBulut.durum.eposta && !KKBulut.durum.bitti) saveMail = ''; throw e; }); });
+    });
+    if (q('#save-back')) q('#save-back').addEventListener('click', function () { saveMail = ''; saveMsg = ''; drawSave(true); });
+    if (q('#save-now')) q('#save-now').addEventListener('click', function (e) { flushNow(); saveTry(e.currentTarget, KKBulut.esitle); });
+    if (q('#save-out')) q('#save-out').addEventListener('click', function (e) { flushNow(); saveTry(e.currentTarget, KKBulut.cik); });
+  }
+  document.addEventListener('kk:bulut', function () { saveLine(); drawSave(); });
+
+  // Kanji Kare'den gelen bağlantı (#deste=kare…) desteyi doğrudan açar
+  (function () {
+    var m = location.hash.match(/^#deste=(kare\w+)$/), d = m && deckById(m[1]);
+    if (m) history.replaceState(null, '', location.pathname + location.search);
+    if (d) view = { name: 'deck', deck: d };
+  })();
   recompute();
   render();
   initStore();
