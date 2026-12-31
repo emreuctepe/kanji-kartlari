@@ -340,7 +340,7 @@
   function lsGet(k, def) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : def; } catch (e) { return def; } }
   function lsSet(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; } }
 
-  var prefs = Object.assign({ ctx: true, shuffle: true, lock: false, recent: false, rfont: false, tr: true, en: false, tate: false, fs: 1, sentSort: 'abc', goal: 60, wait: true, waitSec: 3, scrollGate: true, tapRed: true, exam: false, trui: false, more: true, ctxlink: true, ctxrot: true, ctxhide: true, adapt: false }, lsGet('kk.prefs', {}));
+  var prefs = Object.assign({ ctx: true, shuffle: true, lock: false, recent: false, rfont: false, tr: true, en: false, tate: false, fs: 1, sentSort: 'abc', goal: 60, wait: true, waitSec: 3, scrollGate: true, tapRed: true, exam: false, trui: false, more: true, ctxlink: true, ctxrot: true, ctxhide: true, adapt: false, swTap: true, swSure: true }, lsGet('kk.prefs', {}));
   if (!(prefs.goal >= 60)) prefs.goal = 60;
   var WAIT_MIN = 1, WAIT_MAX = 30;
   prefs.waitSec = Math.min(WAIT_MAX, Math.max(WAIT_MIN, Math.round(+prefs.waitSec) || 3));
@@ -645,6 +645,7 @@
         });
         saveSfavs();
       }
+      if (Array.isArray(data.swipeTime)) addKaysure(data.swipeTime);
       if (data.sentenceUnderstood && typeof data.sentenceUnderstood === 'object') {
         Object.keys(data.sentenceUnderstood).forEach(function (p) {
           var x = data.sentenceUnderstood[p];
@@ -898,6 +899,8 @@
       '<label class="toggle" title="Desteleri ve klasörlerin içini en son çalışılandan eskiye sıralar"><input type="checkbox" id="opt-recent"' + (prefs.recent ? ' checked' : '') + '> Son çalışılan üstte</label>' +
       '<label class="toggle" title="Kelime anlamları ve cümle çevirileri"><input type="checkbox" id="opt-tr"' + (prefs.tr ? ' checked' : '') + '> Türkçe çeviriler</label>' +
       '<label class="toggle" title="Bütün kartlarda Japonca kelime, okunuş ve cümleler yukarıdan aşağı, sağdan sola yazılır' + (TRUI ? '' : ' (縦書き)') + '"><input type="checkbox" id="opt-tate"' + (prefs.tate ? ' checked' : '') + '> Dikey yazı' + (TRUI ? '' : ' <span lang="ja">縦書き</span>') + '</label>' +
+      '<label class="toggle" title="Kaydırma modunda ekrana dokununca sonraki, sol kenara dokununca önceki cümle gelir; kart ⇄ düğmesiyle çevrilir. Kapalıyken dokunmak kartı çevirir"><input type="checkbox" id="opt-swtap"' + (prefs.swTap ? ' checked' : '') + '> Kaydırmada dokunarak geç</label>' +
+      '<label class="toggle" title="Kaydırma modunda geçen zaman günlük süreye eklenir"><input type="checkbox" id="opt-swsure"' + (prefs.swSure ? ' checked' : '') + '> Kaydırma süreye sayılsın</label>' +
       '<label class="toggle" title="Cümlelerin İngilizce çevirileri (şimdilik ' + TT('第61–69回').replace('. dersler', '. ders') + ' desteleri)"><input type="checkbox" id="opt-en"' + (prefs.en ? ' checked' : '') + '> İngilizce çeviriler</label>' +
       '<label class="toggle" title="Kart çevrildikten sonra sayfa sonuna kadar kaydırılmadan Öğrendim/Öğrenemedim basılamaz"><input type="checkbox" id="opt-gate"' + (prefs.scrollGate ? ' checked' : '') + '> Sonuna kadar kaydırmadan cevaplama</label>' +
       '<label class="toggle" title="Bildiğin (yeşil) ve ✗ sayısı ✓ sayısını en az ' + HARD_D + ' geçen kelimelerin okunuşu cümlelerde gizlenir. Okuyamadığın kelimeye dokun: okunuşu açılır, yeşilse ' + FORGOT_W + ', değilse 1 kırmızı eklenir; tekrar dokununca geri alınır. Kartlardaki ✓/✗ sayıları da gizlenir"><input type="checkbox" id="opt-adapt"' + (prefs.adapt ? ' checked' : '') + '> Adaptif furigana</label>' +
@@ -982,6 +985,8 @@
     document.getElementById('wait-dn').addEventListener('click', function () { setWait(prefs.waitSec - 1); });
     document.getElementById('wait-up').addEventListener('click', function () { setWait(prefs.waitSec + 1); });
     document.getElementById('opt-tr').addEventListener('change', function (e) { prefs.tr = e.target.checked; savePrefs(); applyDisplay(); });
+    document.getElementById('opt-swtap').addEventListener('change', function (e) { prefs.swTap = e.target.checked; savePrefs(); });
+    document.getElementById('opt-swsure').addEventListener('change', function (e) { prefs.swSure = e.target.checked; savePrefs(); });
     document.getElementById('opt-tate').addEventListener('change', function (e) { prefs.tate = e.target.checked; savePrefs(); });
     document.getElementById('opt-en').addEventListener('change', function (e) { prefs.en = e.target.checked; savePrefs(); applyDisplay(); });
     var setFs = function (x) {
@@ -1019,13 +1024,19 @@
   function dailyActivity() {
     var pts = allEvents().map(function (ev) { return { t: ev.t, ms: ev.ms }; });
     lsGet('kk.ping', []).forEach(function (t) { pts.push({ t: t, ms: 15000 }); });
+    // kaydırma: aralığın içine sık noktalar konur; kart basışlarıyla çakışan süre iki kez sayılmaz
+    lsGet('kk.kaysure', []).forEach(function (x) {
+      for (var t = x[0]; t < x[1]; t += 60) pts.push({ t: t * 1000, kay: true });
+      pts.push({ t: x[1] * 1000, kay: true });
+    });
     pts.sort(function (a, b) { return a.t - b.t; });
     var days = {}, prev = 0;
     pts.forEach(function (p) {
       var gap = p.t - prev, k = dayKey(p.t);
       var d = days[k] || (days[k] = { ms: 0, n: 0 });
       d.ms += gap <= GAP_CAP ? gap : Math.min(p.ms || 0, GAP_CAP);
-      d.n++; prev = p.t;
+      if (!p.kay) d.n++;
+      prev = p.t;
     });
     return days;
   }
@@ -1203,6 +1214,23 @@
   var SANLA = lsGet('kk.sanla', {});
   function saveSanla() { if (!lsSet('kk.sanla', SANLA)) toast('Kayıt alanı doldu.'); }
   function sentDue(p) { var x = SANLA[p]; return !x || Date.now() >= x[1] + GUN * (x[0] > 0 ? ANLA_GUN * Math.pow(2, Math.min(5, (x[2] || 1) - 1)) : ANLAMA_GUN); }
+  // Kaydırırken geçen süre günlük süreye eklenir (prefs.swSure). kk.kaysure: [[baş, son], …] saniye; iki hareket arası GAP_CAP'i
+  // geçerse mola sayılır ve kartlardaki gibi en fazla GAP_CAP eklenir. giris: ekran yeni açıldı, öncesi sayılmaz.
+  function swTick(giris) {
+    if (!prefs.swSure) return;
+    var l = lsGet('kk.kaysure', []), s = l[l.length - 1], n = Math.floor(Date.now() / 1000), cap = GAP_CAP / 1000;
+    if (s && n < s[1]) return;
+    if (s && n - s[1] <= cap) s[1] = n; else l.push([giris ? n : n - cap, n]);
+    lsSet('kk.kaysure', l);
+  }
+  function addKaysure(gelen) {
+    var l = lsGet('kk.kaysure', []).concat(gelen.filter(function (x) { return Array.isArray(x) && x[0] > 0 && x[1] >= x[0] && x[1] - x[0] < 86400; })), out = [];
+    l.sort(function (a, b) { return a[0] - b[0]; }).forEach(function (x) {
+      var s = out[out.length - 1];
+      if (s && x[0] <= s[1]) s[1] = Math.max(s[1], x[1]); else out.push([x[0], x[1]]);
+    });
+    lsSet('kk.kaysure', out);
+  }
   // Konular: data/konular.js cümle özeti -> konu; orada olmayan cümle Genel (z)
   var KONULAR = [['o', 'Okul, dil ve bilim'], ['i', 'İş ve para'], ['a', 'Aile ve arkadaşlar'], ['y', 'Yemek'], ['e', 'Ev ve günlük hayat'], ['s', 'Sağlık'], ['g', 'Yol ve gezi'],
     ['d', 'Doğa ve hava'], ['p', 'Spor ve eğlence'], ['t', 'Toplum ve haberler'], ['k', 'Edebiyat, tarih ve sanat'], ['u', 'Duygu ve düşünce'], ['z', 'Genel']];
@@ -1267,9 +1295,11 @@
     return v.bag.pop() || null;
   }
   // ✓/✗ yalnızca bu açılışta verilen cevabı gösterir (v.oy); önceki cevap v.once'de durur, geri alınca o döner
-  function railHTML(e) {
+  // Dokunarak geçme açıkken (prefs.swTap) kart çevirme de burada bir düğmedir
+  function railHTML(e, i) {
     var r = view.oy[e.p] || 0, s = !!SFAVS[e.p];
-    return '<button class="swb up" data-act="up" aria-pressed="' + (r > 0) + '" aria-label="Anladım" title="Anladım: uzun süre çıkmaz"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg></button>' +
+    return (prefs.swTap ? '<button class="swb cevir" data-act="cevir" aria-pressed="' + !!view.flip[i] + '" aria-label="Çevir" title="Çevir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h13l-4-4M20 15H7l4 4"/></svg></button>' : '') +
+      '<button class="swb up" data-act="up" aria-pressed="' + (r > 0) + '" aria-label="Anladım" title="Anladım: uzun süre çıkmaz"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg></button>' +
       '<button class="swb down" data-act="down" aria-pressed="' + (r < 0) + '" aria-label="Anlamadım" title="Anlamadım: birkaç gün sonra yeniden gelir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button>' +
       '<button class="swb star" data-act="star" aria-pressed="' + s + '" aria-label="Beğendiklerime ekle" title="Beğendiklerime ekle">' + (s ? '★' : '☆') + '</button>';
   }
@@ -1302,7 +1332,7 @@
   function swJa() { return '<p class="ja' + (swTate() ? ' tate' : '') + '" lang="ja">'; }
   function swipeCard(v, i) {
     var e = v.list[i], on = v.flip[i];
-    return '<section class="swc' + (on ? ' on' : '') + '" data-i="' + i + '"><div class="swi">' + (on ? swipeBack(e) : swJa() + esc(e.p) + '</p>') + '</div><div class="rail">' + railHTML(e) + '</div></section>';
+    return '<section class="swc' + (on ? ' on' : '') + '" data-i="' + i + '"><div class="swi">' + (on ? swipeBack(e) : swJa() + esc(e.p) + '</p>') + '</div><div class="rail">' + railHTML(e, i) + '</div></section>';
   }
   function swipeMore(v, feed) {
     var h = '';
@@ -1318,6 +1348,13 @@
     sec.classList.toggle('on', !!v.flip[i]);
     box.innerHTML = v.flip[i] ? swipeBack(v.list[i]) : swJa() + esc(v.list[i].p) + '</p>';
     box.scrollTop = 0;
+    var c = sec.querySelector('.cevir'); if (c) c.setAttribute('aria-pressed', !!v.flip[i]);
+    swTick();
+  }
+  // dokunarak geçiş: kitap sayfası gibi, bekletmeden; art arda dokunuşlar kaybolmaz
+  function swipePage(i) {
+    var v = view, feed = document.getElementById('feed'), sec = feed.children[i]; if (!sec) return;
+    v.pos = i; feed.scrollTo({ top: sec.offsetTop, behavior: 'auto' }); swipeMore(v, feed);
   }
   function swipeGo(n) {
     var feed = document.getElementById('feed'), sec = feed.children[Math.max(0, view.pos + n)];
@@ -1337,12 +1374,12 @@
     // aynı cümle akışta iki kez olabilir: hepsinin düğmeleri yenilenir
     app.querySelectorAll('.swc').forEach(function (s) {
       if (v.list[+s.dataset.i].p !== p) return;
-      var tmp = document.createElement('div'); tmp.innerHTML = railHTML(v.list[i]);
+      var tmp = document.createElement('div'); tmp.innerHTML = railHTML(v.list[i], +s.dataset.i);
       s.querySelectorAll('.swb').forEach(function (b, k) { b.setAttribute('aria-pressed', tmp.children[k].getAttribute('aria-pressed')); if (b.dataset.act === 'star') b.textContent = tmp.children[k].textContent; });
     });
     if (act !== 'star' && v.oy[p] && i === v.pos) setTimeout(function () { if (view === v && v.pos === i) swipeGo(1); }, 220);
   }
-  function swipeExit() { goBackTo(view.back); }
+  function swipeExit() { swTick(); goBackTo(view.back); }
   function renderSwipe() {
     var v = view;
     app.innerHTML = '<div class="swipe"><button class="swx" id="swx" aria-label="Kapat" title="Kapat">✕</button><button class="swx swt" id="swt" lang="ja" aria-pressed="' + !!swTate() + '" aria-label="Dikey yazı" title="Dikey yazı">縦</button><div class="feed" id="feed" tabindex="-1">' + v.list.map(function (_, i) { return swipeCard(v, i); }).join('') + '</div></div>';
@@ -1355,16 +1392,19 @@
       document.getElementById('swall').addEventListener('click', function () { v.hepsi = true; renderSwipe(); });
       return;
     }
+    swTick(true);
     feed.scrollTop = feed.children[v.pos].offsetTop;
     var box = feed.children[v.pos].querySelector('.swi'); box.scrollTop = v.top[v.pos] || 0;
     feed.focus({ preventScroll: true });
     feed.addEventListener('scroll', function () {
       if (view !== v || !feed.clientHeight) return;
       var i = Math.round(feed.scrollTop / feed.clientHeight);
-      if (i !== v.pos) { v.pos = i; swipeMore(v, feed); }
+      if (i !== v.pos) { v.pos = i; swTick(); swipeMore(v, feed); }
     }, { passive: true });
     feed.addEventListener('click', function (ev) {
       var sec = ev.target.closest('.swc'), b = ev.target.closest('button'); if (!sec) return;
+      swTick();
+      if (b && b.dataset.act === 'cevir') { swipeFlip(sec); return; }
       if (b && b.dataset.act) { swipeRate(sec, b.dataset.act); return; }
       if (b && b.classList.contains('kmore')) {
         var hid = b.parentNode.querySelectorAll('.kw[hidden]');
@@ -1375,9 +1415,13 @@
       if (b) { v.pos = +sec.dataset.i; v.top[v.pos] = sec.querySelector('.swi').scrollTop; openWord(b.dataset.gk, b.dataset.k); return; }
       var sel = window.getSelection && window.getSelection();
       if (sel && !sel.isCollapsed && sec.contains(sel.anchorNode)) return; // metin seçerken çevrilmesin
-      swipeFlip(sec);
+      if (!prefs.swTap) { swipeFlip(sec); return; }
+      if (ev.target.closest('.rail')) return; // düğmelerin arasına değen parmak sayfa çevirmesin
+      var r = sec.getBoundingClientRect();
+      swipePage(+sec.dataset.i + (ev.clientX - r.left < r.width * .33 ? -1 : 1));
     });
-    if (lsGet('kk.swhint', 0) !== 2) { lsSet('kk.swhint', 2); toast('Kaydır: sonraki · dokun: çevir · ✓ anladım · ✗ anlamadım'); }
+    var ipucu = prefs.swTap ? 3 : 2;
+    if (lsGet('kk.swhint', 0) !== ipucu) { lsSet('kk.swhint', ipucu); toast(prefs.swTap ? 'Dokun: sonraki · sol kenar: önceki · ⇄ çevir' : 'Kaydır: sonraki · dokun: çevir · ✓ anladım · ✗ anlamadım'); }
   }
   document.addEventListener('keydown', function (e) {
     if (view.name !== 'swipe' || e.metaKey || e.ctrlKey || e.altKey) return;
@@ -2303,6 +2347,7 @@
       userDecks: lsGet('kk.userdecks', []),
       kareDecks: kareList(),
       favoriteSentences: SFAVS,
+      swipeTime: lsGet('kk.kaysure', []), // kaydırma modunda geçen süre: [[baş, son], …] saniye
       sentenceUnderstood: SANLA, // kaydırma modu: cümle -> [1 anladım | -1 anlamadım, an, üst üste kaç kez anlaşıldı]
       notes: 'status = kelimenin son cevabı (kırmızı=öğrenemedim; yeşil ise toplam yeşil > toplam kırmızı → öğrendim, değilse kısmen). Aynı kelime birden çok bölümde geçiyorsa sayaçlar kelime başına toplanır, byDeck bölüm kırılımını verir. events[].ms = kart gösterildikten cevaba kadar geçen süre. events[].extraShown = cevap verilirken kartta Tatoeba ek cümlesi görünüyordu (yalnızca daha önce kırmızı basılmış kelimelerde gösterilir). events[].weight = 3: öğrenilmiş (yeşil) kelime unutulup kırmızıya basıldı, kırmızı sayaçlarına 3 olarak eklendi; summary.redPresses basış sayısıdır, words[].red ve decks[].redPresses ağırlıklı toplamdır. events[].source = basışın kaynağı (yoksa eski kayıt, bilinmiyor); events[].sentence = cevaplanırken ön yüzde görünen cümlenin özeti, metni sentences içinde; events[].sentenceHidden = hidden: cümle gizliydi, opened: gizliydi ama açıldı; events[].picked = çeviri testinde seçilen yanlış şık (boş metin = Bilmiyorum).',
       summary: {

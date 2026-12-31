@@ -487,6 +487,7 @@ dialog.save::backdrop { background: rgba(0, 0, 0, .45); }
 .rail { position: absolute; right: .8rem; bottom: calc(18% + env(safe-area-inset-bottom, 0px)); display: grid; gap: .9rem; }
 .swb { width: 3rem; height: 3rem; border-radius: 50%; border: 1px solid var(--rule); background: var(--surface); display: grid; place-items: center; padding: 0; cursor: pointer; font-size: 1.45rem; line-height: 1; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
 .swb svg { width: 1.6rem; height: 1.6rem; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+.swb.cevir { color: var(--muted); } .swb.cevir[aria-pressed="true"] { background: var(--text); border-color: var(--text); }
 .swb.up { color: var(--good); } .swb.down { color: var(--bad); } .swb.star { color: #d9a400; }
 .swb[aria-pressed="true"] { color: var(--bg); } .swb.up[aria-pressed="true"] { background: var(--good); border-color: var(--good); } .swb.down[aria-pressed="true"] { background: var(--bad); border-color: var(--bad); }
 .swb.star[aria-pressed="true"] { background: #d9a400; border-color: #d9a400; }
