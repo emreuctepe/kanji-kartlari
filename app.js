@@ -575,6 +575,13 @@
         });
         saveSfavs();
       }
+      if (data.sentenceRatings && typeof data.sentenceRatings === 'object') {
+        Object.keys(data.sentenceRatings).forEach(function (p) {
+          var x = data.sentenceRatings[p];
+          if (Array.isArray(x) && (x[0] === 1 || x[0] === -1) && x[1] > 0 && !(SRATE[p] && SRATE[p][1] >= x[1])) SRATE[p] = [x[0], x[1]];
+        });
+        saveSrate();
+      }
       if (Array.isArray(data.rounds)) {
         var rs = lsGet('kk.rounds', []), have = new Set(rs.map(function (r) { return r.t + ' ' + r.d.join(','); }));
         data.rounds.forEach(function (r) { if (r && r.t && Array.isArray(r.d) && !have.has(r.t + ' ' + r.d.join(','))) { rs.push(r); have.add(r.t + ' ' + r.d.join(',')); } });
@@ -711,6 +718,7 @@
     else if (view.name === 'read') renderRead();
     else if (view.name === 'word') renderWord();
     else if (view.name === 'favs') renderFavs();
+    else if (view.name === 'swipe') renderSwipe();
   }
 
   var settingsOpen = false;
@@ -771,6 +779,8 @@
     byRecent(HOME).concat([ALL]).forEach(function (d) { h += deckItemHTML(d, lk, loading); });
     h += '<li><button class="deck" data-deck="sents"><span class="t">' + TT('すべての文') + '</span><span class="n tnum">' + SENTS.length + ' cümle</span>' +
       '<span class="meta">Ara · alfabetik ya da en çok yanlış yapılan kelimeye göre sırala · cümleye dokununca furigana ve çeviri</span></button></li>';
+    h += '<li><button class="deck" id="swipe"><span class="t">Kaydır</span><span class="n tnum">' + SENTS.length + ' cümle</span>' +
+      '<span class="meta">Rastgele cümleleri yukarı kaydır · dokun: kelimeleri ve ortak kanjili kelimeler · beğen, geç, yıldızla</span></button></li>';
     h += '<li><a class="deck" href="oyun/"><span class="t">Kanji Bağlantı</span><span class="n">oyun</span>' +
       '<span class="meta">Ortak kanjiyle kelimeleri birbirine bağla · yalnızca sınav kelimeleri</span></a></li>';
     h += '<li><a class="deck" href="kare/"><span class="t">Kanji Kare</span><span class="n">oyun</span>' +
@@ -781,6 +791,7 @@
     app.innerHTML = h;
     var revBtn = document.getElementById('rev');
     if (revBtn) revBtn.addEventListener('click', startReview);
+    document.getElementById('swipe').addEventListener('click', function () { startSwipe(null, view); });
     bindDecks();
     bindStreak();
     document.getElementById('to-bottom').addEventListener('click', function () { window.scrollTo(0, document.documentElement.scrollHeight); });
@@ -1026,6 +1037,155 @@
       });
     });
   }
+  // ---------- kaydırma modu ----------
+  // Tam ekran, dikey kaydırılan rastgele cümleler. Önde yalnızca cümle; dokununca arkası: furigana, çeviri, kelimeler ve ortak
+  // kanjili kelimeler. Kelimeye dokununca kelime sayfası açılır, geri dönünce aynı cümlede kalınır. Basış kaydedilmez.
+  // kk.srate: { "düz cümle metni": [1 beğendim | -1 beğenmedim, an] }. Beğenilmeyen cümle bir daha çıkmaz, beğenilen ara sıra tekrar gelir.
+  // ★ Beğendiklerim'e ekler (kk.sfavs). JSON indir/yükle ile taşınır.
+  var SRATE = lsGet('kk.srate', {});
+  function rateOf(p) { return SRATE[p] ? SRATE[p][0] : 0; }
+  function saveSrate() { if (!lsSet('kk.srate', SRATE)) toast('Kayıt alanı doldu.'); }
+  function swipePool(d) {
+    if (!d || d.id === 'all') return SENTS;
+    var seen = new Set(), out = [];
+    (d.ids ? d.ids.map(deckById) : [d]).forEach(function (x) {
+      x.sents.forEach(function (s) { var e = SENT_BY_P.get(plainOf(s.g)); if (e && !seen.has(e)) { seen.add(e); out.push(e); } });
+    });
+    return out;
+  }
+  function startSwipe(d, back) {
+    view.y = window.scrollY;
+    go({ name: 'swipe', pool: swipePool(d), back: back, list: [], bag: [], pos: 0, flip: {}, top: {} });
+  }
+  // sıradaki cümle: torba bitene kadar tekrar yok; 10 cümlede bir, son 30'da çıkmamış beğenilen bir cümle
+  function swipeNext(v) {
+    var last = v.list.slice(-30), ok = function (e) { return rateOf(e.p) >= 0; };
+    if (v.list.length % 10 === 9) {
+      var liked = v.pool.filter(function (e) { return rateOf(e.p) > 0 && last.indexOf(e) < 0; });
+      if (liked.length) return liked[Math.floor(Math.random() * liked.length)];
+    }
+    for (var tur = 0; tur < 2; tur++) {
+      while (v.bag.length) { var e = v.bag.pop(); if (ok(e) && last.indexOf(e) < 0) return e; }
+      v.bag = shuffle(v.pool.filter(ok));
+      if (v.bag.length <= last.length) last = v.bag.length > 1 ? last.slice(-1) : [];
+    }
+    return v.bag.pop() || null;
+  }
+  var THUMB = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10.5 11 3c1.5 0 2.6 1.1 2.6 2.6V9H19a2 2 0 0 1 2 2.3l-1.1 7A2 2 0 0 1 17.9 20H7zM3 10.5h4V20H3z"/></svg>';
+  function railHTML(e) {
+    var r = rateOf(e.p), s = !!SFAVS[e.p];
+    return '<button class="swb up" data-act="up" aria-pressed="' + (r > 0) + '" aria-label="Beğendim" title="Beğendim">' + THUMB + '</button>' +
+      '<button class="swb down" data-act="down" aria-pressed="' + (r < 0) + '" aria-label="Beğenmedim" title="Beğenmedim: bir daha çıkmaz">' + THUMB + '</button>' +
+      '<button class="swb star" data-act="star" aria-pressed="' + s + '" aria-label="Beğendiklerime ekle" title="Beğendiklerime ekle">' + (s ? '★' : '☆') + '</button>';
+  }
+  // cümledeki kelimeler, cümledeki sırasıyla
+  function sentWords(e) {
+    var at = {};
+    e.ids.forEach(function (id) {
+      deckById(id).cards.forEach(function (c) {
+        if (e.gks.indexOf(c.gk) < 0 || c.gk in at) return;
+        c.occ.forEach(function (oc) { if (!(c.gk in at) && plainOf(c.deck.sents[oc[0]].g) === e.p) at[c.gk] = oc[1]; });
+      });
+    });
+    return e.gks.slice().sort(function (a, b) { return (at[a] || 0) - (at[b] || 0); });
+  }
+  function swipeBack(e) {
+    return '<p class="ja" lang="ja">' + sentenceHTML(e.g, 0, 0, true) + '</p><p class="tr">' + esc(e.t) + '</p>' + enHTML(e, 'p') +
+      '<ul class="sww">' + sentWords(e).map(function (gk) {
+        var w = WORDS.get(gk), c = CARD.get(w.decks[0] + '/' + gk);
+        return '<li><button class="sww-w" data-gk="' + esc(gk) + '"><i class="dot ' + status(gk) + '" title="' + STATUS_TR[status(gk)] + '"></i><b lang="ja">' + esc(c.w) + '</b> <span class="r" lang="ja">' + esc(c.r) + '</span> <span class="m">' + esc(c.m) + '</span></button>' +
+          kanjiOf(c.w).map(function (k) {
+            var l = kanjiMates(k, gk, true);
+            return l.length ? '<div class="krow"><span class="kk" lang="ja">' + k + '</span><div class="kws">' + l.map(function (x, i) {
+              return '<button class="kw" data-gk="' + esc(x.gk) + '" data-k="' + k + '"' + (i < KW_OPEN ? '' : ' hidden') + ' title="' + STATUS_TR[x.st] + '"><i class="dot ' + x.st + '"></i><span lang="ja">' + esc(WORDS.get(x.gk).w) + '</span></button>';
+            }).join('') + (l.length > KW_OPEN ? '<button class="kmore">+' + (l.length - KW_OPEN) + ' daha</button>' : '') + '</div></div>' : '';
+          }).join('') + '</li>';
+      }).join('') + '</ul>';
+  }
+  function swipeCard(v, i) {
+    var e = v.list[i], on = v.flip[i];
+    return '<section class="swc' + (on ? ' on' : '') + '" data-i="' + i + '"><div class="swi">' + (on ? swipeBack(e) : '<p class="ja" lang="ja">' + esc(e.p) + '</p>') + '</div><div class="rail">' + railHTML(e) + '</div></section>';
+  }
+  function swipeMore(v, feed) {
+    var h = '';
+    while (v.list.length < v.pos + 6) {
+      var e = swipeNext(v); if (!e) break;
+      v.list.push(e); h += swipeCard(v, v.list.length - 1);
+    }
+    if (h) feed.insertAdjacentHTML('beforeend', h);
+  }
+  function swipeFlip(sec) {
+    var v = view, i = +sec.dataset.i, box = sec.querySelector('.swi');
+    if (v.flip[i]) delete v.flip[i]; else v.flip[i] = true;
+    sec.classList.toggle('on', !!v.flip[i]);
+    box.innerHTML = v.flip[i] ? swipeBack(v.list[i]) : '<p class="ja" lang="ja">' + esc(v.list[i].p) + '</p>';
+    box.scrollTop = 0;
+  }
+  function swipeGo(n) {
+    var feed = document.getElementById('feed'), sec = feed.children[Math.max(0, view.pos + n)];
+    if (sec) feed.scrollTo({ top: sec.offsetTop, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  }
+  function swipeRate(sec, act) {
+    var v = view, i = +sec.dataset.i, p = v.list[i].p;
+    if (act === 'star') { if (!toggleSfav(p)) return; }
+    else {
+      var r = act === 'up' ? 1 : -1;
+      if (rateOf(p) === r) delete SRATE[p]; else SRATE[p] = [r, Date.now()];
+      saveSrate();
+    }
+    // aynı cümle akışta iki kez olabilir: hepsinin düğmeleri yenilenir
+    app.querySelectorAll('.swc').forEach(function (s) {
+      if (v.list[+s.dataset.i].p !== p) return;
+      var tmp = document.createElement('div'); tmp.innerHTML = railHTML(v.list[i]);
+      s.querySelectorAll('.swb').forEach(function (b, k) { b.setAttribute('aria-pressed', tmp.children[k].getAttribute('aria-pressed')); if (b.dataset.act === 'star') b.textContent = tmp.children[k].textContent; });
+    });
+    if (act === 'down' && rateOf(p) < 0 && i === v.pos) setTimeout(function () { if (view === v && v.pos === i) swipeGo(1); }, 220);
+  }
+  function swipeExit() { goBackTo(view.back); }
+  function renderSwipe() {
+    var v = view;
+    app.innerHTML = '<div class="swipe"><button class="swx" id="swx" aria-label="Kapat" title="Kapat">✕</button><div class="feed" id="feed" tabindex="-1">' + v.list.map(function (_, i) { return swipeCard(v, i); }).join('') + '</div></div>';
+    var feed = document.getElementById('feed');
+    document.getElementById('swx').addEventListener('click', swipeExit);
+    swipeMore(v, feed);
+    if (!v.list.length) {
+      feed.innerHTML = '<section class="swc"><div class="swi"><p class="muted">Gösterilecek cümle kalmadı.</p><button class="btn" id="swreset">Beğenmediklerimi geri getir</button></div></section>';
+      document.getElementById('swreset').addEventListener('click', function () {
+        v.pool.forEach(function (e) { if (rateOf(e.p) < 0) delete SRATE[e.p]; }); saveSrate(); renderSwipe();
+      });
+      return;
+    }
+    feed.scrollTop = feed.children[v.pos].offsetTop;
+    var box = feed.children[v.pos].querySelector('.swi'); box.scrollTop = v.top[v.pos] || 0;
+    feed.focus({ preventScroll: true });
+    feed.addEventListener('scroll', function () {
+      if (view !== v || !feed.clientHeight) return;
+      var i = Math.round(feed.scrollTop / feed.clientHeight);
+      if (i !== v.pos) { v.pos = i; swipeMore(v, feed); }
+    }, { passive: true });
+    feed.addEventListener('click', function (ev) {
+      var sec = ev.target.closest('.swc'), b = ev.target.closest('button'); if (!sec) return;
+      if (b && b.dataset.act) { swipeRate(sec, b.dataset.act); return; }
+      if (b && b.classList.contains('kmore')) {
+        var hid = b.parentNode.querySelectorAll('.kw[hidden]');
+        for (var i = 0; i < Math.min(12, hid.length); i++) hid[i].hidden = false;
+        if (hid.length > 12) b.textContent = '+' + (hid.length - 12) + ' daha'; else b.remove();
+        return;
+      }
+      if (b) { v.pos = +sec.dataset.i; v.top[v.pos] = sec.querySelector('.swi').scrollTop; openWord(b.dataset.gk, b.dataset.k); return; }
+      var sel = window.getSelection && window.getSelection();
+      if (sel && !sel.isCollapsed && sec.contains(sel.anchorNode)) return; // metin seçerken çevrilmesin
+      swipeFlip(sec);
+    });
+    if (!lsGet('kk.swhint', 0)) { lsSet('kk.swhint', 1); toast('Yukarı kaydır: sonraki · dokun: çevir'); }
+  }
+  document.addEventListener('keydown', function (e) {
+    if (view.name !== 'swipe' || e.metaKey || e.ctrlKey || e.altKey) return;
+    var onBtn = e.target.closest && e.target.closest('button');
+    if (e.key === 'Escape') { e.stopImmediatePropagation(); swipeExit(); }
+    else if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); if (!e.repeat) swipeGo(e.key === 'ArrowDown' ? 1 : -1); }
+    else if ((e.key === ' ' || e.key === 'Enter') && !onBtn) { e.preventDefault(); var s = document.getElementById('feed').children[view.pos]; if (s && view.list.length) swipeFlip(s); }
+  });
   // ---------- Japonya geri sayımı ----------
   // Ölçü: アーカイブ dışındaki destelerdeki kelimelerin ne kadarı öğrenildi (yeşil); yalnızca Arşiv'de geçen kelimeler sayılmaz. 🏃 = şu anki oran.
   // 🐇 = senin gerçek hızınla, her gün tam hedef süre (prefs.goal dk) çalışsaydın bugünün sonunda olacağın yer.
@@ -1175,7 +1335,7 @@
       '<button class="btn" id="study-all">Hepsini çalış · ' + d.cards.length + '</button>' +
       (c.r ? '<button class="btn" id="study-red">Sadece kırmızılar · ' + c.r + '</button>' : '') +
       (sg.length ? '<button class="btn" id="study-sfk" title="Bütün kelimeleri yeşil olan cümleler · cümle cümle, karışık · ön yüzde cümledeki bilmediğin kelimeye dokununca ✗ eklenir">' + (TRUI ? 'Cümle tekrarı' : '文復習 Cümle fukushū') + ' · ' + sg.length + ' cümle</button>' : '') +
-      (d.id === 'all' ? '<button class="btn" id="study-rev"' + (seen.length ? '' : ' disabled') + ' title="Şimdiye kadar çalıştığın bütün kelimeler: yeşil, sarı ve kırmızı · karışık · ✓ sayısı ✗ sayısından en az ' + WELL_D + ' fazla olanlar seyrek çıkar">' + (TRUI ? 'Tekrar' : '復習 Fukushū') + ' · ' + seen.length + '</button>' : '') + quizBtns(d.cards) + '</div>';
+      (d.id === 'all' ? '<button class="btn" id="study-rev"' + (seen.length ? '' : ' disabled') + ' title="Şimdiye kadar çalıştığın bütün kelimeler: yeşil, sarı ve kırmızı · karışık · ✓ sayısı ✗ sayısından en az ' + WELL_D + ' fazla olanlar seyrek çıkar">' + (TRUI ? 'Tekrar' : '復習 Fukushū') + ' · ' + seen.length + '</button>' : '') + (swipePool(d).length ? '<button class="btn" id="swipe" title="Destenin cümlelerini rastgele sırayla kaydır">Cümleleri kaydır</button>' : '') + quizBtns(d.cards) + '</div>';
     h += '<p class="sub" style="margin:-.6rem 0 1.2rem">' + (prefs.more ? ROUND_MAX + ' kart cevaplayınca oturum tamamlanır; istersen listenin sonuna kadar devam edebilirsin.' : 'Her oturum en fazla ' + ROUND_MAX + ' kart; bitince ana ekrana dönersin.') + '</p>';
     h += '<ul class="words">';
     // Tüm kelimeler listesi: en çok ✗ alandan aşağı doğru (eşitler kendi sırasında)
@@ -1199,6 +1359,8 @@
     if (rev) rev.addEventListener('click', function () { startRound(d, seen, true); });
     var sfk = document.getElementById('study-sfk');
     if (sfk) sfk.addEventListener('click', function () { startSentRound(d, sg); });
+    var swb = document.getElementById('swipe');
+    if (swb) swb.addEventListener('click', function () { startSwipe(d, view); });
     bindQuiz(function () { return d.cards; }, d.title);
   }
   // ---------- cümle fukushū ----------
@@ -1587,7 +1749,9 @@
   // Sıra: kırmızı, sarı, yeni, yeşil. Dokununca kelime sayfası açılır (basış kaydedilmez), "Karta dön" oturuma döner.
   var KW_OPEN = 6, KW_ORDER = { r: 0, y: 1, n: 2, g: 3 }, KIDX = null;
   function kanjiOf(w) { return Array.from(new Set(w.match(/[\u3400-\u9fff\uf900-\ufaff]/g) || [])); }
-  function kanjiMates(k, gk) {
+  // hepsi: çalışılmamış kelimeler de gelir, en sonda (kaydırma modu)
+  function kanjiMates(k, gk, hepsi) {
+    var sira = hepsi ? { r: 0, y: 1, g: 2, n: 3 } : KW_ORDER;
     if (!KIDX) {
       KIDX = new Map();
       WORDS.forEach(function (w, g) {
@@ -1595,9 +1759,9 @@
         kanjiOf(w.w).forEach(function (c) { if (!KIDX.has(c)) KIDX.set(c, []); KIDX.get(c).push(g); });
       });
     }
-    return (KIDX.get(k) || []).filter(function (g) { return g !== gk && (EXAM_POOL || stats.has(g)); })
+    return (KIDX.get(k) || []).filter(function (g) { return g !== gk && (hepsi || EXAM_POOL || stats.has(g)); })
       .map(function (g) { var s = stats.get(g); return { gk: g, st: status(g), d: s ? s.r - s.g : 0, at: s ? s.lastAt : 0 }; })
-      .sort(function (a, b) { return KW_ORDER[a.st] - KW_ORDER[b.st] || b.d - a.d || a.at - b.at; });
+      .sort(function (a, b) { return sira[a.st] - sira[b.st] || b.d - a.d || a.at - b.at; });
   }
   function kanjiLinksHTML(card) {
     var rows = kanjiOf(card.w).map(function (k) {
@@ -1625,7 +1789,7 @@
   // renginden anlaşılır. Adıma dokununca oraya dönülür, sonrası silinir. Uzayınca şerit yana kayar, son adım görünür.
   function pathHTML(path) {
     return '<nav class="wpath" aria-label="Geçtiğin kelimeler"><ol>' + path.map(function (x, i) {
-      var w = esc((x.card || x.queue[x.pos]).w), on = x === view;
+      var w = esc(x.name === 'swipe' ? x.list[x.pos].p.slice(0, 6) + '…' : (x.card || x.queue[x.pos]).w), on = x === view;
       if (x.via) w = w.replace(x.via, '<b>' + x.via + '</b>');
       return '<li><button class="ps' + (on ? ' on" aria-current="step' : '') + '" data-i="' + i + '" title="' + (on ? 'Şu anki kelime' : i ? 'Bu kelimeye dön' : 'Karta dön') + '">' +
         '<span class="pn tnum">' + (i + 1) + '</span><span lang="ja">' + w + '</span></button></li>';
@@ -1938,6 +2102,7 @@
       rounds: lsGet('kk.rounds', []),
       userDecks: lsGet('kk.userdecks', []),
       favoriteSentences: SFAVS,
+      sentenceRatings: SRATE, // kaydırma modu: cümle -> [1 beğendim | -1 beğenmedim, an]
       notes: 'status = kelimenin son cevabı (kırmızı=öğrenemedim; yeşil ise toplam yeşil > toplam kırmızı → öğrendim, değilse kısmen). Aynı kelime birden çok bölümde geçiyorsa sayaçlar kelime başına toplanır, byDeck bölüm kırılımını verir. events[].ms = kart gösterildikten cevaba kadar geçen süre. events[].extraShown = cevap verilirken kartta Tatoeba ek cümlesi görünüyordu (yalnızca daha önce kırmızı basılmış kelimelerde gösterilir). events[].weight = 3: öğrenilmiş (yeşil) kelime unutulup kırmızıya basıldı, kırmızı sayaçlarına 3 olarak eklendi; summary.redPresses basış sayısıdır, words[].red ve decks[].redPresses ağırlıklı toplamdır. events[].source = basışın kaynağı (yoksa eski kayıt, bilinmiyor); events[].sentence = cevaplanırken ön yüzde görünen cümlenin özeti, metni sentences içinde; events[].sentenceHidden = hidden: cümle gizliydi, opened: gizliydi ama açıldı; events[].picked = çeviri testinde seçilen yanlış şık (boş metin = Bilmiyorum).',
       summary: {
         words: WORDS.size, cards: CARD.size, learned: tot.g, partial: tot.y, notLearned: tot.r, new: tot.n,

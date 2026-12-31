@@ -17,6 +17,10 @@ destelerden, "Sınav için" açıksa sınav listesinden gelir. Tahtadaki kanjile
 kelimeleri kart renklerine göre seçilir; renkler her oyunun başında kayıttan yeniden okunur, oyun kayda yazmaz. Botun hızı
 `kare/oyun.js` içinde `SEVIYE`, tahta oranları `KOTA`. Test: `node --test tools/kare-test/*.test.js`
 
+**Kaydırma modu** (ana sayfada "Kaydır", destelerde "Cümleleri kaydır"): rastgele cümleler tam ekran, yukarı kaydırılır. Dokununca
+arkası: kelimeler ve ortak kanjili kelimeler. Beğenilmeyen cümle bir daha çıkmaz, beğenilen ara sıra tekrar gelir, ★ Beğendiklerim'e
+ekler; kelime basışı kaydedilmez. Oylar `kk.srate` içinde, JSON'da `sentenceRatings`.
+
 **Çeviri testi** (destelerde ve すべての文 içinde): kelimenin Türkçe ya da İngilizce çevirisi beş şıktan seçilir. Şıklar
 `tools/quiz/*.txt` dosyalarında; şimdilik 60–70. desteler dolu. Değişiklikten sonra: `node tools/build_quiz.js`
 
