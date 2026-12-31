@@ -646,12 +646,12 @@
         });
         saveSfavs();
       }
-      if (data.sentenceRatings && typeof data.sentenceRatings === 'object') {
-        Object.keys(data.sentenceRatings).forEach(function (p) {
-          var x = data.sentenceRatings[p];
-          if (Array.isArray(x) && (x[0] === 1 || x[0] === -1) && x[1] > 0 && !(SRATE[p] && SRATE[p][1] >= x[1])) SRATE[p] = [x[0], x[1]];
+      if (data.sentenceUnderstood && typeof data.sentenceUnderstood === 'object') {
+        Object.keys(data.sentenceUnderstood).forEach(function (p) {
+          var x = data.sentenceUnderstood[p];
+          if (Array.isArray(x) && (x[0] === 1 || x[0] === -1) && x[1] > 0 && !(SANLA[p] && SANLA[p][1] >= x[1])) SANLA[p] = x[0] > 0 ? [1, x[1], x[2] > 0 ? x[2] : 1] : [-1, x[1]];
         });
-        saveSrate();
+        saveSanla();
       }
       if (Array.isArray(data.rounds)) {
         var rs = lsGet('kk.rounds', []), have = new Set(rs.map(function (r) { return r.t + ' ' + r.d.join(','); }));
@@ -935,7 +935,7 @@
     h += '<li><button class="deck" data-deck="sents"><span class="t">' + TT('すべての文') + '</span><span class="n tnum">' + SENTS.length + ' cümle</span>' +
       '<span class="meta">Ara · alfabetik ya da en çok yanlış yapılan kelimeye göre sırala · cümleye dokununca furigana ve çeviri</span></button></li>';
     h += '<li><button class="deck" id="swipe"><span class="t">Kaydır</span><span class="n tnum">' + SENTS.length + ' cümle</span>' +
-      '<span class="meta">Rastgele cümleleri yukarı kaydır · dokun: kelimeleri ve ortak kanjili kelimeler · beğen, geç, yıldızla</span></button></li>';
+      '<span class="meta">Rastgele cümleleri yukarı kaydır · dokun: kelimeleri ve ortak kanjili kelimeler · ✓ anladım, ✗ anlamadım, ★ beğendim</span></button></li>';
     h += '<li><a class="deck" href="https://doomreader.com/oyunlar/baglanti/"><span class="t">Kanji Bağlantı</span><span class="n">oyun</span>' +
       '<span class="meta">Ortak kanjiyle kelimeleri birbirine bağla · doomreader\'da açılır, internet gerekir</span></a></li>';
     h += '<li><a class="deck" href="kare/"><span class="t">Kanji Kare</span><span class="n">oyun</span>' +
@@ -1196,11 +1196,13 @@
   // Tam ekran, dikey kaydırılan rastgele cümleler. Önde yalnızca cümle; dokununca arkası: furigana, çeviri, kelimeler ve ortak
   // kanjili kelimeler. Kelimeye dokununca kelime sayfası açılır, geri dönünce aynı cümlede kalınır. Basış kaydedilmez
   // (Adaptif furigana açıksa arkadaki cümlede kelimeye dokunmak her yerdeki gibi ✗ ekler).
-  // kk.srate: { "düz cümle metni": [1 beğendim | -1 beğenmedim, an] }. Beğenilmeyen cümle bir daha çıkmaz, beğenilen ara sıra tekrar gelir.
-  // ★ Beğendiklerim'e ekler (kk.sfavs). JSON indir/yükle ile taşınır.
-  var SRATE = lsGet('kk.srate', {});
-  function rateOf(p) { return SRATE[p] ? SRATE[p][0] : 0; }
-  function saveSrate() { if (!lsSet('kk.srate', SRATE)) toast('Kayıt alanı doldu.'); }
+  // kk.sanla: { "düz cümle metni": [1 anladım | -1 anlamadım, an, üst üste kaç kez anlaşıldı] }. Anlaşılan cümle ANLA_GUN gün çıkmaz,
+  // her yeniden anlaşılışta süre ikiye katlanır; anlaşılmayan ANLAMA_GUN gün sonra, her üç cümleden birinde öncelikle döner.
+  // Kelimelerin rengine dokunmaz. ★ Beğendiklerim'e ekler (kk.sfavs). JSON indir/yükle ile taşınır.
+  var ANLA_GUN = 30, ANLAMA_GUN = 2, GUN = 86400000;
+  var SANLA = lsGet('kk.sanla', {});
+  function saveSanla() { if (!lsSet('kk.sanla', SANLA)) toast('Kayıt alanı doldu.'); }
+  function sentDue(p) { var x = SANLA[p]; return !x || Date.now() >= x[1] + GUN * (x[0] > 0 ? ANLA_GUN * Math.pow(2, Math.min(5, (x[2] || 1) - 1)) : ANLAMA_GUN); }
   function swipePool(d) {
     if (!d || d.id === 'all') return SENTS;
     var seen = new Set(), out = [];
@@ -1211,14 +1213,14 @@
   }
   function startSwipe(d, back) {
     view.y = window.scrollY;
-    go({ name: 'swipe', pool: swipePool(d), back: back, list: [], bag: [], pos: 0, flip: {}, top: {} });
+    go({ name: 'swipe', pool: swipePool(d), back: back, list: [], bag: [], pos: 0, flip: {}, top: {}, oy: {}, once: {} });
   }
-  // sıradaki cümle: torba bitene kadar tekrar yok; 10 cümlede bir, son 30'da çıkmamış beğenilen bir cümle
+  // sıradaki cümle: vakti gelmemişler çıkmaz, torba bitene kadar tekrar yok; her üçüncü sırada vakti gelmiş bir anlaşılmayan
   function swipeNext(v) {
-    var last = v.list.slice(-30), ok = function (e) { return rateOf(e.p) >= 0; };
-    if (v.list.length % 10 === 9) {
-      var liked = v.pool.filter(function (e) { return rateOf(e.p) > 0 && last.indexOf(e) < 0; });
-      if (liked.length) return liked[Math.floor(Math.random() * liked.length)];
+    var last = v.list.slice(-30), ok = function (e) { return v.hepsi || !v.oy[e.p] && sentDue(e.p); };
+    if (v.list.length % 3 === 2) {
+      var zor = v.pool.filter(function (e) { return SANLA[e.p] && SANLA[e.p][0] < 0 && ok(e) && last.indexOf(e) < 0; });
+      if (zor.length) return zor[Math.floor(Math.random() * zor.length)];
     }
     for (var tur = 0; tur < 2; tur++) {
       while (v.bag.length) { var e = v.bag.pop(); if (ok(e) && last.indexOf(e) < 0) return e; }
@@ -1227,11 +1229,11 @@
     }
     return v.bag.pop() || null;
   }
-  var THUMB = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10.5 11 3c1.5 0 2.6 1.1 2.6 2.6V9H19a2 2 0 0 1 2 2.3l-1.1 7A2 2 0 0 1 17.9 20H7zM3 10.5h4V20H3z"/></svg>';
+  // ✓/✗ yalnızca bu açılışta verilen cevabı gösterir (v.oy); önceki cevap v.once'de durur, geri alınca o döner
   function railHTML(e) {
-    var r = rateOf(e.p), s = !!SFAVS[e.p];
-    return '<button class="swb up" data-act="up" aria-pressed="' + (r > 0) + '" aria-label="Beğendim" title="Beğendim">' + THUMB + '</button>' +
-      '<button class="swb down" data-act="down" aria-pressed="' + (r < 0) + '" aria-label="Beğenmedim" title="Beğenmedim: bir daha çıkmaz">' + THUMB + '</button>' +
+    var r = view.oy[e.p] || 0, s = !!SFAVS[e.p];
+    return '<button class="swb up" data-act="up" aria-pressed="' + (r > 0) + '" aria-label="Anladım" title="Anladım: uzun süre çıkmaz"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg></button>' +
+      '<button class="swb down" data-act="down" aria-pressed="' + (r < 0) + '" aria-label="Anlamadım" title="Anlamadım: birkaç gün sonra yeniden gelir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button>' +
       '<button class="swb star" data-act="star" aria-pressed="' + s + '" aria-label="Beğendiklerime ekle" title="Beğendiklerime ekle">' + (s ? '★' : '☆') + '</button>';
   }
   // cümledeki kelimeler, cümledeki sırasıyla
@@ -1286,8 +1288,11 @@
     if (act === 'star') { if (!toggleSfav(p)) return; }
     else {
       var r = act === 'up' ? 1 : -1;
-      if (rateOf(p) === r) delete SRATE[p]; else SRATE[p] = [r, Date.now()];
-      saveSrate();
+      if (!(p in v.once)) v.once[p] = SANLA[p] || null;
+      var o = v.once[p];
+      if (v.oy[p] === r) { delete v.oy[p]; if (o) SANLA[p] = o; else delete SANLA[p]; }
+      else { v.oy[p] = r; SANLA[p] = r > 0 ? [1, Date.now(), o && o[0] > 0 ? (o[2] || 1) + 1 : 1] : [-1, Date.now()]; }
+      saveSanla();
     }
     // aynı cümle akışta iki kez olabilir: hepsinin düğmeleri yenilenir
     app.querySelectorAll('.swc').forEach(function (s) {
@@ -1295,7 +1300,7 @@
       var tmp = document.createElement('div'); tmp.innerHTML = railHTML(v.list[i]);
       s.querySelectorAll('.swb').forEach(function (b, k) { b.setAttribute('aria-pressed', tmp.children[k].getAttribute('aria-pressed')); if (b.dataset.act === 'star') b.textContent = tmp.children[k].textContent; });
     });
-    if (act === 'down' && rateOf(p) < 0 && i === v.pos) setTimeout(function () { if (view === v && v.pos === i) swipeGo(1); }, 220);
+    if (act !== 'star' && v.oy[p] && i === v.pos) setTimeout(function () { if (view === v && v.pos === i) swipeGo(1); }, 220);
   }
   function swipeExit() { goBackTo(view.back); }
   function renderSwipe() {
@@ -1305,10 +1310,8 @@
     document.getElementById('swx').addEventListener('click', swipeExit);
     swipeMore(v, feed);
     if (!v.list.length) {
-      feed.innerHTML = '<section class="swc"><div class="swi"><p class="muted">Gösterilecek cümle kalmadı.</p><button class="btn" id="swreset">Beğenmediklerimi geri getir</button></div></section>';
-      document.getElementById('swreset').addEventListener('click', function () {
-        v.pool.forEach(function (e) { if (rateOf(e.p) < 0) delete SRATE[e.p]; }); saveSrate(); renderSwipe();
-      });
+      feed.innerHTML = '<section class="swc"><div class="swi"><p class="muted">Buradaki cümleler şimdilik bitti; vakti gelince yeniden çıkarlar.</p><button class="btn" id="swall" style="margin-top:.8rem">Yine de göster</button></div></section>';
+      document.getElementById('swall').addEventListener('click', function () { v.hepsi = true; renderSwipe(); });
       return;
     }
     feed.scrollTop = feed.children[v.pos].offsetTop;
@@ -1333,7 +1336,7 @@
       if (sel && !sel.isCollapsed && sec.contains(sel.anchorNode)) return; // metin seçerken çevrilmesin
       swipeFlip(sec);
     });
-    if (!lsGet('kk.swhint', 0)) { lsSet('kk.swhint', 1); toast('Yukarı kaydır: sonraki · dokun: çevir'); }
+    if (lsGet('kk.swhint', 0) !== 2) { lsSet('kk.swhint', 2); toast('Kaydır: sonraki · dokun: çevir · ✓ anladım · ✗ anlamadım'); }
   }
   document.addEventListener('keydown', function (e) {
     if (view.name !== 'swipe' || e.metaKey || e.ctrlKey || e.altKey) return;
@@ -2259,7 +2262,7 @@
       userDecks: lsGet('kk.userdecks', []),
       kareDecks: kareList(),
       favoriteSentences: SFAVS,
-      sentenceRatings: SRATE, // kaydırma modu: cümle -> [1 beğendim | -1 beğenmedim, an]
+      sentenceUnderstood: SANLA, // kaydırma modu: cümle -> [1 anladım | -1 anlamadım, an, üst üste kaç kez anlaşıldı]
       notes: 'status = kelimenin son cevabı (kırmızı=öğrenemedim; yeşil ise toplam yeşil > toplam kırmızı → öğrendim, değilse kısmen). Aynı kelime birden çok bölümde geçiyorsa sayaçlar kelime başına toplanır, byDeck bölüm kırılımını verir. events[].ms = kart gösterildikten cevaba kadar geçen süre. events[].extraShown = cevap verilirken kartta Tatoeba ek cümlesi görünüyordu (yalnızca daha önce kırmızı basılmış kelimelerde gösterilir). events[].weight = 3: öğrenilmiş (yeşil) kelime unutulup kırmızıya basıldı, kırmızı sayaçlarına 3 olarak eklendi; summary.redPresses basış sayısıdır, words[].red ve decks[].redPresses ağırlıklı toplamdır. events[].source = basışın kaynağı (yoksa eski kayıt, bilinmiyor); events[].sentence = cevaplanırken ön yüzde görünen cümlenin özeti, metni sentences içinde; events[].sentenceHidden = hidden: cümle gizliydi, opened: gizliydi ama açıldı; events[].picked = çeviri testinde seçilen yanlış şık (boş metin = Bilmiyorum).',
       summary: {
         words: WORDS.size, cards: CARD.size, learned: tot.g, partial: tot.y, notLearned: tot.r, new: tot.n,
