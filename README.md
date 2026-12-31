@@ -2,20 +2,34 @@
 
 Kanji kelime kartları. Her basış tarayıcıda saklanır; internetsiz de çalışır.
 
+**Kayıt.** Asıl kayıt tarayıcıdadır (`kk.*`). Sağ üstteki bulut düğmesinden doomreader hesabına girilirse bir kopyası buluta da yazılır ve aynı
+hesaba girilen cihazlar birleşir; eşitleme basış silmez (`bulut.js`, testi `tools/kare-test/bulut.test.js`). Hesapsız yol: JSON indir / JSON yükle.
+Ayarlar (`kk.prefs`) ve süren oyunlar cihazda kalır.
+
+**Adaptif furigana** (Ayarlar, `prefs.adapt`): yeşil kelimelerin ve ✗ sayısı ✓ sayısını en az `HARD_D` geçenlerin okunuşu cümlelerde gizlenir.
+Kelimeye dokununca okunuşu açılır ve ✗ eklenir (yeşilse `FORGOT_W`, değilse 1); tekrar dokununca geri alınır. Kartlardaki ✓/✗ satırı gizlenir.
+Cümledeki kelimeleri kartlarla `furigana.js` eşleştirir (testi `tools/kare-test/furigana.test.js`).
+
 **Telefona kurmak için** sayfayı aç:
 - iPhone (Safari): Paylaş → Ana Ekrana Ekle
 - Android (Chrome): ⋮ → Uygulamayı yükle
 
-**Kanji Bağlantı oyunu** `oyun/` klasöründe: kelimeleri ortak kanjiyle birbirine bağla. Yalnızca sınav kelimelerini
-(`data/exam.js`) kullanır. İpucu, çalışma kartı görünümünde bir pencerede açılır ve basamaklıdır: boşluklu ders cümlesi → Türkçesi → ilk hece → okunuş → cevap. Cevabı
-gösterilen kelime 6 kelime sonra yeniden sorulur. Puan: kelime 10, her ek bağlantı +5, her ipucu basamağı −2, tekrarda
-hatırlanan kelime 6 (`oyun/oyun.js` içinde `PUAN`). Test: `node --test tools/oyun-test/*.test.js`
+**Kanji Bağlantı oyunu** artık burada değil: ana sayfadaki bağlantı https://doomreader.com/oyunlar/baglanti/ adresini açar.
 
-**Kanji Kare oyunu** `kare/` klasöründe: 5×5 tahtada 3 dakika, bota karşı ya da botsuz. Karedeki kanjiyi içeren bir kelime yazan kareyi alır;
-yalnızca kendi karene (çapraz dahil) değen kareler alınabilir, bir kelime aynı karede ikinci kez kullanılamaz. Kelimeler bütün
-destelerden, "Sınav için" açıksa sınav listesinden gelir. Tahtadaki kanjiler ve botun
-kelimeleri kart renklerine göre seçilir; renkler her oyunun başında kayıttan yeniden okunur, oyun kayda yazmaz. Botun hızı
-`kare/oyun.js` içinde `SEVIYE`, tahta oranları `KOTA`. Test: `node --test tools/kare-test/*.test.js`
+**Kanji Kare oyunu** `kare/` klasöründe: 5×5 tahtada bota karşı ya da botsuz. Süreli mod 3 dakika, sıralı mod iki tarafa `TUR` hamle.
+Kendi karene (çapraz dahil) değen kareler görülür ve yazılabilir. Kelimenin her kanjisi 1 güç, sözlükte en çok `NADIR` kelimede geçen kanjisi
+varsa +1; bir karede gücü çok olan kareyi alır, eşitlikte kare boşa düşer, kendi karene yazmak onu güçlendirir. Bir kelime aynı karede ikinci
+kez kullanılamaz. Kelimeler bütün destelerden, "Sınav için" açıksa sınav listesinden gelir. Tahta ve botun kelimeleri kart renklerine göre
+seçilir; renkler her oyunun başında kayıttan okunur, oyun kart kaydına yazmaz. Kaçırılan üç kelime (`kare-geri` anahtarı) sonraki oyunun
+tahtasına gelir, yazılırsa +`GERI_GUC`; `GERI_HAK` oyunda yazılmayan bırakılır. Oyun sonunda analiz: kaçırılan, botun ve oyuncunun kelimeleri;
+"Deste oluştur" kaçırılanları ve botunkileri ana sayfadaki "Kanji Kare" klasörüne deste olarak koyar (`kk.karedecks`, JSON indir/yükle ile taşınır).
+"Cümleler": çizilen kanjinin geçtiği cümleler, kırmızı ve sarı kelimeler önce (`banka.js`; `cizim.js` doomreader'daki Kanji Bağlantı'nın aynısı; `kanji-kalip.bin` ona ek olarak bu sözlüğün eksik kanjilerini de içerir).
+Telefonda gömülü klavye (`klavye.js`): kolay, botsuz ve odada çizim, kana, QWERTY ya da telefonun klavyesi; ortada çizim ve kana; zorda yalnız çizim (`arayuz.js`: `TUSLAR`). Boyu duraklatma ekranından seçilir (`TUSBOY`).
+Yalnız kanjisi çizilen kelime kabul edilir (食 → 食べる). Bilgisayarda klavye her seviyede açıktır.
+Sınav kelimeleri seçeneği: yalnız Kanji in Context destelerinin (`data/exam.js`) sınav kelimeleri; ✓ sayısı ✗ sayısından en az `BILINEN` fazla olanlar yazılmaz, bot da yazmaz; cümle bankası da yalnız bu kelimelerin sınav destelerindeki cümlelerini gösterir.
+
+Ayarlar `kare/oyun.js` içinde: `SEVIYE`, `KOTA`, `KOLAY`, `TUR`, `NADIR`, `KOSE`. Süren oyun `kare-oyun` anahtarında saklanır. Test: `node --test tools/kare-test/*.test.js`
+`kare/sozluk.js` ve `kare/cumleler.js` üretilir; desteler ya da sınav listesi değişince: `node tools/build_kare.js`
 
 **Kaydırma modu** (ana sayfada "Kaydır", destelerde "Cümleleri kaydır"): rastgele cümleler tam ekran, yukarı kaydırılır. Dokununca
 arkası: kelimeler ve ortak kanjili kelimeler. Beğenilmeyen cümle bir daha çıkmaz, beğenilen ara sıra tekrar gelir, ★ Beğendiklerim'e
@@ -38,3 +52,7 @@ ekler; kelime basışı kaydedilmez. Oylar `kk.srate` içinde, JSON'da `sentence
 - `picked`: çeviri testinde seçilen yanlış şık; boş metin "Bilmiyorum".
 
 Ek örnek cümleler [Tatoeba](https://tatoeba.org)'dan (CC BY 2.0 FR).
+
+Kanji çizgileri [KanjiVG](https://kanjivg.tagaini.net)'den (© Ulrich Apel, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.tr));
+çizim tanımanın kalıp dosyası `kare/kanji-kalip.bin` de aynı lisansladır (`tools/build_kalip.js` üretir).
+Furiganayı kanji kanji bölen `okunus.js`'i `tools/build_okunus.js` üretir.
