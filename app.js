@@ -366,7 +366,6 @@
     }).replace(/%/g, '％');
   }
   function tateFix(root) {
-    if (!prefs.tate) return;
     Array.prototype.forEach.call(root.querySelectorAll('.tate, .tatebox'), function (box) {
       var w = document.createTreeWalker(box, NodeFilter.SHOW_TEXT), n;
       while ((n = w.nextNode())) if (/[0-9０-９%]/.test(n.nodeValue)) n.nodeValue = tateDigits(n.nodeValue);
@@ -869,6 +868,7 @@
     else if (view.name === 'word') renderWord();
     else if (view.name === 'favs') renderFavs();
     else if (view.name === 'swipe') renderSwipe();
+    else if (view.name === 'konu') renderKonu();
   }
 
   var settingsOpen = false;
@@ -946,7 +946,7 @@
     app.innerHTML = h;
     var revBtn = document.getElementById('rev');
     if (revBtn) revBtn.addEventListener('click', startReview);
-    document.getElementById('swipe').addEventListener('click', function () { startSwipe(null, view); });
+    document.getElementById('swipe').addEventListener('click', function () { view.y = window.scrollY; go({ name: 'konu', back: view }); });
     bindDecks();
     bindStreak();
     document.getElementById('to-bottom').addEventListener('click', function () { window.scrollTo(0, document.documentElement.scrollHeight); });
@@ -1203,6 +1203,43 @@
   var SANLA = lsGet('kk.sanla', {});
   function saveSanla() { if (!lsSet('kk.sanla', SANLA)) toast('Kayıt alanı doldu.'); }
   function sentDue(p) { var x = SANLA[p]; return !x || Date.now() >= x[1] + GUN * (x[0] > 0 ? ANLA_GUN * Math.pow(2, Math.min(5, (x[2] || 1) - 1)) : ANLAMA_GUN); }
+  // Konular: data/konular.js cümle özeti -> konu; orada olmayan cümle Genel (z)
+  var KONULAR = [['o', 'Okul, dil ve bilim'], ['i', 'İş ve para'], ['a', 'Aile ve arkadaşlar'], ['y', 'Yemek'], ['e', 'Ev ve günlük hayat'], ['s', 'Sağlık'], ['g', 'Yol ve gezi'],
+    ['d', 'Doğa ve hava'], ['p', 'Spor ve eğlence'], ['t', 'Toplum ve haberler'], ['k', 'Edebiyat, tarih ve sanat'], ['u', 'Duygu ve düşünce'], ['z', 'Genel']];
+  var konuMap = null;
+  function konuOf(e) {
+    if (!konuMap) {
+      konuMap = new Map();
+      Object.keys(window.KONU || {}).forEach(function (k) { KONU[k].split(' ').forEach(function (h) { konuMap.set(h, (konuMap.get(h) || '') + k); }); });
+    }
+    if (!e.konu) e.konu = konuMap.get(hashOf(e.p)) || 'z';
+    return e.konu;
+  }
+  function konuPool(sec) { return sec.length ? SENTS.filter(function (e) { return sec.some(function (k) { return konuOf(e).indexOf(k) >= 0; }); }) : SENTS; }
+  // konu seçimi: hiçbiri seçili değilse Karışık (bütün cümleler); seçim prefs.konu içinde kalır
+  function renderKonu() {
+    var say = {}; SENTS.forEach(function (e) { konuOf(e).split('').forEach(function (k) { say[k] = (say[k] || 0) + 1; }); });
+    var sec = (prefs.konu || []).filter(function (k) { return say[k]; }), v = view;
+    app.innerHTML = '<div class="wrap konu"><button class="back" id="back">← Bölümler</button><div class="deckhead"><h1>Kaydır</h1></div><p class="sub" id="konu-ne">Bir ya da birkaç konu seç.</p>' +
+      '<div class="konular" role="group" aria-labelledby="konu-ne"><button class="konu-b" data-k="">Karışık<span class="tnum">' + SENTS.length + '</span></button>' +
+      KONULAR.filter(function (x) { return say[x[0]]; }).map(function (x) { return '<button class="konu-b" data-k="' + x[0] + '">' + x[1] + '<span class="tnum">' + say[x[0]] + '</span></button>'; }).join('') +
+      '</div><div class="konu-alt"><button class="btn primary" id="konu-go"></button></div></div>';
+    var btns = app.querySelectorAll('.konu-b'), git = document.getElementById('konu-go');
+    function ciz() {
+      btns.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.k ? sec.indexOf(b.dataset.k) >= 0 : !sec.length); });
+      git.textContent = 'Başla · ' + konuPool(sec).length + ' cümle';
+    }
+    btns.forEach(function (b) {
+      b.addEventListener('click', function () {
+        var k = b.dataset.k, i = sec.indexOf(k);
+        if (!k) sec = []; else if (i >= 0) sec.splice(i, 1); else sec.push(k);
+        prefs.konu = sec; savePrefs(); ciz();
+      });
+    });
+    ciz();
+    document.getElementById('back').addEventListener('click', function () { goBackTo(v.back); });
+    git.addEventListener('click', function () { startSwipe(null, v, konuPool(sec)); });
+  }
   function swipePool(d) {
     if (!d || d.id === 'all') return SENTS;
     var seen = new Set(), out = [];
@@ -1211,9 +1248,9 @@
     });
     return out;
   }
-  function startSwipe(d, back) {
+  function startSwipe(d, back, pool) {
     view.y = window.scrollY;
-    go({ name: 'swipe', pool: swipePool(d), back: back, list: [], bag: [], pos: 0, flip: {}, top: {}, oy: {}, once: {} });
+    go({ name: 'swipe', pool: pool || swipePool(d), back: back, list: [], bag: [], pos: 0, flip: {}, top: {}, oy: {}, once: {} });
   }
   // sıradaki cümle: vakti gelmemişler çıkmaz, torba bitene kadar tekrar yok; her üçüncü sırada vakti gelmiş bir anlaşılmayan
   function swipeNext(v) {
@@ -1248,7 +1285,7 @@
     return e.gks.slice().sort(function (a, b) { return (at[a] || 0) - (at[b] || 0); });
   }
   function swipeBack(e) {
-    return '<p class="ja" lang="ja">' + furiHTML(e.g, 0, 0) + '</p><p class="tr">' + esc(e.t) + '</p>' + enHTML(e, 'p') +
+    return swJa() + furiHTML(e.g, 0, 0) + '</p><p class="tr">' + esc(e.t) + '</p>' + enHTML(e, 'p') +
       '<ul class="sww">' + sentWords(e).map(function (gk) {
         var w = WORDS.get(gk), c = CARD.get(w.decks[0] + '/' + gk);
         return '<li><button class="sww-w" data-gk="' + esc(gk) + '"><i class="dot ' + status(gk) + '" title="' + STATUS_TR[status(gk)] + '"></i><b lang="ja">' + esc(c.w) + '</b> <span class="r" lang="ja">' + esc(c.r) + '</span> <span class="m">' + esc(c.m) + '</span></button>' +
@@ -1260,9 +1297,12 @@
           }).join('') + '</li>';
       }).join('') + '</ul>';
   }
+  // dikey yazı (縦書き): kaydırma ekranının kendi düğmesi; hiç dokunulmadıysa genel Dikey ayarına uyar
+  function swTate() { return prefs.swTate === undefined ? prefs.tate : prefs.swTate; }
+  function swJa() { return '<p class="ja' + (swTate() ? ' tate' : '') + '" lang="ja">'; }
   function swipeCard(v, i) {
     var e = v.list[i], on = v.flip[i];
-    return '<section class="swc' + (on ? ' on' : '') + '" data-i="' + i + '"><div class="swi">' + (on ? swipeBack(e) : '<p class="ja" lang="ja">' + esc(e.p) + '</p>') + '</div><div class="rail">' + railHTML(e) + '</div></section>';
+    return '<section class="swc' + (on ? ' on' : '') + '" data-i="' + i + '"><div class="swi">' + (on ? swipeBack(e) : swJa() + esc(e.p) + '</p>') + '</div><div class="rail">' + railHTML(e) + '</div></section>';
   }
   function swipeMore(v, feed) {
     var h = '';
@@ -1276,7 +1316,7 @@
     var v = view, i = +sec.dataset.i, box = sec.querySelector('.swi');
     if (v.flip[i]) delete v.flip[i]; else v.flip[i] = true;
     sec.classList.toggle('on', !!v.flip[i]);
-    box.innerHTML = v.flip[i] ? swipeBack(v.list[i]) : '<p class="ja" lang="ja">' + esc(v.list[i].p) + '</p>';
+    box.innerHTML = v.flip[i] ? swipeBack(v.list[i]) : swJa() + esc(v.list[i].p) + '</p>';
     box.scrollTop = 0;
   }
   function swipeGo(n) {
@@ -1305,9 +1345,10 @@
   function swipeExit() { goBackTo(view.back); }
   function renderSwipe() {
     var v = view;
-    app.innerHTML = '<div class="swipe"><button class="swx" id="swx" aria-label="Kapat" title="Kapat">✕</button><div class="feed" id="feed" tabindex="-1">' + v.list.map(function (_, i) { return swipeCard(v, i); }).join('') + '</div></div>';
+    app.innerHTML = '<div class="swipe"><button class="swx" id="swx" aria-label="Kapat" title="Kapat">✕</button><button class="swx swt" id="swt" lang="ja" aria-pressed="' + !!swTate() + '" aria-label="Dikey yazı" title="Dikey yazı">縦</button><div class="feed" id="feed" tabindex="-1">' + v.list.map(function (_, i) { return swipeCard(v, i); }).join('') + '</div></div>';
     var feed = document.getElementById('feed');
     document.getElementById('swx').addEventListener('click', swipeExit);
+    document.getElementById('swt').addEventListener('click', function () { prefs.swTate = !swTate(); savePrefs(); v.top = {}; renderSwipe(); });
     swipeMore(v, feed);
     if (!v.list.length) {
       feed.innerHTML = '<section class="swc"><div class="swi"><p class="muted">Buradaki cümleler şimdilik bitti; vakti gelince yeniden çıkarlar.</p><button class="btn" id="swall" style="margin-top:.8rem">Yine de göster</button></div></section>';

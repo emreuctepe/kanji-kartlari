@@ -491,3 +491,15 @@ dialog.save::backdrop { background: rgba(0, 0, 0, .45); }
 .swb[aria-pressed="true"] { color: var(--bg); } .swb.up[aria-pressed="true"] { background: var(--good); border-color: var(--good); } .swb.down[aria-pressed="true"] { background: var(--bad); border-color: var(--bad); }
 .swb.star[aria-pressed="true"] { background: #d9a400; border-color: #d9a400; }
 .swx { position: absolute; z-index: 1; top: calc(.4rem + env(safe-area-inset-top, 0px)); left: .5rem; width: 2.75rem; height: 2.75rem; border: 0; border-radius: 50%; background: var(--bg); color: var(--muted); font-size: 1.05rem; cursor: pointer; }
+.swt { left: auto; right: .5rem; font-family: var(--font-kanji); font-size: 1.2rem; border: 1px solid transparent; }
+.swt[aria-pressed="true"] { color: var(--text); border-color: var(--rule); background: var(--surface); }
+/* dikey yazı: önde ekranı kullanır, arkada kelimelere yer bırakır; sığmayan cümle sağdan sola kayar */
+.swi .ja.tate { max-height: 66vh; max-height: 66dvh; margin-left: auto; margin-right: auto; padding-bottom: .3rem; flex-shrink: 0; }
+.on .swi .ja.tate { max-height: 44vh; max-height: 44dvh; }
+/* konu seçimi */
+.konular { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 9.5rem), 1fr)); gap: .6rem; margin: 1rem 0; }
+.konu-b { min-height: 4.2rem; display: flex; flex-direction: column; justify-content: space-between; gap: .3rem; text-align: left; padding: .65rem .8rem; font: inherit; font-weight: 600; line-height: 1.25; color: var(--text); background: var(--surface); border: 1px solid var(--rule); border-radius: 12px; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.konu-b span { font-weight: 400; font-size: .85rem; color: var(--muted); }
+.konu-b[aria-pressed="true"] { background: var(--text); color: var(--bg); border-color: var(--text); } .konu-b[aria-pressed="true"] span { color: inherit; }
+.konu-alt { position: sticky; bottom: 0; padding: .7rem 0 calc(.7rem + env(safe-area-inset-bottom, 0px)); background: var(--bg); }
+.konu-alt .btn { width: 100%; min-height: 3rem; justify-content: center; }
