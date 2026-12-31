@@ -31,10 +31,11 @@ Sınav kelimeleri seçeneği: yalnız Kanji in Context destelerinin (`data/exam.
 Ayarlar `kare/oyun.js` içinde: `SEVIYE`, `KOTA`, `KOLAY`, `TUR`, `NADIR`, `KOSE`. Süren oyun `kare-oyun` anahtarında saklanır. Test: `node --test tools/kare-test/*.test.js`
 `kare/sozluk.js` ve `kare/cumleler.js` üretilir; desteler ya da sınav listesi değişince: `node tools/build_kare.js`
 
-**Kaydırma modu** (ana sayfada "Kaydır", destelerde "Cümleleri kaydır"): rastgele cümleler tam ekran, yukarı kaydırılır. Dokununca
-arkası: kelimeler ve ortak kanjili kelimeler. ✓ anladım: cümle 30 gün çıkmaz, her yeniden anlaşılışta süre ikiye katlanır; ✗ anlamadım:
+**Kaydırma modu** (ana sayfada "Kaydır", destelerde "Cümleleri kaydır"): rastgele cümleler tam ekran, yukarı kaydırılır ya da dokunarak geçilir
+(sol kenar geri; ayar `prefs.swTap`, kapalıyken dokunmak çevirir). Kartın arkası: kelimeler ve ortak kanjili kelimeler. ✓ anladım: cümle 30 gün çıkmaz, her yeniden anlaşılışta süre ikiye katlanır; ✗ anlamadım:
 2 gün sonra öncelikle döner; ★ Beğendiklerim'e ekler. Kelimelerin rengi değişmez. Cevaplar `kk.sanla` içinde, JSON'da `sentenceUnderstood`.
 Ana sayfadan girince önce konu seçilir (`data/konular.js`, elle etiketlendi; yeni cümleler için `node tools/konu_eksik.js`). 縦 düğmesi cümleyi dikey yazar.
+Geçen süre günlük süreye eklenir (ayar `prefs.swSure`): `kk.kaysure`, JSON'da `swipeTime`; buluta gitmez.
 
 **Çeviri testi** (destelerde ve すべての文 içinde): kelimenin Türkçe ya da İngilizce çevirisi beş şıktan seçilir. Şıklar
 `tools/quiz/*.txt` dosyalarında; şimdilik 60–70. desteler dolu. Değişiklikten sonra: `node tools/build_quiz.js`
