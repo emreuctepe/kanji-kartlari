@@ -339,16 +339,6 @@ ruby { ruby-position: over; } rt { font-size: max(.55em, 11px); color: var(--rub
 .stat { background: none; border-color: transparent; padding-inline: 0; }
 /* GEÇİCİ: günlük kutusu çerçevesiz (sade görünüm denemesi); geri almak için bu iki satırı sil */
 .streak { background: none; border-color: transparent; padding-inline: 0; }
-.ozet { margin-top: .75rem; border-top: 1px solid var(--rule); padding-top: .6rem; }
-.ozet dl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; margin: .2rem 0 .9rem; border: 1px solid var(--rule); border-radius: 10px; overflow: hidden; background: var(--rule); }
-.ozet dl div { display: flex; flex-direction: column; padding: .6rem .25rem .55rem; background: var(--bg); text-align: center; }
-.ozet dd { margin: 0; font-size: 1.4rem; line-height: 1.25; font-weight: 600; white-space: nowrap; } .ozet dt { font-size: .8rem; line-height: 1.3; color: var(--muted); }
-.ozet p { margin: 0 0 .4rem; font-size: .85rem; color: var(--muted); text-align: center; }
-.ozet-bars { display: flex; align-items: flex-end; justify-content: center; gap: 3px; height: 64px; border-bottom: 1px solid var(--rule); }
-.ozet-bars span { flex: 1 1 0; max-width: 26px; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; }
-.ozet i.g { background: var(--good); } .ozet i.r { background: var(--bad); }
-.ozet ul { display: flex; flex-wrap: wrap; justify-content: center; gap: .25rem 1rem; margin: .55rem 0 .5rem; padding: 0; list-style: none; font-size: .92rem; }
-.ozet li i { display: inline-block; width: 11px; height: 11px; margin-right: 6px; border-radius: 2px; }
 .tasks-note { font-size: .75rem; margin: .4rem 0 0; }
 .day.today { outline: 2px solid var(--text); outline-offset: 1px; }
 /* bütün görevlerin bittiği gün */
@@ -436,7 +426,7 @@ ruby { ruby-position: over; } rt { font-size: max(.55em, 11px); color: var(--rub
   .words { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 2.5rem; }
   .words li { align-items: center; padding-block: .7rem; } .words .wm { align-items: center; }
   .deck .t { font-size: 1.3rem; } .deck .meta, .deck .n, .deck .pat { font-size: .88rem; }
-  .stat span, .streak-sum, .ozet dt, .storage { font-size: .88rem; }
+  .stat span, .streak-sum, .storage { font-size: .88rem; }
   .sent .ja { font-size: calc(1.3rem * var(--sent-scale, 1)); } .sent .tr { font-size: 1.02rem; color: var(--text); } .sent .src { font-size: .8rem; }
 
   .study { max-width: 70rem; padding-inline: 24px; }
