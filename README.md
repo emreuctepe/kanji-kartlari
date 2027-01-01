@@ -13,6 +13,8 @@ Cümledeki kelimeleri kartlarla `furigana.js` eşleştirir (testi `tools/kare-te
 **Yazma** (`yazma.js`): cevap hafızadan, Japonca klavyeyle yazılır. 1–2 yeşilde okunuşu, 3 ve üstünde Türkçesinden ve boşluklu cümleden Japoncası sorulur;
 kelime kırmızıya dönse de zorluk yeşil sayısına göre kalır. Yazarak bilmek Fukushū beklemesini iki adım uzatır, çeviri testindeki ✓ uzatmaz.
 
+**Bildiğini işaretleme** (知, kaydırma modunun arka yüzünde): açıkken cümlede dokunulan kelimeye ✗ yerine ✓ eklenir; ikinci dokunuş geri alır.
+
 **Adaptif çeviri** (Ayarlar, `prefs.trAdapt`): büyük ihtimalle bilinen cümlenin çevirisi yerine "Çeviri" düğmesi çıkar (`bilinenCumle`): kaydırmada son cevabı ✓
 olanlar; cevapsızsa bütün kelimeleri yeşil, beklemesi geçmemiş ve kartlarda olmayan kanjisi kalmamış olanlar.
 

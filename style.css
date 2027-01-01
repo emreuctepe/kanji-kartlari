@@ -374,7 +374,7 @@ ruby { ruby-position: over; } rt { font-size: max(.55em, 11px); color: var(--rub
 .aw { cursor: pointer; -webkit-tap-highlight-color: transparent; border-radius: 3px; }
 .aw.gz:not(.on) ruby:not(.hep) rt { display: none; }
 .ctx .aw.tw.gz:not(.on) { text-decoration: none; }
-.aw.on:not(.self) { color: var(--bad); font-weight: 700; }
+.aw.on:not(.self) { color: var(--bad); font-weight: 700; } .aw.on.bil:not(.self) { color: var(--good); }
 .ctx:has(.aw) { line-height: 2.3; }
 .tatebox .aw.tw:not(.on) { text-decoration: none; } /* dikeyde çizgi okunuşun üstüne biner */
 /* bağlamda oku: karttaki cümle etiketi bağlantı; okuma sayfasında hedef cümle vurgulu */
@@ -495,6 +495,8 @@ dialog.save::backdrop { background: rgba(0, 0, 0, .45); }
 .swb { width: 3rem; height: 3rem; border-radius: 50%; border: 1px solid var(--rule); background: var(--surface); display: grid; place-items: center; padding: 0; cursor: pointer; font-size: 1.45rem; line-height: 1; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
 .swb svg { width: 1.6rem; height: 1.6rem; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
 .swb.cevir { color: var(--muted); } .swb.cevir[aria-pressed="true"] { background: var(--text); border-color: var(--text); }
+.swb.bil { color: var(--good); font-family: var(--font-kanji); font-size: 1.35rem; font-weight: 700; } .swb.bil[aria-pressed="true"] { background: var(--good); border-color: var(--good); } .swc:not(.on) .swb.bil { display: none; }
+@media (max-height: 25rem) { .rail { bottom: .5rem; gap: .4rem; } }
 .swb.up { color: var(--good); } .swb.down { color: var(--bad); } .swb.star { color: #d9a400; }
 .swb[aria-pressed="true"] { color: var(--bg); } .swb.up[aria-pressed="true"] { background: var(--good); border-color: var(--good); } .swb.down[aria-pressed="true"] { background: var(--bad); border-color: var(--bad); }
 .swb.star[aria-pressed="true"] { background: #d9a400; border-color: #d9a400; }
