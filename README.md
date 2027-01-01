@@ -10,6 +10,9 @@ Ayarlar (`kk.prefs`) ve süren oyunlar cihazda kalır.
 Kelimeye dokununca okunuşu açılır ve ✗ eklenir (yeşilse `FORGOT_W`, değilse 1); tekrar dokununca geri alınır. Kartlardaki ✓/✗ satırı gizlenir.
 Cümledeki kelimeleri kartlarla `furigana.js` eşleştirir (testi `tools/kare-test/furigana.test.js`).
 
+**Adaptif çeviri** (Ayarlar, `prefs.trAdapt`): büyük ihtimalle bilinen cümlenin çevirisi yerine "Çeviri" düğmesi çıkar (`bilinenCumle`): kaydırmada son cevabı ✓
+olanlar; cevapsızsa bütün kelimeleri yeşil, beklemesi geçmemiş ve kartlarda olmayan kanjisi kalmamış olanlar.
+
 **Fukushū** (`fukushu.js`): 20'lik dilimin 10'u en çok yanlış yapılan, 5'i bekleme süresi en çok geçen, 5'i rastgele kelime. Uygulama açılınca günün
 3 turu bitmemişse Fukushū kendiliğinden başlar ve bitmeden çıkılmaz (Ayarlar, `prefs.fkZor`).
 

@@ -94,6 +94,10 @@ h1 .jp { font-family: var(--font-kanji); font-weight: 700; letter-spacing: .02em
 .fsdemo { flex-basis: 100%; margin: 0; font-size: calc(1.1rem * var(--sent-scale, 1)); line-height: 2.2; }
 .no-tr .tr, .no-tr .meaning { display: none; }
 .no-en .en { display: none; }
+/* adaptif çeviri: bilinen cümlede çeviri yerine düğme */
+.cevk { display: none !important; }
+.cev { display: block; margin: .25rem 0 0; } .sent .cev { grid-column: 1 / -1; }
+.cevb { min-height: 2.2rem; padding: .25rem .8rem; font: inherit; font-size: .85rem; color: var(--muted); background: none; border: 1px dashed var(--rule); border-radius: 999px; cursor: pointer; touch-action: manipulation; }
 .sent .en { grid-column: 1 / -1; display: block; }
 .en { color: var(--muted); font-size: .9rem; line-height: 1.6; font-style: italic; margin: .15rem 0 0; }
 .setio { flex-basis: 100%; display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; padding-top: .7rem; border-top: 1px solid var(--rule); font-size: .9rem; color: var(--muted); }
