@@ -8,9 +8,11 @@
   'use strict';
   var GUN = 864e5, ARA = GUN / 2, YANLIS = 0.5, BEKLE = [1, 3, 7, 16, 35, 90], DILIM = 20, COK = 10, GEC = 5;
   // s: { g, r, art: art arda biliş, lastAt }. Basışta art'ı günceller (aynı gün art arda ✓ bir sayılır).
-  function bas(s, dogru, t) {
+  // kaynak: yazarak bilmek iki adım uzatır; şıktan seçmek tanımaktır, uzatmaz.
+  function bas(s, dogru, t, kaynak) {
+    if (dogru && (kaynak === 'tr' || kaynak === 'en')) return;
     if (!dogru) { s.art = 0; s.artAt = 0; }
-    else if (!s.art || t - s.artAt >= ARA) { s.art = (s.art || 0) + 1; s.artAt = t; }
+    else if (!s.art || t - s.artAt >= ARA) { s.art = (s.art || 0) + (kaynak === 'y' || kaynak === 't' ? 2 : 1); s.artAt = t; }
   }
   // 1 = süresi şimdi doldu, 2 = beklemenin iki katı geçti …
   function gecikme(s, simdi) { return (simdi - s.lastAt) / (GUN * (s.art ? BEKLE[Math.min(s.art, BEKLE.length) - 1] : YANLIS)); }

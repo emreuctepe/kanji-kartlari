@@ -508,3 +508,16 @@ dialog.save::backdrop { background: rgba(0, 0, 0, .45); }
 .konu-b[aria-pressed="true"] { background: var(--text); color: var(--bg); border-color: var(--text); } .konu-b[aria-pressed="true"] span { color: inherit; }
 .konu-alt { position: sticky; bottom: 0; padding: .7rem 0 calc(.7rem + env(safe-area-inset-bottom, 0px)); background: var(--bg); }
 .konu-alt .btn { width: 100%; min-height: 3rem; justify-content: center; }
+
+/* yazma */
+.yz-m { font-size: 1.5rem; font-weight: 700; line-height: 1.35; } .yz-t { color: var(--muted); font-size: .92rem; line-height: 1.6; }
+.bosluk { display: inline-block; width: 3.2em; height: 1.1em; border-bottom: 2px solid var(--ruby); vertical-align: text-bottom; margin: 0 .15em; }
+.tatebox .bosluk { width: 1.1em; height: 3.2em; border-bottom: 0; border-right: 2px solid var(--ruby); margin: .15em 0; }
+.yz { width: 100%; max-width: 24rem; display: grid; gap: .5rem; } .yz label { font-size: .85rem; color: var(--muted); }
+.yz input { width: 100%; min-height: 3.2rem; padding: .4rem .8rem; font-family: var(--font-kanji); font-size: 1.45rem; text-align: center; color: var(--text); background: var(--bg); border: 1px solid var(--muted); border-radius: 12px; }
+.yz-not { margin: 0; min-height: 1.4em; font-size: .9rem; color: var(--bad); } .yz-not b { font-family: var(--font-kanji); font-size: 1.15em; color: var(--text); }
+.yz-d { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; } .yz-d .btn { min-height: 3rem; justify-content: center; }
+.yz-s { text-align: center; font-weight: 700; padding: .7rem .8rem; border-radius: 12px; } .yz-s.ok { color: var(--good); background: var(--good-soft); } .yz-s.no { color: var(--bad); background: var(--bad-soft); }
+.yz-s dl { display: grid; grid-template-columns: auto auto; justify-content: center; align-items: baseline; gap: .1rem .9rem; margin: .4rem 0; } .yz-s dt { font-weight: 400; font-size: .85rem; text-align: right; }
+.yz-s dd { margin: 0; text-align: left; font-family: var(--font-kanji); font-size: 1.35rem; color: var(--text); } .yz-s dd i { font-style: normal; color: var(--bad); border-bottom: 2px solid var(--bad); }
+@media (min-width: 60rem) { .yz-s { grid-column: 1 / -1; grid-row: 1; } .yz-s + .front { grid-row: 2 / span 2; } }

@@ -10,6 +10,9 @@ Ayarlar (`kk.prefs`) ve süren oyunlar cihazda kalır.
 Kelimeye dokununca okunuşu açılır ve ✗ eklenir (yeşilse `FORGOT_W`, değilse 1); tekrar dokununca geri alınır. Kartlardaki ✓/✗ satırı gizlenir.
 Cümledeki kelimeleri kartlarla `furigana.js` eşleştirir (testi `tools/kare-test/furigana.test.js`).
 
+**Yazma** (`yazma.js`): cevap hafızadan, Japonca klavyeyle yazılır. 1–2 yeşilde okunuşu, 3 ve üstünde Türkçesinden ve boşluklu cümleden Japoncası sorulur;
+kelime kırmızıya dönse de zorluk yeşil sayısına göre kalır. Yazarak bilmek Fukushū beklemesini iki adım uzatır, çeviri testindeki ✓ uzatmaz.
+
 **Adaptif çeviri** (Ayarlar, `prefs.trAdapt`): büyük ihtimalle bilinen cümlenin çevirisi yerine "Çeviri" düğmesi çıkar (`bilinenCumle`): kaydırmada son cevabı ✓
 olanlar; cevapsızsa bütün kelimeleri yeşil, beklemesi geçmemiş ve kartlarda olmayan kanjisi kalmamış olanlar.
 
@@ -53,7 +56,7 @@ Geçen süre günlük süreye eklenir (ayar `prefs.swSure`): `kk.kaysure`, JSON'
 ```
 
 - `result`: `green` ya da `red`. Yüklenen her basış ✓/✗ sayılarına girer. Aynı an + aynı kelime ikinci kez yüklenmez.
-- `source`: basışın kaynağı. Bu uygulama `kart`, `cümle fukushū`, `cümlede dokunma`, `çeviri testi (Türkçe)` ve
+- `source`: basışın kaynağı. Bu uygulama `kart`, `cümle fukushū`, `cümlede dokunma`, `okunuşu yazma`, `Türkçeden yazma`, `çeviri testi (Türkçe)` ve
   `çeviri testi (İngilizce)` yazar; başka uygulama kendi adını yazabilir (`oyun`, `okuma`…). Yoksa kaynak bilinmiyordur.
 - `sentence`: o an ön yüzde görünen cümlenin özeti (`app.js` içinde `hashOf`); metni dosyadaki `sentences` içinde.
 - `sentenceHidden`: `hidden` cümle gizliydi, `opened` gizliydi ama açıldı.
