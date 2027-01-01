@@ -1,7 +1,7 @@
 // Veri dosyalarının indirilmesi. Her dosya bir kez istenir; kopan istek bir kez daha denenir, yine olmazsa sonraki istekte baştan.
 //   'kartlar'  anlamlar ve kelimelerin cümledeki yerleri     'cumle3'  üçüncü cümle parçası
 //   'test'     çeviri testinin şıkları                       'hepsi'   kartlar + bütün cümleler (SENTS kurulu)
-import { lsGet } from './depo.js';
+import { prefs } from './ayarlar.js';
 import { HAZIR, WORDS, cumleParcasi, cumlelerKur, kartOf, kartlarKur, veriKur } from './veri.js';
 
 var YOL = 'data/v/', PARCA = [], istek = {}, hazir = new Set(), QUIZ = {};
@@ -32,7 +32,7 @@ function kartParcalari(c, yerler, arka) {
 }
 // açılış: dizin (index.html önceden ister) ve sınav modundaysa sınav listeleri
 function dizinYukle() {
-  var sinav = lsGet('kk.prefs', {}).exam ? Promise.all([betik('data/exam.js'), betik('data/exam_gramer.js')]).then(function () { return { kelimeler: window.EXAM_DATA, gramer: window.EXAM_GRAMMAR }; }) : null;
+  var sinav = prefs.exam ? Promise.all([betik('data/exam.js'), betik('data/exam_gramer.js')]).then(function () { return { kelimeler: window.EXAM_DATA, gramer: window.EXAM_GRAMMAR }; }) : null;
   return Promise.all([al('dizin'), sinav]).then(function (x) { PARCA = x[0].p; veriKur(x[0], x[1]); });
 }
 // ana sayfa çizildikten sonra kalan parçalar sırayla iner; ekranın istediği dosya sıra beklemez

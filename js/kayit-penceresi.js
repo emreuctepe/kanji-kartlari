@@ -2,6 +2,7 @@
 import { lsGet, lsSet } from './depo.js';
 import { ago, esc } from './araclar.js';
 import { cur, flushNow, sessions } from './kayit.js';
+import { geriHazirla } from './ekran.js';
 import { downloadJSON, importFile } from './aktar.js';
 
 // ---------- kayıt penceresi: bulut (bulut.js) ve dosya ----------
@@ -17,7 +18,7 @@ function cloudText(d) {
 function saveLine() {
   var el = document.getElementById('save-line'), d = KKBulut.durum; if (!el) return;
   el.textContent = cloudText(d).replace(/^./, function (c) { return c.toLocaleLowerCase('tr'); });
-  document.getElementById('save-btn').className = 'rbtn' + (!d.eposta ? '' : d.bitti || d.hata ? ' bad' : ' ok'); // simgedeki nokta
+  var sb = document.getElementById('save-btn'); if (sb) sb.className = 'rbtn' + (!d.eposta ? '' : d.bitti || d.hata ? ' bad' : ' ok'); // simgedeki nokta
 }
 var saveDlg = null, saveMail = '', saveMsg = '';
 function openSave() {
@@ -37,7 +38,7 @@ function openSave() {
   saveDlg.querySelector('#dl').addEventListener('click', downloadJSON);
   var ul = saveDlg.querySelector('#ul-file');
   ul.addEventListener('change', function () { if (ul.files[0]) importFile(ul.files[0]); ul.value = ''; if (saveDlg) saveDlg.close(); });
-  drawSave(); saveDlg.showModal();
+  drawSave(); saveDlg.showModal(); geriHazirla();
 }
 function saveTry(btn, fn) {
   saveMsg = ''; btn.disabled = true;

@@ -1,4 +1,5 @@
 // Cümlenin ve kelimenin ekrana yazılışı: furigana, adaptif gizleme, çeviri, dikey yazı.
+import { HARD_D } from './sabitler.js';
 import { app, esc, hashOf, plainOf, toast } from './araclar.js';
 import { STATUS_TR, cur, record, stats, status, unrecord } from './kayit.js';
 import { prefs } from './ayarlar.js';
@@ -55,7 +56,7 @@ function sentenceHTML(g, a, b, furi) {
 // ---------- adaptif furigana ----------
 // prefs.adapt: bilinen (yeşil) ve ✗ sayısı ✓ sayısını en az HARD_D geçen kelimelerin cümledeki okunuşu gizlenir; kartlarda olan her kelimeye
 // dokunulabilir: ✗ eklenir (yeşilse FORGOT_W), okunuşu açılır, tekrar dokununca geri alınır. Kartlarda olmayan kelimenin okunuşu hep görünür.
-var HARD_D = 8, ISARET = null, bulKelime = null;
+var ISARET = null, bulKelime = null;
 function hideFuri(gk) { var s = stats.get(gk); return !!s && (status(gk) === 'g' || s.r - s.g >= HARD_D); }
 
 // cümle (g) -> içindeki kelimelerin yerleri [{ id: gk, a, b }]
@@ -215,4 +216,4 @@ app.addEventListener('keydown', onCev, true);
 // dikey kutular her çizimde (kart çevirme dahil) yeniden işlenir
 new MutationObserver(function () { tateFix(app); }).observe(app, { childList: true, subtree: true });
 
-export { HARD_D, barHTML, countsHTML, ctxHTML, furiHTML, rubyW, sentenceHTML, tateC, trHTML };
+export { barHTML, countsHTML, ctxHTML, furiHTML, rubyW, sentenceHTML, tateC, trHTML };

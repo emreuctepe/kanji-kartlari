@@ -1,8 +1,9 @@
 // Günlük çalışma: süre, seri, görevler.
+import { TASK_TURS } from './sabitler.js';
 import { lsGet } from './depo.js';
-import { esc, toast } from './araclar.js';
+import { DAY_SHIFT, dayKey, esc, toast } from './araclar.js';
 import { allEvents } from './kayit.js';
-import { prefs, savePrefs } from './ayarlar.js';
+import { hedefler, prefs, savePrefs } from './ayarlar.js';
 import { TT } from './trdil.js';
 import { render } from './ekran.js';
 import { openEntry } from './deste.js';
@@ -12,8 +13,7 @@ import { openEntry } from './deste.js';
 // aşağıdan dolar; hiç çalışılmayan geçmiş gün kırmızı kesikli çerçeve ve ✕ ile gösterilir.
 // Aktif süre basışlardan ölçülür: ardışık iki basış arası en fazla GAP_CAP sayılır, daha uzun boşluk mola demektir
 // (o zaman yalnızca kartın ekranda kaldığı süre, yine en fazla GAP_CAP). Gün 04:00'te başlar.
-var GAP_CAP = 90000, DAY_SHIFT = 4 * 3600000, STRIP_DAYS = 14;
-function dayKey(t) { var d = new Date(t - DAY_SHIFT); return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate(); }
+var GAP_CAP = 90000, STRIP_DAYS = 14;
 function dayLabel(t) { var d = new Date(t - DAY_SHIFT); return d.toLocaleDateString('tr-TR', { day: 'numeric', month: 'short', weekday: 'short' }); }
 
 // kk.ping: eski (salt okunur) 共通復習 basışlarının zaman damgaları; yalnızca süre için okunur
@@ -29,7 +29,7 @@ function dailyActivity() {
   var days = {}, prev = 0;
   pts.forEach(function (p) {
     var gap = p.t - prev, k = dayKey(p.t);
-    var d = days[k] || (days[k] = { ms: 0, n: 0 });
+    var d = days[k] || (days[k] = { ms: 0, n: 0, t: p.t });
     d.ms += gap <= GAP_CAP ? gap : Math.min(p.ms || 0, GAP_CAP);
     if (!p.kay) d.n++;
     prev = p.t;
@@ -47,35 +47,34 @@ function streakHTML() {
   // daraltılmış görünüm (prefs.smin): yalnızca üst satır + kısa özet (Japonya'ya kalan gün, bugünkü görevler)
   var tk = dayTasks(now), tc = taskTurs(tk, now), tl = tk.filter(function (k) { return TASKS[k].open; });
   var tdone = tl.filter(function (k) { return tc[k] >= TASK_TURS; }).length;
-  var t0 = new Date(now - DAY_SHIFT); t0.setHours(0, 0, 0, 0);
-  var tleft = Math.round((TRIP - t0) / 86400000);
-  var mini = (tleft >= 0 ? 'son ' + tleft + ' gün · ' : '') + 'görevler ' + tdone + ' / ' + tl.length + (tdone === tl.length ? ' ✓' : '');
+  var tleft = geziKalan(now);
+  var mini = [tleft >= 0 ? 'son ' + tleft + ' gün' : '', prefs.gorev ? 'görevler ' + tdone + ' / ' + tl.length + (tdone === tl.length ? ' ✓' : '') : ''].filter(Boolean).join(' · ');
   var h = '<div class="streak' + (prefs.smin ? ' min' : '') + '"><div class="streak-top">' +
     '<span class="streak-n' + (streak ? '' : ' off') + '">🔥 <b class="tnum">' + streak + '</b> gün</span>' +
     '<span class="streak-today tnum">Bugün <b>' + min + '</b> / ' + prefs.goal + ' dk' + (today.ms >= goal ? ' ✓' : '') + '</span>' +
-    '<label class="streak-goal">Hedef <select id="opt-goal">' + [60, 75, 90, 120, 150, 180, 240].map(function (g) {
+    '<label class="streak-goal"><span class="streak-goal-ad">Hedef </span><select id="opt-goal" aria-label="Günlük hedef">' + hedefler().map(function (g) {
       return '<option value="' + g + '"' + (g === prefs.goal ? ' selected' : '') + '>' + g + ' dk</option>';
     }).join('') + '</select></label>' +
     '<span class="streak-mini muted tnum">' + mini + '</span>' +
     '<button class="iconbtn streak-tog" id="streak-tog" aria-expanded="' + !prefs.smin + '" aria-label="' + (prefs.smin ? 'Genişlet' : 'Daralt') + '" title="' + (prefs.smin ? 'Genişlet' : 'Daralt') + '">' + (prefs.smin ? '▾' : '▴') + '</button></div>';
   h += '<div class="bar streak-bar"><i class="l' + level(today.ms) + '" style="width:' + pct + '%"></i></div><div class="days">';
-  var hits = 0, sum = 0, miss = 0, low = 0;
+  var hits = 0, sum = 0, miss = 0, low = 0, n = 0, ilk = Math.min.apply(null, Object.keys(days).map(function (k) { return days[k].t; }));
   for (var j = STRIP_DAYS - 1; j >= 0; j--) {
-    var d = at(j), t = now - j * 86400000, lv = level(d.ms), past = j > 0;
+    var d = at(j), t = now - j * 86400000, lv = level(d.ms), past = j > 0, once = past && !(dayStart(t) >= dayStart(ilk)); // ilk çalışmadan önceki günler sayılmaz
     if (d.ms >= goal) hits++;
-    if (past) { sum += d.ms; if (lv === 0) miss++; else if (lv < 3) low++; }
+    if (past && !once) { n++; sum += d.ms; if (lv === 0) miss++; else if (lv < 3) low++; }
     var epic = allTasksDone(t), info = dayLabel(t) + ' · ' + Math.round(d.ms / 60000) + ' dk · ' + d.n + ' basış' + (epic ? ' · 🇯🇵 bütün görevler tamam' : '');
-    var cls = epic ? 'l5 epic' : lv === 0 ? (past ? 'miss' : '') : 'l' + lv;
+    var cls = epic ? 'l5 epic' : lv === 0 ? (past && !once ? 'miss' : '') : 'l' + lv;
     var fill = epic ? 100 : lv ? Math.max(15, Math.min(100, d.ms / goal * 100)) : 0;
     h += '<button class="day ' + cls + (j === 0 ? ' today' : '') + '" data-info="' + esc(info) + '" aria-label="' + esc(info) + '">' +
       (fill ? '<i style="height:' + fill.toFixed(0) + '%"></i>' : '') + (epic ? '<span>🇯🇵</span>' : '') + '</button>';
   }
-  var avg = Math.round(sum / (STRIP_DAYS - 1) / 60000);
+  var avg = Math.round(sum / Math.max(1, n) / 60000);
   h += '</div><p class="streak-sum muted tnum">Son ' + STRIP_DAYS + ' gün: <b class="' + (hits * 2 < STRIP_DAYS ? 'neg' : 'pos') + '">' + hits + ' / ' + STRIP_DAYS + '</b> hedef' +
     ' · ort. <b class="' + (avg < prefs.goal ? 'neg' : 'pos') + '">' + avg + ' dk</b>/gün' +
     ' · <b class="' + (miss ? 'neg' : '') + '">' + miss + '</b> kayıp gün' +
     ' · <b class="' + (low ? 'neg' : '') + '">' + low + '</b> gün yarı altı</p>';
-  h += tasksHTML() + '</div>';
+  h += (prefs.gorev ? tasksHTML() : '') + '</div>';
   return h;
 }
 
@@ -84,7 +83,6 @@ function streakHTML() {
 // (ya da klasörün birleşik destesinde) başlayıp yarıda bırakılmadan sonuna kadar bitirilen bir oturum. Biten
 // oturumlar kk.rounds'ta tutulur ({t: bitiş anı, d: [deste id]}), JSON indir/yükle ile birlikte taşınır.
 // open: dokununca açılacak klasör/deste; deste henüz yoksa (open: null) ❗️ ile gösterilir.
-var TASK_TURS = 3;
 var TASKS = {
   'gu': { t: '文法演習', open: 'guf', re: /^gu\d/ },
   'gram': { t: '2年文法', open: 'gram', re: /^gp\d+$/ },
@@ -113,6 +111,7 @@ function dayTasks(t) {
 
 // o günün (deste hazır olan) bütün görevleri TASK_TURS tura ulaştı mı
 function allTasksDone(t) {
+  if (!prefs.gorev) return false;
   var keys = dayTasks(t), live = keys.filter(function (k) { return TASKS[k].open; });
   if (!live.length) return false;
   var c = taskTurs(keys, t);
@@ -132,7 +131,15 @@ function taskTurs(keys, t) {
 }
 
 // ---------- görevler ----------
-var TRIP = new Date(2027, 0, 15); // Japonya; daraltılmış görünümde kalan gün
+// Gezi tarihi (prefs.gezi, 'YYYY-AA-GG'): kalan gün; boşsa ya da geçmişse -1
+function dayStart(t) { var d = new Date(t - DAY_SHIFT); d.setHours(0, 0, 0, 0); return d.getTime(); }
+function geziKalan(t) {
+  var m = /^(\d{4})-(\d\d)-(\d\d)$/.exec(prefs.gezi || ''); if (!m) return -1;
+  return Math.round((new Date(+m[1], m[2] - 1, +m[3]) - dayStart(t)) / 86400000);
+}
+// bugünkü süre (dakika) ve çalışılan günlerdeki kart sayıları (tanıtım: b anından sonrası)
+function bugunDk() { var d = dailyActivity()[dayKey(Date.now())]; return d ? Math.floor(d.ms / 60000) : 0; }
+function gunKartlari(b) { var g = {}; allEvents().forEach(function (e) { if (e.t >= b) { var k = dayKey(e.t); g[k] = (g[k] || 0) + 1; } }); return g; }
 function tasksHTML() {
   var t = Date.now(), wd = new Date(t - DAY_SHIFT).getDay(), keys = dayTasks(t);
   var h = '<div class="tasks"><div class="tasks-head"><b>' + DAY_TR[wd] + ' görevleri</b>';
@@ -168,4 +175,4 @@ function bindStreak() {
   });
 }
 
-export { GAP_CAP, TASK_TURS, bindStreak, dayKey, streakHTML, taskTurs };
+export { GAP_CAP, bindStreak, bugunDk, gunKartlari, streakHTML, taskTurs };

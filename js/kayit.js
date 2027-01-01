@@ -2,6 +2,7 @@
 //
 // Açık oturum her basışta yalnız kendi küçük anahtarına (kk.acik.<id>) yazılır; büyük kk.sessions ekran gizlenince, oturum bitince ve
 // bulut okumadan önce birleşir. Uygulama araya girmeden kapanırsa bir sonraki açılışta kk.acik.* içinden tamamlanır.
+import { FORGOT_W } from './sabitler.js';
 import { lsGet, lsSet, lsSil } from './depo.js';
 import { toast } from './araclar.js';
 import { WORDS } from './veri.js';
@@ -31,6 +32,7 @@ function saglam(s) { return s && typeof s === 'object' && s.t0 > 0 && Array.isAr
 var stats = new Map(); // gk -> {g, r, last, lastAt, firstAt, byDeck:{}}
 var deckLast = {};     // deckId -> son basışın zamanı
 var sonAn = 0;         // işlenmiş en yeni basış
+var surum = 0;         // her değişiklikte artar: türetilmiş listeler (plan.js) yenilensin
 function olay(s, e) { return { t: s.t0 + e[0], ck: s.k[e[1]], res: e[2], ms: e[3], x: e[4] === 1, w: e[5] || 1, src: e[6] || '', sent: e[7] || '', hid: e[8] || 0, pick: e[9], s: s }; }
 // iki oturumda aynı an + aynı kelime tek basıştır: JSON yüklenmiş cihaz sonra buluta bağlanırsa ikisinde de durur
 function tekle(out) {
@@ -52,7 +54,9 @@ function liveDeckId(deckId, gk) {
   var ds = WORDS.get(gk).decks.filter(function (id) { return /^gp/.test(id); });
   return ds.length ? ds[0] : deckId;
 }
+function kayitSurumu() { return surum; }
 function isle(ev) {
+  surum++;
   var slash = ev.ck.indexOf('/');
   var gk = ev.ck.slice(slash + 1), deckId = liveDeckId(ev.ck.slice(0, slash), gk);
   var s = stats.get(gk);
@@ -64,7 +68,7 @@ function isle(ev) {
   if (!(deckLast[deckId] >= ev.t)) deckLast[deckId] = ev.t;
   if (ev.t > sonAn) sonAn = ev.t;
 }
-function recompute() { stats = new Map(); deckLast = {}; sonAn = 0; allEvents().forEach(isle); }
+function recompute() { surum++; stats = new Map(); deckLast = {}; sonAn = 0; allEvents().forEach(isle); }
 // tek kelimenin durumu baştan: geri alınan basıştan sonra bütün geçmişi yeniden işlemek gerekmesin
 function kelimeyiYenile(gk) {
   var l = [], son = '/' + gk;
@@ -72,7 +76,7 @@ function kelimeyiYenile(gk) {
     var ix = new Set(); s.k.forEach(function (ck, i) { if (ck.slice(ck.indexOf('/')) === son) ix.add(i); });
     if (ix.size) s.e.forEach(function (e) { if (ix.has(e[1])) l.push(olay(s, e)); });
   });
-  stats.delete(gk); tekle(l).forEach(isle);
+  surum++; stats.delete(gk); tekle(l).forEach(isle);
 }
 // green last answer only counts as learned once ✓ outnumber ✗; otherwise it is 'y' (kısmen)
 function status(gk) { var s = stats.get(gk); return !s ? 'n' : s.last === 'r' ? 'r' : (s.g > s.r ? 'g' : 'y'); }
@@ -137,7 +141,6 @@ function oturumEkle(id, s) {
 
 // ---------- basış ----------
 // öğrenilmiş (yeşil) bir kelime unutulup ✗ basılırsa 3 kırmızı sayılır; dönen değer kırmızının ağırlığı
-var FORGOT_W = 3;
 // w0 verilirse ağırlık odur (çeviri testinde yanlış her zaman 1 kırmızı)
 // from: { src, sent, hid, pick } (bkz. sessions açıklaması)
 function record(card, res, ms, extraShown, w0, from) {
@@ -147,7 +150,7 @@ function record(card, res, ms, extraShown, w0, from) {
   var e = evRow(Date.now() - cur.t0, idx, Object.assign({}, from, { res: res, ms: Math.min(Math.round(ms), 3600000), x: extraShown, w: w })), o = olay(cur, e);
   cur.e.push(e);
   if (o.t >= sonAn) isle(o); else recompute(); // telefonun saati geri alınmışsa sıra bozulmasın
-  markDirty(); rotateIfNeeded(); sonBasis();
+  markDirty(); rotateIfNeeded();
   return w;
 }
 // belirli bir basışı siler (geri al ve ön yüzde kelimeye ikinci dokunuş); oturum dönmüşse bulunamaz, bir şey yapılmaz
@@ -156,9 +159,4 @@ function unrecord(ev) {
   if (i < 0) return false;
   var ck = cur.k[ev[1]]; cur.e.splice(i, 1); kelimeyiYenile(ck.slice(ck.indexOf('/') + 1)); markDirty(); return true;
 }
-// her basıştan sonra haber verilecekler (günlük süre, tanıtım)
-var dinleyen = [];
-function basisDinle(f) { dinleyen.push(f); }
-function sonBasis() { dinleyen.forEach(function (f) { f(); }); }
-
-export { FORGOT_W, SRC, STATUS_TR, allEvents, cur, deckLast, evRow, flushNow, liveDeckId, oturumEkle, oturumlariOku, recompute, record, sessions, stats, status, tohumEkle, tohumGerek, unrecord };
+export { SRC, STATUS_TR, allEvents, cur, deckLast, evRow, flushNow, kayitSurumu, liveDeckId, oturumEkle, oturumlariOku, recompute, record, sessions, stats, status, tohumEkle, tohumGerek, unrecord };

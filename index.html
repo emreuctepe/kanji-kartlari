@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>漢字の授業 Kartları</title>
-<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#161615" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#fbfaf7">
+<meta name="color-scheme" content="light dark">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="漢字の授業">
@@ -13,12 +13,25 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<script>
+// görünüm ve renk ilk çizimden önce: koyu seçen beyaz parlama görmez (asıl yer js/ayarlar.js)
+(function () {
+  var k = document.documentElement, p = null, yeni = false;
+  try { p = JSON.parse(localStorage.getItem('kk.prefs')); yeni = !p && !localStorage.getItem('kk.sessions'); } catch (e) { /* okunamayan kaydı depo.js ayırır */ }
+  p = p || {}; k.setAttribute('data-gorunum', p.gorunum || (yeni ? 'sade' : 'klasik'));
+  if (p.tema === 'koyu' || p.tema !== 'acik' && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches) { k.setAttribute('data-koyu', ''); document.querySelector('meta[name=theme-color]').content = k.getAttribute('data-gorunum') === 'sade' ? '#0f1011' : '#161615'; }
+  else if (k.getAttribute('data-gorunum') === 'sade') document.querySelector('meta[name=theme-color]').content = '#ffffff';
+})();
+</script>
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="sade.css">
 <link rel="preload" href="data/v/dizin.json" as="fetch" crossorigin>
 <!-- modüller: tools/build_sw.mjs yazar -->
 <link rel="modulepreload" href="js/aktar.js">
 <link rel="modulepreload" href="js/anasayfa.js">
+<link rel="modulepreload" href="js/ara.js">
 <link rel="modulepreload" href="js/araclar.js">
+<link rel="modulepreload" href="js/ayar-listesi.js">
 <link rel="modulepreload" href="js/ayarlar.js">
 <link rel="modulepreload" href="js/begeni.js">
 <link rel="modulepreload" href="js/cumle.js">
@@ -37,11 +50,19 @@
 <link rel="modulepreload" href="js/oku.js">
 <link rel="modulepreload" href="js/oturum.js">
 <link rel="modulepreload" href="js/parcali.js">
+<link rel="modulepreload" href="js/plan.js">
+<link rel="modulepreload" href="js/sabitler.js">
+<link rel="modulepreload" href="js/sade.js">
+<link rel="modulepreload" href="js/ses.js">
+<link rel="modulepreload" href="js/seviye.js">
+<link rel="modulepreload" href="js/tanitim.js">
 <link rel="modulepreload" href="js/test.js">
 <link rel="modulepreload" href="js/trdil.js">
 <link rel="modulepreload" href="js/veri.js">
 <link rel="modulepreload" href="js/yazitipi.js">
 <link rel="modulepreload" href="js/yazma-ekran.js">
+<link rel="modulepreload" href="js/yedek.js">
+<link rel="modulepreload" href="js/yol.js">
 <link rel="modulepreload" href="js/yukle.js">
 <!-- /modüller -->
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

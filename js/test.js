@@ -1,4 +1,5 @@
 // Çeviri testi.
+import { ROUND_MAX } from './sabitler.js';
 import { app, esc, shuffle, toast } from './araclar.js';
 import { cur, flushNow, record, status, unrecord } from './kayit.js';
 import { prefs } from './ayarlar.js';
@@ -7,7 +8,7 @@ import { QUIZ, kartParcalari } from './yukle.js';
 import { fontAttrs, fontTag, takeFont } from './yazitipi.js';
 import { countsHTML, rubyW } from './cumle.js';
 import { EKRANLAR, go, goBackTo, hazirla, render, view } from './ekran.js';
-import { ROUND_MAX, bindExs, exsHTML } from './oturum.js';
+import { bindExs, exsHTML } from './oturum.js';
 
 // ---------- çeviri testi ----------
 // Kelimenin çevirisi beş şıktan seçilir; Türkçe ve İngilizce ayrı testlerdir. İçerik data/quiz.js'te (tools/build_quiz.js),
@@ -57,7 +58,7 @@ function renderQuiz() {
   h += '<div class="studytop"><button class="iconbtn" id="quit" aria-label="Testten çık">✕</button>' +
     '<span class="title">' + esc(v.title) + '</span><span class="muted tnum">' + (v.pos + 1) + ' / ' + v.queue.length + '</span>' +
     '<span class="spacer"></span><span class="tally"><span class="g">✓ ' + v.g + '</span><span class="r">✗ ' + v.r + '</span></span>' +
-    '<button class="iconbtn" id="undo"' + (v.hist.length ? '' : ' disabled') + ' title="Son cevabı geri al">↶ Geri al</button></div>';
+    '<button class="iconbtn" id="undo"' + (v.hist.length ? '' : ' disabled') + ' title="Son cevabı geri al" aria-label="Son cevabı geri al">↶<span class="ga"> Geri al</span></button></div>';
   h += '<div class="progress"><i style="width:' + ((v.pos + (done ? 1 : 0)) / v.queue.length * 100) + '%"></i></div>' + fontTag(v);
   h += '<div class="card quiz' + (done ? ' revealed' : '') + '"><div class="front"><div class="bigword" lang="ja">' + (done || sameSpelling(card) ? rubyW(card.w, card.r) : esc(card.w)) + '</div>' +
     (done ? '<div class="meaning">' + esc(card.m) + '</div>' + (prefs.adapt ? '' : '<div class="counts">' + countsHTML(card.gk) + '</div>') : '<div class="hint">' + QLANG[v.lang] + ' çevirisi hangisi?</div>') + '</div>';
@@ -118,4 +119,4 @@ function testTus(e) {
 
 EKRANLAR.quiz = { ciz: renderQuiz, tus: testTus, gerek: function (v) { return v.pick === null ? ['test', 'kartlar'] : kartParcalari(v.queue[v.pos].c, null, true); }, geri: endQuiz };
 
-export { bindQuiz, quizBtns, sentCards };
+export { bindQuiz, quizBtns, quizCards, sentCards, startQuiz };

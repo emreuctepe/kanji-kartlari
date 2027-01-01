@@ -59,3 +59,17 @@ test('bozuk parça kayda yazılmaz', () => {
   const x = cihaz(); x.esitle({ al: s => s ? [] : [{ alan: 'oturum', ad: 'q', veri: '{"t0":1,"k":[],"e":[[0,5,1,1]]}', surum: 1 }, { alan: 'deste', ad: 'w', veri: '{bozuk', surum: 2 }], yaz: () => ({ y: [], kalan: [] }) });
   a.equal(x.ls.size, 0);
 });
+test('kaydırma cevapları: 64 küme, sıradan bağımsız özet, çakışmada yeni tarihli kalır, geri alınan cevap silinir', () => {
+  const B = require('../../bulut.js'), o = {}; for (let i = 0; i < 300; i++) o['文' + i] = i % 3 ? [1, 1000 + i, 1] : [-1, 1000 + i];
+  const depo = v => { const d = { 'kk.sanla': v }; return [k => d[k] ?? null, (k, v) => { d[k] = v; }, d]; };
+  const [ok1] = depo(o), [ok2] = depo(Object.fromEntries(Object.entries(o).reverse())), p = B.topla(ok1); a.ok(p.size <= 64 && p.size > 50); a.deepEqual(B.topla(ok2), p);
+  // boş cihaza iner, ikinci eşitlemede gönderilecek bir şey kalmaz
+  const [o3, y3, d3] = depo(null), b = {}, gelen = [...p].map(([k, veri], i) => ({ alan: 'sanla', ad: k.split(':')[1], veri, surum: i + 1 }));
+  B.yerlestir(o3, y3, B.isle(B.topla(o3), b, gelen, '')); a.deepEqual(d3['kk.sanla'], o); a.equal(B.bekleyen(B.topla(o3), b, o3, '').l.length, 0);
+  // iki cihazda farklı cevap: cümle başına yenisi
+  const c = '文1', k = [...p].find(([, v]) => c in JSON.parse(v))[0], uzak = { ...JSON.parse(p.get(k)), [c]: [-1, 9000] }; d3['kk.sanla'] = { ...o, [Object.keys(uzak).find(x => x !== c)]: [1, 8000, 2] };
+  B.yerlestir(o3, y3, B.isle(B.topla(o3), b, [{ alan: 'sanla', ad: k.split(':')[1], veri: JSON.stringify(uzak), surum: 99 }], '')); a.deepEqual(d3['kk.sanla'][c], [-1, 9000]); a.deepEqual(d3['kk.sanla'][Object.keys(uzak).find(x => x !== c)], [1, 8000, 2]); a.equal(Object.keys(d3['kk.sanla']).length, 300);
+  // kümedeki tek cevap geri alınınca boş küme gider
+  const [o4, , d4] = depo({ あ: [1, 5, 1] }), b4 = {}; for (const [k, v] of B.topla(o4)) b4[k] = [1, B.ozetle(v)]; d4['kk.sanla'] = {}; const g = B.bekleyen(B.topla(o4), b4, o4, ''); a.equal(g.sorunlu, false); a.deepEqual(g.l.map(x => x[2]), ['{}']);
+  a.equal(B.isle(new Map(), {}, [{ alan: 'sanla', ad: '1', veri: '{"x":[5,1]}', surum: 1 }], '').size, 0); // biçimsiz veri alınmaz
+});

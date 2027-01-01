@@ -5,6 +5,7 @@
 // gerek'te adı '?' ile başlayan dosya en çok 0,7 saniye beklenir, inmezse ekran onsuz çizilir.
 // geri yoksa ekrandaki #back düğmesine basılmış sayılır. v.cizince: ekran ilk çizildiğinde bir kez çalışır.
 import { app } from './araclar.js';
+import { sade } from './ayarlar.js';
 import { eksikler, yukle } from './yukle.js';
 
 var EKRANLAR = {}, view = { name: 'home' };
@@ -13,12 +14,13 @@ function yenilenecek(f) { bekleyenYenileme = f; }
 
 // ---------- çizim ----------
 var sira = 0;
-function render() {
+// beklendi: dosya inince yeniden çağrıldı. Gereken liste baştan sorulur; 'kartlar' inmeden kartın hangi cümle parçasını istediği bilinmez
+function render(beklendi) {
   var v = view, x = EKRANLAR[v.name], l = x.gerek ? x.gerek(v) : [], no = ++sira;
   var e = eksikler(l.filter(function (a) { return a[0] !== '?'; })), iyi = eksikler(l.filter(function (a) { return a[0] === '?'; }).map(function (a) { return a.slice(1); }));
   function olunca() { if (view !== v || no !== sira) return; ciz(x, v); if (v.yy !== undefined) { window.scrollTo(0, v.yy); delete v.yy; } }
-  if (e.length) { bekle(e, no, olunca); return; }
-  if (!iyi.length) { ciz(x, v); return; }
+  if (e.length) { bekle(e, no, function () { if (view === v && no === sira) render(true); }); return; }
+  if (!iyi.length) { if (beklendi === true) olunca(); else ciz(x, v); return; }
   var z = setTimeout(bitti, 700); yukle(iyi).then(bitti, bitti);
   function bitti() { clearTimeout(z); if (z) { z = 0; olunca(); } }
 }
@@ -45,6 +47,8 @@ function hazirla(adlar, f) {
 }
 function go(v) { view = v; if (v.name === 'home' && bekleyenYenileme) bekleyenYenileme(); delete v.yy; render(); window.scrollTo(0, 0); }
 function goBackTo(b) { go(b); b.yy = b.y || 0; window.scrollTo(0, b.yy); }
+// listeden açılan sayfaların döndüğü yer: klasikte ana sayfa, Sade'de Desteler
+function anaListe() { return { name: sade() ? 'desteler' : 'home' }; }
 function ilkGorunum(v) { view = v; }
 
 // ---------- telefonun Geri tuşu ----------
@@ -70,4 +74,4 @@ window.addEventListener('popstate', function () {
 // tek klavye dinleyicisi: tuşu açık olan ekran işler
 document.addEventListener('keydown', function (e) { if (acikPencere()) return; var x = EKRANLAR[view.name]; if (x && x.tus) x.tus(e); });
 
-export { EKRANLAR, go, goBackTo, hazirla, ilkGorunum, render, view, yenilenecek };
+export { EKRANLAR, anaListe, geriHazirla, go, goBackTo, hazirla, ilkGorunum, render, view, yenilenecek };

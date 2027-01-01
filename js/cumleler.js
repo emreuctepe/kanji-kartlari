@@ -6,7 +6,7 @@ import { prefs, savePrefs } from './ayarlar.js';
 import { TRUI, TT } from './trdil.js';
 import { DECKS, SENTS } from './veri.js';
 import { furiHTML, trHTML } from './cumle.js';
-import { EKRANLAR, go, view } from './ekran.js';
+import { EKRANLAR, anaListe, go, view } from './ekran.js';
 import { bindQuiz, quizBtns, sentCards } from './test.js';
 
 // Arama metni ve alfabetik sıra. Cümleler indikten sonra boş zamanda dilim dilim hazırlanır (sentsHazirla); sayfa ondan önce
@@ -56,7 +56,7 @@ function renderSents() {
   h += '<p class="sub tnum" id="scount" aria-live="polite"></p>';
   h += '<ul class="sents" id="slist"></ul></div>';
   app.innerHTML = h;
-  document.getElementById('back').addEventListener('click', function () { go({ name: 'home' }); });
+  document.getElementById('back').addEventListener('click', function () { go(anaListe()); });
   var q = document.getElementById('sq'), timer = null;
   q.addEventListener('input', function () {
     clearTimeout(timer);

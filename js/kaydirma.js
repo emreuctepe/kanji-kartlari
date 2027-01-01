@@ -19,7 +19,8 @@ import { KW_OPEN, kanjiMates, kanjiOf, openWord } from './kelime.js';
 // Kelimelerin rengine dokunmaz. ★ Beğendiklerim'e ekler (kk.sfavs). JSON indir/yükle ile taşınır.
 var ANLA_GUN = 30, ANLAMA_GUN = 2, GUN = 86400000;
 var SANLA = lsGet('kk.sanla', {});
-function saveSanla() { if (!lsSet('kk.sanla', SANLA)) toast('Kayıt alanı doldu.'); }
+function saveSanla() { if (!lsSet('kk.sanla', SANLA)) toast('Kayıt alanı doldu.'); KKBulut.degisti(); }
+function sanlaOku() { SANLA = lsGet('kk.sanla', {}); } // buluttan yeni cevap geldi
 function sentDue(p) { var x = SANLA[p]; return !x || Date.now() >= x[1] + GUN * (x[0] > 0 ? ANLA_GUN * Math.pow(2, Math.min(5, (x[2] || 1) - 1)) : ANLAMA_GUN); }
 
 // Kaydırırken geçen süre günlük süreye eklenir (prefs.swSure). kk.kaysure: [[baş, son], …] saniye; iki hareket arası GAP_CAP'i
@@ -266,4 +267,4 @@ function kaydirmaTus(e) {
 EKRANLAR.swipe = { ciz: renderSwipe, tus: kaydirmaTus, gerek: function () { return ['hepsi']; }, geri: swipeExit };
 EKRANLAR.konu = { ciz: renderKonu, gerek: function () { return ['hepsi']; }, geri: function () { goBackTo(view.back); } };
 
-export { SANLA, addKaysure, saveSanla, startSwipe };
+export { SANLA, addKaysure, sanlaOku, saveSanla, startSwipe };

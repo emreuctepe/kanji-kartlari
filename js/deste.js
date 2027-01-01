@@ -1,9 +1,11 @@
 // Klasör ve deste sayfaları.
+import { ROUND_MAX } from './sabitler.js';
 import { lsSet } from './depo.js';
 import { app, esc, toast } from './araclar.js';
 import { parcali } from './parcali.js';
+import { acik } from './yol.js';
 import { flushNow, stats, status } from './kayit.js';
-import { prefs } from './ayarlar.js';
+import { prefs, sade } from './ayarlar.js';
 import { TRUI } from './trdil.js';
 import { DECKS, TATO, deckById, kareList } from './veri.js';
 import { FOLDER, FOLDERS, PARENT, byRecent, deckCounts, isLocked, leaves, lockBlocker, locks, unionDeck } from './klasorler.js';
@@ -11,9 +13,10 @@ import { takeFont } from './yazitipi.js';
 import { barHTML, rubyW } from './cumle.js';
 import { EKRANLAR, go, view } from './ekran.js';
 import { startSwipe } from './kaydirma.js';
-import { ROUND_MAX, fkOrder, startRound } from './oturum.js';
+import { calis, fkOrder, startRound } from './oturum.js';
 import { startYaz, yazKartlari } from './yazma-ekran.js';
 import { bindQuiz, quizBtns } from './test.js';
+import { renderSadeDeck, renderSadeFolder } from './sade.js';
 
 // ana listedeki ve klasördeki deste satırı; klasör satırı içindeki destelerin toplamını gösterir
 function deckItemHTML(d, lk) {
@@ -74,8 +77,8 @@ function renderDeck() {
     '<button class="btn primary" id="study-due"' + (due.length ? '' : ' disabled') + '>Çalış · ' + due.length + ' kart</button>' +
     '<button class="btn" id="study-all">Hepsini çalış · ' + d.cards.length + '</button>' +
     (c.r ? '<button class="btn" id="study-red">Sadece kırmızılar · ' + c.r + '</button>' : '') +
-    (sg.length ? '<button class="btn" id="study-sfk" title="Bütün kelimeleri yeşil olan cümleler · cümle cümle, karışık · ön yüzde cümledeki bilmediğin kelimeye dokununca ✗ eklenir">' + (TRUI ? 'Cümle tekrarı' : '文復習 Cümle fukushū') + ' · ' + sg.length + ' cümle</button>' : '') +
-    (d.id === 'all' ? '<button class="btn" id="study-rev"' + (seen.length ? '' : ' disabled') + ' title="Şimdiye kadar çalıştığın bütün kelimeler: yeşil, sarı ve kırmızı · her 20 kartın 15\'i çok yanlış yaptıkların ve uzun süredir görmediklerin, 5\'i rastgele">' + (TRUI ? 'Tekrar' : '復習 Fukushū') + ' · ' + seen.length + '</button>' : '') + (yazKartlari(d.cards).length ? '<button class="btn" id="yaz" title="Cevabı hafızandan yaz: az bildiğin kelimede okunuşu, iyi bildiğinde Türkçesinden Japoncası">Yazma · ' + yazKartlari(d.cards).length + '</button>' : '') + (cumlesiVar(d) ? '<button class="btn" id="swipe" title="Destenin cümlelerini rastgele sırayla kaydır">Cümleleri kaydır</button>' : '') + quizBtns(d.cards) + '</div>';
+    (sg.length && acik('hepsi') ? '<button class="btn" id="study-sfk" title="Bütün kelimeleri yeşil olan cümleler · cümle cümle, karışık · ön yüzde cümledeki bilmediğin kelimeye dokununca ✗ eklenir">' + (TRUI ? 'Cümle tekrarı' : '文復習 Cümle fukushū') + ' · ' + sg.length + ' cümle</button>' : '') +
+    (d.id === 'all' && acik('fk') ? '<button class="btn" id="study-rev"' + (seen.length ? '' : ' disabled') + ' title="Şimdiye kadar çalıştığın bütün kelimeler: yeşil, sarı ve kırmızı · her 20 kartın 15\'i çok yanlış yaptıkların ve uzun süredir görmediklerin, 5\'i rastgele">' + (TRUI ? 'Tekrar' : '復習 Fukushū') + ' · ' + seen.length + '</button>' : '') + (acik('yaz') && yazKartlari(d.cards).length ? '<button class="btn" id="yaz" title="Cevabı hafızandan yaz: az bildiğin kelimede okunuşu, iyi bildiğinde Türkçesinden Japoncası">Yazma · ' + yazKartlari(d.cards).length + '</button>' : '') + (acik('kaydir') && cumlesiVar(d) ? '<button class="btn" id="swipe" title="Destenin cümlelerini rastgele sırayla kaydır">Cümleleri kaydır</button>' : '') + (acik('test') ? quizBtns(d.cards) : '') + '</div>';
   h += '<p class="sub" style="margin:-.6rem 0 1.2rem">' + (prefs.more ? ROUND_MAX + ' kart cevaplayınca oturum tamamlanır; istersen listenin sonuna kadar devam edebilirsin.' : 'Her oturum en fazla ' + ROUND_MAX + ' kart; bitince ana ekrana dönersin.') + '</p>';
   h += '<ul class="words" id="words">';
   // Tüm kelimeler listesi: en çok ✗ alandan aşağı doğru (eşitler kendi sırasında)
@@ -142,10 +145,10 @@ function startSentRound(d, groups) {
     gs[i].forEach(function (x) { q.push(x.c); so.push(x.o); sn.push(n); });
   }
   if (!q.length) return;
-  go({ name: 'study', deck: d, queue: q, so: so, sn: sn, sk: n, goal: Math.min(ROUND_MAX, q.length), pos: 0, flipped: false, shownAt: Date.now(), hist: [], g: 0, r: 0, font: takeFont(), fk: true });
+  calis({ name: 'study', deck: d, queue: q, so: so, sn: sn, sk: n, goal: Math.min(ROUND_MAX, q.length), pos: 0, flipped: false, shownAt: Date.now(), hist: [], g: 0, r: 0, font: takeFont(), fk: true });
 }
 
-EKRANLAR.folder = { ciz: renderFolder };
-EKRANLAR.deck = { ciz: renderDeck, gerek: function (v) { return v.deck.kare ? ['hepsi'] : ['kartlar']; } };
+EKRANLAR.folder = { ciz: function () { if (sade()) renderSadeFolder(); else renderFolder(); } };
+EKRANLAR.deck = { ciz: function () { if (sade()) renderSadeDeck(); else renderDeck(); }, gerek: function (v) { return v.deck.kare ? ['hepsi'] : ['kartlar']; } };
 
-export { bindDecks, deckItemHTML, openEntry };
+export { bindDecks, cumlesiVar, deckItemHTML, kelimeSatiri, openEntry, sentGroups, startSentRound };

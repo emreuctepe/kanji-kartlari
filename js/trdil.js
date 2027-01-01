@@ -1,9 +1,9 @@
 // Türkçe arayüz: Japonca başlıkların Türkçe karşılıkları.
-import { lsGet } from './depo.js';
+import { prefs } from './ayarlar.js';
 
 // Türkçe arayüz (ayar): klasör, deste ve ekran başlıklarındaki Japonca adlar Türkçe gösterilir. Kart içerikleri
 // (kelime, okunuş, cümle) ve dilbilgisi kalıbı adları değişmez. Asıl ad d.jt'de kalır: JSON indir/yükle onu kullanır.
-var TRUI = !!lsGet('kk.prefs', {}).trui;
+var TRUI = !!prefs.trui;
 var TR_EXACT = {
   'すべての単語': 'Tüm kelimeler', 'すべての文': 'Tüm cümleler', '共通復習': 'Ortak tekrar', '復習': 'Tekrar', '歴史': 'Tarih',
   '2年文法': '2. sınıf dilbilgisi', '日本語能力試験': 'JLPT · Japonca Yeterlilik Sınavı', '文脈の中の漢字': 'Bağlamda kanji',

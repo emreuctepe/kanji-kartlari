@@ -2,9 +2,20 @@
 
 Kanji kelime kartları. Her basış tarayıcıda saklanır; internetsiz de çalışır.
 
+**İki görünüm** (Ayarlar, `prefs.gorunum`): *Klasik* uygulamanın ilk hâli, *Sade* tek işe odaklı siyah beyaz görünüm (`js/sade.js`, `sade.css`).
+Renk (`prefs.tema`): otomatik, açık, koyu. Yeni kullanıcı Sade ile, eskiden beri kullanan Klasik ile açar.
+
+**Tanıtım yolculuğu** (`js/yol.js`, ekranları `js/tanitim.js`): ilk kez açan, düzeyini seçer ve yalnız o desteyle başlar; 20 kart cevaplanan her gün
+bir özellik açılır (14 adım). Ayarlar'daki "Tanıtımı baştan başlat" hiçbir kaydı silmez: yalnız `kk.yol` yazılır, henüz açılmamış ayarlar geçici
+olarak örtülür; "Her şeyi aç" hepsini geri getirir.
+
+**Bugün** (`js/plan.js`): Sade'nin tek Başla düğmesi önce vakti gelen tekrarları (en çok 12), sonra kalınan destenin yeni kelimelerini getirir.
+**Yarım kalan oturum** aynı gün kaldığı karttan sürer (`kk.oturum`, `kk.oturumyer`); Geri tuşu bekletir, ✕ bitirir.
+
 **Kayıt.** Asıl kayıt tarayıcıdadır (`kk.*`). Sağ üstteki bulut düğmesinden doomreader hesabına girilirse bir kopyası buluta da yazılır ve aynı
 hesaba girilen cihazlar birleşir; eşitleme basış silmez (`bulut.js`, testi `tools/kare-test/bulut.test.js`). Hesapsız yol: JSON indir / JSON yükle.
-Ayarlar (`kk.prefs`) ve süren oyunlar cihazda kalır.
+Kaydırma cevapları (`kk.sanla`) ayrı istekle gider; sunucu bu alanı reddederse yalnız onlar cihazda kalır, bir gün sonra yeniden denenir.
+Ayarlar (`kk.prefs`) ve süren oyunlar cihazda kalır. Okunamayan kayıt silinmez, `kk.bozuk.*` altına ayrılır.
 
 **Adaptif furigana** (Ayarlar, `prefs.adapt`): yeşil kelimelerin ve ✗ sayısı ✓ sayısını en az `HARD_D` geçenlerin okunuşu cümlelerde gizlenir.
 Kelimeye dokununca okunuşu açılır ve ✗ eklenir (yeşilse `FORGOT_W`, değilse 1); tekrar dokununca geri alınır. Kartlardaki ✓/✗ satırı gizlenir.
@@ -60,7 +71,7 @@ Geçen süre günlük süreye eklenir (ayar `prefs.swSure`): `kk.kaysure`, JSON'
 - `result`: `green` ya da `red`. Yüklenen her basış ✓/✗ sayılarına girer. Aynı an + aynı kelime ikinci kez yüklenmez.
 - `source`: basışın kaynağı. Bu uygulama `kart`, `cümle fukushū`, `cümlede dokunma`, `okunuşu yazma`, `Türkçeden yazma`, `çeviri testi (Türkçe)` ve
   `çeviri testi (İngilizce)` yazar; başka uygulama kendi adını yazabilir (`oyun`, `okuma`…). Yoksa kaynak bilinmiyordur.
-- `sentence`: o an ön yüzde görünen cümlenin özeti (`app.js` içinde `hashOf`); metni dosyadaki `sentences` içinde.
+- `sentence`: o an ön yüzde görünen cümlenin özeti (`js/araclar.js` içinde `hashOf`); metni dosyadaki `sentences` içinde.
 - `sentenceHidden`: `hidden` cümle gizliydi, `opened` gizliydi ama açıldı.
 - `picked`: çeviri testinde seçilen yanlış şık; boş metin "Bilmiyorum".
 
@@ -69,3 +80,26 @@ Ek örnek cümleler [Tatoeba](https://tatoeba.org)'dan (CC BY 2.0 FR).
 Kanji çizgileri [KanjiVG](https://kanjivg.tagaini.net)'den (© Ulrich Apel, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.tr));
 çizim tanımanın kalıp dosyası `kare/kanji-kalip.bin` de aynı lisansladır (`tools/build_kalip.js` üretir).
 Furiganayı kanji kanji bölen `okunus.js`'i `tools/build_okunus.js` üretir.
+
+## Kod
+
+Derleme adımı yok; tarayıcı `js/` içindeki modülleri doğrudan yükler. Giriş `js/ana.js`. Ekranlar `EKRANLAR` tablosuna kendilerini yazar
+(`js/ekran.js`): ne çizileceği, hangi veri dosyasını beklediği, tuşları ve Geri davranışı. Kayda yalnız `js/depo.js` ve `js/kayit.js` dokunur.
+
+| Değişen | Çalıştır |
+|---|---|
+| Uygulamaya giren herhangi bir dosya (`js/`, `*.css`, `index.html`, `kare/`, `data/v/`) | `node tools/build_sw.mjs` |
+| `data/decks.js`, `extra.js`, `quiz.js`, `konular.js` | `node tools/build_veri.mjs`, sonra `node tools/build_sw.mjs` |
+
+Unutulursa `surum.test.js` kalır. Telefonlar yeni sürümü arkada bütün hâlde indirir, sonraki açılışta ona geçer (`sw.js`, `js/guncelle.js`).
+
+Testler (ikinci satır Playwright ister):
+
+```
+node --test tools/kare-test/*.test.js
+node --test tools/ekran-test/*.test.js
+```
+
+İkincisi bütün ekranları iki görünümde beş telefon boyunda açar (taşma, kesilen yazı, dokunma alanı), akışları ve sürüm geçişini dener.
+`node tools/ekran-test/hiz.js` hızı ölçer, `node tools/ekran-test/resim.js cikti.png sade` ekranların görüntüsünü çeker,
+`node tools/ekran-test/karsilastir.js <eski sürümün klasörü>` klasik görünümü eski sürümle karşılaştırır.

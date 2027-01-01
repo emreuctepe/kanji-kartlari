@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Kanji Kare</title>
 <link rel="icon" href="../icons/favicon-32.png" sizes="32x32">
-<script>try { const t = localStorage.getItem('kare-tema'); if (t) document.documentElement.dataset.tema = JSON.parse(t); } catch {}</script>
+<script>try { const t = JSON.parse(localStorage.getItem('kare-tema')) || { koyu: 'koyu', acik: 'acik' }[JSON.parse(localStorage.getItem('kk.prefs'))?.tema]; if (t) document.documentElement.dataset.tema = t; } catch {}</script>
 <style>
   :root { --zemin:#fff; --yuz:#f3f2f0; --cizgi:#d5d2cc; --yazi:#22211f; --soluk:#66625b; --uzak:#8d877d; --ben:#f0b29b; --bot:#a9cde2; --botkoyu:#1f6f9c; --koyu:#22211f; --vurgu:#b4512f; --kotu:#b3261e; --iyi:#23744a; --sari:#8a6100; --ara:12px; color-scheme:light; }
   :root[data-tema="koyu"] { --zemin:#17181b; --yuz:#232529; --cizgi:#3b3e45; --yazi:#eeebe6; --soluk:#aaa59d; --uzak:#85817b; --ben:#e3a48e; --bot:#93bcd2; --botkoyu:#2b86b8; --koyu:#1a1b1e; --vurgu:#f0a98f; --kotu:#ff9187; --iyi:#7fcfa0; --sari:#e5bd5c; color-scheme:dark; }
@@ -56,7 +56,7 @@
   #oneri button { min-width:46px; padding:0 8px; font-size:24px; line-height:1; } #oneri .soz { display:block; width:auto; min-height:0; font-size:19px; text-align:center; white-space:nowrap; } #oneri .ilk { border-color:var(--yazi); }
 
   /* gömülü klavye: yalnız dokunmatikte; boyunu arayuz.js belirler, kalan yeri doldurur */
-  #serit, #klavye { display:none; } .dokun:not(.bitik) #serit { flex:none; display:flex; height:40px; margin-top:4px; } #serit button { flex:1; min-width:0; font-size:14px; color:var(--soluk); border-top:2px solid var(--cizgi); } #serit [aria-pressed=true] { color:var(--yazi); font-weight:600; border-color:var(--yazi); }
+  #serit, #klavye { display:none; } .dokun:not(.bitik) #serit { flex:none; display:flex; height:40px; margin-top:4px; } #serit button { flex:1 1 auto; min-width:0; padding-inline:2px; white-space:nowrap; font-size:clamp(11px, 3.5vw, 14px); color:var(--soluk); border-top:2px solid var(--cizgi); } #serit [aria-pressed=true] { color:var(--yazi); font-weight:600; border-color:var(--yazi); }
   .gomulu #gonder { display:none; } .gomulu #girdi { pointer-events:none; } .gomulu #serit { order:9; }
   .gomulu:not(.bitik, .listede) #kelimeler { display:none; } .gomulu:not(.bitik, .listede) #klavye { flex:1; min-height:0; display:flex; margin-top:6px; }
   #klavye > * { flex:1; min-width:0; touch-action:none; user-select:none; -webkit-user-select:none; -webkit-touch-callout:none; }

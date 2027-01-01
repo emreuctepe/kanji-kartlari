@@ -1,6 +1,7 @@
 # Proje analizi: hız, telefon, mimari, tanıtım
 
 1 Ocak 2027, `ee6fa04` sürümü. Bu aşamada uygulama koduna dokunulmadı; burada yalnız bulgular ve öneri var.
+**Sonradan uygulandı; sonuç en altta: [Uygulandı](#uygulandı).**
 
 ## Sonuç
 
@@ -158,9 +159,28 @@ Bunu test güvenceye alır: tuştan önceki ve sonraki `kk.*` kayıtları `kk.yo
 | 4. Tanıtım | Yolculuk ve ayarlardaki tuş | yeni kullanıcıda sade ana sayfa |
 | 5. Öneriler | Arama, tek Çalış düğmesi, ses… | seçilenler |
 
-## Karar bekleyenler
+## Karar bekleyenler (dördü de "evet")
 
 1. Uygulamayı başkaları da kullanacak mı? Evetse haftalık görevler ve hedef tarih onlarda gizlenir.
 2. Günde bir yenilik, 14 gün uygun mu? Bir "çalışma günü" kaç kart (öneri 20)?
 3. Güne Fukushū ile başlama yeni kullanıcıda kapalı başlasın mı (öneri: evet, 14. günde tanıtılsın)?
 4. Aşama 0 ve 1 ile başlanıyor mu?
+
+## Uygulandı
+
+| Ölçüm (işlemci 4 kat yavaş, 10.000 basış) | Önce | Sonra |
+| --- | --- | --- |
+| İlk ziyaret, yavaş 4G | 8,1 sn | 2,1 sn |
+| İkinci açılış | 0,9 sn | 0,3 sn |
+| Tüm kelimeler | 8 sn | 0,2 sn |
+| Tüm cümleler, ilk açılış | | 0,5 sn |
+| Cevap düğmesi | | 0,03 sn |
+
+- **Telefon:** bütün ekranlar iki görünümde 280, 320, 360 ve 390 piksel genişlikte ve yan çevrilmiş ekranda otomatik denetleniyor.
+- **Dayanıklılık:** okunamayan kayıt ayrılıyor, oturum kaldığı yerden sürüyor, Geri tuşu uygulamadan atmıyor, inmeyen dosyada yeniden deneme var,
+  yeni sürüm ancak bütünüyle inince ve kart çalışılmıyorken geçiyor.
+- **Görünüm:** Klasik duruyor; Sade (açık ve koyu) Ayarlar'dan seçiliyor.
+- **Tanıtım:** 14 adım ve "Tanıtımı baştan başlat".
+- **Öneriler:** sekizi de uygulandı. Haftalık görevler Ayarlar'dan açılıp kapanıyor ama içeriği hâlâ kodda (`js/gunluk.js`), düzenlenemiyor.
+
+Denenmeyenler: gerçek bir iPhone; sunucunun kaydırma cevaplarını (`sanla`) kabul edip etmediği. Testler Chromium ile, sahte sunucuya karşı koşuyor.

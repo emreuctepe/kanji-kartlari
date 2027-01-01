@@ -7,9 +7,9 @@ const eski = process.argv[2], cikti = process.argv[3] || path.join(require('os')
 if (!eski) { console.error('kullanım: node tools/ekran-test/karsilastir.js <eski sürümün klasörü> [çıktı]'); process.exit(2); }
 const bas = async (p, s) => { await p.waitForSelector(s, { state: 'visible' }); await p.evaluate(s => { tohum(); document.querySelector(s).click(); }, s); await p.waitForTimeout(120); };
 const desteye = async (p, ...yol) => { for (const d of yol) await bas(p, `[data-deck="${d}"]`); };
-const ANA = { 'kk.sessions': kayit(1500), 'kk.seeded': true }, TEMEL = ek => ({ ...ANA, 'kk.prefs': { ...SAKIN, ...ek } });
+const ANA = { 'kk.sessions': kayit(1500), 'kk.seeded': true, 'kk.hatirlat': require('./ortak.js').SIMDI }, TEMEL = ek => ({ ...ANA, 'kk.prefs': { ...SAKIN, ...ek } });
 const EKRANLAR = {
-  bos: [{}, async () => {}],
+  bos: [{ 'kk.prefs': { gorunum: 'klasik' } }, async () => {}],
   ana: [TEMEL(), async () => {}],
   anaDar: [TEMEL({ smin: true }), async () => {}],
   ayarlar: [TEMEL({ setOpen: true }), async p => { await p.evaluate(() => { const b = document.querySelector('#set-tog, [aria-controls="settings"], .rbtn[aria-expanded]'); if (b && b.getAttribute('aria-expanded') === 'false') b.click(); }); }],
@@ -37,7 +37,7 @@ const EKRANLAR = {
   const secim = process.env.EKRAN ? process.env.EKRAN.split(',') : Object.keys(EKRANLAR);
   const isler = []; for (const e of secim) for (const [boy, koyu] of [['iphone', false], ['kucuk', true], ['genis', false]]) isler.push([e, boy, koyu]);
   // önce bir kez aç: uygulama açılmıyorsa ekranları tek tek bekleme
-  { const p = await sayfa(t, B.adres, {}); const ok = await p.waitForSelector('.decks', { timeout: 8000 }).catch(() => null); if (!ok) { console.error('uygulama açılmadı', p.hatalar); process.exit(1); } await p.context().close(); }
+  { const p = await sayfa(t, B.adres, { saklanan: TEMEL() }); const ok = await p.waitForSelector('.decks', { timeout: 8000 }).catch(() => null); if (!ok) { console.error('uygulama açılmadı', p.hatalar); process.exit(1); } await p.context().close(); }
   const cek = async (adres, [saklanan, git], boy, koyu) => { const p = await sayfa(t, adres, { boy: BOYLAR[boy], koyu, telefon: boy !== 'genis', saklanan }); try { await p.waitForSelector('.decks', { timeout: 8000 }); await p.waitForTimeout(400); await git(p); await p.waitForTimeout(250); return [await p.screenshot(), p.hatalar.slice()]; } finally { await p.context().close(); } };
   const isci = async () => {
     for (let is; (is = isler.shift());) {

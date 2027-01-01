@@ -3,9 +3,10 @@
 //
 // Kayıt parçalara ayrılır, her parçanın adı "alan:ad":
 //   oturum:<id>  kk.sessions    deste:<id>  kk.userdecks    kare:<id>  kk.karedecks    begeni:<cümle>  kk.sfavs    tur:<an>  kk.rounds
+//   sanla:<0–63>  kk.sanla (kaydırma cevapları; cümleler özetlerine göre 64 kümeye bölünür, kümede yeni tarihli cevap kalır)
 // KURAL: eşitleme bu cihazdaki basışı silmez. Olmayan parça eklenir; iki yerde de değişmişse birleştirilir.
 // Silme yalnız Kare destesi ve beğenide taşınır, o da burada açıkça silinmişse.
-// kk.hesap { eposta, anahtar, bitti? } · kk.bulut { son: görülen sürüm, b: { "alan:ad": [sürüm, özet] }, saat, ozet, ozetSaat }
+// kk.hesap { eposta, anahtar, bitti? } · kk.bulut { son: görülen sürüm, b: { "alan:ad": [sürüm, özet] }, saat, ozet, ozetSaat, sanlaRed: sunucunun sanla'yı reddettiği an }
 (function (root) {
   'use strict';
   const nesne = x => x && typeof x === 'object' && !Array.isArray(x) ? x : {}, dizi = x => Array.isArray(x) ? x : [];
@@ -15,6 +16,13 @@
     for (let i = 0; i < s.length; i++) { const c = s.charCodeAt(i); a = (a * 33) ^ c; b = (b * 31) ^ c; }
     return (a >>> 0).toString(36) + (b >>> 0).toString(36) + s.length.toString(36);
   }
+  // Kaydırma cevapları: cümle başına ayrı parça binlerce kayıt olurdu. Anahtarlar sıralanır ki aynı içerik iki cihazda aynı özeti versin
+  const KUME = 64, kume = c => { let h = 7; for (let i = 0; i < c.length; i++) h = Math.imul(h ^ c.charCodeAt(i), 16777619); return String(((h ^ h >>> 15) >>> 0) % KUME); }, sirali = o => Object.fromEntries(Object.keys(o).sort().map(c => [c, o[c]]));
+  function sanlaKumeleri(o) {
+    const g = {}; for (const [c, x] of Object.entries(nesne(o))) if (Array.isArray(x)) (g[kume(c)] ||= {})[c] = x;
+    return Object.entries(g).map(([n, v]) => [n, sirali(v)]);
+  }
+  const BOS = new Set(['{}', '{"t0":0,"k":[],"e":[]}']); // içi boşalmış parça
   // ---- kayıt ↔ parçalar (oku(ad) → değer | null) ----
   function topla(oku) {
     const p = new Map(), ekle = (alan, ad, v) => { if (ad) p.set(`${alan}:${ad}`, JSON.stringify(v)); };
@@ -23,11 +31,13 @@
     for (const d of dizi(oku('kk.karedecks'))) if (d?.id) ekle('kare', d.id, d);
     for (const [c, x] of Object.entries(nesne(oku('kk.sfavs')))) if (x?.t) ekle('begeni', c, x);
     for (const r of dizi(oku('kk.rounds'))) if (r?.t) ekle('tur', String(r.t), r);
+    for (const [n, v] of sanlaKumeleri(oku('kk.sanla'))) ekle('sanla', n, v);
     return p;
   }
   const uygun = (alan, v) => v && typeof v === 'object' && (alan === 'oturum' ? Number.isFinite(v.t0) && Array.isArray(v.k) && Array.isArray(v.e) && v.e.every(e => Array.isArray(e) && typeof v.k[e[1]] === 'string')
     : alan === 'deste' ? v.id && v.title && Array.isArray(v.sents) && Array.isArray(v.words)
     : alan === 'kare' ? /^kare\w+$/.test(v.id) && Array.isArray(v.k)
+    : alan === 'sanla' ? !Array.isArray(v) && Object.values(v).every(x => Array.isArray(x) && (x[0] === 1 || x[0] === -1) && x[1] > 0)
     : alan === 'begeni' ? v.t > 0 : v.t > 0 && Array.isArray(v.d));
   // İki yerde de değişmiş parça. Dönen metin bu cihazda kalacak olandır.
   function birlestir(alan, yerel, uzak, acik) {
@@ -39,6 +49,7 @@
       const n = y.note || '', m = u.note || '';
       return JSON.stringify({ t: Math.min(y.t, u.t), note: !n || m.includes(n) ? m : !m || n.includes(m) ? n : `${n}\n${m}` });
     }
+    if (alan === 'sanla') { for (const c in y) if (!u[c] || y[c][1] > u[c][1]) u[c] = y[c]; return JSON.stringify(sirali(u)); }
     return yerel;
   }
   // Parçaları kayda yazar. deg: Map("alan:ad" → metin | null). Yalnız değişen anahtarlar yazılır; sığmazsa hata atar.
@@ -47,6 +58,11 @@
     for (const [k, v] of deg) { const i = k.indexOf(':'); (grup[k.slice(0, i)] ||= []).push([k.slice(i + 1), v === null ? null : JSON.parse(v)]); }
     if (grup.oturum) { const o = nesne(oku('kk.sessions')); for (const [id, v] of grup.oturum) o[id] = v; yaz('kk.sessions', o); }
     if (grup.begeni) { const o = nesne(oku('kk.sfavs')); for (const [c, v] of grup.begeni) if (v) o[c] = v; else delete o[c]; yaz('kk.sfavs', o); }
+    if (grup.sanla) {
+      const o = nesne(oku('kk.sanla')), yeni = new Set(grup.sanla.map(x => x[0]));
+      for (const c of Object.keys(o)) if (yeni.has(kume(c))) delete o[c];
+      for (const [, v] of grup.sanla) Object.assign(o, v); yaz('kk.sanla', o);
+    }
     for (const [alan, ad] of [['deste', 'kk.userdecks'], ['kare', 'kk.karedecks'], ['tur', 'kk.rounds']]) if (grup[alan]) {
       const kim = x => String(alan === 'tur' ? x?.t : x?.id), yeni = new Map(grup[alan]);
       const l = dizi(oku(ad)).flatMap(x => { const k = kim(x); if (!yeni.has(k)) return [x]; const v = yeni.get(k); yeni.delete(k); return v ? [v] : []; });
@@ -62,7 +78,7 @@
       const k = `${alan}:${ad}`, burada = yerel.has(k) ? yerel.get(k) : null, onceki = b[k];
       let v = null;
       if (veri !== null) { try { v = JSON.parse(veri); } catch { continue; } if (!uygun(alan, v)) continue; }
-      const bos = veri === null || alan === 'oturum' && !v.e.length; // silinmiş ya da tek basışı geri alınmış
+      const bos = veri === null || BOS.has(veri) || alan === 'oturum' && !v.e.length; // silinmiş ya da tek basışı geri alınmış
       if (alan === 'tur' && +ad < simdi - TUR_OMRU || bos && burada === null) { b[k] = [surum, '']; continue; }
       const ayni = burada === veri || (burada !== null && veri !== null && ozetle(burada) === ozetle(veri));
       const degisti = burada === null ? Boolean(onceki?.[1]) && alan in SILINIR : !onceki || onceki[1] !== ozetle(burada);
@@ -83,6 +99,7 @@
       const alan = k.slice(0, k.indexOf(':'));
       if (alan in SILINIR && oku(SILINIR[alan]) !== null) ekle(k, null, surum);
       else if (k === `oturum:${acikId}`) ekle(k, '{"t0":0,"k":[],"e":[]}', surum); // açık oturumun tek basışı geri alındı
+      else if (alan === 'sanla' && oku('kk.sanla') !== null) ekle(k, '{}', surum); // kümedeki tek cevap geri alındı
       else if (alan !== 'tur') { delete b[k]; sorunlu = true; }
     }
     return { l, sorunlu };
@@ -129,8 +146,9 @@
     if (y.status === 204) return null;
     const v = await y.json().catch(() => null);
     if (y.status === 401 && h) { if (hesap()?.anahtar === h.anahtar) yaz('kk.hesap', { ...h, bitti: 1 }); throw new Error('Oturum kapanmış. Yeniden gir; bu cihazdaki kaydın duruyor.'); }
+    const hata = m => Object.assign(new Error(m), { durum: y.status });
     if (y.status === 403) throw new Error(v?.hata === 'kod yanlış' ? 'Kod yanlış.' : 'Kodun süresi doldu. Yeni kod iste.');
-    if (!y.ok || !v) throw new Error((!h || y.status === 413) && HATA[y.status] || 'Buluta ulaşılamadı; sonra yeniden denenir.');
+    if (!y.ok || !v) throw hata((!h || y.status === 413) && HATA[y.status] || 'Buluta ulaşılamadı; sonra yeniden denenir.');
     return v;
   }
   const ayniHesap = h => { const s = hesap(); return s && !s.bitti && s.anahtar === h.anahtar; };
@@ -148,7 +166,7 @@
   }
   function yazildi(d, gonderilen, yazilan) {
     const m = new Map(gonderilen.map(x => [`${x[0]}:${x[1]}`, x[2]])), s = yazilan.map(x => x.surum);
-    for (const { alan, ad, surum } of yazilan) { const k = `${alan}:${ad}`, v = m.get(k); d.b[k] = [surum, v === null || v === '{"t0":0,"k":[],"e":[]}' ? '' : ozetle(v)]; }
+    for (const { alan, ad, surum } of yazilan) { const k = `${alan}:${ad}`, v = m.get(k); d.b[k] = [surum, v === null || BOS.has(v) ? '' : ozetle(v)]; }
     // araya başka cihaz girmediyse kendi yazdıklarımızı geri indirmeye gerek yok
     if (s.length === gonderilen.length && Math.min(...s) === d.son + 1) d.son = Math.max(...s);
   }
@@ -166,7 +184,7 @@
       yazdir(); const { l, sorunlu } = bekleyen(topla(oku), d.b, oku, acik());
       if (sorunlu) d.son = 0;
       let kalan = sorunlu;
-      for (const p of paketle(l)) {
+      for (const p of paketle(l.filter(x => x[0] !== 'sanla'))) {
         const r = await istek('kartlar', 'POST', { kayitlar: p }, h);
         if (!ayniHesap(h)) return;
         yazildi(d, p, r.yazilan);
@@ -175,9 +193,26 @@
       }
       if (!kalan) break;
     }
+    await sanlaGonder(d, h);
+    if (!ayniHesap(h)) return;
     await ozetGonder(d, h);
     if (!ayniHesap(h)) return;
     d.saat = Date.now(); yaz('kk.bulut', d);
+  }
+  // Kaydırma cevapları ayrı istekle gider: sunucu bu alanı tanımıyorsa yalnız onlar bu cihazda kalır, basışların eşitlenmesi durmaz.
+  // Reddedilirse bir gün yeniden denenmez; internet kesildiyse sonraki eşitlemede denenir.
+  async function sanlaGonder(d, h) {
+    if (Date.now() - (d.sanlaRed || 0) < 864e5) return;
+    const l = bekleyen(topla(oku), d.b, oku, acik()).l.filter(x => x[0] === 'sanla'); if (!l.length) return;
+    try {
+      for (const p of paketle(l)) {
+        const r = await istek('kartlar', 'POST', { kayitlar: p }, h);
+        if (!ayniHesap(h)) return;
+        yazildi(d, p, r.yazilan); if (r.kalan.length) al(d, r.kalan);
+        if (r.yazilan.length + r.kalan.length < p.length) d.sanlaRed = Date.now(); else delete d.sanlaRed;
+      }
+    } catch (e) { if (!ayniHesap(h)) throw e; if (e.durum) d.sanlaRed = Date.now(); }
+    yaz('kk.bulut', d);
   }
   // Kanji Bağlantı için özet; içerik değiştiyse ve en çok beş dakikada bir
   async function ozetGonder(d, h) {
@@ -204,7 +239,7 @@
   // Sayfa kapanıyor: yanıt beklenmez. Yanıtı işlenmeyen parça bir sonraki açılışta sürümünden tanınır.
   function kapanirken() {
     const h = hesap(); if (!h || h.bitti || calisiyor) return;
-    yazdir(); const { l } = bekleyen(topla(oku), durumOku().b, oku, acik()); if (!l.length) return;
+    yazdir(); const l = bekleyen(topla(oku), durumOku().b, oku, acik()).l.filter(x => x[0] !== 'sanla'); if (!l.length) return;
     if (new TextEncoder().encode(JSON.stringify(l)).length > KAPANIS) return void sessiz();
     istek('kartlar', 'POST', { kayitlar: l }, h, true).then(sessiz).catch(() => {});
   }

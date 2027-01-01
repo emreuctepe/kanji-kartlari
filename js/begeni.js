@@ -4,7 +4,7 @@ import { app, esc, toast } from './araclar.js';
 import { parcali } from './parcali.js';
 import { SENTS, SENT_BY_P } from './veri.js';
 import { furiHTML, trHTML } from './cumle.js';
-import { EKRANLAR, go, view } from './ekran.js';
+import { EKRANLAR, anaListe, go, view } from './ekran.js';
 import { openRead } from './oku.js';
 
 // ---------- beğendiklerim (cümleler) ----------
@@ -27,8 +27,9 @@ function toggleSfav(p) {
   saveSfavs();
   return true;
 }
+function begeniSayisi() { return favList().length; }
 function favHomeHTML() {
-  var n = favList().length;
+  var n = begeniSayisi();
   return '<li><button class="deck" data-deck="fav"><span class="t">★ Beğendiklerim</span><span class="n tnum">' + n + ' cümle</span>' +
     '<span class="meta">' + (n ? 'Beğendiğin cümleler · dokun: furigana ve çeviri · not al' : 'Kart çevrilince örnek cümlenin yanındaki ☆ ile cümle ekle') + '</span></button></li>';
 }
@@ -45,7 +46,7 @@ function renderFavs() {
   if (!ps.length) h += '<p class="sub">Henüz beğendiğin cümle yok. Çalışırken kartı çevir; örnek cümlenin üstündeki ☆ işaretine dokun.</p>';
   h += '<ul class="favs" id="favs"></ul></div>';
   app.innerHTML = h;
-  document.getElementById('back').addEventListener('click', function () { go({ name: 'home' }); });
+  document.getElementById('back').addEventListener('click', function () { go(anaListe()); });
   parcali(document.getElementById('favs'), ps, function (p, k) {
     var e = SENT_BY_P.get(p), open = v.open.has(p), at = e.at && e.at[0];
     return '<li class="fav-item" data-k="' + k + '"><div class="sent' + (open ? ' open' : '') + '" role="button" tabindex="0" aria-expanded="' + open + '">' + favInner(e, open) + '</div>' +

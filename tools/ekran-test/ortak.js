@@ -6,18 +6,19 @@ const TUR = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; char
 const SIMDI = new Date(2026, 11, 15, 10, 0, 0).getTime(); // testlerdeki "şimdi": salı
 
 function sunucu(kok = KOK) {
-  const bellek = new Map(), gunluk = [], bozuk = new Set();
+  const bellek = new Map(), gunluk = [], bozuk = new Set(), yerine = new Map(); // yerine: yol → sunulacak başka içerik (yeni sürüm denemesi)
   return new Promise(ok => {
     const s = http.createServer((q, r) => {
       let p = decodeURIComponent(q.url.split('?')[0]); if (p.endsWith('/')) p += 'index.html';
       const f = path.join(kok, p);
+      if (yerine.has(p)) { const b = Buffer.from(yerine.get(p)); r.writeHead(200, { 'content-type': TUR[path.extname(p)] || 'text/plain', 'cache-control': 'no-cache' }); return r.end(b); }
       if (bozuk.has(p) || !f.startsWith(kok) || !fs.existsSync(f) || fs.statSync(f).isDirectory()) { r.writeHead(404); return r.end(); }
       let c = bellek.get(f);
       if (!c) { const b = fs.readFileSync(f); c = { z: zlib.gzipSync(b), e: '"' + require('crypto').createHash('sha1').update(b).digest('hex').slice(0, 12) + '"', t: TUR[path.extname(f)] || 'text/plain' }; bellek.set(f, c); }
       const h = { 'content-type': c.t, etag: c.e, 'cache-control': 'max-age=600' };
       if (q.headers['if-none-match'] === c.e) { gunluk.push([p, 304, 0]); r.writeHead(304, h); return r.end(); }
       gunluk.push([p, 200, c.z.length]); r.writeHead(200, { ...h, 'content-encoding': 'gzip', 'content-length': c.z.length }); r.end(c.z);
-    }).listen(0, '127.0.0.1', () => ok({ adres: `http://127.0.0.1:${s.address().port}/`, gunluk, bozuk, tazele: () => bellek.clear(), kapat: () => { s.closeAllConnections?.(); s.close(); } }));
+    }).listen(0, '127.0.0.1', () => ok({ adres: `http://127.0.0.1:${s.address().port}/`, gunluk, bozuk, yerine, kokDegis: y => { kok = y; bellek.clear(); }, kapat: () => { s.closeAllConnections?.(); s.close(); } }));
   });
 }
 

@@ -6,6 +6,7 @@ import { EXAM_POOL, WORDS, ilkKart } from './veri.js';
 import { kelimeParcalari } from './yukle.js';
 import { countsHTML, rubyW } from './cumle.js';
 import { EKRANLAR, go, goBackTo, view } from './ekran.js';
+import { sesHTML } from './ses.js';
 import { bindExs, exsHTML } from './oturum.js';
 
 // ---------- ortak kanjili kelimeler ----------
@@ -56,7 +57,7 @@ function wordPath() {
 // renginden anlaşılır. Adıma dokununca oraya dönülür, sonrası silinir. Uzayınca şerit yana kayar, son adım görünür.
 function pathHTML(path) {
   return '<nav class="wpath" aria-label="Geçtiğin kelimeler"><ol>' + path.map(function (x, i) {
-    var w = esc(x.name === 'swipe' ? x.list[x.pos].p.slice(0, 6) + '…' : (x.card || x.queue[x.pos]).w), on = x === view;
+    var w = esc(x.name === 'ara' ? 'Ara' : x.name === 'swipe' ? x.list[x.pos].p.slice(0, 6) + '…' : (x.card || x.queue[x.pos]).w), on = x === view;
     if (x.via) w = w.replace(x.via, '<b>' + x.via + '</b>');
     return '<li><button class="ps' + (on ? ' on" aria-current="step' : '') + '" data-i="' + i + '" title="' + (on ? 'Şu anki kelime' : i ? 'Bu kelimeye dön' : 'Karta dön') + '">' +
       '<span class="pn tnum">' + (i + 1) + '</span><span lang="ja">' + w + '</span></button></li>';
@@ -80,7 +81,7 @@ function renderWord() {
   var c = view.card, path = wordPath();
   app.innerHTML = '<div class="wrap wordpage"><div class="wordnav"><button class="back" id="tocard" aria-label="Karta dön" title="Karta dön">←</button>' + pathHTML(path) + '</div>' +
     '<div class="front"><div class="bigword" lang="ja">' + rubyW(c.w, c.r) + '</div><div class="answer"><div class="meaning">' + esc(c.m) + '</div>' +
-    (prefs.adapt ? '' : '<div class="counts">' + countsHTML(c.gk) + '</div>') + '</div></div>' + exsHTML(c) + '</div>';
+    (prefs.adapt ? '' : '<div class="counts">' + countsHTML(c.gk) + sesHTML(c.r, 'Kelimeyi seslendir') + '</div>') + '</div></div>' + exsHTML(c) + '</div>';
   document.getElementById('tocard').addEventListener('click', function () { goBackTo(path[0]); });
   bindPath(path);
   bindExs();

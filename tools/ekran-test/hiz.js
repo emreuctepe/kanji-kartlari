@@ -2,7 +2,7 @@
 // Üç koşunun ortancası. Hedefler: ikinci açılış < 500 ms, yavaş 4G ilk ziyaret < 2500 ms, hiçbir düğme > 300 ms.
 const { chromium } = require('playwright'), { sunucu, kayit, sayfa, SAKIN, KOK } = require('./ortak.js');
 const orta = l => l.sort((a, b) => a - b)[l.length >> 1], N = +process.env.BASIS || 10000, CPU = 4;
-const hazir = p => p.waitForFunction(() => document.querySelector('.decks .deck .meta, #basla') && !/…/.test(document.querySelector('.decks .deck .meta')?.textContent || ''), null, { polling: 'raf', timeout: 60000 });
+const hazir = p => p.waitForFunction(() => document.querySelector('.decks .deck .meta, #basla, .seviye') && !/…/.test(document.querySelector('.decks .deck .meta')?.textContent || ''), null, { polling: 'raf', timeout: 60000 });
 const yavasla = async (p, ag) => { const c = await p.context().newCDPSession(p); await c.send('Emulation.setCPUThrottlingRate', { rate: CPU }); if (ag) await c.send('Network.emulateNetworkConditions', { offline: false, latency: 150, downloadThroughput: 1.6e6 / 8, uploadThroughput: 75e4 / 8 }); return c; };
 (async () => {
   const s = await sunucu(process.argv[2] ? require('path').resolve(process.argv[2]) : KOK), t = await chromium.launch(), sonuc = {};

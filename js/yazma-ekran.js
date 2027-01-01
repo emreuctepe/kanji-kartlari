@@ -1,12 +1,13 @@
 // Yazma kartı.
+import { ROUND_MAX } from './sabitler.js';
 import { app, esc, plainOf } from './araclar.js';
 import { stats } from './kayit.js';
 import { prefs } from './ayarlar.js';
 import { KELIME } from './veri.js';
 import { takeFont } from './yazitipi.js';
 import { sentenceHTML } from './cumle.js';
-import { go, render, view } from './ekran.js';
-import { ROUND_MAX, answer, endRoundEarly, fkOrder, undo } from './oturum.js';
+import { render, view } from './ekran.js';
+import { answer, calis, endRoundEarly, fkOrder, undo } from './oturum.js';
 
 // ---------- yazma ----------
 // Cevap hafızadan yazılır, uygulama denetler (yazma.js). Zorluk kelimenin yeşil basış sayısına göre artar: 1–2 okunuşu yaz, 3 ve üstü
@@ -16,7 +17,7 @@ function yazKartlari(cards) { return cards.filter(function (c) { var s = stats.g
 function startYaz(d, cards, evden) {
   var q = fkOrder(yazKartlari(cards), function (c) { return [c.gk]; }); if (!q.length) return;
   if (!prefs.more) q = q.slice(0, ROUND_MAX);
-  go({ name: 'study', yaz: true, evden: evden, yk: {}, ys: {}, ip: {}, deck: d, queue: q, goal: Math.min(ROUND_MAX, q.length), pos: 0, flipped: false, shownAt: Date.now(), hist: [], g: 0, r: 0, font: takeFont(), fk: false });
+  calis({ name: 'study', yaz: true, evden: evden, yk: {}, ys: {}, ip: {}, deck: d, queue: q, goal: Math.min(ROUND_MAX, q.length), pos: 0, flipped: false, shownAt: Date.now(), hist: [], g: 0, r: 0, font: takeFont(), fk: false });
 }
 function yazTur(v) {
   if (!v.yaz) return null;
