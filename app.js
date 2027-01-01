@@ -1124,7 +1124,7 @@
       ' · ort. <b class="' + (avg < prefs.goal ? 'neg' : 'pos') + '">' + avg + ' dk</b>/gün' +
       ' · <b class="' + (miss ? 'neg' : '') + '">' + miss + '</b> kayıp gün' +
       ' · <b class="' + (low ? 'neg' : '') + '">' + low + '</b> gün yarı altı</p>';
-    h += summaryHTML() + tasksHTML() + '</div>';
+    h += tasksHTML() + '</div>';
     return h;
   }
   // ---------- günlük görevler ----------
@@ -1497,44 +1497,8 @@
     else if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); if (!e.repeat) swipeGo(e.key === 'ArrowDown' ? 1 : -1); }
     else if ((e.key === ' ' || e.key === 'Enter') && !onBtn) { e.preventDefault(); var s = document.getElementById('feed').children[view.pos]; if (s && view.list.length) swipeFlip(s); }
   });
-  // ---------- özet ----------
+  // ---------- görevler ----------
   var TRIP = new Date(2027, 0, 15); // Japonya; daraltılmış görünümde kalan gün
-  // Üstte bugünün sayıları, altta son STRIP_DAYS günün ✓/✗ cevapları (sütun boyu = o günkü cevap sayısı)
-  function summaryHTML() {
-    var now = Date.now(), today = dayKey(now), evs = allEvents().map(function (ev) {
-      return { t: ev.t, ok: !!ev.res, w: ev.w, gk: ev.ck.slice(ev.ck.indexOf('/') + 1) };
-    }).filter(function (e) { return WORDS.has(e.gk); }).sort(function (x, y) { return x.t - y.t; });
-    var days = {}, st = new Map(), before = new Map(), words = new Set(), kanji = new Set(), wrong = new Map(), ok = 0, n = 0, run = 0, best = 0;
-    function green(s) { return !!s && s.last && s.g > s.r; }
-    evs.forEach(function (e) {
-      var k = dayKey(e.t), d = days[k] || (days[k] = { g: 0, r: 0 }), s = st.get(e.gk) || { g: 0, r: 0, last: false };
-      if (k === today) {
-        if (!words.has(e.gk)) { words.add(e.gk); before.set(e.gk, green(s)); }
-        var ks = new Set(e.gk.split('|')[0].match(/[㐀-䶿一-鿿]/g) || []);
-        ks.forEach(function (c) { kanji.add(c); if (!e.ok) wrong.set(c, (wrong.get(c) || 0) + 1); });
-        n++; if (e.ok) { ok++; best = Math.max(best, ++run); } else run = 0;
-      }
-      if (e.ok) { d.g++; s.g++; } else { d.r++; s.r += e.w; }
-      s.last = e.ok; st.set(e.gk, s);
-    });
-    var learned = 0, worst = '';
-    words.forEach(function (gk) { if (status(gk) === 'g' && !before.get(gk)) learned++; });
-    wrong.forEach(function (c, k) { if (!worst || c > wrong.get(worst)) worst = k; });
-    function cell(v, ad) { return '<div><dd>' + v + '</dd><dt>' + ad + '</dt></div>'; }
-    var h = '<div class="ozet"><div class="tasks-head"><b>Bugünün özeti</b></div><dl class="tnum">' +
-      cell(words.size, 'kelime') + cell(learned, 'yeni öğrenilen') + cell(n ? '%' + Math.round(ok / n * 100) : '–', 'doğru') +
-      cell(best, 'en uzun doğru serisi') + cell(kanji.size, 'kanji') + cell(worst ? '<span lang="ja">' + worst + '</span> ' + wrong.get(worst) : '–', 'en çok yanıltan') + '</dl>';
-    var list = [], max = 1, g = 0, r = 0;
-    for (var i = STRIP_DAYS - 1; i >= 0; i--) {
-      var t = now - i * 86400000, d = days[dayKey(t)] || { g: 0, r: 0 };
-      list.push({ g: d.g, r: d.r, ad: dayLabel(t) }); max = Math.max(max, d.g + d.r); g += d.g; r += d.r;
-    }
-    h += '<p>Gün gün cevapların</p><div class="ozet-bars" role="img" aria-label="Son ' + STRIP_DAYS + ' günde ' + g + ' doğru, ' + r + ' yanlış cevap">' + list.map(function (d) {
-      return '<span title="' + esc(d.ad + ' · ' + d.g + ' doğru · ' + d.r + ' yanlış') + '"><i class="r" style="height:' + (d.r / max * 100).toFixed(1) + '%"></i><i class="g" style="height:' + (d.g / max * 100).toFixed(1) + '%"></i></span>';
-    }).join('') + '</div><ul class="tnum"><li><i class="g"></i><b>' + g + '</b> doğru</li><li><i class="r"></i><b>' + r + '</b> yanlış</li></ul>' +
-      '<p class="tnum">' + (st.size ? 'Bugüne kadar ' + st.size + ' kelime çalıştın.' : 'İlk kartını cevaplayınca burası dolmaya başlar.') + '</p></div>';
-    return h;
-  }
   function tasksHTML() {
     var t = Date.now(), wd = new Date(t - DAY_SHIFT).getDay(), keys = dayTasks(t);
     var h = '<div class="tasks"><div class="tasks-head"><b>' + DAY_TR[wd] + ' görevleri</b>';
