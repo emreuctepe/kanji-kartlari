@@ -3,6 +3,7 @@ const G = 864e5, simdi = 1e12, kar = a => { a = a.slice(); for (let i = a.length
 const kel = (ad, g, r, art, gun) => ({ ad, g, r, art, lastAt: simdi - gun * G }), sirala = l => F.sirala(l, x => [x], simdi, kar);
 test('bekleme: aynı gün tekrar sayılmaz, yanlış sıfırlar', () => {
   const s = {}; F.bas(s, 1, 0); F.bas(s, 1, 1000); assert.equal(s.art, 1); F.bas(s, 1, G); assert.equal(s.art, 2); F.bas(s, 0, 2 * G); assert.equal(s.art, 0); F.bas(s, 1, 2 * G + 5); assert.equal(s.art, 1);
+  F.bas(s, 1, 4 * G, 'tr'); assert.equal(s.art, 1); F.bas(s, 1, 5 * G, 't'); assert.equal(s.art, 3);
 });
 test('ilk dilim: 10 en çok yanlış, 5 en gecikmiş, 5 rastgele', () => {
   const l = [];

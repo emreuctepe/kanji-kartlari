@@ -424,7 +424,7 @@
   // kaynak: SRC kodu (dışarıdan yüklenen kayıtta başka bir ad da olabilir: oyun, okuma…); cümle: o an ön yüzde görünen cümlenin
   // hashOf özeti; gizli: 1 cümle gizliydi, 2 gizliydi ama açıldı; şık: testte seçilen yanlış şıkkın metni ('' = Bilmiyorum).
   // Sondaki boş alanlar yazılmaz; eski basışlarda bu alanlar yoktur (kaynağı bilinmiyor demektir).
-  var SRC = { k: 'kart', c: 'cümle fukushū', d: 'cümlede dokunma', tr: 'çeviri testi (Türkçe)', en: 'çeviri testi (İngilizce)' };
+  var SRC = { k: 'kart', c: 'cümle fukushū', d: 'cümlede dokunma', tr: 'çeviri testi (Türkçe)', en: 'çeviri testi (İngilizce)', y: 'okunuşu yazma', t: 'Türkçeden yazma' };
   function evRow(dt, idx, a) {
     var e = [dt, idx, a.res ? 1 : 0, a.ms, a.x ? 1 : 0, a.w > 1 ? a.w : 1, a.src || 0, a.sent || 0, a.hid || 0];
     if (typeof a.pick === 'string') e.push(a.pick);
@@ -475,7 +475,7 @@
       if (!s) { s = { g: 0, r: 0, last: null, lastAt: 0, firstAt: ev.t, byDeck: {} }; stats.set(gk, s); }
       var bd = s.byDeck[deckId] || (s.byDeck[deckId] = { g: 0, r: 0 });
       if (ev.res) { s.g++; bd.g++; } else { s.r += ev.w; bd.r += ev.w; }
-      KKFukushu.bas(s, ev.res, ev.t);
+      KKFukushu.bas(s, ev.res, ev.t, ev.src);
       s.last = ev.res ? 'g' : 'r'; s.lastAt = ev.t;
       if (!(deckLast[deckId] >= ev.t)) deckLast[deckId] = ev.t;
     });
@@ -849,7 +849,8 @@
   // karttaki ön yüz: hangi cümle görünüyordu, gizli miydi (basışla birlikte kaydedilir)
   function frontInfo(v) {
     var cx = v.cx && v.cx[v.pos];
-    return { src: v.so ? 'c' : 'k', sent: cx ? hashOf(plainOf(cx.c.deck.sents[cx.o[0]].g)) : '', hid: v.hid && v.hid[v.pos] || 0 };
+    var yz = yazTur(v), ys = yz && v.ys[v.pos];
+    return { src: yz ? (yz === 'ters' ? 't' : 'y') : v.so ? 'c' : 'k', pick: ys && !ys.ok ? ys.y.slice(0, 80) : undefined, sent: cx ? hashOf(plainOf(cx.c.deck.sents[cx.o[0]].g)) : '', hid: v.hid && v.hid[v.pos] || 0 };
   }
   // ön yüzdeki cümlede kelimeye dokunma: kart başına kelime başına bir ✗; ikinci dokunuş o basışı siler. Yalnızca istatistik.
   function tapWord(btn) {
@@ -970,6 +971,9 @@
     byRecent(HOME).concat([ALL]).forEach(function (d) { h += deckItemHTML(d, lk, loading); });
     h += '<li><button class="deck" data-deck="sents"><span class="t">' + TT('すべての文') + '</span><span class="n tnum">' + SENTS.length + ' cümle</span>' +
       '<span class="meta">Ara · alfabetik ya da en çok yanlış yapılan kelimeye göre sırala · cümleye dokununca furigana ve çeviri</span></button></li>';
+    var nYaz = yazKartlari(deckById('all').cards).length;
+    if (nYaz) h += '<li><button class="deck" id="yaz"><span class="t">Yazma</span><span class="n tnum">' + nYaz + ' kelime</span>' +
+      '<span class="meta">Cevabı hafızandan yaz · az bildiğin kelimede okunuşu, iyi bildiğinde Türkçesinden Japoncası</span></button></li>';
     h += '<li><button class="deck" id="swipe"><span class="t">Kaydır</span><span class="n tnum">' + SENTS.length + ' cümle</span>' +
       '<span class="meta">Rastgele cümleleri yukarı kaydır · dokun: kelimeleri ve ortak kanjili kelimeler · ✓ anladım, ✗ anlamadım, ★ beğendim</span></button></li>';
     h += '<li><a class="deck" href="https://doomreader.com/oyunlar/baglanti/"><span class="t">Kanji Bağlantı</span><span class="n">oyun</span>' +
@@ -982,6 +986,8 @@
     app.innerHTML = h;
     var revBtn = document.getElementById('rev');
     if (revBtn) revBtn.addEventListener('click', startReview);
+    var yzb = document.getElementById('yaz');
+    if (yzb) yzb.addEventListener('click', function () { var d = deckById('all'); startYaz(d, d.cards, true); });
     document.getElementById('swipe').addEventListener('click', function () { view.y = window.scrollY; go({ name: 'konu', back: view }); });
     bindDecks();
     bindStreak();
@@ -1606,7 +1612,7 @@
       '<button class="btn" id="study-all">Hepsini çalış · ' + d.cards.length + '</button>' +
       (c.r ? '<button class="btn" id="study-red">Sadece kırmızılar · ' + c.r + '</button>' : '') +
       (sg.length ? '<button class="btn" id="study-sfk" title="Bütün kelimeleri yeşil olan cümleler · cümle cümle, karışık · ön yüzde cümledeki bilmediğin kelimeye dokununca ✗ eklenir">' + (TRUI ? 'Cümle tekrarı' : '文復習 Cümle fukushū') + ' · ' + sg.length + ' cümle</button>' : '') +
-      (d.id === 'all' ? '<button class="btn" id="study-rev"' + (seen.length ? '' : ' disabled') + ' title="Şimdiye kadar çalıştığın bütün kelimeler: yeşil, sarı ve kırmızı · her 20 kartın 15\'i çok yanlış yaptıkların ve uzun süredir görmediklerin, 5\'i rastgele">' + (TRUI ? 'Tekrar' : '復習 Fukushū') + ' · ' + seen.length + '</button>' : '') + (swipePool(d).length ? '<button class="btn" id="swipe" title="Destenin cümlelerini rastgele sırayla kaydır">Cümleleri kaydır</button>' : '') + quizBtns(d.cards) + '</div>';
+      (d.id === 'all' ? '<button class="btn" id="study-rev"' + (seen.length ? '' : ' disabled') + ' title="Şimdiye kadar çalıştığın bütün kelimeler: yeşil, sarı ve kırmızı · her 20 kartın 15\'i çok yanlış yaptıkların ve uzun süredir görmediklerin, 5\'i rastgele">' + (TRUI ? 'Tekrar' : '復習 Fukushū') + ' · ' + seen.length + '</button>' : '') + (yazKartlari(d.cards).length ? '<button class="btn" id="yaz" title="Cevabı hafızandan yaz: az bildiğin kelimede okunuşu, iyi bildiğinde Türkçesinden Japoncası">Yazma · ' + yazKartlari(d.cards).length + '</button>' : '') + (swipePool(d).length ? '<button class="btn" id="swipe" title="Destenin cümlelerini rastgele sırayla kaydır">Cümleleri kaydır</button>' : '') + quizBtns(d.cards) + '</div>';
     h += '<p class="sub" style="margin:-.6rem 0 1.2rem">' + (prefs.more ? ROUND_MAX + ' kart cevaplayınca oturum tamamlanır; istersen listenin sonuna kadar devam edebilirsin.' : 'Her oturum en fazla ' + ROUND_MAX + ' kart; bitince ana ekrana dönersin.') + '</p>';
     h += '<ul class="words">';
     // Tüm kelimeler listesi: en çok ✗ alandan aşağı doğru (eşitler kendi sırasında)
@@ -1635,6 +1641,8 @@
     if (rev) rev.addEventListener('click', function () { startRound(d, seen, true); });
     var sfk = document.getElementById('study-sfk');
     if (sfk) sfk.addEventListener('click', function () { startSentRound(d, sg); });
+    var yzb = document.getElementById('yaz');
+    if (yzb) yzb.addEventListener('click', function () { startYaz(d, d.cards); });
     var swb = document.getElementById('swipe');
     if (swb) swb.addEventListener('click', function () { startSwipe(d, view); });
     bindQuiz(function () { return d.cards; }, d.title);
@@ -1846,6 +1854,65 @@
     if (!prefs.more) q = q.slice(0, ROUND_MAX);
     go({ name: 'study', deck: d, queue: q, goal: Math.min(ROUND_MAX, q.length), pos: 0, flipped: false, shownAt: Date.now(), hist: [], g: 0, r: 0, font: takeFont(), fk: !!fk });
   }
+  // ---------- yazma ----------
+  // Cevap hafızadan yazılır, uygulama denetler (yazma.js). Zorluk kelimenin yeşil basış sayısına göre artar: 1–2 okunuşu yaz, 3 ve üstü
+  // Türkçesinden ve boşluklu cümleden Japoncasını yaz; kelime sonradan kırmızı olsa da düşmez. Hiç yeşili olmayan kelime ve dilbilgisi
+  // kalıpları girmez. Sıra Fukushū'yla aynı. view.yaz; v.yk: kartın türü, v.ys: { y: yazılan, ok }, v.ip: ipucu açık
+  function yazKartlari(cards) { return cards.filter(function (c) { var s = stats.get(c.gk); return s && KKYazma.tur(c, s.g); }); }
+  function startYaz(d, cards, evden) {
+    var q = fkOrder(yazKartlari(cards), function (c) { return [c.gk]; }); if (!q.length) return;
+    if (!prefs.more) q = q.slice(0, ROUND_MAX);
+    go({ name: 'study', yaz: true, evden: evden, yk: {}, ys: {}, ip: {}, deck: d, queue: q, goal: Math.min(ROUND_MAX, q.length), pos: 0, flipped: false, shownAt: Date.now(), hist: [], g: 0, r: 0, font: takeFont(), fk: false });
+  }
+  function yazTur(v) {
+    if (!v.yaz) return null;
+    var c = v.queue[v.pos]; return v.yk[v.pos] || (v.yk[v.pos] = KKYazma.tur(c, stats.get(c.gk).g));
+  }
+  // okunuş doğruysa anlamı kullanıcı değerlendirir; öbür durumlarda sonuç bellidir
+  function yazAnlam(v, yz) { return yz === 'oku' && !!v.ys[v.pos] && v.ys[v.pos].ok; }
+  function yazIleri() { view.scrolled = true; answer(view.ys[view.pos].ok); }
+  function yazTekrar(v) { delete v.ys[v.pos]; v.ip[v.pos] = 'Başka bir kelime aranıyor.'; v.flipped = false; renderStudy(); }
+  function boslukHTML(x) {
+    var t = plainOf(x.c.deck.sents[x.o[0]].g), h = '', p = 0; // kelime cümlede birkaç kez geçebilir: hepsi boşluk
+    x.c.occ.filter(function (o) { return o[0] === x.o[0]; }).sort(function (m, n) { return m[1] - n[1]; }).forEach(function (o) {
+      if (o[1] < p) return;
+      h += esc(t.slice(p, o[1])) + '<span class="bosluk" role="img" aria-label="boşluk"></span>'; p = o[2];
+    });
+    return h + esc(t.slice(p));
+  }
+  function renderYaz(v, card, cx, yz, h) {
+    var ters = yz === 'ters', tf = prefs.tate, s = cx && cx.c.deck.sents[cx.o[0]], r = KKYazma.sade(card.r);
+    h += '<div class="front">';
+    if (ters) h += '<div class="yz-m">' + esc(cx ? cx.c.m : card.m) + '</div>' + (cx ? '<div' + (tf ? ' class="tatebox"' : '') + '><div class="ctx" lang="ja">' + boslukHTML(cx) + '</div></div><div class="yz-t">' + esc(s.t) + '</div>' : '');
+    else h += '<div' + (tf ? ' class="tatebox"' : '') + '><div class="bigword" lang="ja">' + esc(card.w) + '</div>' + (cx ? '<div class="ctx" lang="ja">' + sentenceHTML(s.g, cx.o[1], cx.o[2], false) + '</div>' : '') + '</div>';
+    h += '<form class="yz" id="yz"><label for="yz-in">' + (ters ? 'Japoncasını yaz · sözlük hâliyle' : 'Okunuşunu kanayla yaz') + '</label>' +
+      '<input id="yz-in" lang="ja" type="text" maxlength="40" enterkeyhint="done" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false">' +
+      '<p class="yz-not" id="yz-not" role="status">' + (v.ip[v.pos] ? esc(v.ip[v.pos]) + ' İpucu: <b lang="ja">' + esc(r[0]) + '○'.repeat(r.length - 1) + '</b>' : '') + '</p>' +
+      '<div class="yz-d"><button type="button" class="btn" id="yz-yok">Bilmiyorum</button><button class="btn primary">Denetle</button></div></form></div></div></div>';
+    app.innerHTML = h;
+    var inp = document.getElementById('yz-in');
+    document.getElementById('quit').addEventListener('click', endRoundEarly);
+    document.getElementById('undo').addEventListener('click', undo);
+    function bitir(y, ok) { v.ys[v.pos] = { y: y, ok: ok }; v.flipped = true; v.flippedAt = Date.now(); v.scrolled = false; renderStudy(); window.scrollTo(0, 0); var b = document.getElementById('ileri') || document.getElementById('yes'); if (b) b.focus({ preventScroll: true }); }
+    document.getElementById('yz-yok').addEventListener('click', function () { bitir('', false); });
+    document.getElementById('yz').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var y = inp.value.trim(), not = document.getElementById('yz-not');
+      var s = ters ? KKYazma.ters({ w: card.w, r: card.r, m: cx ? cx.c.m : card.m }, y, cx ? KKYazma.yuzey(cx.c.deck.sents[cx.o[0]].g, cx.o[1], cx.o[2]) : [], Array.from(WORDS.values())) : KKYazma.okunus(card, y);
+      if (s === 'dogru' || s === 'yanlis') { bitir(y, s === 'dogru'); return; }
+      if (s === 'es') { yazTekrar(v); return; }
+      not.textContent = s === 'bos' ? 'Bir şey yaz ya da Bilmiyorum\'a dokun.' : s === 'kana' ? 'Kanjiyle değil, okunuşunu kanayla yaz.' : 'Japonca klavyeyle yaz.'; inp.focus();
+    });
+    inp.focus({ preventScroll: true });
+  }
+  function yazSonuc(v, card, yz) {
+    var s = v.ys[v.pos], f = function (l) { return l.map(function (x) { return x[1] ? esc(x[0]) : '<i>' + esc(x[0]) + '</i>'; }).join(''); };
+    if (s.ok) return '<div class="yz-s ok">✓ Doğru <span lang="ja">' + esc(s.y) + '</span></div>';
+    if (!s.y) return '<div class="yz-s no">✗ Bilmiyorum</div>';
+    var kana = /^[ぁ-ゖー]+$/.test(KKYazma.sade(s.y)), k = kana && KKYazma.fark(s.y, card.r);
+    return '<div class="yz-s no">✗ Yanlış<dl><dt>Sen</dt><dd lang="ja">' + (k ? f(k.yazilan) : esc(s.y)) + '</dd><dt>Doğrusu</dt><dd lang="ja">' + (k ? f(k.dogru) : esc(card.w)) + '</dd></dl>' +
+      (yz === 'ters' && !v.ip[v.pos] ? '<button class="btn" id="yz-es" title="Yanlış sayılmaz; ipucuyla yeniden sorulur">Eş anlamlısını yazdım</button>' : '') + '</div>';
+  }
   // ---------- güne Fukushū ile başlama ----------
   // Uygulama açılınca bugünün Fukushū görevi (TASK_TURS tur) bitmemişse doğrudan kelime Fukushū'su başlar ve görev bitene kadar
   // çıkılamaz (prefs.fkZor). Yarım kalan tur kk.fkyarim'de durur, aynı gün açılınca kaldığı karttan sürer.
@@ -1954,18 +2021,20 @@
   function renderStudy() {
     var v = view, d0 = v.deck, card = v.queue[v.pos], d = card.deck;
     // cx: bu kartın ön yüz cümlesi (çevirince, geri alınca aynı kalır); gizliyken seçilmez
-    var cxs = v.cx || (v.cx = {}), hide = !v.so && prefs.ctx && prefs.ctxhide && !cxs[v.pos] && wellKnown(card.gk);
-    if (!cxs[v.pos] && !v.flipped && !hide && (prefs.ctx || v.so)) cxs[v.pos] = v.so ? { c: card, o: v.so[v.pos] } : pickCtx(card);
+    var cxs = v.cx || (v.cx = {}), yz = yazTur(v), hide = !v.so && !yz && prefs.ctx && prefs.ctxhide && !cxs[v.pos] && wellKnown(card.gk);
+    if (!cxs[v.pos] && !v.flipped && !hide && (prefs.ctx || v.so || yz === 'ters')) cxs[v.pos] = v.so ? { c: card, o: v.so[v.pos] } : pickCtx(card);
     var cx = cxs[v.pos];
     if (hide && !v.flipped) (v.hid || (v.hid = {}))[v.pos] = 1;
     var h = '<div class="study' + fontAttrs(v) + '">';
     h += '<div class="studytop"><button class="iconbtn" id="quit" aria-label="' + (kilitli(v) ? 'Fukushū bitmeden çıkılamaz' : 'Desteye dön') + '">' + (kilitli(v) ? '🔒' : '✕') + '</button>' +
-      '<span class="title">' + (v.zor ? 'Fukushū ' + v.tur + '/' + TASK_TURS : esc(d0.title)) + '</span><span class="muted tnum">' + (v.done ? '✓ ' + (v.pos + 1) + ' / ' + v.queue.length : (v.pos + 1) + ' / ' + v.goal) + (v.sn ? ' · cümle ' + v.sn[v.pos] + '/' + v.sk : '') + '</span>' +
+      '<span class="title">' + (v.zor ? 'Fukushū ' + v.tur + '/' + TASK_TURS : v.yaz ? 'Yazma' : esc(d0.title)) + '</span><span class="muted tnum">' + (v.done ? '✓ ' + (v.pos + 1) + ' / ' + v.queue.length : (v.pos + 1) + ' / ' + v.goal) + (v.sn ? ' · cümle ' + v.sn[v.pos] + '/' + v.sk : '') + '</span>' +
       '<span class="spacer"></span><span class="tally"><span class="g">✓ ' + v.g + '</span><span class="r">✗ ' + v.r + '</span></span>' +
       '<button class="iconbtn" id="undo"' + (v.hist.length ? '' : ' disabled') + ' title="Son cevabı geri al">↶ Geri al</button></div>';
     h += '<div class="progress' + (v.done ? ' done' : '') + '"><i style="width:' + (v.done ? (v.pos / v.queue.length * 100) : (v.pos / v.goal * 100)) + '%"></i></div>' + fontTag(v);
     h += '<div class="card' + (v.flipped ? ' revealed' : '') + '" id="card"' + (v.flipped ? '' : ' role="button" tabindex="0" aria-label="Cevabı göster"') + '>';
     var tf = prefs.tate; // 縦書き: kelime, cümle ve okunuş sağdan sola dikey sütunlarda
+    if (yz && !v.flipped) { renderYaz(v, card, cx, yz, h); return; }
+    if (yz) h += yazSonuc(v, card, yz);
     h += '<div class="front">' + (tf ? '<div class="tatebox">' : '') + '<div class="bigword" lang="ja">' + (v.flipped && !tf ? rubyW(card.w, card.r) : esc(card.w)) + '</div>';
     if (!v.flipped) {
       if (cx) h += '<div class="ctx" lang="ja">' + ctxHTML(cx.c, cx.o, v.taps || {}) + '</div>';
@@ -1991,6 +2060,8 @@
     h += '</div>';
     if (!v.flipped) {
       h += '<div class="answerbar one"><button class="big reveal" id="reveal">Cevabı göster<small class="kbd">Boşluk</small></button></div>';
+    } else if (yz && !yazAnlam(v, yz)) {
+      h += '<div class="answerbar one"><button class="big reveal" id="ileri">Devam<small class="kbd">Enter</small></button></div>';
     } else {
       h += '<div class="answerbar"><button class="big good" id="yes">✓ Öğrendim<small class="kbd">1 veya ←</small></button>' +
         '<button class="big bad" id="no">✗ Öğrenemedim<small class="kbd">2 veya →</small></button></div>';
@@ -2008,6 +2079,10 @@
       });
       document.getElementById('reveal').addEventListener('click', flip);
       armReveal(v.queue[v.pos].ck + '#' + v.pos + '@' + v.shownAt);
+    } else if (yz && !yazAnlam(v, yz)) {
+      document.getElementById('ileri').addEventListener('click', yazIleri);
+      var es = document.getElementById('yz-es'); if (es) es.addEventListener('click', function () { yazTekrar(v); });
+      v.scrolled = true; bindExs();
     } else {
       document.getElementById('no').addEventListener('click', function () { answer(false); });
       document.getElementById('yes').addEventListener('click', function () { answer(true); });
@@ -2219,7 +2294,7 @@
     var v = view; if (v.name !== 'study' || !v.flipped) return;
     if (gated()) { toast('Önce kartı sonuna kadar kaydır'); return; }
     var card = v.queue[v.pos];
-    var w = record(card, ok, Date.now() - v.shownAt, v.extraShown, 0, frontInfo(v));
+    var w = record(card, ok, Date.now() - v.shownAt, v.extraShown, v.yaz ? 1 : 0, frontInfo(v)); // yazmada yanlış hep 1 kırmızı
     v.hist.push({ pos: v.pos, ok: ok, ev: cur.e[cur.e.length - 1] });
     v.taps = {};
     if (ok) v.g++; else v.r++;
@@ -2245,7 +2320,7 @@
     var v = view;
     if (kilitli(v)) { toast('Önce bugünün Fukushū\'su: ' + fkKalan() + ' tur kaldı'); return; }
     if (v.hist.length) endRound(v, true);
-    else if (v.deck === REV) go({ name: 'home' });
+    else if (v.deck === REV || v.evden) go({ name: 'home' });
     else go({ name: 'deck', deck: v.deck });
   }
 
@@ -2253,6 +2328,12 @@
     if (e.metaKey || e.ctrlKey || e.altKey) return;
     if (view.name !== 'study') return;
     var k = e.key;
+    if (view.yaz && (!view.flipped || !yazAnlam(view, yazTur(view)))) { // yazarken tuşlar kutunundur; klavye dönüşümü sürerken Esc de
+      if (e.isComposing || e.keyCode === 229) return;
+      if (k === 'Escape') endRoundEarly();
+      else if (view.flipped && (k === 'Enter' || k === ' ') && !e.repeat && !(e.target.closest && e.target.closest('button, a, summary'))) { e.preventDefault(); yazIleri(); }
+      return;
+    }
     if ((k === ' ' || k === 'Enter') && e.target.closest && e.target.closest('.tw, #ctxshow')) return; // kelime düğmesi kendi tıklamasını yapar
     if (!view.flipped && (k === ' ' || k === 'Enter')) { e.preventDefault(); flip(); }
     else if (view.flipped && (k === '1' || k === 'ArrowLeft')) { e.preventDefault(); answer(true); }
