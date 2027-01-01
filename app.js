@@ -744,8 +744,8 @@
       var w = wi < ws.length && ws[wi].a < to ? ws[wi] : null, m = from < b && to > a;
       if (w !== open || (mk && !m)) close();
       if (w && !open) {
-        var hid = hideFuri(w.id), self = w.id === own, on = !!taps[w.id];
-        out += front && self ? '<span>' : '<span class="aw' + (front ? ' tw' : '') + (hid ? ' gz' : '') + (self ? ' self' : '') + (on ? ' on' : '') + '" role="button" tabindex="0" data-gk="' + esc(w.id) + '" data-h="' + hashOf(plainOf(g)) + '"' + (self ? '' : ' aria-pressed="' + on + '"') + '>';
+        var hid = prefs.adapt && hideFuri(w.id), self = w.id === own, on = !!taps[w.id];
+        out += front && self ? '<span>' : '<span class="aw' + (front ? ' tw' : '') + (hid ? ' gz' : '') + (self ? ' self' : '') + (on ? taps[w.id][2] ? ' on bil' : ' on' : '') + '" role="button" tabindex="0" data-gk="' + esc(w.id) + '" data-h="' + hashOf(plainOf(g)) + '"' + (self ? '' : ' aria-pressed="' + on + '"') + '>';
         open = w;
       }
       if (m && !mk) { out += '<mark>'; mk = true; }
@@ -795,17 +795,20 @@
     for (var n = b.parentNode.nextElementSibling; n && n.classList.contains('cevk'); n = n.nextElementSibling) n.classList.remove('cevk');
     b.parentNode.remove();
   }
-  function furiHTML(g, a, b, own) { return prefs.adapt ? adaptHTML(g, a, b, own, false) : sentenceHTML(g, a, b, true); }
+  function furiHTML(g, a, b, own) { return prefs.adapt || view.bil ? adaptHTML(g, a, b, own, false) : sentenceHTML(g, a, b, true); }
   function tapAny(el) {
     var gk = el.dataset.gk, taps = view.taps || (view.taps = {});
     if (el.classList.contains('self') && (view.name === 'study' || view.name === 'quiz')) { el.classList.toggle('on'); return; }
-    if (taps[gk]) { unrecord(taps[gk]); delete taps[gk]; toast('✗ geri alındı'); }
-    else {
-      var dk = view.deck && view.deck.id + '/' + gk, w = record(CARD.get(dk) || CARD.get(WORDS.get(gk).decks[0] + '/' + gk), false, 0, false, 0, { src: 'd', sent: el.dataset.h });
-      taps[gk] = cur.e[cur.e.length - 1]; toast(w + ' kırmızı eklendi');
+    var bil = !!view.bil, eski = taps[gk];
+    if (eski) { unrecord(eski); delete taps[gk]; }
+    if (eski && !!eski[2] === bil) toast((bil ? '✓' : '✗') + ' geri alındı');
+    else { // öbür renkteyse yenisi onun yerine geçer
+      var dk = view.deck && view.deck.id + '/' + gk, w = record(CARD.get(dk) || CARD.get(WORDS.get(gk).decks[0] + '/' + gk), bil, 0, false, 0, { src: 'd', sent: el.dataset.h });
+      taps[gk] = cur.e[cur.e.length - 1]; toast(w + (bil ? ' yeşil eklendi' : ' kırmızı eklendi'));
     }
     var on = !!taps[gk];
-    app.querySelectorAll('.aw').forEach(function (x) { if (x.dataset.gk === gk) { x.classList.toggle('on', on); if (x.hasAttribute('aria-pressed')) x.setAttribute('aria-pressed', on); } });
+    app.querySelectorAll('.aw').forEach(function (x) { if (x.dataset.gk === gk) { x.classList.toggle('on', on); x.classList.toggle('bil', on && bil); if (x.hasAttribute('aria-pressed')) x.setAttribute('aria-pressed', on); } });
+    app.querySelectorAll('.sww [data-gk] > .dot').forEach(function (x) { if (x.parentNode.dataset.gk === gk) { x.className = 'dot ' + status(gk); x.title = STATUS_TR[status(gk)]; } });
   }
   // yakalama aşamasında: kelimeye dokunmak kartı çevirmesin, listede cümleyi kapatmasın
   function onAw(e) {
@@ -1336,10 +1339,12 @@
     return v.bag.pop() || null;
   }
   // ✓/✗ yalnızca bu açılışta verilen cevabı gösterir (v.oy); önceki cevap v.once'de durur, geri alınca o döner
+  // 知 yalnız arka yüzde görünür (view.bil): açıkken cümledeki kelimeye dokunmak ✗ yerine ✓ ekler; akış kapanınca sıfırlanır.
   // Dokunarak geçme açıkken (prefs.swTap) kart çevirme de burada bir düğmedir
   function railHTML(e, i) {
     var r = view.oy[e.p] || 0, s = !!SFAVS[e.p];
-    return (prefs.swTap ? '<button class="swb cevir" data-act="cevir" aria-pressed="' + !!view.flip[i] + '" aria-label="Çevir" title="Çevir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h13l-4-4M20 15H7l4 4"/></svg></button>' : '') +
+    return '<button class="swb bil" data-act="bil" lang="ja" aria-pressed="' + !!view.bil + '" aria-label="Bildiklerimi işaretle" title="Bildiklerimi işaretle: açıkken cümlede dokunduğun kelimeye kırmızı yerine yeşil eklenir">知</button>' +
+      (prefs.swTap ? '<button class="swb cevir" data-act="cevir" aria-pressed="' + !!view.flip[i] + '" aria-label="Çevir" title="Çevir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h13l-4-4M20 15H7l4 4"/></svg></button>' : '') +
       '<button class="swb up" data-act="up" aria-pressed="' + (r > 0) + '" aria-label="Anladım" title="Anladım: uzun süre çıkmaz"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg></button>' +
       '<button class="swb down" data-act="down" aria-pressed="' + (r < 0) + '" aria-label="Anlamadım" title="Anlamadım: birkaç gün sonra yeniden gelir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button>' +
       '<button class="swb star" data-act="star" aria-pressed="' + s + '" aria-label="Beğendiklerime ekle" title="Beğendiklerime ekle">' + (s ? '★' : '☆') + '</button>';
@@ -1375,20 +1380,32 @@
     var e = v.list[i], on = v.flip[i];
     return '<section class="swc' + (on ? ' on' : '') + '" data-i="' + i + '"><div class="swi">' + (on ? swipeBack(e) : swJa() + esc(e.p) + '</p>') + '</div><div class="rail">' + railHTML(e, i) + '</div></section>';
   }
+  // ön yüzdeki cümle ekrana sığmıyorsa punto sığana kadar küçülür (en az SIG_MIN px); o da yetmezse kayar
+  var SIG_MIN = 20;
+  function swSigdir(feed) { Array.prototype.forEach.call(feed.children, swSigdirTek); }
+  function swSigdirTek(sec) {
+    var j = !sec.classList.contains('on') && sec.querySelector('.ja'); if (!j) return;
+    var box = j.parentNode, tasar = function () { return j.classList.contains('tate') ? j.scrollWidth > j.clientWidth + 1 : box.scrollHeight > box.clientHeight + 1; };
+    j.style.fontSize = '';
+    for (var px = parseFloat(getComputedStyle(j).fontSize); tasar() && px > SIG_MIN;) j.style.fontSize = (px = Math.max(SIG_MIN, px * .94)) + 'px';
+  }
+  window.addEventListener('resize', function () { var f = view.name === 'swipe' && document.getElementById('feed'); if (f) swSigdir(f); });
   function swipeMore(v, feed) {
     var h = '';
     while (v.list.length < v.pos + 6) {
       var e = swipeNext(v); if (!e) break;
       v.list.push(e); h += swipeCard(v, v.list.length - 1);
     }
-    if (h) feed.insertAdjacentHTML('beforeend', h);
+    if (!h) return;
+    var n = feed.children.length; feed.insertAdjacentHTML('beforeend', h);
+    for (; n < feed.children.length; n++) swSigdirTek(feed.children[n]);
   }
   function swipeFlip(sec) {
     var v = view, i = +sec.dataset.i, box = sec.querySelector('.swi');
     if (v.flip[i]) delete v.flip[i]; else v.flip[i] = true;
     sec.classList.toggle('on', !!v.flip[i]);
     box.innerHTML = v.flip[i] ? swipeBack(v.list[i]) : swJa() + esc(v.list[i].p) + '</p>';
-    box.scrollTop = 0;
+    box.scrollTop = 0; swSigdirTek(sec);
     var c = sec.querySelector('.cevir'); if (c) c.setAttribute('aria-pressed', !!v.flip[i]);
     swTick();
   }
@@ -1420,6 +1437,13 @@
     });
     if (act !== 'star' && v.oy[p] && i === v.pos) setTimeout(function () { if (view === v && v.pos === i) swipeGo(1); }, 220);
   }
+  function swipeBil() {
+    var v = view; v.bil = !v.bil;
+    app.querySelectorAll('.swb.bil').forEach(function (b) { b.setAttribute('aria-pressed', v.bil); });
+    // adaptif furigana kapalıyken kelimeler yalnız bu kip açıkken dokunulabilir
+    if (!prefs.adapt) app.querySelectorAll('.swc.on').forEach(function (s) { s.querySelector('.ja').outerHTML = swJa() + furiHTML(v.list[+s.dataset.i].g, 0, 0) + '</p>'; });
+    toast(v.bil ? 'Dokunduğun kelimeye yeşil eklenir' : prefs.adapt ? 'Dokunduğun kelimeye kırmızı eklenir' : 'Kelime işaretleme kapandı');
+  }
   function swipeExit() { swTick(); goBackTo(view.back); }
   function renderSwipe() {
     var v = view;
@@ -1433,6 +1457,7 @@
       document.getElementById('swall').addEventListener('click', function () { v.hepsi = true; renderSwipe(); });
       return;
     }
+    swSigdir(feed);
     swTick(true);
     feed.scrollTop = feed.children[v.pos].offsetTop;
     var box = feed.children[v.pos].querySelector('.swi'); box.scrollTop = v.top[v.pos] || 0;
@@ -1446,6 +1471,7 @@
       var sec = ev.target.closest('.swc'), b = ev.target.closest('button'); if (!sec) return;
       swTick();
       if (b && b.dataset.act === 'cevir') { swipeFlip(sec); return; }
+      if (b && b.dataset.act === 'bil') { swipeBil(); return; }
       if (b && b.dataset.act) { swipeRate(sec, b.dataset.act); return; }
       if (b && b.classList.contains('kmore')) {
         var hid = b.parentNode.querySelectorAll('.kw[hidden]');
