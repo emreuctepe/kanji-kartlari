@@ -1,6 +1,6 @@
 // Çevrimdışı çalışma: uygulama dosyaları ilk açılışta önbelleğe alınır, sonraki açılışlarda önbellekten
 // gelir ve arka planda yenilenir (yeni sürüm bir sonraki açılışta görünür). FILES değişirse CACHE'i artır.
-var CACHE = 'kk-v78';
+var CACHE = 'kk-v79';
 var FONT_CACHE = 'kk-fonts-v1';
 var FILES = [
   './', 'index.html', 'style.css', 'app.js', 'bulut.js', 'furigana.js', 'fukushu.js', 'yazma.js', 'okunus.js', 'manifest.webmanifest',

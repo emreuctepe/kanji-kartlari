@@ -1375,20 +1375,32 @@
     var e = v.list[i], on = v.flip[i];
     return '<section class="swc' + (on ? ' on' : '') + '" data-i="' + i + '"><div class="swi">' + (on ? swipeBack(e) : swJa() + esc(e.p) + '</p>') + '</div><div class="rail">' + railHTML(e, i) + '</div></section>';
   }
+  // ön yüzdeki cümle ekrana sığmıyorsa punto sığana kadar küçülür (en az SIG_MIN px); o da yetmezse kayar
+  var SIG_MIN = 20;
+  function swSigdir(feed) { Array.prototype.forEach.call(feed.children, swSigdirTek); }
+  function swSigdirTek(sec) {
+    var j = !sec.classList.contains('on') && sec.querySelector('.ja'); if (!j) return;
+    var box = j.parentNode, tasar = function () { return j.classList.contains('tate') ? j.scrollWidth > j.clientWidth + 1 : box.scrollHeight > box.clientHeight + 1; };
+    j.style.fontSize = '';
+    for (var px = parseFloat(getComputedStyle(j).fontSize); tasar() && px > SIG_MIN;) j.style.fontSize = (px = Math.max(SIG_MIN, px * .94)) + 'px';
+  }
+  window.addEventListener('resize', function () { var f = view.name === 'swipe' && document.getElementById('feed'); if (f) swSigdir(f); });
   function swipeMore(v, feed) {
     var h = '';
     while (v.list.length < v.pos + 6) {
       var e = swipeNext(v); if (!e) break;
       v.list.push(e); h += swipeCard(v, v.list.length - 1);
     }
-    if (h) feed.insertAdjacentHTML('beforeend', h);
+    if (!h) return;
+    var n = feed.children.length; feed.insertAdjacentHTML('beforeend', h);
+    for (; n < feed.children.length; n++) swSigdirTek(feed.children[n]);
   }
   function swipeFlip(sec) {
     var v = view, i = +sec.dataset.i, box = sec.querySelector('.swi');
     if (v.flip[i]) delete v.flip[i]; else v.flip[i] = true;
     sec.classList.toggle('on', !!v.flip[i]);
     box.innerHTML = v.flip[i] ? swipeBack(v.list[i]) : swJa() + esc(v.list[i].p) + '</p>';
-    box.scrollTop = 0;
+    box.scrollTop = 0; swSigdirTek(sec);
     var c = sec.querySelector('.cevir'); if (c) c.setAttribute('aria-pressed', !!v.flip[i]);
     swTick();
   }
@@ -1433,6 +1445,7 @@
       document.getElementById('swall').addEventListener('click', function () { v.hepsi = true; renderSwipe(); });
       return;
     }
+    swSigdir(feed);
     swTick(true);
     feed.scrollTop = feed.children[v.pos].offsetTop;
     var box = feed.children[v.pos].querySelector('.swi'); box.scrollTop = v.top[v.pos] || 0;
