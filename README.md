@@ -10,6 +10,9 @@ Ayarlar (`kk.prefs`) ve süren oyunlar cihazda kalır.
 Kelimeye dokununca okunuşu açılır ve ✗ eklenir (yeşilse `FORGOT_W`, değilse 1); tekrar dokununca geri alınır. Kartlardaki ✓/✗ satırı gizlenir.
 Cümledeki kelimeleri kartlarla `furigana.js` eşleştirir (testi `tools/kare-test/furigana.test.js`).
 
+**Fukushū** (`fukushu.js`): 20'lik dilimin 10'u en çok yanlış yapılan, 5'i bekleme süresi en çok geçen, 5'i rastgele kelime. Uygulama açılınca günün
+3 turu bitmemişse Fukushū kendiliğinden başlar ve bitmeden çıkılmaz (Ayarlar, `prefs.fkZor`).
+
 **Telefona kurmak için** sayfayı aç:
 - iPhone (Safari): Paylaş → Ana Ekrana Ekle
 - Android (Chrome): ⋮ → Uygulamayı yükle
