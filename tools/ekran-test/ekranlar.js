@@ -12,11 +12,13 @@ const KLASIK = {
   ayarlar: k({}, '#settings-btn'), klasor: k({}, '[data-deck="jlpt"]'), deste: k({}, '[data-deck="all"]'), kartOn: k({}, '[data-deck="all"]', '#study-due'), kartArka: k({}, '[data-deck="all"]', '#study-due', '#reveal'),
   kelime: k({}, '[data-deck="all"]', '#study-due', '#reveal', '.kw'), yazma: k({}, '[data-deck="all"]', '#yaz'), test: k({}, '[data-deck="all"]', '[data-quiz="tr"]'), testSonuc: k({}, '[data-deck="all"]', '[data-quiz="tr"]', '#qskip'),
   cumleler: k({}, '[data-deck="sents"]'), konu: k({}, '#swipe'), kaydir: k({}, '#swipe', '#konu-go'), kaydirArka: k({}, '#swipe', '#konu-go', '.cevir'), favori: [DOLU('klasik', {}, { 'kk.sfavs': { [CUMLE]: { t: SIMDI - 1e6, note: 'not' } } }), yol('[data-deck="fav"]')],
+  dokunIlk: k({ scrollGate: 'dokun' }, '[data-deck="all"]', '#study-due', '#reveal'), dokunSon: [DOLU('klasik', { scrollGate: 'dokun' }), async p => { await yol('[data-deck="all"]', '#study-due', '#reveal')(p); while (await p.$('#cumle-ileri')) await bas(p, '#cumle-ileri'); }],
   kayit: k({}, '#save-btn'), ara: [DOLU('klasik'), async p => { await bas(p, '#ara-btn'); await p.fill('#aq', 'okul'); await p.waitForTimeout(250); }], dikey: k({ tate: true }, '[data-deck="all"]', '#study-due', '#reveal')
 };
 const D = ['#desteler', '[data-deck="jlpt"]', '[data-deck="jl3"]', '[data-deck="j3d1"]'];
 const SADE = {
   ana: s({}), desteler: s({}, '#desteler'), klasor: s({}, D[0], D[1]), deste: s({}, ...D), liste: s({}, ...D, '#liste'), kartOn: s({}, '#basla'), kartArka: s({}, '#basla', '#reveal'), kelime: s({}, '#basla', '#reveal', '.kw'),
+  gunKelime: s({ gunKelime: true }), gunKelimeArka: s({ gunKelime: true }, '#basla', '#reveal'), gunKelimeCumle: s({ gunKelime: true }, '#basla', '#reveal', '#cumle-ileri'), dokunIlk: s({ scrollGate: 'dokun' }, '#basla', '#reveal'),
   ayarlar: s({}, '#ayarlar'), ayarKart: s({}, '#ayarlar', '[data-g="kart"]'), ayarOkunus: s({}, '#ayarlar', '[data-g="okunus"]'), ayarGorunum: s({}, '#ayarlar', '[data-g="gorunum"]'), ayarDeste: s({}, '#ayarlar', '[data-g="desteler"]'), ayarGunluk: s({}, '#ayarlar', '[data-g="gunluk"]'), ayarKaydirma: s({}, '#ayarlar', '[data-g="kaydirma"]'), ayarKayit: s({}, '#ayarlar', '[data-g="kayit"]'),
   gunluk: [DOLU('sade', {}, { 'kk.kaysure': UZUN }), yol('#gunluk')], oyunlar: s({}, '#desteler', '[data-ek="oyunlar"]'), ara: [DOLU('sade'), async p => { await bas(p, '#ara'); await p.fill('#aq', 'okul'); await p.waitForTimeout(250); }],
   test: s({}, '#desteler', '[data-ek="all"]', '[data-b="tr"]', '#basla'), testSonuc: s({}, '#desteler', '[data-ek="all"]', '[data-b="tr"]', '#basla', '#qskip'), yazma: s({}, '#desteler', '[data-ek="yaz"]'), cumleler: s({}, '#desteler', '[data-ek="sents"]'),

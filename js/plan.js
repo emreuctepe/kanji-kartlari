@@ -1,8 +1,9 @@
 // "Bugün ne çalışayım": tek Başla düğmesinin seçtiği kartlar. Önce vakti gelmiş tekrarlar (en çok TEKRAR_EN_COK), sonra kalınan destenin
 // yeni kelimeleri; o deste biterse sıradaki. Liste bir basış yapılana kadar aynı kalır, ana sayfadaki kelime çıkacak ilk karttır.
-import { lsGet } from './depo.js';
-import { shuffle } from './araclar.js';
+import { lsGet, lsSet } from './depo.js';
+import { dayKey, shuffle } from './araclar.js';
 import { acik, adim, yol, yolAktif } from './yol.js';
+import { prefs } from './ayarlar.js';
 import { deckLast, kayitSurumu, stats, status } from './kayit.js';
 import { ilkKart, kartOf } from './veri.js';
 import { FOLDERS, HOME, leaves } from './klasorler.js';
@@ -45,4 +46,18 @@ function bugunkuTur() {
 }
 function turKartlari(t) { return t.tekrar.map(ilkKart).concat(t.yeni.map(function (x) { return kartOf(x[0], x[1]); })); }
 
-export { GUN_DESTE, bugunkuTur, gorunenler, siradakiDeste, turBoyu, turKartlari };
+// ---------- günün kelimesi ----------
+// Sade ana ekranda günde bir kez, günün kartlarından önce: şu an kırmızı olanlardan en çok ✗ alan kelime. Gün içinde değişmez.
+// kk.gunkel: { gun, gk, i: son kontrol noktasındaki cümle, n: cümle sayısı, bitti }
+function gunKelimesi() {
+  if (!prefs.gunKelime) return null;
+  var bugun = dayKey(Date.now()), x = lsGet('kk.gunkel', null);
+  if (x && x.gun === bugun) { if (x.bitti) return null; if (ilkKart(x.gk)) return x; }
+  var gk = null, en = null;
+  stats.forEach(function (s, k) { if (status(k) === 'r' && (!en || s.r > en.r || s.r === en.r && s.lastAt < en.lastAt) && ilkKart(k)) { gk = k; en = s; } });
+  if (!gk) return null;
+  x = { gun: bugun, gk: gk, i: 0, n: 0 }; lsSet('kk.gunkel', x); return x;
+}
+function gunKelimesiYaz(ek) { lsSet('kk.gunkel', Object.assign({}, lsGet('kk.gunkel', {}), ek)); }
+
+export { GUN_DESTE, bugunkuTur, gorunenler, gunKelimesi, gunKelimesiYaz, siradakiDeste, turBoyu, turKartlari };

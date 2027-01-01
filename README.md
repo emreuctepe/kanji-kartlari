@@ -9,6 +9,12 @@ Renk (`prefs.tema`): otomatik, açık, koyu. Yeni kullanıcı Sade ile, eskiden 
 bir özellik açılır (14 adım). Ayarlar'daki "Tanıtımı baştan başlat" hiçbir kaydı silmez: yalnız `kk.yol` yazılır, henüz açılmamış ayarlar geçici
 olarak örtülür; "Her şeyi aç" hepsini geri getirir.
 
+**Cevaptan önce cümleleri gör** (`prefs.scrollGate`: `false`, `true`, `'dokun'`): kapalı, kaydırarak ya da dokunarak. Dokunarak'ta kelime kartının arkasında
+cümleler tek tek gelir (sol kenar geri); ilk `CUMLE_ZORUNLU` cümle görülmeden cevap düğmeleri çıkmaz. Yazmada bu seçenek kaydırarak gibi çalışır.
+
+**Günün kelimesi** (Sade, `prefs.gunKelime`, `kk.gunkel`): günde bir kez, günün kartlarından önce, en çok ✗ alan kırmızı kelime; bütün cümleleri dokunarak geçilir.
+Her `CUMLE_ZORUNLU` cümlede yer kaydedilir. Güne Fukushū ile başlama açıksa Fukushū önce gelir. Yarım kalan oturuma ve tur sayılarına karışmaz.
+
 **Bugün** (`js/plan.js`): Sade'nin tek Başla düğmesi önce vakti gelen tekrarları (en çok 12), sonra kalınan destenin yeni kelimelerini getirir.
 **Yarım kalan oturum** aynı gün kaldığı karttan sürer (`kk.oturum`, `kk.oturumyer`); Geri tuşu bekletir, ✕ bitirir.
 

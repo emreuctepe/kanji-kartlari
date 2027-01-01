@@ -571,3 +571,7 @@ dialog.save::backdrop { background: rgba(0, 0, 0, .45); }
 .studytop .title { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 /* kaydırmanın arka yüzünde yazı ve kelime düğmeleri sağdaki yuvarlak düğmelerin altında kalmaz */
 .swc.on .swi { padding-right: 4.2rem; }
+/* dokunarak geçme: kartın arkasında tek cümle */
+.card.tek { justify-content: center; } .card.tek .exs { margin: 0; border-top: 0; padding-top: 0; } .card.tek .ex .ja { font-size: calc(1.4rem * var(--sent-scale, 1)); }
+.cmn { text-align: center; }
+@media (min-width: 60rem) { .card.revealed.tek { display: flex; } .card.tek .ex .ja { font-size: calc(1.7rem * var(--sent-scale, 1)); } }

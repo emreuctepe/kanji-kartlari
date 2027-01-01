@@ -1,6 +1,6 @@
 // Bütün ayarlar tek listede: adı, ne işe yaradığı, hangi grupta olduğu. Klasik paneldeki kutular, Sade'nin Ayarlar sayfası ve tanıtım buradan çizilir.
-// k: prefs alanı, id: kutunun kimliği, g: grup, sonra: değişince ne olur ('gor' görünüm, 'ciz' ekran yeniden, 'yenile' sayfa yeniden)
-import { FORGOT_W, HARD_D, ROUND_MAX, TASK_TURS, WELL_D } from './sabitler.js';
+// sec: açık/kapalı yerine seçenekler [değer, ad]. k: prefs alanı, id: kutunun kimliği, g: grup, sonra: değişince ne olur ('gor' görünüm, 'ciz' ekran yeniden, 'yenile' sayfa yeniden)
+import { CUMLE_ZORUNLU, FORGOT_W, HARD_D, ROUND_MAX, TASK_TURS, WELL_D } from './sabitler.js';
 import { esc, toast } from './araclar.js';
 import { MASKE, adim, yolAktif } from './yol.js';
 import { flushNow } from './kayit.js';
@@ -29,7 +29,8 @@ var AYARLAR = [
   { k: 'fkZor', id: 'opt-fkzor', g: 'gunluk', ad: 'Güne Fukushū ile başla', ac: 'Uygulama açılınca günün ' + TASK_TURS + ' Fukushū turu bitmemişse doğrudan Fukushū başlar; bitmeden çıkılamaz' },
   { k: 'swSure', id: 'opt-swsure', g: 'kaydirma', ad: 'Kaydırma süreye sayılsın', ac: 'Kaydırma modunda geçen zaman günlük süreye eklenir' },
   { k: 'en', id: 'opt-en', g: 'okunus', ad: 'İngilizce çeviriler', ac: 'Cümlelerin İngilizce çevirileri (şimdilik ' + TT('第61–69回').replace('. dersler', '. ders') + ' desteleri)', sonra: 'gor' },
-  { k: 'scrollGate', id: 'opt-gate', g: 'kart', ad: 'Sonuna kadar kaydırmadan cevaplama', ac: 'Kart çevrildikten sonra sayfa sonuna kadar kaydırılmadan Öğrendim/Öğrenemedim basılamaz' },
+  { k: 'scrollGate', id: 'opt-gate', g: 'kart', ad: 'Cevaptan önce cümleleri gör', sec: [[false, 'Kapalı'], [true, 'Kaydırarak'], ['dokun', 'Dokunarak']],
+    ac: 'Kaydırarak: kartın arkası sonuna kadar kaydırılmadan Öğrendim/Öğrenemedim basılamaz. Dokunarak: kelime kartının arkasında cümleler tek tek gelir; ekrana dokun sonraki, sol kenara dokun önceki. İlk ' + CUMLE_ZORUNLU + ' cümle görülünce cevap düğmeleri çıkar, kalanı isteğe bağlıdır' },
   { k: 'adapt', id: 'opt-adapt', g: 'okunus', ad: 'Adaptif furigana', ac: 'Bildiğin (yeşil) ve ✗ sayısı ✓ sayısını en az ' + HARD_D + ' geçen kelimelerin okunuşu cümlelerde gizlenir. Okuyamadığın kelimeye dokun: okunuşu açılır, yeşilse ' + FORGOT_W + ', değilse 1 kırmızı eklenir; tekrar dokununca geri alınır. Kartlardaki ✓/✗ sayıları da gizlenir' },
   { k: 'trAdapt', id: 'opt-tradapt', g: 'okunus', ad: 'Adaptif çeviri', ac: 'Büyük ihtimalle bildiğin cümlelerin Türkçe ve İngilizce çevirisi gizlenir, Çeviri düğmesiyle açılır: kaydırmada anladım dediklerin ve bütün kelimeleri yeşil, yakın zamanda doğrulanmış cümleler' },
   { k: 'tapRed', id: 'opt-tapred', g: 'kart', ad: 'Cümledeki kelimeye dokununca ✗', ac: 'Kart çevrilmeden önce ön yüzdeki cümlede bilmediğin kelimeye dokun: o kelimeye bir ✗ eklenir, tekrar dokununca geri alınır' },
@@ -40,6 +41,7 @@ var AYARLAR = [
 var YENI_AYARLAR = [
   { k: 'ses', id: 'opt-ses', g: 'okunus', ad: 'Sesli okuma düğmesi', ac: 'Kartın arkasındaki hoparlöre dokununca kelimeyi ya da cümleyi cihazın Japonca sesi okur' },
   { k: 'sesOto', id: 'opt-sesoto', g: 'okunus', ad: 'Kart çevrilince kelimeyi oku', ac: 'Cevabı gösterince kelime kendiliğinden seslendirilir' },
+  { k: 'gunKelime', id: 'opt-gunkelime', g: 'gunluk', ad: 'Günün kelimesi', ac: 'Sade görünümün ana ekranında her gün önce en çok yanlış yaptığın kırmızı kelime gelir; bütün cümleleri okunup cevaplanınca günün kartları açılır. Her ' + CUMLE_ZORUNLU + ' cümlede bir yerin kaydedilir' },
   { k: 'gorev', id: 'opt-gorev', g: 'gunluk', ad: 'Haftalık görevler', ac: 'Haftanın gününe göre çalışılacak desteler ve tamamlanan turlar günlük bölümünde görünür', sonra: 'ciz' },
   { k: 'goalMin', id: 'opt-goalmin', g: 'gunluk', ad: 'Hedef 60 dakikanın altına inmesin', ac: 'Kapatınca 10 dakikadan başlayan hedefler de seçilebilir', sonra: 'ciz' }
 ];
@@ -71,12 +73,15 @@ function hedefHTML(id) { return '<select id="' + id + '" data-hedef aria-label="
 function geziHTML() { return '<input type="date" id="opt-gezi" value="' + esc(prefs.gezi || '') + '">'; }
 
 // ---------- klasik panel ----------
-function kutuHTML(a) { return '<label class="toggle" title="' + esc(a.ac) + '"><input type="checkbox" id="' + a.id + '" data-ayar="' + a.k + '"' + (prefs[a.k] ? ' checked' : '') + '> ' + a.ad + '</label>'; }
+function kutuHTML(a) {
+  if (a.sec) return '<span class="fsctl" title="' + esc(a.ac) + '">' + a.ad + ' ' + secHTML(a.ad, a.k, a.sec) + '</span>';
+  return '<label class="toggle" title="' + esc(a.ac) + '"><input type="checkbox" id="' + a.id + '" data-ayar="' + a.k + '"' + (prefs[a.k] ? ' checked' : '') + '> ' + a.ad + '</label>';
+}
 function klasikPanelHTML() {
   var h = AYARLAR.filter(gorunur).map(kutuHTML).join('');
   if (gorunur({ k: 'wait' })) h += '<span class="fsctl" role="group" aria-label="Cevap bekletme"><label class="toggle" title="Kart açıldıktan sonra Cevabı göster seçilen süre boyunca kapalı kalır"><input type="checkbox" id="opt-wait" data-ayar="wait"' + (prefs.wait ? ' checked' : '') + '> Cevabı beklet</label>' + beklemeHTML() + '</span>';
   h += '<span class="fsctl" role="group" aria-label="Cümle puntosu"><span>Cümle puntosu</span>' + puntoHTML() + '</span>' + ornekHTML();
-  h += '<div class="ayar-ek">' + YENI_AYARLAR.map(kutuHTML).join('') + '<label class="toggle">Gezi tarihi ' + geziHTML() + '</label></div>';
+  h += '<div class="ayar-ek">' + YENI_AYARLAR.filter(gorunur).map(kutuHTML).join('') + '<label class="toggle">Gezi tarihi ' + geziHTML() + '</label></div>';
   h += '<div class="ayar-ek"><span class="fsctl">Görünüm ' + gorunumHTML() + '</span><span class="fsctl">Renk ' + temaHTML() + '</span></div>';
   h += '<div class="ayar-ek">' + tanitimTusuHTML() + '</div>';
   var l = HEPSI.filter(gorunur);
@@ -105,8 +110,9 @@ function ayarBagla(kok) {
   });
   kok.querySelectorAll('[data-sec]').forEach(function (b) {
     b.addEventListener('click', function () {
-      if (prefs[b.dataset.sec] === b.dataset.v) return;
-      prefs[b.dataset.sec] = b.dataset.v; savePrefs(); applyDisplay();
+      var deger = { 'true': true, 'false': false }[b.dataset.v]; if (deger === undefined) deger = b.dataset.v;
+      if (prefs[b.dataset.sec] === deger) return;
+      prefs[b.dataset.sec] = deger; savePrefs(); applyDisplay();
       if (b.dataset.sec === 'gorunum') { toast(b.dataset.v === 'sade' ? 'Sade görünüm açık' : 'Klasik görünüm açık'); go({ name: 'home' }); return; }
       kok.querySelectorAll('[data-sec="' + b.dataset.sec + '"]').forEach(function (x) { var on = x === b; x.classList.toggle('on', on); x.setAttribute('aria-pressed', on); });
     });
@@ -125,4 +131,4 @@ function ayarBagla(kok) {
   bas('fs-dn', function () { punto(prefs.fs - FS_STEP); }); bas('fs-up', function () { punto(prefs.fs + FS_STEP); }); bas('fs-reset', function () { punto(1); });
 }
 
-export { GRUPLAR, HEPSI, ayar, ayarBagla, beklemeHTML, geziHTML, gorunumHTML, gorunur, hedefHTML, klasikPanelHTML, ornekHTML, puntoHTML, tanitimTusuHTML, temaHTML };
+export { GRUPLAR, HEPSI, ayar, ayarBagla, beklemeHTML, geziHTML, gorunumHTML, gorunur, hedefHTML, klasikPanelHTML, ornekHTML, puntoHTML, secHTML, tanitimTusuHTML, temaHTML };

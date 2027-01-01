@@ -10,7 +10,7 @@ var SON_ADIM = 14;
 var ACILIS = { ctx: 2, fk: 3, tapRed: 4, seri: 5, wait: 6, grup2: 7, fav: 7, kaydir: 8, ctxlink: 9, ctxrot: 9, yaz: 10, adapt: 11, oyun: 12, test: 13, trAdapt: 13, hepsi: 14 };
 // ayar → [açıldığı adım, o güne kadarki değeri]
 var MASKE = { ctx: [2, false], tapRed: [4, false], wait: [6, false], ctxlink: [9, false], ctxrot: [9, false], adapt: [11, false], trAdapt: [13, false],
-  shuffle: [14, true], more: [14, false], ctxhide: [14, false], scrollGate: [14, false], lock: [14, false], recent: [14, false], exam: [14, false], rfont: [14, false], tate: [14, false], fkZor: [14, false] };
+  shuffle: [14, true], more: [14, false], ctxhide: [14, false], scrollGate: [14, false], lock: [14, false], recent: [14, false], exam: [14, false], rfont: [14, false], tate: [14, false], fkZor: [14, false], gunKelime: [14, false] };
 // tanıtım ekranının metinleri; ayar: ekranda açılıp kapatılabilenler, dene: "Şimdi dene"nin gittiği yer
 var ADIMLAR = [null,
   { ad: 'İlk kartlar', ne: 'Kelimeye bak, anlamını düşün, kartı çevir. Bildiysen Öğrendim, bilmediysen Öğrenemedim.' },

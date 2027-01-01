@@ -4,7 +4,7 @@ import { GUN_KART } from './sabitler.js';
 import { ICON, app, esc } from './araclar.js';
 import { parcali } from './parcali.js';
 import { acik, yolAktif } from './yol.js';
-import { deckLast, status } from './kayit.js';
+import { deckLast, stats, status } from './kayit.js';
 import { prefs } from './ayarlar.js';
 import { DECKS, KELIME, deckById } from './veri.js';
 import { FOLDER, HOME, PARENT, byRecent, deckCounts, isLocked, leaves, locks, unionDeck } from './klasorler.js';
@@ -12,12 +12,12 @@ import { EKRANLAR, go, render, view } from './ekran.js';
 import { bindStreak, bugunDk, streakHTML } from './gunluk.js';
 import { startSwipe } from './kaydirma.js';
 import { cumlesiVar, kelimeSatiri, openEntry, sentGroups, startSentRound } from './deste.js';
-import { baslat, devamEt, reviewKeys, startReview, startRound, yarim } from './oturum.js';
+import { baslat, devamEt, gunKelimesiBasla, reviewKeys, startReview, startRound, yarim } from './oturum.js';
 import { startYaz, yazKartlari } from './yazma-ekran.js';
 import { quizCards, startQuiz } from './test.js';
 import { openSave } from './kayit-penceresi.js';
-import { bugunkuTur, gorunenler, siradakiDeste } from './plan.js';
-import { GRUPLAR, HEPSI, ayarBagla, beklemeHTML, geziHTML, gorunumHTML, gorunur, hedefHTML, ornekHTML, puntoHTML, tanitimTusuHTML, temaHTML } from './ayar-listesi.js';
+import { bugunkuTur, gorunenler, gunKelimesi, siradakiDeste } from './plan.js';
+import { GRUPLAR, HEPSI, ayarBagla, beklemeHTML, geziHTML, gorunumHTML, gorunur, hedefHTML, ornekHTML, puntoHTML, secHTML, tanitimTusuHTML, temaHTML } from './ayar-listesi.js';
 import { bugunKart, yolSatiri, yolTuslari } from './tanitim.js';
 import { yedekBagla, yedekHTML } from './yedek.js';
 
@@ -30,18 +30,18 @@ function cubuk(oran) { return '<div class="s-cubuk"><i style="width:' + Math.max
 
 // ---------- ana sayfa ----------
 function renderSadeHome() {
-  var y = yarim(), t = y ? null : bugunkuTur(), ilk = y ? y.queue[y.pos] : null, seri = acik('seri'), n = yolAktif() ? bugunKart() : 0;
-  var ilkGk = y ? ilk.gk : t.tekrar[0] || t.yeni[0] && t.yeni[0][1], kel = ilkGk ? ilkGk.split('|')[0] : '';
+  var gk = gunKelimesi(), y = gk ? null : yarim(), t = y || gk ? null : bugunkuTur(), ilk = y ? y.queue[y.pos] : null, seri = acik('seri'), n = yolAktif() ? bugunKart() : 0;
+  var ilkGk = gk ? gk.gk : y ? ilk.gk : t.tekrar[0] || t.yeni[0] && t.yeni[0][1], kel = ilkGk ? ilkGk.split('|')[0] : '';
   var dk = seri ? bugunDk() : 0;
-  var alt = y ? 'Yarım kaldı · ' + (y.pos + 1) + ' / ' + y.goal : [t.tekrar.length ? t.tekrar.length + ' tekrar' : '', t.yeni.length ? t.yeni.length + ' yeni' : ''].filter(Boolean).join(', ');
+  var alt = gk ? 'Günün kelimesi · ' + (gk.i ? (gk.i + 1) + ' / ' + gk.n + ' cümle' : stats.get(gk.gk) ? stats.get(gk.gk).r + ' kez yanlış' : '') : y ? 'Yarım kaldı · ' + (y.pos + 1) + ' / ' + y.goal : [t.tekrar.length ? t.tekrar.length + ' tekrar' : '', t.yeni.length ? t.yeni.length + ' yeni' : ''].filter(Boolean).join(', ');
   app.innerHTML = '<div class="s-ana"><div class="s-ust"><button class="s-bugun tnum" id="gunluk"' + (seri ? '' : ' disabled') + '>' + (seri ? 'Bugün ' + dk + ' / ' + prefs.goal + ' dk' : 'Bugün ' + n + ' / ' + GUN_KART + ' kart') + '</button></div>' +
     cubuk(seri ? dk / prefs.goal : n / GUN_KART) + yedekHTML() +
     '<button class="s-orta" id="orta" aria-label="Başla"><span class="s-kel" lang="ja" style="--n:' + Math.max(2, kel.length) + '">' + esc(kel || '済') + '</span><span class="s-alt tnum">' + (alt || 'Bugünlük yeni ya da tekrar kartı kalmadı') + '</span></button>' +
-    '<div class="alt"><button class="btn primary buyuk" id="basla">' + (y ? 'Devam et' : 'Başla') + '</button>' +
+    '<div class="alt"><button class="btn primary buyuk" id="basla">' + (y || gk && gk.i ? 'Devam et' : 'Başla') + '</button>' +
     (y ? '<button class="s-link" id="bastan">Baştan başla</button>' : '') +
     '<nav class="s-alt-nav"><button id="desteler">Desteler</button><button id="ara">Ara</button><button id="ayarlar">Ayarlar</button></nav>' +
     (yolAktif() ? '<p class="s-yol tnum">' + yolSatiri() + '</p>' : '') + '</div></div>';
-  var git = function () { if (y) devamEt(y); else if (ilkGk) baslat(t); else go({ name: 'desteler' }); };
+  var git = function () { if (gk) gunKelimesiBasla(gk); else if (y) devamEt(y); else if (ilkGk) baslat(t); else go({ name: 'desteler' }); };
   bagla('#orta, #basla', git); bagla('#bastan', function () { baslat(bugunkuTur()); });
   bagla('#desteler', function () { go({ name: 'desteler' }); }); bagla('#ara', function () { go({ name: 'ara' }); }); bagla('#ayarlar', function () { go({ name: 'ayarlar' }); });
   bagla('#gunluk', function () { go({ name: 'gunluk' }); });
@@ -139,7 +139,10 @@ function renderAyarlar() {
   bagla('[data-g]', function (b) { if (b.dataset.g === 'kayit') openSave(); else go({ name: 'ayar', g: b.dataset.g }); });
   yolTuslari(app);
 }
-function ayarSatiri(a) { return '<label class="satir"><span><b>' + a.ad + '</b><small>' + esc(a.ac) + '.</small></span><input type="checkbox" class="anahtar" id="' + a.id + '" data-ayar="' + a.k + '"' + (prefs[a.k] ? ' checked' : '') + '></label>'; }
+function ayarSatiri(a) {
+  if (a.sec) return denetim(a.ad, esc(a.ac) + '.', secHTML(a.ad, a.k, a.sec));
+  return '<label class="satir"><span><b>' + a.ad + '</b><small>' + esc(a.ac) + '.</small></span><input type="checkbox" class="anahtar" id="' + a.id + '" data-ayar="' + a.k + '"' + (prefs[a.k] ? ' checked' : '') + '></label>';
+}
 function denetim(ad, ne, ic) { return '<div class="satir dik"><span><b>' + ad + '</b>' + (ne ? '<small>' + ne + '</small>' : '') + '</span><div class="denetim">' + ic + '</div></div>'; }
 function renderAyar() {
   var g = GRUPLAR.filter(function (x) { return x[0] === view.g; })[0], l = HEPSI.filter(function (a) { return a.g === g[0]; }), h = '';

@@ -5,6 +5,7 @@ var FORGOT_W = 3;   // öğrenilmiş (yeşil) kelime unutulunca yazılan kırmı
 var REV_MIN = 5;    // Ortak tekrar'a girmek için en az kırmızı
 var WELL_D = 3;     // iyi bilinen: ✓ sayısı ✗ sayısından en az bu kadar fazla
 var HARD_D = 8;     // adaptif furiganada zor kelime: ✗ sayısı ✓ sayısından en az bu kadar fazla
+var CUMLE_ZORUNLU = 5; // dokunarak geçmede cevaptan önce görülecek cümle; günün kelimesinde yerin kaydedildiği aralık
 var GUN_KART = 20;  // tanıtımda bir çalışma günü sayılmak için kart
 
-export { FORGOT_W, GUN_KART, HARD_D, REV_MIN, ROUND_MAX, TASK_TURS, WELL_D };
+export { CUMLE_ZORUNLU, FORGOT_W, GUN_KART, HARD_D, REV_MIN, ROUND_MAX, TASK_TURS, WELL_D };

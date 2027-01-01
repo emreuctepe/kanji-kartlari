@@ -65,5 +65,5 @@ async function sayfa(tarayici, adres, { boy = BOYLAR.iphone, saklanan = {}, koyu
   return p;
 }
 // değişmeyen ayarlar: cevap beklemez, karıştırmaz, güne Fukushū ile başlatmaz
-const SAKIN = { wait: false, shuffle: false, fkZor: false, ctxrot: false, scrollGate: false };
+const SAKIN = { wait: false, shuffle: false, fkZor: false, ctxrot: false, scrollGate: false, gunKelime: false };
 module.exports = { KOK, SIMDI, BOYLAR, SAKIN, sunucu, kayit, sayfa, desteVerisi };

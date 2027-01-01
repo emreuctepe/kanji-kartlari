@@ -4,9 +4,9 @@ import { lsGet, lsSet } from './depo.js';
 import { maske, yolBasla } from './yol.js';
 
 var VARSAYILAN = { ctx: true, shuffle: true, lock: false, recent: false, rfont: false, tr: true, en: false, tate: false, fs: 1, sentSort: 'abc', goal: 60, wait: true, waitSec: 3, scrollGate: true, tapRed: true, exam: false, trui: false, more: true, ctxlink: true, ctxrot: true, ctxhide: true, adapt: false, swTap: true, swSure: true, fkZor: true, trAdapt: false,
-  gorunum: 'klasik', tema: 'oto', gorev: true, gezi: '2027-01-15', goalMin: true, ses: true, sesOto: false, tire: true };
+  gorunum: 'klasik', tema: 'oto', gorev: true, gezi: '2027-01-15', goalMin: true, ses: true, sesOto: false, tire: true, gunKelime: true };
 // uygulamayı ilk kez açanda farklı başlayanlar: görünüm sade, kişisel plan boş, güne zorunlu Fukushū kapalı
-var YENI = { gorunum: 'sade', trui: true, goal: 10, goalMin: false, gorev: false, gezi: '', fkZor: false, tire: false };
+var YENI = { gorunum: 'sade', trui: true, goal: 10, goalMin: false, gorev: false, gezi: '', fkZor: false, tire: false, gunKelime: false };
 function hicKayitYok() {
   try { for (var i = 0; i < localStorage.length; i++) if (/^kk\.(prefs|sessions|acik\.|rounds|ping|yol|sfavs|hesap)/.test(localStorage.key(i))) return false; return true; } catch (e) { return false; }
 }
