@@ -1,9 +1,9 @@
 // Ana sayfa.
 import { ICON, app, esc, toast } from './araclar.js';
-import { FORGOT_W, stats, status, store } from './kayit.js';
+import { FORGOT_W, stats, status } from './kayit.js';
 import { FS_MAX, FS_MIN, FS_STEP, WAIT_MAX, WAIT_MIN, applyDisplay, prefs, savePrefs } from './ayarlar.js';
 import { TRUI, TT } from './trdil.js';
-import { ALL, DECKS, SENTS, WORDS, deckById } from './veri.js';
+import { ALL, DECKS, KELIME, WORDS, cumleSayisi, deckById } from './veri.js';
 import { HOME, byRecent, locks } from './klasorler.js';
 import { nextFont, pickNextFont } from './yazitipi.js';
 import { HARD_D, sentenceHTML } from './cumle.js';
@@ -19,7 +19,6 @@ var settingsOpen = false;
 function renderHome() {
   var tot = { g: 0, y: 0, r: 0, n: 0 }, presses = { g: 0, r: 0 };
   WORDS.forEach(function (w, gk) { tot[status(gk)]++; var s = stats.get(gk); if (s) { presses.g += s.g; presses.r += s.r; } });
-  var loading = !store.ready;
   var h = '<div class="wrap">';
   // başlık satırı: sağda Kayıt ve Ayarlar; ayarlar paneli başlığın altında açılır, kaydın durumu alt satırda yazar
   h += '<div class="hd"><h1>' + (TRUI ? 'Kanji dersi' : '<span class="jp">漢字の授業</span>') + ' · Kelime kartları</h1><span class="hd-act">' +
@@ -60,27 +59,27 @@ function renderHome() {
     '</div>';
   h += '<p class="sub">' + DECKS.length + ' bölüm · ' + WORDS.size + ' kelime · <span id="save-line" role="status"></span></p>';
   h += '<div class="summary">' +
-    '<div class="stat g"><b>' + (loading ? '…' : tot.g) + '</b><span>Öğrendim</span></div>' +
-    '<div class="stat y"><b>' + (loading ? '…' : tot.y) + '</b><span>Kısmen</span></div>' +
-    '<div class="stat r"><b>' + (loading ? '…' : tot.r) + '</b><span>Öğrenemedim</span></div>' +
-    '<div class="stat"><b>' + (loading ? '…' : tot.n) + '</b><span>Yeni</span></div>' +
-    '<div class="stat"><b>' + (loading ? '…' : (presses.g + presses.r)) + '</b><span>Toplam basış</span></div></div>';
+    '<div class="stat g"><b>' + tot.g + '</b><span>Öğrendim</span></div>' +
+    '<div class="stat y"><b>' + tot.y + '</b><span>Kısmen</span></div>' +
+    '<div class="stat r"><b>' + tot.r + '</b><span>Öğrenemedim</span></div>' +
+    '<div class="stat"><b>' + tot.n + '</b><span>Yeni</span></div>' +
+    '<div class="stat"><b>' + (presses.g + presses.r) + '</b><span>Toplam basış</span></div></div>';
   h += streakHTML();
-  var rk = loading ? [] : reviewKeys();
+  var rk = reviewKeys();
   h += '<ul class="decks"><li><button class="deck" id="rev" style="border-color:var(--bad)"' + (rk.length ? '' : ' disabled') + '>' +
     '<span class="t">' + esc(REV.title) + '</span><span class="n tnum">' + rk.length + ' kart</span>' +
-    '<span class="meta">' + (loading ? 'yükleniyor…' : 'Tüm destelerden en az ' + REV_MIN + ' kez kırmızı basılmış ve son cevabı kırmızı olan kelimeler · karışık · ✓/✗ kaydedilir, ✓ basınca listeden çıkar') + '</span></button></li></ul>';
+    '<span class="meta">' + 'Tüm destelerden en az ' + REV_MIN + ' kez kırmızı basılmış ve son cevabı kırmızı olan kelimeler · karışık · ✓/✗ kaydedilir, ✓ basınca listeden çıkar' + '</span></button></li></ul>';
   var lk = locks();
   h += '<p class="to-top-row"><button class="btn jump" id="to-bottom" aria-label="En alta git" title="En alta git">↓</button></p>';
   h += '<ul class="decks">';
   h += favHomeHTML();
-  byRecent(HOME).concat([ALL]).forEach(function (d) { h += deckItemHTML(d, lk, loading); });
-  h += '<li><button class="deck" data-deck="sents"><span class="t">' + TT('すべての文') + '</span><span class="n tnum">' + SENTS.length + ' cümle</span>' +
+  byRecent(HOME).concat([ALL]).forEach(function (d) { h += deckItemHTML(d, lk); });
+  h += '<li><button class="deck" data-deck="sents"><span class="t">' + TT('すべての文') + '</span><span class="n tnum">' + cumleSayisi() + ' cümle</span>' +
     '<span class="meta">Ara · alfabetik ya da en çok yanlış yapılan kelimeye göre sırala · cümleye dokununca furigana ve çeviri</span></button></li>';
-  var nYaz = yazKartlari(deckById('all').cards).length;
+  var nYaz = yazKartlari(KELIME).length;
   if (nYaz) h += '<li><button class="deck" id="yaz"><span class="t">Yazma</span><span class="n tnum">' + nYaz + ' kelime</span>' +
     '<span class="meta">Cevabı hafızandan yaz · az bildiğin kelimede okunuşu, iyi bildiğinde Türkçesinden Japoncası</span></button></li>';
-  h += '<li><button class="deck" id="swipe"><span class="t">Kaydır</span><span class="n tnum">' + SENTS.length + ' cümle</span>' +
+  h += '<li><button class="deck" id="swipe"><span class="t">Kaydır</span><span class="n tnum">' + cumleSayisi() + ' cümle</span>' +
     '<span class="meta">Rastgele cümleleri yukarı kaydır · dokun: kelimeleri ve ortak kanjili kelimeler · ✓ anladım, ✗ anlamadım, ★ beğendim</span></button></li>';
   h += '<li><a class="deck" href="https://doomreader.com/oyunlar/baglanti/"><span class="t">Kanji Bağlantı</span><span class="n">oyun</span>' +
     '<span class="meta">Ortak kanjiyle kelimeleri birbirine bağla · doomreader\'da açılır, internet gerekir</span></a></li>';
@@ -161,5 +160,3 @@ function renderHome() {
 }
 
 EKRANLAR.home = { ciz: renderHome };
-
-export { renderHome };

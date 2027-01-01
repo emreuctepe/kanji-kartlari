@@ -1,6 +1,6 @@
 // Rastgele yazı tipi.
+import { lsGet, lsSet } from './depo.js';
 import { esc } from './araclar.js';
-import { lsGet, lsSet } from './kayit.js';
 import { prefs } from './ayarlar.js';
 
 // ---------- rastgele font ----------

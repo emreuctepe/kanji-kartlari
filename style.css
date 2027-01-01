@@ -516,3 +516,9 @@ dialog.save::backdrop { background: rgba(0, 0, 0, .45); }
 .yz-s dl { display: grid; grid-template-columns: auto auto; justify-content: center; align-items: baseline; gap: .1rem .9rem; margin: .4rem 0; } .yz-s dt { font-weight: 400; font-size: .85rem; text-align: right; }
 .yz-s dd { margin: 0; text-align: left; font-family: var(--font-kanji); font-size: 1.35rem; color: var(--text); } .yz-s dd i { font-style: normal; color: var(--bad); border-bottom: 2px solid var(--bad); }
 @media (min-width: 60rem) { .yz-s { grid-column: 1 / -1; grid-row: 1; } .yz-s + .front { grid-row: 2 / span 2; } }
+
+/* veri beklenirken ve inmezse */
+.bekle { padding-top: 22vh; text-align: center; }
+.bekle h1 { font-size: 1.3rem; margin: 0 0 .5rem; }
+.bekle p { color: var(--muted); max-width: 26rem; margin: 0 auto 1rem; }
+.bekle .actions { justify-content: center; }

@@ -2,11 +2,11 @@
 import { app, esc, plainOf } from './araclar.js';
 import { stats } from './kayit.js';
 import { prefs } from './ayarlar.js';
-import { WORDS } from './veri.js';
+import { KELIME } from './veri.js';
 import { takeFont } from './yazitipi.js';
 import { sentenceHTML } from './cumle.js';
-import { go, view } from './ekran.js';
-import { ROUND_MAX, answer, endRoundEarly, fkOrder, renderStudy, undo } from './oturum.js';
+import { go, render, view } from './ekran.js';
+import { ROUND_MAX, answer, endRoundEarly, fkOrder, undo } from './oturum.js';
 
 // ---------- yazma ----------
 // Cevap hafızadan yazılır, uygulama denetler (yazma.js). Zorluk kelimenin yeşil basış sayısına göre artar: 1–2 okunuşu yaz, 3 ve üstü
@@ -26,7 +26,7 @@ function yazTur(v) {
 // okunuş doğruysa anlamı kullanıcı değerlendirir; öbür durumlarda sonuç bellidir
 function yazAnlam(v, yz) { return yz === 'oku' && !!v.ys[v.pos] && v.ys[v.pos].ok; }
 function yazIleri() { view.scrolled = true; answer(view.ys[view.pos].ok); }
-function yazTekrar(v) { delete v.ys[v.pos]; v.ip[v.pos] = 'Başka bir kelime aranıyor.'; v.flipped = false; renderStudy(); }
+function yazTekrar(v) { delete v.ys[v.pos]; v.ip[v.pos] = 'Başka bir kelime aranıyor.'; v.flipped = false; render(); }
 function boslukHTML(x) {
   var t = plainOf(x.c.deck.sents[x.o[0]].g), h = '', p = 0; // kelime cümlede birkaç kez geçebilir: hepsi boşluk
   x.c.occ.filter(function (o) { return o[0] === x.o[0]; }).sort(function (m, n) { return m[1] - n[1]; }).forEach(function (o) {
@@ -48,12 +48,12 @@ function renderYaz(v, card, cx, yz, h) {
   var inp = document.getElementById('yz-in');
   document.getElementById('quit').addEventListener('click', endRoundEarly);
   document.getElementById('undo').addEventListener('click', undo);
-  function bitir(y, ok) { v.ys[v.pos] = { y: y, ok: ok }; v.flipped = true; v.flippedAt = Date.now(); v.scrolled = false; renderStudy(); window.scrollTo(0, 0); var b = document.getElementById('ileri') || document.getElementById('yes'); if (b) b.focus({ preventScroll: true }); }
+  function bitir(y, ok) { v.ys[v.pos] = { y: y, ok: ok }; v.flipped = true; v.flippedAt = Date.now(); v.scrolled = false; v.cizince = function () { window.scrollTo(0, 0); var b = document.getElementById('ileri') || document.getElementById('yes'); if (b) b.focus({ preventScroll: true }); }; render(); }
   document.getElementById('yz-yok').addEventListener('click', function () { bitir('', false); });
   document.getElementById('yz').addEventListener('submit', function (e) {
     e.preventDefault();
     var y = inp.value.trim(), not = document.getElementById('yz-not');
-    var s = ters ? KKYazma.ters({ w: card.w, r: card.r, m: cx ? cx.c.m : card.m }, y, cx ? KKYazma.yuzey(cx.c.deck.sents[cx.o[0]].g, cx.o[1], cx.o[2]) : [], Array.from(WORDS.values())) : KKYazma.okunus(card, y);
+    var s = ters ? KKYazma.ters({ w: card.w, r: card.r, m: cx ? cx.c.m : card.m }, y, cx ? KKYazma.yuzey(cx.c.deck.sents[cx.o[0]].g, cx.o[1], cx.o[2]) : [], KELIME) : KKYazma.okunus(card, y);
     if (s === 'dogru' || s === 'yanlis') { bitir(y, s === 'dogru'); return; }
     if (s === 'es') { yazTekrar(v); return; }
     not.textContent = s === 'bos' ? 'Bir şey yaz ya da Bilmiyorum\'a dokun.' : s === 'kana' ? 'Kanjiyle değil, okunuşunu kanayla yaz.' : 'Japonca klavyeyle yaz.'; inp.focus();

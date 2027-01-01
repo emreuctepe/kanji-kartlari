@@ -118,7 +118,7 @@
   const hesap = () => { const h = oku('kk.hesap'); return h?.anahtar ? h : null; };
   const durumOku = () => { const d = nesne(oku('kk.bulut')); return { ...d, son: d.son || 0, b: nesne(d.b) }; };
   const baslangic = () => yaz('kk.bulut', { son: 0, b: {} }); // girişte her parça yeniden karşılaştırılır
-  let acik = () => '', hata = '', calisiyor = false, zamanlayici = 0;
+  let acik = () => '', yazdir = () => {}, hata = '', calisiyor = false, zamanlayici = 0;
   const haber = (ad, detail) => document.dispatchEvent(new CustomEvent(ad, { detail }));
 
   async function istek(yol, yontem, govde, h = hesap(), keepalive = false) {
@@ -136,7 +136,7 @@
   const ayniHesap = h => { const s = hesap(); return s && !s.bitti && s.anahtar === h.anahtar; };
   // Gelenleri kayda yazar. Okuma ile yazma arasında beklenmez; araya basış giremez.
   function al(d, gelen) {
-    const deg = isle(topla(oku), d.b, gelen, acik());
+    yazdir(); const deg = isle(topla(oku), d.b, gelen, acik());
     if (!deg.size) return;
     yerlestir(oku, yaz, deg);
     haber('kk:bulut-geldi', new Set([...deg.keys()].map(k => k.slice(0, k.indexOf(':'))))); // hemen: uygulamanın belleği eskisini geri yazmasın
@@ -163,7 +163,7 @@
         if (r.kayitlar.length) d.son = r.kayitlar.at(-1).surum;
         yaz('kk.bulut', d); devam = r.devam;
       }
-      const { l, sorunlu } = bekleyen(topla(oku), d.b, oku, acik());
+      yazdir(); const { l, sorunlu } = bekleyen(topla(oku), d.b, oku, acik());
       if (sorunlu) d.son = 0;
       let kalan = sorunlu;
       for (const p of paketle(l)) {
@@ -204,14 +204,15 @@
   // Sayfa kapanıyor: yanıt beklenmez. Yanıtı işlenmeyen parça bir sonraki açılışta sürümünden tanınır.
   function kapanirken() {
     const h = hesap(); if (!h || h.bitti || calisiyor) return;
-    const { l } = bekleyen(topla(oku), durumOku().b, oku, acik()); if (!l.length) return;
+    yazdir(); const { l } = bekleyen(topla(oku), durumOku().b, oku, acik()); if (!l.length) return;
     if (new TextEncoder().encode(JSON.stringify(l)).length > KAPANIS) return void sessiz();
     istek('kartlar', 'POST', { kayitlar: l }, h, true).then(sessiz).catch(() => {});
   }
 
   root.KKBulut = {
     esitle, degisti,
-    acikOturum(f) { acik = f; },
+    // f: açık oturumun kimliği; g: bellekte bekleyen basışları kk.sessions'a yazar (okumadan hemen önce çağrılır)
+    acikOturum(f, g) { acik = f; yazdir = g || yazdir; },
     get durum() {
       const h = hesap(), d = h ? durumOku() : {};
       return { eposta: h?.eposta || '', bitti: Boolean(h?.bitti), saat: d.saat || 0, hata, calisiyor, bekliyor: Boolean(zamanlayici) };

@@ -1,6 +1,7 @@
 // Bağlamda oku.
 import { app, esc, plainOf } from './araclar.js';
 import { TATO, deckById } from './veri.js';
+import { parcalari } from './yukle.js';
 import { furiHTML, trHTML } from './cumle.js';
 import { EKRANLAR, go, view } from './ekran.js';
 
@@ -18,9 +19,10 @@ function ctxSrc(d, si) {
 function openRead(id, si) {
   var back = view.name === 'study' || view.name === 'quiz' || view.name === 'word' || view.name === 'favs' ? view : null;
   if (back) back.y = window.scrollY;
-  go({ name: 'read', deck: deckById(id), at: si, back: back, open: new Set([si]) });
-  var el = document.getElementById('rd-' + si);
-  if (el) el.scrollIntoView({ block: 'center' });
+  go({ name: 'read', deck: deckById(id), at: si, back: back, open: new Set([si]), cizince: function () {
+    var el = document.getElementById('rd-' + si);
+    if (el) el.scrollIntoView({ block: 'center' });
+  } });
 }
 function readInner(s, open) {
   return '<span class="ja" lang="ja"><span class="rn tnum">' + s.n + '</span>' + (open ? furiHTML(s.g, 0, 0) : esc(plainOf(s.g))) + '</span><span></span>' +
@@ -52,8 +54,8 @@ function readBack() {
   if (!b) { go({ name: 'home' }); return; }
   go(b); window.scrollTo(0, b.y || 0);
 }
-function okuTus(e) { if (view.name === 'read' && e.key === 'Escape') { e.stopImmediatePropagation(); readBack(); } }
+function okuTus(e) { if (e.key === 'Escape') { e.stopImmediatePropagation(); readBack(); } }
 
-EKRANLAR.read = { ciz: renderRead, tus: okuTus };
+EKRANLAR.read = { ciz: renderRead, tus: okuTus, gerek: function (v) { return ['kartlar'].concat(parcalari(v.deck.cno)); }, geri: readBack };
 
-export { ctxSrc, openRead, renderRead };
+export { ctxSrc, openRead };

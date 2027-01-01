@@ -2,7 +2,7 @@
 import { app, esc, hashOf, plainOf, toast } from './araclar.js';
 import { STATUS_TR, cur, record, stats, status, unrecord } from './kayit.js';
 import { prefs } from './ayarlar.js';
-import { CARD, WORDS } from './veri.js';
+import { DECKS, KELIME, ilkKart, kartOf } from './veri.js';
 import { view } from './ekran.js';
 import { SANLA } from './kaydirma.js';
 
@@ -55,21 +55,24 @@ function sentenceHTML(g, a, b, furi) {
 // ---------- adaptif furigana ----------
 // prefs.adapt: bilinen (yeşil) ve ✗ sayısı ✓ sayısını en az HARD_D geçen kelimelerin cümledeki okunuşu gizlenir; kartlarda olan her kelimeye
 // dokunulabilir: ✗ eklenir (yeşilse FORGOT_W), okunuşu açılır, tekrar dokununca geri alınır. Kartlarda olmayan kelimenin okunuşu hep görünür.
-var HARD_D = 8, OCC = null, bulKelime = null;
+var HARD_D = 8, ISARET = null, bulKelime = null;
 function hideFuri(gk) { var s = stats.get(gk); return !!s && (status(gk) === 'g' || s.r - s.g >= HARD_D); }
 
 // cümle (g) -> içindeki kelimelerin yerleri [{ id: gk, a, b }]
 function wordsIn(g) {
-  if (!OCC) {
-    OCC = new Map(); bulKelime = KKFurigana.kur(Array.from(WORDS, function (x) { return [x[0], x[1].w, x[1].r]; }));
-    CARD.forEach(function (c) { (c.occ || []).forEach(function (o) {
-      var s = c.deck.sents[o[0]], l = s && OCC.get(s.g); if (!s) return;
-      if (!l) OCC.set(s.g, l = []);
-      if (WORDS.has(c.gk) && !l.some(function (x) { return x.id === c.gk && x.a === o[1]; })) l.push({ id: c.gk, a: o[1], b: o[2] });
-    }); });
+  if (!ISARET) {
+    ISARET = new Map(); bulKelime = KKFurigana.kur(KELIME.map(function (k) { return [k.gk, k.w, k.r]; }));
+    DECKS.forEach(function (d) { (d.asil ? [d.asil, d] : [d]).forEach(function (x) { x.occ.forEach(function (o, wi) {
+      var id = KELIME[x.kel[wi]].gk;
+      for (var j = 0; j < o.length; j += 3) {
+        var v = x.cno[o[j]], l = ISARET.get(v), a = o[j + 1]; if (!l) ISARET.set(v, l = []);
+        if (!l.some(function (y) { return y.id === id && y.a === a; })) l.push({ id: id, a: a, b: o[j + 2] });
+      }
+    }); }); });
   }
-  var l = OCC.get(g) || [];
-  if (!l.hazir) { l = bulKelime(g, l); l.hazir = true; OCC.set(g, l); }
+  if (g.cno === undefined) return bulKelime(g, []);
+  var l = ISARET.get(g.cno) || [];
+  if (!l.hazir) { l = bulKelime(g, l); l.hazir = true; ISARET.set(g.cno, l); }
   return l;
 }
 
@@ -144,7 +147,7 @@ function tapAny(el) {
   if (eski) { unrecord(eski); delete taps[gk]; }
   if (eski && !!eski[2] === bil) toast((bil ? '✓' : '✗') + ' geri alındı');
   else { // öbür renkteyse yenisi onun yerine geçer
-    var dk = view.deck && view.deck.id + '/' + gk, w = record(CARD.get(dk) || CARD.get(WORDS.get(gk).decks[0] + '/' + gk), bil, 0, false, 0, { src: 'd', sent: el.dataset.h });
+    var w = record(view.deck && kartOf(view.deck.id, gk) || ilkKart(gk), bil, 0, false, 0, { src: 'd', sent: el.dataset.h });
     taps[gk] = cur.e[cur.e.length - 1]; toast(w + (bil ? ' yeşil eklendi' : ' kırmızı eklendi'));
   }
   var on = !!taps[gk];
@@ -186,7 +189,7 @@ function ctxHTML(card, o, taps) {
     while (e < txt.length && own[e] === w) e++;
     var part = esc(txt.slice(k, e));
     if (w === MARK) out += '<mark>' + part + '</mark>';
-    else if (w) out += '<button type="button" class="tw' + (taps[w.c.gk] ? ' on' : '') + '" data-ck="' + esc(w.c.ck) + '" aria-pressed="' + !!taps[w.c.gk] + '" title="Bilmiyorsan dokun: ✗ eklenir, tekrar dokununca geri alınır">' + part + '</button>';
+    else if (w) out += '<button type="button" class="tw' + (taps[w.c.gk] ? ' on' : '') + '" data-gk="' + esc(w.c.gk) + '" aria-pressed="' + !!taps[w.c.gk] + '" title="Bilmiyorsan dokun: ✗ eklenir, tekrar dokununca geri alınır">' + part + '</button>';
     else out += part;
     k = e;
   }

@@ -1,12 +1,14 @@
 // Çalışma oturumu: kart, cevap, geri al.
+import { lsGet, lsSet } from './depo.js';
 import { app, esc, hashOf, plainOf, shuffle, toast } from './araclar.js';
-import { cur, flushNow, lsGet, lsSet, record, stats, status, unrecord } from './kayit.js';
+import { cur, flushNow, record, stats, status, unrecord } from './kayit.js';
 import { prefs } from './ayarlar.js';
 import { TT } from './trdil.js';
-import { CARD, EXAM_POOL, EXTRA, TATO, WORDS, deckById } from './veri.js';
+import { EXAM_POOL, KELIME, TATO, WORDS, deckById, ilkKart, kartOf } from './veri.js';
+import { kartParcalari } from './yukle.js';
 import { fontAttrs, fontTag, takeFont } from './yazitipi.js';
 import { countsHTML, ctxHTML, furiHTML, rubyW, tateC, trHTML } from './cumle.js';
-import { EKRANLAR, go, view } from './ekran.js';
+import { EKRANLAR, go, render, view } from './ekran.js';
 import { TASK_TURS, dayKey, taskTurs } from './gunluk.js';
 import { SFAVS, toggleSfav } from './begeni.js';
 import { renderYaz, yazAnlam, yazIleri, yazSonuc, yazTekrar, yazTur } from './yazma-ekran.js';
@@ -18,19 +20,19 @@ import { saveDlg } from './kayit-penceresi.js';
 function frontInfo(v) {
   var cx = v.cx && v.cx[v.pos];
   var yz = yazTur(v), ys = yz && v.ys[v.pos];
-  return { src: yz ? (yz === 'ters' ? 't' : 'y') : v.so ? 'c' : 'k', pick: ys && !ys.ok ? ys.y.slice(0, 80) : undefined, sent: cx ? hashOf(plainOf(cx.c.deck.sents[cx.o[0]].g)) : '', hid: v.hid && v.hid[v.pos] || 0 };
+  return { src: yz ? (yz === 'ters' ? 't' : 'y') : v.so ? 'c' : 'k', pick: ys && !ys.ok ? ys.y.slice(0, 80) : undefined, sent: cx ? hashOf(cx.c.deck.sents[cx.o[0]].p) : '', hid: v.hid && v.hid[v.pos] || 0 };
 }
 
 // ön yüzdeki cümlede kelimeye dokunma: kart başına kelime başına bir ✗; ikinci dokunuş o basışı siler. Yalnızca istatistik.
 function tapWord(btn) {
   var v = view; if (v.name !== 'study' || v.flipped) return;
-  var c = CARD.get(btn.dataset.ck); if (!c) return;
+  var c = kartOf(v.queue[v.pos].deck.id, btn.dataset.gk) || (v.cx[v.pos] && v.cx[v.pos].c.deck.bul(btn.dataset.gk)); if (!c) return;
   var taps = v.taps || (v.taps = {});
   if (taps[c.gk]) { unrecord(taps[c.gk]); delete taps[c.gk]; }
   else { record(c, false, 0, false, 0, Object.assign(frontInfo(v), { src: 'd', hid: 0 })); taps[c.gk] = cur.e[cur.e.length - 1]; }
   var on = !!taps[c.gk];
   app.querySelectorAll('.ctx .tw').forEach(function (b) {
-    if (CARD.get(b.dataset.ck).gk === c.gk) { b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); }
+    if (b.dataset.gk === c.gk) { b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); }
   });
 }
 
@@ -75,13 +77,13 @@ function fkKalan() { return Math.max(0, TASK_TURS - taskTurs(['fk'], Date.now())
 function kilitli(v) { return !!v.zor && prefs.fkZor && fkKalan() > 0; }
 function zorBasla(sonra) {
   var kalan = prefs.fkZor ? fkKalan() : 0; if (!kalan) return false;
-  var d = deckById('all'), by = new Map(), y = lsGet('kk.fkyarim', null);
-  d.cards.forEach(function (c) { if (status(c.gk) !== 'n') by.set(c.gk, c); });
+  var by = new Map(), y = lsGet('kk.fkyarim', null);
+  KELIME.forEach(function (k) { if (status(k.gk) !== 'n') by.set(k.gk, k); });
   if (by.size < ROUND_MAX) return false;
-  var v = { name: 'study', deck: d, goal: ROUND_MAX, pos: 0, flipped: false, shownAt: Date.now(), hist: [], g: 0, r: 0, font: takeFont(), fk: true, zor: true, tur: TASK_TURS - kalan + 1, sonra: sonra };
-  if (y && y.gun === dayKey(Date.now()) && y.pos < y.q.length && y.q.every(function (gk) { return by.has(gk); })) {
-    v.queue = y.q.map(function (gk) { return by.get(gk); }); v.pos = y.pos; v.g = y.g; v.r = y.r; v.goal = y.q.length;
-  } else v.queue = fkOrder(Array.from(by.values()), function (c) { return [c.gk]; }).slice(0, ROUND_MAX);
+  var v = { name: 'study', deck: deckById('all'), goal: ROUND_MAX, pos: 0, flipped: false, shownAt: Date.now(), hist: [], g: 0, r: 0, font: takeFont(), fk: true, zor: true, tur: TASK_TURS - kalan + 1, sonra: sonra };
+  if (y && y.gun === dayKey(Date.now()) && Array.isArray(y.q) && y.pos < y.q.length && y.q.every(function (gk) { return by.has(gk); })) {
+    v.queue = y.q.map(ilkKart); v.pos = y.pos; v.g = y.g; v.r = y.r; v.goal = y.q.length;
+  } else v.queue = fkOrder(Array.from(by.values()), function (k) { return [k.gk]; }).slice(0, ROUND_MAX).map(function (k) { return ilkKart(k.gk); });
   go(v);
   return true;
 }
@@ -119,9 +121,10 @@ function endRound(v, early, lastW) {
 var CTX_KEEP = 4;
 function ctxPool(card) {
   var out = [], seen = new Set(), own = card.deck.virtual || EXAM_POOL && window.EXAM_GRAMMAR && EXAM_GRAMMAR[card.deck.id];
-  [card].concat(own ? [] : WORDS.get(card.gk).decks.map(function (id) { return CARD.get(id + '/' + card.gk); })).forEach(function (c) {
+  [card].concat(own ? [] : WORDS.get(card.gk).decks.map(function (id) { return kartOf(id, card.gk); })).forEach(function (c) {
     c.occ.forEach(function (o) {
-      var p = plainOf(c.deck.sents[o[0]].g);
+      var s = c.deck.sents[o[0]]; if (!s.var) return; // parçası henüz inmemiş cümle havuza girmez
+      var p = s.p;
       if (!seen.has(p)) { seen.add(p); out.push({ c: c, o: o, h: hashOf(p) }); }
     });
   });
@@ -149,8 +152,9 @@ function exsHTML(card, front) {
   if (head === 2) [front, { c: card, o: card.occ[0] }].forEach(function (x) { seenG.add(x.c.deck.sents[x.o[0]].g); list.push({ d: x.c.deck, oc: x.o }); });
   // Tatoeba cümlesi başka destelerde ayrı "Ek örnek" kutusunda (yalnızca kırmızı basılmışsa) çıkar, burada tekrar edilmez
   [card.deck.id].concat(WORDS.get(card.gk).decks.filter(function (id) { return id !== card.deck.id && id !== TATO.id; })).forEach(function (id) {
-    var c = CARD.get(id + '/' + card.gk);
+    var c = kartOf(id, card.gk);
     c.occ.forEach(function (oc) {
+      if (!c.deck.sents[oc[0]].var) return;
       var g = c.deck.sents[oc[0]].g;
       if (seenG.has(g)) return;
       seenG.add(g); list.push({ d: c.deck, oc: oc });
@@ -203,12 +207,12 @@ function renderStudy() {
   h += '</div>';
   if (v.flipped) {
     h += exsHTML(card, cx);
-    var st = stats.get(card.gk), ex = EXTRA[card.gk];
-    v.extraShown = !!(ex && st && st.r > 0) && d !== TATO && !(cx && cx.c.deck === TATO);
+    var st = stats.get(card.gk), ek = kartOf(TATO.id, card.gk), ex = ek && ek.deck.sents[ek.occ[0][0]];
+    v.extraShown = !!(ex && ex.var && st && st.r > 0) && d !== TATO && !(cx && cx.c.deck === TATO);
     if (v.extraShown) {
       h += '<div class="extra"><div class="no"><span>Ek örnek · daha önce kırmızı bastığın için</span>' +
-        '<a href="https://tatoeba.org/tr/sentences/show/' + encodeURIComponent(ex.id) + '" target="_blank" rel="noopener">Tatoeba #' + esc(ex.id) + '</a></div>' +
-        '<p class="ja' + tateC() + '" lang="ja">' + furiHTML(ex.g, ex.h[0], ex.h[1], card.gk) + '</p>' + trHTML({ g: ex.g, t: ex.t }, 'p', card.gk) + '</div>';
+        '<a href="https://tatoeba.org/tr/sentences/show/' + encodeURIComponent(ex.tid) + '" target="_blank" rel="noopener">Tatoeba #' + esc(ex.tid) + '</a></div>' +
+        '<p class="ja' + tateC() + '" lang="ja">' + furiHTML(ex.g, ek.occ[0][1], ek.occ[0][2], card.gk) + '</p>' + trHTML({ g: ex.g, t: ex.t }, 'p', card.gk) + '</div>';
     }
   }
   h += '</div>';
@@ -228,7 +232,7 @@ function renderStudy() {
     document.getElementById('card').addEventListener('click', function (e) {
       var tw = e.target.closest('.tw');
       if (tw) { e.stopPropagation(); tapWord(tw); return; }
-      if (e.target.closest('#ctxshow')) { v.cx[v.pos] = pickCtx(card); v.hid[v.pos] = 2; renderStudy(); return; }
+      if (e.target.closest('#ctxshow')) { v.cx[v.pos] = pickCtx(card); v.hid[v.pos] = 2; render(); return; }
       flip();
     });
     document.getElementById('reveal').addEventListener('click', flip);
@@ -286,7 +290,7 @@ function startReview() {
   var ks = fkOrder(reviewKeys(), function (gk) { return [gk]; });
   if (!prefs.more) ks = ks.slice(0, ROUND_MAX);
   if (!ks.length) return;
-  go({ name: 'study', deck: REV, queue: ks.map(function (gk) { return CARD.get(WORDS.get(gk).decks[0] + '/' + gk); }), goal: Math.min(ROUND_MAX, ks.length), pos: 0, flipped: false, shownAt: Date.now(), hist: [], g: 0, r: 0, font: takeFont(), fk: false });
+  go({ name: 'study', deck: REV, queue: ks.map(ilkKart), goal: Math.min(ROUND_MAX, ks.length), pos: 0, flipped: false, shownAt: Date.now(), hist: [], g: 0, r: 0, font: takeFont(), fk: false });
 }
 
 // Cevap bekletme: kart her ilk gösterildiğinde "Cevabı göster" prefs.waitSec saniye boyunca kapalı (buton, karta dokunma, Boşluk/Enter)
@@ -318,8 +322,9 @@ window.addEventListener('scroll', checkGate, { passive: true });
 window.addEventListener('resize', checkGate);
 function flip() {
   if (view.name !== 'study' || view.flipped || waiting()) return;
-  view.flipped = true; view.flippedAt = Date.now(); view.scrolled = false; renderStudy();
-  var yes = document.getElementById('yes'); if (yes) yes.focus({ preventScroll: true });
+  view.flipped = true; view.flippedAt = Date.now(); view.scrolled = false;
+  view.cizince = function () { var yes = document.getElementById('yes'); if (yes) yes.focus({ preventScroll: true }); };
+  render();
 }
 function answer(ok) {
   var v = view; if (v.name !== 'study' || !v.flipped) return;
@@ -334,7 +339,7 @@ function answer(ok) {
   zorYaz(v);
   var reached = !v.done && v.pos >= v.goal;
   if (reached) saveRound(v);
-  renderStudy(); window.scrollTo(0, 0);
+  render(); window.scrollTo(0, 0);
   if (reached) toast('Oturum tamamlandı ✓ · ' + v.goal + ' kart · istersen devam et, ✕ ile çık' + (w > 1 ? ' · ' + w + ' kırmızı eklendi' : ''));
   else if (w > 1) toast('Öğrendiğin kelimeyi unuttun · ' + w + ' kırmızı eklendi');
 }
@@ -345,7 +350,7 @@ function undo() {
   v.taps = {};
   if (last.ok) v.g--; else v.r--;
   v.pos = last.pos; zorYaz(v); v.flipped = true; v.scrolled = true; v.shownAt = Date.now();
-  renderStudy(); toast('Son cevap geri alındı');
+  render(); toast('Son cevap geri alındı');
 }
 function endRoundEarly() {
   var v = view;
@@ -356,7 +361,6 @@ function endRoundEarly() {
 }
 function kartTus(e) {
   if (e.metaKey || e.ctrlKey || e.altKey) return;
-  if (view.name !== 'study') return;
   var k = e.key;
   if (view.yaz && (!view.flipped || !yazAnlam(view, yazTur(view)))) { // yazarken tuşlar kutunundur; klavye dönüşümü sürerken Esc de
     if (e.isComposing || e.keyCode === 229) return;
@@ -372,6 +376,7 @@ function kartTus(e) {
   else if (k === 'Escape') { endRoundEarly(); }
 }
 
-EKRANLAR.study = { ciz: renderStudy, tus: kartTus };
+function kartGerek(v) { return kartParcalari(v.queue[v.pos], v.so && [v.so[v.pos]], v.flipped); }
+EKRANLAR.study = { ciz: renderStudy, tus: kartTus, gerek: kartGerek, geri: endRoundEarly };
 
-export { REV, REV_MIN, ROUND_MAX, WELL_D, answer, bindExs, endRoundEarly, exsHTML, fkOrder, renderStudy, reviewKeys, startReview, startRound, undo, zorBasla };
+export { REV, REV_MIN, ROUND_MAX, WELL_D, answer, bindExs, endRoundEarly, exsHTML, fkOrder, reviewKeys, startReview, startRound, undo, zorBasla };

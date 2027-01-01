@@ -2,7 +2,8 @@
 import { app, esc } from './araclar.js';
 import { STATUS_TR, stats, status } from './kayit.js';
 import { prefs } from './ayarlar.js';
-import { CARD, EXAM_POOL, WORDS } from './veri.js';
+import { EXAM_POOL, WORDS, ilkKart } from './veri.js';
+import { kelimeParcalari } from './yukle.js';
 import { countsHTML, rubyW } from './cumle.js';
 import { EKRANLAR, go, goBackTo, view } from './ekran.js';
 import { bindExs, exsHTML } from './oturum.js';
@@ -41,7 +42,7 @@ function kanjiLinksHTML(card) {
 }
 function openWord(gk, via) {
   view.y = window.scrollY;
-  go({ name: 'word', card: CARD.get(WORDS.get(gk).decks[0] + '/' + gk), via: via, back: view });
+  go({ name: 'word', card: ilkKart(gk), via: via, back: view });
 }
 
 // karttan bu kelimeye kadar geçilen görünümler: [çalışma kartı, kelime, kelime, …, şimdiki]
@@ -84,8 +85,8 @@ function renderWord() {
   bindPath(path);
   bindExs();
 }
-function kelimeTus(e) { if (view.name === 'word' && e.key === 'Escape') { e.stopImmediatePropagation(); goBackTo(view.back); } }
+function kelimeTus(e) { if (e.key === 'Escape') { e.stopImmediatePropagation(); goBackTo(view.back); } }
 
-EKRANLAR.word = { ciz: renderWord, tus: kelimeTus };
+EKRANLAR.word = { ciz: renderWord, tus: kelimeTus, gerek: function (v) { return kelimeParcalari(v.card.gk); }, geri: function () { goBackTo(view.back); } };
 
-export { KW_OPEN, kanjiLinksHTML, kanjiMates, kanjiOf, openWord, renderWord };
+export { KW_OPEN, kanjiLinksHTML, kanjiMates, kanjiOf, openWord };

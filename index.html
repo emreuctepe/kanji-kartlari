@@ -13,32 +13,60 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&display=swap" crossorigin>
 <link rel="stylesheet" href="style.css">
+<link rel="preload" href="data/v/dizin.json" as="fetch" crossorigin>
+<!-- modüller: tools/build_sw.mjs yazar -->
+<link rel="modulepreload" href="js/aktar.js">
+<link rel="modulepreload" href="js/anasayfa.js">
+<link rel="modulepreload" href="js/araclar.js">
+<link rel="modulepreload" href="js/ayarlar.js">
+<link rel="modulepreload" href="js/begeni.js">
+<link rel="modulepreload" href="js/cumle.js">
+<link rel="modulepreload" href="js/cumleler.js">
+<link rel="modulepreload" href="js/depo.js">
+<link rel="modulepreload" href="js/deste.js">
+<link rel="modulepreload" href="js/ekran.js">
+<link rel="modulepreload" href="js/guncelle.js">
+<link rel="modulepreload" href="js/gunluk.js">
+<link rel="modulepreload" href="js/kalip.js">
+<link rel="modulepreload" href="js/kaydirma.js">
+<link rel="modulepreload" href="js/kayit-penceresi.js">
+<link rel="modulepreload" href="js/kayit.js">
+<link rel="modulepreload" href="js/kelime.js">
+<link rel="modulepreload" href="js/klasorler.js">
+<link rel="modulepreload" href="js/oku.js">
+<link rel="modulepreload" href="js/oturum.js">
+<link rel="modulepreload" href="js/parcali.js">
+<link rel="modulepreload" href="js/test.js">
+<link rel="modulepreload" href="js/trdil.js">
+<link rel="modulepreload" href="js/veri.js">
+<link rel="modulepreload" href="js/yazitipi.js">
+<link rel="modulepreload" href="js/yazma-ekran.js">
+<link rel="modulepreload" href="js/yukle.js">
+<!-- /modüller -->
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- yazı tipi ilk çizimi bekletmez: inince yerine geçer -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&display=swap" crossorigin media="print" onload="this.media='all'">
 </head>
 <body>
-<div id="app"></div>
-<script src="data/decks.js"></script>
-<script src="data/extra.js"></script>
-<script src="data/progress.js"></script>
-<script src="data/exam.js"></script>
-<script src="data/exam_gramer.js"></script>
-<script src="data/quiz.js"></script>
-<script src="data/konular.js"></script>
-<script src="bulut.js"></script>
-<script src="okunus.js"></script>
-<script src="furigana.js"></script>
-<script src="fukushu.js"></script>
-<script src="yazma.js"></script>
-<script type="module" src="js/ana.js"></script>
+<div id="app"><div class="wrap bekle" role="status"><p>Yükleniyor…</p></div></div>
 <script>
-if ('serviceWorker' in navigator && location.protocol !== 'file:') {
-  navigator.serviceWorker.register('sw.js');
-  // ana ekrandan açılınca tarayıcıdan ilerlemeyi silmemesini iste
-  if (matchMedia('(display-mode: standalone)').matches && navigator.storage && navigator.storage.persist) navigator.storage.persist();
-}
+// Uygulama açılamazsa (dosya inmedi, tarayıcı çok eski) boş ekran yerine neden ve ne yapılacağı
+window.KK_HATA = function (e) {
+  if (window.console) console.error(e && e.stack || e);
+  if (window.KK_ACILDI) return;
+  clearTimeout(window.KK_SURE);
+  document.getElementById('app').innerHTML = '<div class="wrap bekle" role="alert"><h1>Açılamadı</h1><p>Uygulamanın dosyaları inmedi. İnternetini denetleyip yeniden dene. Çalışma kaydın bu cihazda duruyor.</p>' +
+    '<p class="actions"><button class="btn primary" onclick="location.reload()">Yeniden dene</button></p><p class="muted">' + String(e && e.message || '').replace(/[<&]/g, '') + '</p></div>';
+};
+window.KK_SURE = setTimeout(function () { window.KK_HATA({ message: 'Süre doldu.' }); }, 30000);
+window.addEventListener('error', function (e) { if (e.target && e.target.tagName === 'SCRIPT' || e.error) window.KK_HATA(e.error || { message: 'Dosya inmedi: ' + e.target.src.split('/').pop() }); }, true);
 </script>
+<script defer src="okunus.js"></script>
+<script defer src="furigana.js"></script>
+<script defer src="fukushu.js"></script>
+<script defer src="yazma.js"></script>
+<script defer src="bulut.js"></script>
+<script type="module" src="js/ana.js"></script>
 </body>
 </html>

@@ -1,6 +1,7 @@
 // Günlük çalışma: süre, seri, görevler.
+import { lsGet } from './depo.js';
 import { esc, toast } from './araclar.js';
-import { allEvents, lsGet, store } from './kayit.js';
+import { allEvents } from './kayit.js';
 import { prefs, savePrefs } from './ayarlar.js';
 import { TT } from './trdil.js';
 import { render } from './ekran.js';
@@ -36,7 +37,6 @@ function dailyActivity() {
   return days;
 }
 function streakHTML() {
-  if (!store.ready) return '';
   var goal = prefs.goal * 60000, days = dailyActivity(), now = Date.now();
   function at(i) { return days[dayKey(now - i * 86400000)] || { ms: 0, n: 0 }; }
   // seviye hedefin yüzdesine göre: 0 = <1 dk, 1 = <%25, 2 = <%50, 3 = <%75, 4 = <%100, 5 = hedef tamam

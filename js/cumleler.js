@@ -1,5 +1,6 @@
 // Tüm cümleler sayfası.
 import { app, esc, kanaOf, norm, shuffle, toast } from './araclar.js';
+import { parcali } from './parcali.js';
 import { stats, status } from './kayit.js';
 import { prefs, savePrefs } from './ayarlar.js';
 import { TRUI, TT } from './trdil.js';
@@ -8,19 +9,30 @@ import { furiHTML, trHTML } from './cumle.js';
 import { EKRANLAR, go, view } from './ekran.js';
 import { bindQuiz, quizBtns, sentCards } from './test.js';
 
-var sentsReady = false;
-function sentsInit() {
-  if (sentsReady) return;
-  var col = window.Intl && Intl.Collator ? new Intl.Collator('ja') : null;
-  SENTS.forEach(function (e) {
+// Arama metni ve alfabetik sıra. Cümleler indikten sonra boş zamanda dilim dilim hazırlanır (sentsHazirla); sayfa ondan önce
+// açılırsa kalanı o an biter.
+var hazirN = 0, parca = [], sentsReady = false, DILIM = 400;
+var col = window.Intl && Intl.Collator ? new Intl.Collator('ja') : null;
+function abcSira(a, b) { return col ? col.compare(a.key, b.key) : (a.key < b.key ? -1 : a.key > b.key ? 1 : 0); }
+function dilim() {
+  var l = SENTS.slice(hazirN, hazirN + DILIM);
+  l.forEach(function (e) {
     var kana = kanaOf(e.g);
     e.key = kana.replace(/^[^\p{L}\p{N}]+/u, '');
     e.hay = norm([e.p, kana, e.t, e.e || '', e.src.join(' ')].join('\n'));
   });
-  // alfabetik = okunuşa göre gojūon sırası
-  SENTS.slice().sort(function (a, b) { return col ? col.compare(a.key, b.key) : (a.key < b.key ? -1 : a.key > b.key ? 1 : 0); })
-    .forEach(function (e, i) { e.abc = i; });
-  sentsReady = true;
+  parca = parca.concat(l.sort(abcSira)); hazirN += l.length;
+}
+function sentsInit() {
+  if (sentsReady) return;
+  while (hazirN < SENTS.length) dilim();
+  // alfabetik = okunuşa göre gojūon sırası; dilimler kendi içinde sıralı olduğu için bu son sıralama kısadır
+  parca.sort(abcSira).forEach(function (e, i) { e.abc = i; });
+  parca = null; sentsReady = true;
+}
+function sentsHazirla() {
+  var bos = window.requestIdleCallback ? function (f) { requestIdleCallback(f, { timeout: 4000 }); } : function (f) { setTimeout(f, 60); };
+  bos(function sonraki() { if (sentsReady || !SENTS.length) return; if (hazirN < SENTS.length) { dilim(); bos(sonraki); } else sentsInit(); });
 }
 
 // cümlenin yanlış puanı: içindeki kelimelerin en yüksek ✗ sayısı, eşitse toplam ✗
@@ -48,14 +60,14 @@ function renderSents() {
   var q = document.getElementById('sq'), timer = null;
   q.addEventListener('input', function () {
     clearTimeout(timer);
-    timer = setTimeout(function () { v.q = q.value; fillSents(); }, 120);
+    timer = setTimeout(function () { v.q = q.value; v.kac = 0; fillSents(); }, 120);
   });
   q.addEventListener('keydown', function (e) { if (e.key === 'Enter') q.blur(); });
   app.querySelectorAll('.seg [data-sort]').forEach(function (b) {
     b.addEventListener('click', function () {
       prefs.sentSort = b.dataset.sort; savePrefs();
       app.querySelectorAll('.seg [data-sort]').forEach(function (x) { var on = x === b; x.classList.toggle('on', on); x.setAttribute('aria-pressed', on); });
-      fillSents();
+      v.kac = 0; fillSents();
     });
   });
   document.getElementById('rand10').addEventListener('click', showRandomSents);
@@ -83,10 +95,12 @@ function fillSents() {
   var qc = sentCards(list);
   document.getElementById('squiz').innerHTML = quizBtns(qc);
   bindQuiz(function () { return qc; }, TT('すべての文'));
-  document.getElementById('slist').innerHTML = list.length ? list.map(function (e) {
+  var ul = document.getElementById('slist');
+  if (!list.length) { parcali(ul, [], null, v); ul.innerHTML = '<li class="empty">Bu aramayla cümle yok.</li>'; return; }
+  parcali(ul, list, function (e) {
     var open = v.open.has(e.i);
     return '<li><div class="sent' + (open ? ' open' : '') + '" role="button" tabindex="0" aria-expanded="' + open + '" data-i="' + e.i + '">' + sentInner(e, open) + '</div></li>';
-  }).join('') : '<li class="empty">Bu aramayla cümle yok.</li>';
+  }, v);
 }
 
 // rastgele 10 cümle, furiganasız düz metin, alt alta (arama varsa bulunanlardan); Yenile yeni 10 cümle çeker.
@@ -145,6 +159,6 @@ function toggleSent(el) {
   el.innerHTML = sentInner(e, open);
 }
 
-EKRANLAR.sents = { ciz: renderSents };
+EKRANLAR.sents = { ciz: renderSents, gerek: function () { return ['hepsi']; } };
 
-export { renderSents };
+export { sentsHazirla };

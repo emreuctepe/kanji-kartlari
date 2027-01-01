@@ -36,7 +36,9 @@ const EKRANLAR = {
   const surum = require('child_process').execSync('git rev-parse HEAD', { cwd: eski }).toString().trim().slice(0, 10), depo = path.join(require('os').tmpdir(), 'ekran-eski-' + surum); fs.mkdirSync(depo, { recursive: true });
   const secim = process.env.EKRAN ? process.env.EKRAN.split(',') : Object.keys(EKRANLAR);
   const isler = []; for (const e of secim) for (const [boy, koyu] of [['iphone', false], ['kucuk', true], ['genis', false]]) isler.push([e, boy, koyu]);
-  const cek = async (adres, [saklanan, git], boy, koyu) => { const p = await sayfa(t, adres, { boy: BOYLAR[boy], koyu, telefon: boy !== 'genis', saklanan }); try { await p.waitForSelector('.decks', { timeout: 15000 }); await p.waitForTimeout(400); await git(p); await p.waitForTimeout(250); return [await p.screenshot(), p.hatalar.slice()]; } finally { await p.context().close(); } };
+  // önce bir kez aç: uygulama açılmıyorsa ekranları tek tek bekleme
+  { const p = await sayfa(t, B.adres, {}); const ok = await p.waitForSelector('.decks', { timeout: 8000 }).catch(() => null); if (!ok) { console.error('uygulama açılmadı', p.hatalar); process.exit(1); } await p.context().close(); }
+  const cek = async (adres, [saklanan, git], boy, koyu) => { const p = await sayfa(t, adres, { boy: BOYLAR[boy], koyu, telefon: boy !== 'genis', saklanan }); try { await p.waitForSelector('.decks', { timeout: 8000 }); await p.waitForTimeout(400); await git(p); await p.waitForTimeout(250); return [await p.screenshot(), p.hatalar.slice()]; } finally { await p.context().close(); } };
   const isci = async () => {
     for (let is; (is = isler.shift());) {
       const [e, boy, koyu] = is, ad = `${e}-${boy}${koyu ? '-koyu' : ''}`;

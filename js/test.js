@@ -2,10 +2,11 @@
 import { app, esc, shuffle, toast } from './araclar.js';
 import { cur, flushNow, record, status, unrecord } from './kayit.js';
 import { prefs } from './ayarlar.js';
-import { CARD, WORDS } from './veri.js';
+import { TEST, WORDS, kartOf } from './veri.js';
+import { QUIZ, kartParcalari } from './yukle.js';
 import { fontAttrs, fontTag, takeFont } from './yazitipi.js';
 import { countsHTML, rubyW } from './cumle.js';
-import { EKRANLAR, go, goBackTo, view } from './ekran.js';
+import { EKRANLAR, go, goBackTo, hazirla, render, view } from './ekran.js';
 import { ROUND_MAX, bindExs, exsHTML } from './oturum.js';
 
 // ---------- çeviri testi ----------
@@ -13,20 +14,20 @@ import { ROUND_MAX, bindExs, exsHTML } from './oturum.js';
 // içeriği olmayan kelimeler sorulmaz (düğmede hazır / toplam yazar). Cevaptan önce cümle gösterilmez ki bağlamdan bulunmasın; yazımı aynı olup okunuşu
 // farklı kart varsa hangisi olduğu belli olsun diye okunuş yazılır. Doğru = 1 yeşil, yanlış ya da Bilmiyorum = 1 kırmızı
 // (yeşil kelimede de 1). Önce yeşil olmayan kelimeler gelir.
-var QUIZ = window.QUIZ_DATA || {}, QLANG = { tr: 'Türkçe', en: 'İngilizce' }, HOMO = null;
+var QLANG = { tr: 'Türkçe', en: 'İngilizce' }, HOMO = null;
 function sameSpelling(card) {
   if (!HOMO) { HOMO = new Map(); WORDS.forEach(function (w) { HOMO.set(w.w, (HOMO.get(w.w) || 0) + 1); }); }
   return HOMO.get(card.w) > 1;
 }
-function quizCards(cards) { return cards.filter(function (c) { return QUIZ[c.gk]; }); }
+function quizCards(cards) { return cards.filter(function (c) { return TEST.has(c.gk); }); }
 
 // cümlelerdeki kelimelerin kartları, kelime başına bir kez
 function sentCards(list) {
   var seen = new Set(), out = [];
   list.forEach(function (e) {
     e.gks.forEach(function (gk) {
-      if (seen.has(gk) || !QUIZ[gk]) return;
-      for (var i = 0; i < e.ids.length; i++) { var c = CARD.get(e.ids[i] + '/' + gk); if (c) { seen.add(gk); out.push(c); return; } }
+      if (seen.has(gk) || !TEST.has(gk)) return;
+      for (var i = 0; i < e.ids.length; i++) { var c = kartOf(e.ids[i], gk); if (c) { seen.add(gk); out.push(c); return; } }
     });
   });
   return out;
@@ -40,7 +41,8 @@ function quizBtns(cards) {
 function bindQuiz(cards, title) {
   app.querySelectorAll('[data-quiz]').forEach(function (b) { b.addEventListener('click', function () { startQuiz(b.dataset.quiz, quizCards(cards()), title); }); });
 }
-function startQuiz(lang, cards, title) {
+function startQuiz(lang, cards, title) { hazirla(['test', 'kartlar'], function () { testeBasla(lang, cards, title); }); }
+function testeBasla(lang, cards, title) {
   var rest = shuffle(cards.filter(function (c) { return status(c.gk) !== 'g'; }));
   var q = rest.concat(shuffle(cards.filter(function (c) { return status(c.gk) === 'g'; })));
   if (!prefs.more) q = q.slice(0, ROUND_MAX);
@@ -81,14 +83,15 @@ function pickQuiz(oi) {
   record(it.c, ok, Date.now() - v.shownAt, false, 1, { src: v.lang, pick: ok ? undefined : oi < 0 ? '' : QUIZ[it.c.gk][v.lang === 'en' ? 1 : 0][oi] });
   v.hist.push({ pos: v.pos, ok: ok, ev: cur.e[cur.e.length - 1] });
   if (ok) v.g++; else v.r++;
-  v.pick = oi; renderQuiz();
-  document.getElementById('qnext').focus({ preventScroll: true });
+  v.pick = oi;
+  v.cizince = function () { document.getElementById('qnext').focus({ preventScroll: true }); };
+  render();
 }
 function nextQuiz() {
   var v = view; if (v.name !== 'quiz' || v.pick === null) return;
   if (v.pos + 1 >= v.queue.length) { endQuiz(); return; }
   v.pos++; v.pick = null; v.taps = {}; v.shownAt = Date.now();
-  renderQuiz(); window.scrollTo(0, 0);
+  render(); window.scrollTo(0, 0);
 }
 function undoQuiz() {
   var v = view; if (v.name !== 'quiz' || !v.hist.length) return;
@@ -96,7 +99,7 @@ function undoQuiz() {
   unrecord(last.ev);
   if (last.ok) v.g--; else v.r--;
   v.pos = last.pos; v.pick = null; v.taps = {}; v.shownAt = Date.now();
-  renderQuiz(); window.scrollTo(0, 0); toast('Son cevap geri alındı');
+  render(); window.scrollTo(0, 0); toast('Son cevap geri alındı');
 }
 function endQuiz() {
   var v = view;
@@ -104,7 +107,7 @@ function endQuiz() {
   if (v.hist.length) toast('Çeviri testi · ✓ ' + v.g + ' · ✗ ' + v.r);
 }
 function testTus(e) {
-  if (e.metaKey || e.ctrlKey || e.altKey || view.name !== 'quiz' || e.repeat) return;
+  if (e.metaKey || e.ctrlKey || e.altKey || e.repeat) return;
   var k = e.key, v = view, onBtn = e.target.closest && e.target.closest('button, a, summary');
   if (k === 'Escape') { e.stopImmediatePropagation(); endQuiz(); }
   else if (k === 'z' || k === 'Z' || k === 'Backspace') { e.preventDefault(); undoQuiz(); }
@@ -113,6 +116,6 @@ function testTus(e) {
   else if (v.pick !== null && (k === ' ' || k === 'Enter') && !onBtn) { e.preventDefault(); nextQuiz(); } // odaktaki düğme kendi tıklamasını yapar
 }
 
-EKRANLAR.quiz = { ciz: renderQuiz, tus: testTus };
+EKRANLAR.quiz = { ciz: renderQuiz, tus: testTus, gerek: function (v) { return v.pick === null ? ['test', 'kartlar'] : kartParcalari(v.queue[v.pos].c, null, true); }, geri: endQuiz };
 
-export { bindQuiz, quizBtns, renderQuiz, sentCards };
+export { bindQuiz, quizBtns, sentCards };

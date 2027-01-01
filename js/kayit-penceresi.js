@@ -1,6 +1,7 @@
 // Kayıt penceresi: bulut ve dosya.
+import { lsGet, lsSet } from './depo.js';
 import { ago, esc } from './araclar.js';
-import { cur, flushNow, lsGet, lsSet, sessions } from './kayit.js';
+import { cur, flushNow, sessions } from './kayit.js';
 import { downloadJSON, importFile } from './aktar.js';
 
 // ---------- kayıt penceresi: bulut (bulut.js) ve dosya ----------

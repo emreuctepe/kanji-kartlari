@@ -1,5 +1,5 @@
 // Türkçe arayüz: Japonca başlıkların Türkçe karşılıkları.
-import { lsGet } from './kayit.js';
+import { lsGet } from './depo.js';
 
 // Türkçe arayüz (ayar): klasör, deste ve ekran başlıklarındaki Japonca adlar Türkçe gösterilir. Kart içerikleri
 // (kelime, okunuş, cümle) ve dilbilgisi kalıbı adları değişmez. Asıl ad d.jt'de kalır: JSON indir/yükle onu kullanır.

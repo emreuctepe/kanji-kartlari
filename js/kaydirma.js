@@ -1,12 +1,13 @@
 // Kaydırma modu.
-import { app, esc, hashOf, plainOf, shuffle, toast } from './araclar.js';
-import { STATUS_TR, lsGet, lsSet, status } from './kayit.js';
+import { lsGet, lsSet } from './depo.js';
+import { app, esc, shuffle, toast } from './araclar.js';
+import { STATUS_TR, status } from './kayit.js';
 import { prefs, savePrefs } from './ayarlar.js';
-import { CARD, SENTS, WORDS, deckById } from './veri.js';
+import { SENTS, SENT_BY_P, WORDS, deckById, ilkKart } from './veri.js';
 import { furiHTML, trHTML } from './cumle.js';
 import { EKRANLAR, go, goBackTo, view } from './ekran.js';
 import { GAP_CAP } from './gunluk.js';
-import { SENT_BY_P, SFAVS, toggleSfav } from './begeni.js';
+import { SFAVS, toggleSfav } from './begeni.js';
 import { KW_OPEN, kanjiMates, kanjiOf, openWord } from './kelime.js';
 
 // ---------- kaydırma modu ----------
@@ -39,18 +40,10 @@ function addKaysure(gelen) {
   lsSet('kk.kaysure', out);
 }
 
-// Konular: data/konular.js cümle özeti -> konu; orada olmayan cümle Genel (z)
+// Konular: data/konular.js'ten cümleye işlenir (tools/build_veri.mjs); orada olmayan cümle Genel (z)
 var KONULAR = [['o', 'Okul, dil ve bilim'], ['i', 'İş ve para'], ['a', 'Aile ve arkadaşlar'], ['y', 'Yemek'], ['e', 'Ev ve günlük hayat'], ['s', 'Sağlık'], ['g', 'Yol ve gezi'],
   ['d', 'Doğa ve hava'], ['p', 'Spor ve eğlence'], ['t', 'Toplum ve haberler'], ['k', 'Edebiyat, tarih ve sanat'], ['u', 'Duygu ve düşünce'], ['z', 'Genel']];
-var konuMap = null;
-function konuOf(e) {
-  if (!konuMap) {
-    konuMap = new Map();
-    Object.keys(window.KONU || {}).forEach(function (k) { KONU[k].split(' ').forEach(function (h) { konuMap.set(h, (konuMap.get(h) || '') + k); }); });
-  }
-  if (!e.konu) e.konu = konuMap.get(hashOf(e.p)) || 'z';
-  return e.konu;
-}
+function konuOf(e) { return e.konu; }
 function konuPool(sec) { return sec.length ? SENTS.filter(function (e) { return sec.some(function (k) { return konuOf(e).indexOf(k) >= 0; }); }) : SENTS; }
 
 // konu seçimi: hiçbiri seçili değilse Karışık (bütün cümleler); seçim prefs.konu içinde kalır
@@ -81,13 +74,13 @@ function swipePool(d) {
   if (!d || d.id === 'all') return SENTS;
   var seen = new Set(), out = [];
   (d.ids ? d.ids.map(deckById) : [d]).forEach(function (x) {
-    x.sents.forEach(function (s) { var e = SENT_BY_P.get(plainOf(s.g)); if (e && !seen.has(e)) { seen.add(e); out.push(e); } });
+    x.sents.forEach(function (s) { var e = SENT_BY_P.get(s.p); if (e && !seen.has(e)) { seen.add(e); out.push(e); } });
   });
   return out;
 }
 function startSwipe(d, back, pool) {
   view.y = window.scrollY;
-  go({ name: 'swipe', pool: pool || swipePool(d), back: back, list: [], bag: [], pos: 0, flip: {}, top: {}, oy: {}, once: {} });
+  go({ name: 'swipe', pool: pool || null, kaynak: d, back: back, list: [], bag: [], pos: 0, flip: {}, top: {}, oy: {}, once: {} });
 }
 
 // sıradaki cümle: vakti gelmemişler çıkmaz, torba bitene kadar tekrar yok; her üçüncü sırada vakti gelmiş bir anlaşılmayan
@@ -121,9 +114,10 @@ function railHTML(e, i) {
 function sentWords(e) {
   var at = {};
   e.ids.forEach(function (id) {
-    deckById(id).cards.forEach(function (c) {
-      if (e.gks.indexOf(c.gk) < 0 || c.gk in at) return;
-      c.occ.forEach(function (oc) { if (!(c.gk in at) && plainOf(c.deck.sents[oc[0]].g) === e.p) at[c.gk] = oc[1]; });
+    var d = deckById(id);
+    e.gks.forEach(function (gk) {
+      var c = gk in at ? null : d.bul(gk);
+      if (c) c.occ.forEach(function (oc) { if (!(gk in at) && c.deck.sents[oc[0]].p === e.p) at[gk] = oc[1]; });
     });
   });
   return e.gks.slice().sort(function (a, b) { return (at[a] || 0) - (at[b] || 0); });
@@ -131,7 +125,7 @@ function sentWords(e) {
 function swipeBack(e) {
   return swJa() + furiHTML(e.g, 0, 0) + '</p>' + trHTML(e, 'p') +
     '<ul class="sww">' + sentWords(e).map(function (gk) {
-      var w = WORDS.get(gk), c = CARD.get(w.decks[0] + '/' + gk);
+      var c = ilkKart(gk);
       return '<li><button class="sww-w" data-gk="' + esc(gk) + '"><i class="dot ' + status(gk) + '" title="' + STATUS_TR[status(gk)] + '"></i><b lang="ja">' + esc(c.w) + '</b> <span class="r" lang="ja">' + esc(c.r) + '</span> <span class="m">' + esc(c.m) + '</span></button>' +
         kanjiOf(c.w).map(function (k) {
           var l = kanjiMates(k, gk, true);
@@ -217,7 +211,7 @@ function swipeBil() {
 }
 function swipeExit() { swTick(); goBackTo(view.back); }
 function renderSwipe() {
-  var v = view;
+  var v = view; if (!v.pool) v.pool = swipePool(v.kaynak);
   app.innerHTML = '<div class="swipe"><button class="swx" id="swx" aria-label="Kapat" title="Kapat">✕</button><button class="swx swt" id="swt" lang="ja" aria-pressed="' + !!swTate() + '" aria-label="Dikey yazı" title="Dikey yazı">縦</button><div class="feed" id="feed" tabindex="-1">' + v.list.map(function (_, i) { return swipeCard(v, i); }).join('') + '</div></div>';
   var feed = document.getElementById('feed');
   document.getElementById('swx').addEventListener('click', swipeExit);
@@ -269,7 +263,7 @@ function kaydirmaTus(e) {
   else if ((e.key === ' ' || e.key === 'Enter') && !onBtn) { e.preventDefault(); var s = document.getElementById('feed').children[view.pos]; if (s && view.list.length) swipeFlip(s); }
 }
 
-EKRANLAR.swipe = { ciz: renderSwipe, tus: kaydirmaTus };
-EKRANLAR.konu = { ciz: renderKonu };
+EKRANLAR.swipe = { ciz: renderSwipe, tus: kaydirmaTus, gerek: function () { return ['hepsi']; }, geri: swipeExit };
+EKRANLAR.konu = { ciz: renderKonu, gerek: function () { return ['hepsi']; }, geri: function () { goBackTo(view.back); } };
 
-export { SANLA, addKaysure, renderKonu, renderSwipe, saveSanla, startSwipe, swipePool };
+export { SANLA, addKaysure, saveSanla, startSwipe };

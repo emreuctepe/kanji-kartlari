@@ -1,10 +1,11 @@
 // JSON indir ve yükle.
+import { lsGet, lsSet } from './depo.js';
 import { hashOf, iso, plainOf, toast } from './araclar.js';
-import { SRC, STATUS_TR, allEvents, evRow, flushNow, liveDeckId, lsGet, lsSet, recompute, sessions, stats, status } from './kayit.js';
+import { SRC, STATUS_TR, allEvents, evRow, flushNow, liveDeckId, oturumEkle, recompute, stats, status } from './kayit.js';
 import { rawT } from './trdil.js';
-import { CARD, DECKS, EXTRA, VDECKS, WORDS, deckById, kareList } from './veri.js';
+import { DECKS, TATO, VDECKS, WORDS, deckById, kareList, kartOf } from './veri.js';
 import { deckCounts } from './klasorler.js';
-import { render } from './ekran.js';
+import { hazirla, render } from './ekran.js';
 import { SFAVS, saveSfavs } from './begeni.js';
 import { SANLA, addKaysure, saveSanla } from './kaydirma.js';
 import { fileSaved } from './kayit-penceresi.js';
@@ -36,11 +37,7 @@ function importEvents(evs) {
     s.e.push(evRow(a.t - s.t0, i, a));
   });
   var id = 'imp' + Date.now().toString(36);
-  sessions.set(id, s);
-  var all = lsGet('kk.sessions', {});
-  all[id] = s;
-  if (!lsSet('kk.sessions', all)) toast('Kayıt alanı doldu.');
-  recompute();
+  oturumEkle(id, s);
   return add.length;
 }
 
@@ -110,7 +107,7 @@ function sentenceTexts(evs) {
   var need = new Set(evs.map(function (e) { return e.sent; }).filter(Boolean)), out = {}, decks = new Set();
   function add(s) { var p = plainOf(s.g), h = hashOf(p); if (need.has(h)) out[h] = p; }
   if (!need.size) return out;
-  CARD.forEach(function (c) { decks.add(c.deck); });
+  DECKS.concat(VDECKS).forEach(function (d) { decks.add(d); if (d.asil) decks.add(d.asil); });
   decks.forEach(function (d) { d.sents.forEach(add); });
   Object.keys(window.EXAM_GRAMMAR || {}).forEach(function (id) { EXAM_GRAMMAR[id].sents.forEach(add); });
   return out;
@@ -126,7 +123,7 @@ function buildExport() {
     words.push({
       word: w.w, reading: w.r, meaning: w.m, decks: w.decks.map(function (id) { return rawT(deckById(id)); }),
       status: STATUS_TR[status(gk)],
-      extraSentence: EXTRA[gk] ? 'tatoeba:' + EXTRA[gk].id : null,
+      extraSentence: kartOf(TATO.id, gk) ? 'tatoeba:' + TATO.sents[kartOf(TATO.id, gk).occ[0][0]].tid : null,
       green: s ? s.g : 0, red: s ? s.r : 0,
       firstAt: s ? iso(s.firstAt) : null, lastAt: s ? iso(s.lastAt) : null,
       byDeck: s ? Object.keys(s.byDeck).reduce(function (o, id) { var x = deckById(id); o[x ? rawT(x) : id] = { green: s.byDeck[id].g, red: s.byDeck[id].r }; return o; }, {}) : {}
@@ -148,7 +145,7 @@ function buildExport() {
     sentenceUnderstood: SANLA, // kaydırma modu: cümle -> [1 anladım | -1 anlamadım, an, üst üste kaç kez anlaşıldı]
     notes: 'status = kelimenin son cevabı (kırmızı=öğrenemedim; yeşil ise toplam yeşil > toplam kırmızı → öğrendim, değilse kısmen). Aynı kelime birden çok bölümde geçiyorsa sayaçlar kelime başına toplanır, byDeck bölüm kırılımını verir. events[].ms = kart gösterildikten cevaba kadar geçen süre. events[].extraShown = cevap verilirken kartta Tatoeba ek cümlesi görünüyordu (yalnızca daha önce kırmızı basılmış kelimelerde gösterilir). events[].weight = 3: öğrenilmiş (yeşil) kelime unutulup kırmızıya basıldı, kırmızı sayaçlarına 3 olarak eklendi; summary.redPresses basış sayısıdır, words[].red ve decks[].redPresses ağırlıklı toplamdır. events[].source = basışın kaynağı (yoksa eski kayıt, bilinmiyor); events[].sentence = cevaplanırken ön yüzde görünen cümlenin özeti, metni sentences içinde; events[].sentenceHidden = hidden: cümle gizliydi, opened: gizliydi ama açıldı; events[].picked = çeviri testinde seçilen yanlış şık (boş metin = Bilmiyorum).',
     summary: {
-      words: WORDS.size, cards: CARD.size, learned: tot.g, partial: tot.y, notLearned: tot.r, new: tot.n,
+      words: WORDS.size, cards: DECKS.concat(VDECKS).reduce(function (n, d) { return n + d.kel.length; }, 0), learned: tot.g, partial: tot.y, notLearned: tot.r, new: tot.n,
       greenPresses: evs.filter(function (e) { return e.res; }).length,
       redPresses: evs.filter(function (e) { return !e.res; }).length,
       firstActivity: evs.length ? iso(evs[0].t) : null,
@@ -157,7 +154,7 @@ function buildExport() {
     },
     decks: DECKS.map(function (d) {
       var c = deckCounts(d);
-      return { id: d.id, title: rawT(d), cards: d.cards.length, learned: c.g, partial: c.y, notLearned: c.r, new: c.n, greenPresses: c.pg, redPresses: c.pr };
+      return { id: d.id, title: rawT(d), cards: d.gks.length, learned: c.g, partial: c.y, notLearned: c.r, new: c.n, greenPresses: c.pg, redPresses: c.pr };
     }),
     words: words,
     events: evs.map(function (ev) {
@@ -174,7 +171,8 @@ function buildExport() {
     furiganaFixes: FIXES
   };
 }
-function downloadJSON() {
+function downloadJSON() { flushNow(); hazirla(['hepsi'], jsonIndir); }
+function jsonIndir() {
   var data = JSON.stringify(buildExport(), null, 2);
   var name = 'kanji-kartlari-' + new Date().toISOString().slice(0, 10) + '.json';
   // telefonda paylaşım menüsü (Dosyalar'a kaydet, AirDrop, mesaj…); ana ekran uygulamasında indirme bağlantısı takılabiliyor
