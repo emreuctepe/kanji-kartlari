@@ -1,0 +1,377 @@
+// Çalışma oturumu: kart, cevap, geri al.
+import { app, esc, hashOf, plainOf, shuffle, toast } from './araclar.js';
+import { cur, flushNow, lsGet, lsSet, record, stats, status, unrecord } from './kayit.js';
+import { prefs } from './ayarlar.js';
+import { TT } from './trdil.js';
+import { CARD, EXAM_POOL, EXTRA, TATO, WORDS, deckById } from './veri.js';
+import { fontAttrs, fontTag, takeFont } from './yazitipi.js';
+import { countsHTML, ctxHTML, furiHTML, rubyW, tateC, trHTML } from './cumle.js';
+import { EKRANLAR, go, view } from './ekran.js';
+import { TASK_TURS, dayKey, taskTurs } from './gunluk.js';
+import { SFAVS, toggleSfav } from './begeni.js';
+import { renderYaz, yazAnlam, yazIleri, yazSonuc, yazTekrar, yazTur } from './yazma-ekran.js';
+import { kanjiLinksHTML, openWord } from './kelime.js';
+import { ctxSrc, openRead } from './oku.js';
+import { saveDlg } from './kayit-penceresi.js';
+
+// karttaki ön yüz: hangi cümle görünüyordu, gizli miydi (basışla birlikte kaydedilir)
+function frontInfo(v) {
+  var cx = v.cx && v.cx[v.pos];
+  var yz = yazTur(v), ys = yz && v.ys[v.pos];
+  return { src: yz ? (yz === 'ters' ? 't' : 'y') : v.so ? 'c' : 'k', pick: ys && !ys.ok ? ys.y.slice(0, 80) : undefined, sent: cx ? hashOf(plainOf(cx.c.deck.sents[cx.o[0]].g)) : '', hid: v.hid && v.hid[v.pos] || 0 };
+}
+
+// ön yüzdeki cümlede kelimeye dokunma: kart başına kelime başına bir ✗; ikinci dokunuş o basışı siler. Yalnızca istatistik.
+function tapWord(btn) {
+  var v = view; if (v.name !== 'study' || v.flipped) return;
+  var c = CARD.get(btn.dataset.ck); if (!c) return;
+  var taps = v.taps || (v.taps = {});
+  if (taps[c.gk]) { unrecord(taps[c.gk]); delete taps[c.gk]; }
+  else { record(c, false, 0, false, 0, Object.assign(frontInfo(v), { src: 'd', hid: 0 })); taps[c.gk] = cur.e[cur.e.length - 1]; }
+  var on = !!taps[c.gk];
+  app.querySelectorAll('.ctx .tw').forEach(function (b) {
+    if (CARD.get(b.dataset.ck).gk === c.gk) { b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); }
+  });
+}
+
+// Oturum hedefi ROUND_MAX kart: o kadar kart cevaplanınca oturum tamamlanmış sayılır (kk.rounds'a yazılır), ama
+// kuyruk kesilmez; listenin sonuna kadar devam edilebilir, ✕ ile çıkınca yarıda sayılmaz.
+var ROUND_MAX = 20;
+
+// Karıştır kapalıyken sıra: cümle cümle tur. Her cümleden (kartın ilk geçtiği cümle) sırayla bir kelime alınır;
+// bütün cümleler bitince başa dönülüp her cümlenin sıradaki kelimesi alınır. Böylece aynı cümle art arda gelmez.
+function bySentenceTurns(cards) {
+  var groups = [], at = new Map();
+  cards.forEach(function (c) {
+    var k = c.deck.id + '#' + (c.occ && c.occ.length ? c.occ[0][0] : 'w' + c.i);
+    var g = at.get(k);
+    if (!g) { g = []; at.set(k, g); groups.push(g); }
+    g.push(c);
+  });
+  var out = [];
+  for (var t = 0; out.length < cards.length; t++) groups.forEach(function (g) { if (t < g.length) out.push(g[t]); });
+  return out;
+}
+
+// iyi bilinen: ✓ sayısı ✗ sayısından en az WELL_D fazla (kartta cümlesi önce gizlenir)
+var WELL_D = 3;
+function wellKnown(gk) { var s = stats.get(gk); return !!s && s.g - s.r >= WELL_D; }
+
+// Fukushū sırası fukushu.js'te: 20'lik dilimde 15 öncelikli (çok yanlış + süresi geçmiş), 5 rastgele.
+// Liste düğmeye basınca bir kez kurulur, oturum boyunca değişmez. gks(item) → kelimeleri
+function fkOrder(items, gks) { return KKFukushu.sirala(items, function (x) { return gks(x).map(function (gk) { return stats.get(gk); }); }, Date.now(), function (a) { return shuffle(a.slice()); }); }
+function startRound(d, cards, fk) {
+  if (!cards.length) return;
+  var q = fk ? fkOrder(cards, function (c) { return [c.gk]; }) : prefs.shuffle ? shuffle(cards.slice()) : bySentenceTurns(cards);
+  if (!prefs.more) q = q.slice(0, ROUND_MAX);
+  go({ name: 'study', deck: d, queue: q, goal: Math.min(ROUND_MAX, q.length), pos: 0, flipped: false, shownAt: Date.now(), hist: [], g: 0, r: 0, font: takeFont(), fk: !!fk });
+}
+
+// ---------- güne Fukushū ile başlama ----------
+// Uygulama açılınca bugünün Fukushū görevi (TASK_TURS tur) bitmemişse doğrudan kelime Fukushū'su başlar ve görev bitene kadar
+// çıkılamaz (prefs.fkZor). Yarım kalan tur kk.fkyarim'de durur, aynı gün açılınca kaldığı karttan sürer.
+// En az ROUND_MAX kelime çalışılmamışsa başlamaz. Başka cihazda bitirilen turlar gelince kilit açılır.
+function fkKalan() { return Math.max(0, TASK_TURS - taskTurs(['fk'], Date.now()).fk); }
+function kilitli(v) { return !!v.zor && prefs.fkZor && fkKalan() > 0; }
+function zorBasla(sonra) {
+  var kalan = prefs.fkZor ? fkKalan() : 0; if (!kalan) return false;
+  var d = deckById('all'), by = new Map(), y = lsGet('kk.fkyarim', null);
+  d.cards.forEach(function (c) { if (status(c.gk) !== 'n') by.set(c.gk, c); });
+  if (by.size < ROUND_MAX) return false;
+  var v = { name: 'study', deck: d, goal: ROUND_MAX, pos: 0, flipped: false, shownAt: Date.now(), hist: [], g: 0, r: 0, font: takeFont(), fk: true, zor: true, tur: TASK_TURS - kalan + 1, sonra: sonra };
+  if (y && y.gun === dayKey(Date.now()) && y.pos < y.q.length && y.q.every(function (gk) { return by.has(gk); })) {
+    v.queue = y.q.map(function (gk) { return by.get(gk); }); v.pos = y.pos; v.g = y.g; v.r = y.r; v.goal = y.q.length;
+  } else v.queue = fkOrder(Array.from(by.values()), function (c) { return [c.gk]; }).slice(0, ROUND_MAX);
+  go(v);
+  return true;
+}
+function zorYaz(v) { if (v.zor) lsSet('kk.fkyarim', { gun: dayKey(Date.now()), q: v.queue.map(function (c) { return c.gk; }), pos: v.pos, g: v.g, r: v.r }); }
+
+// uygulama arka plandan dönünce (yeni gün) ana sayfadaysa yine başlar
+document.addEventListener('visibilitychange', function () { if (!document.hidden && view.name === 'home' && !saveDlg) zorBasla(); });
+function saveRound(v) {
+  if (v.done) return;
+  v.done = true;
+  var rs = lsGet('kk.rounds', []);
+  var rec = { t: Date.now(), d: v.deck.ids || [v.deck.id] };
+  if (v.fk) rec.fk = 1;
+  rs.push(rec);
+  lsSet('kk.rounds', rs.filter(function (r) { return Date.now() - r.t < 400 * 86400000; }));
+  KKBulut.degisti();
+}
+function endRound(v, early, lastW) {
+  if (v.done) early = false;
+  if (!early) saveRound(v);
+  flushNow();
+  if (v.zor && !early) {
+    localStorage.removeItem('kk.fkyarim');
+    if (zorBasla(v.sonra)) { toast('Fukushū ' + (view.tur - 1) + '/' + TASK_TURS + ' bitti ✓ ' + v.g + ' · ✗ ' + v.r + ' · sıradaki tur'); return; }
+    go(v.sonra || { name: 'home' }); toast('Bugünün Fukushū\'su tamam ✓ ' + v.g + ' · ✗ ' + v.r); return;
+  }
+  go({ name: 'home' });
+  toast((early ? 'Oturum yarıda bitti' : 'Oturum bitti') + ' · ✓ ' + v.g + ' · ✗ ' + v.r + (lastW > 1 ? ' · son kelimeye ' + lastW + ' kırmızı eklendi' : ''));
+}
+
+// ---------- ön yüzdeki cümle ----------
+// prefs.ctxrot: kelimenin bütün destelerdeki cümlelerinden (Tatoeba dahil) biri; son gösterilen CTX_KEEP cümle hemen
+// tekrar gelmez (kk.ctxseen: kelime -> cümle özetleri). Yeni kelimede önce destenin kendi cümlesi gelir. Dilbilgisi
+// uygulaması ve sınav cümleleri destelerinde yalnızca destenin kendi cümleleri. Seçim kart başına bir kez yapılır.
+var CTX_KEEP = 4;
+function ctxPool(card) {
+  var out = [], seen = new Set(), own = card.deck.virtual || EXAM_POOL && window.EXAM_GRAMMAR && EXAM_GRAMMAR[card.deck.id];
+  [card].concat(own ? [] : WORDS.get(card.gk).decks.map(function (id) { return CARD.get(id + '/' + card.gk); })).forEach(function (c) {
+    c.occ.forEach(function (o) {
+      var p = plainOf(c.deck.sents[o[0]].g);
+      if (!seen.has(p)) { seen.add(p); out.push({ c: c, o: o, h: hashOf(p) }); }
+    });
+  });
+  return out;
+}
+function pickCtx(card) {
+  var own = { c: card, o: card.occ[0] };
+  if (!prefs.ctxrot) return own;
+  var pool = ctxPool(card);
+  if (pool.length < 2) return own;
+  var all = lsGet('kk.ctxseen', {}), last = (all[card.gk] || []).slice(-Math.min(CTX_KEEP, pool.length - 1));
+  var free = pool.filter(function (x) { return last.indexOf(x.h) < 0; });
+  var x = status(card.gk) === 'n' ? pool[0] : free[Math.floor(Math.random() * free.length)];
+  all[card.gk] = last.filter(function (h) { return h !== x.h; }).concat(x.h).slice(-CTX_KEEP);
+  lsSet('kk.ctxseen', all);
+  return x;
+}
+
+// kelimenin geçtiği tüm cümleler: (varsa) ön yüzde görülen cümle, destenin asıl cümlesi, destenin diğer cümleleri, diğer
+// desteler; ilk EX_OPEN açık, kalanı katlanır. Destenin asıl cümlesi, ön yüzde başka cümle çıksa da hep üstte ve etiketli.
+var EX_OPEN = 5;
+function exsHTML(card, front) {
+  var list = [], seenG = new Set(), mainG = view.name === 'word' ? null : card.deck.sents[card.occ[0][0]].g;
+  var frontG = front ? front.c.deck.sents[front.o[0]].g : null, head = frontG && frontG !== mainG ? 2 : 1;
+  if (head === 2) [front, { c: card, o: card.occ[0] }].forEach(function (x) { seenG.add(x.c.deck.sents[x.o[0]].g); list.push({ d: x.c.deck, oc: x.o }); });
+  // Tatoeba cümlesi başka destelerde ayrı "Ek örnek" kutusunda (yalnızca kırmızı basılmışsa) çıkar, burada tekrar edilmez
+  [card.deck.id].concat(WORDS.get(card.gk).decks.filter(function (id) { return id !== card.deck.id && id !== TATO.id; })).forEach(function (id) {
+    var c = CARD.get(id + '/' + card.gk);
+    c.occ.forEach(function (oc) {
+      var g = c.deck.sents[oc[0]].g;
+      if (seenG.has(g)) return;
+      seenG.add(g); list.push({ d: c.deck, oc: oc });
+    });
+  });
+  var one = function (x) {
+    var s = x.d.sents[x.oc[0]];
+    var lbl = s.from ? esc(s.from) : esc(x.d.title) + ' · ' + s.n + '. cümle' + (x.d === card.deck ? '' : ' · diğer deste');
+    var cs = prefs.ctxlink ? ctxSrc(x.d, x.oc[0]) : null;
+    if (cs) lbl = '<button class="ctxlink" data-cd="' + esc(cs[0]) + '" data-ci="' + cs[1] + '" title="Bu cümleyi destesinde önü ve arkasıyla oku">' + lbl + ' ↗</button>';
+    var sp = plainOf(s.g), sf = SFAVS[sp];
+    var star = '<button class="iconbtn sfav' + (sf ? ' on' : '') + '" data-p="' + esc(sp) + '" aria-pressed="' + !!sf + '" title="' + (sf ? 'Beğendiklerimden çıkar' : 'Cümleyi beğendiklerime ekle') + '">' + (sf ? '★' : '☆') + '</button>';
+    var tag = s.g === mainG ? '<div class="extag">' + (view.deck === card.deck ? 'Bu destenin cümlesi' : 'Kartın destesindeki cümle') + '</div>' : '';
+    return '<div class="ex">' + tag + '<div class="no">' + star + lbl +
+      (s.tid ? ' · <a href="https://tatoeba.org/tr/sentences/show/' + encodeURIComponent(s.tid) + '" target="_blank" rel="noopener">#' + esc(s.tid) + '</a>' : '') + '</div><p class="ja' + tateC() + '" lang="ja">' + furiHTML(s.g, x.oc[1], x.oc[2], card.gk) + '</p>' + trHTML(s, 'p', card.gk) + '</div>';
+  };
+  var h = '<div class="exs">' + (list.length > 1 ? '<div class="exn">' + list.length + ' cümlede geçiyor</div>' : '');
+  h += list.slice(0, head).map(one).join('') + kanjiLinksHTML(card) + list.slice(head, EX_OPEN).map(one).join('');
+  if (list.length > EX_OPEN) h += '<details class="more"><summary>' + (list.length - EX_OPEN) + ' cümle daha göster</summary>' + list.slice(EX_OPEN).map(one).join('') + '</details>';
+  return h + '</div>';
+}
+function renderStudy() {
+  var v = view, d0 = v.deck, card = v.queue[v.pos], d = card.deck;
+  // cx: bu kartın ön yüz cümlesi (çevirince, geri alınca aynı kalır); gizliyken seçilmez
+  var cxs = v.cx || (v.cx = {}), yz = yazTur(v), hide = !v.so && !yz && prefs.ctx && prefs.ctxhide && !cxs[v.pos] && wellKnown(card.gk);
+  if (!cxs[v.pos] && !v.flipped && !hide && (prefs.ctx || v.so || yz === 'ters')) cxs[v.pos] = v.so ? { c: card, o: v.so[v.pos] } : pickCtx(card);
+  var cx = cxs[v.pos];
+  if (hide && !v.flipped) (v.hid || (v.hid = {}))[v.pos] = 1;
+  var h = '<div class="study' + fontAttrs(v) + '">';
+  h += '<div class="studytop"><button class="iconbtn" id="quit" aria-label="' + (kilitli(v) ? 'Fukushū bitmeden çıkılamaz' : 'Desteye dön') + '">' + (kilitli(v) ? '🔒' : '✕') + '</button>' +
+    '<span class="title">' + (v.zor ? 'Fukushū ' + v.tur + '/' + TASK_TURS : v.yaz ? 'Yazma' : esc(d0.title)) + '</span><span class="muted tnum">' + (v.done ? '✓ ' + (v.pos + 1) + ' / ' + v.queue.length : (v.pos + 1) + ' / ' + v.goal) + (v.sn ? ' · cümle ' + v.sn[v.pos] + '/' + v.sk : '') + '</span>' +
+    '<span class="spacer"></span><span class="tally"><span class="g">✓ ' + v.g + '</span><span class="r">✗ ' + v.r + '</span></span>' +
+    '<button class="iconbtn" id="undo"' + (v.hist.length ? '' : ' disabled') + ' title="Son cevabı geri al">↶ Geri al</button></div>';
+  h += '<div class="progress' + (v.done ? ' done' : '') + '"><i style="width:' + (v.done ? (v.pos / v.queue.length * 100) : (v.pos / v.goal * 100)) + '%"></i></div>' + fontTag(v);
+  h += '<div class="card' + (v.flipped ? ' revealed' : '') + '" id="card"' + (v.flipped ? '' : ' role="button" tabindex="0" aria-label="Cevabı göster"') + '>';
+  var tf = prefs.tate; // 縦書き: kelime, cümle ve okunuş sağdan sola dikey sütunlarda
+  if (yz && !v.flipped) { renderYaz(v, card, cx, yz, h); return; }
+  if (yz) h += yazSonuc(v, card, yz);
+  h += '<div class="front">' + (tf ? '<div class="tatebox">' : '') + '<div class="bigword" lang="ja">' + (v.flipped && !tf ? rubyW(card.w, card.r) : esc(card.w)) + '</div>';
+  if (!v.flipped) {
+    if (cx) h += '<div class="ctx" lang="ja">' + ctxHTML(cx.c, cx.o, v.taps || {}) + '</div>';
+    if (tf) h += '</div>';
+    if (hide) h += '<button class="btn" id="ctxshow">Cümleyi göster</button>';
+    h += '<div class="hint">' + (v.so ? 'Cümledeki bilmediğin kelimeye dokun (✗), sonra kartı çevir' : 'Okunuşu ve anlamı düşün, sonra kartı çevir') + '</div>';
+  } else {
+    h += (tf ? '<div class="reading" lang="ja">' + esc(card.r) + '</div></div><div class="answer">' : '<div class="answer">') + '<div class="meaning">' + esc(cx ? cx.c.m : card.m) + '</div>' +
+      (cx && cx.c.m !== card.m ? '<div class="meaning alt">bu kartta: ' + esc(card.m) + '</div>' : '') +
+      '<div class="counts">' + (prefs.adapt ? '' : countsHTML(card.gk)) + (d0 === REV ? (prefs.adapt ? '' : '<br>') + '<span>Deste: ' + esc(WORDS.get(card.gk).decks.map(function (id) { return deckById(id).title; }).join(', ')) + '</span>' : '') + '</div></div>';
+  }
+  h += '</div>';
+  if (v.flipped) {
+    h += exsHTML(card, cx);
+    var st = stats.get(card.gk), ex = EXTRA[card.gk];
+    v.extraShown = !!(ex && st && st.r > 0) && d !== TATO && !(cx && cx.c.deck === TATO);
+    if (v.extraShown) {
+      h += '<div class="extra"><div class="no"><span>Ek örnek · daha önce kırmızı bastığın için</span>' +
+        '<a href="https://tatoeba.org/tr/sentences/show/' + encodeURIComponent(ex.id) + '" target="_blank" rel="noopener">Tatoeba #' + esc(ex.id) + '</a></div>' +
+        '<p class="ja' + tateC() + '" lang="ja">' + furiHTML(ex.g, ex.h[0], ex.h[1], card.gk) + '</p>' + trHTML({ g: ex.g, t: ex.t }, 'p', card.gk) + '</div>';
+    }
+  }
+  h += '</div>';
+  if (!v.flipped) {
+    h += '<div class="answerbar one"><button class="big reveal" id="reveal">Cevabı göster<small class="kbd">Boşluk</small></button></div>';
+  } else if (yz && !yazAnlam(v, yz)) {
+    h += '<div class="answerbar one"><button class="big reveal" id="ileri">Devam<small class="kbd">Enter</small></button></div>';
+  } else {
+    h += '<div class="answerbar"><button class="big good" id="yes">✓ Öğrendim<small class="kbd">1 veya ←</small></button>' +
+      '<button class="big bad" id="no">✗ Öğrenemedim<small class="kbd">2 veya →</small></button></div>';
+  }
+  h += '</div>';
+  app.innerHTML = h;
+  document.getElementById('quit').addEventListener('click', endRoundEarly);
+  document.getElementById('undo').addEventListener('click', undo);
+  if (!v.flipped) {
+    document.getElementById('card').addEventListener('click', function (e) {
+      var tw = e.target.closest('.tw');
+      if (tw) { e.stopPropagation(); tapWord(tw); return; }
+      if (e.target.closest('#ctxshow')) { v.cx[v.pos] = pickCtx(card); v.hid[v.pos] = 2; renderStudy(); return; }
+      flip();
+    });
+    document.getElementById('reveal').addEventListener('click', flip);
+    armReveal(v.queue[v.pos].ck + '#' + v.pos + '@' + v.shownAt);
+  } else if (yz && !yazAnlam(v, yz)) {
+    document.getElementById('ileri').addEventListener('click', yazIleri);
+    var es = document.getElementById('yz-es'); if (es) es.addEventListener('click', function () { yazTekrar(v); });
+    v.scrolled = true; bindExs();
+  } else {
+    document.getElementById('no').addEventListener('click', function () { answer(false); });
+    document.getElementById('yes').addEventListener('click', function () { answer(true); });
+    checkGate(); setTimeout(checkGate, 300);
+    bindExs();
+  }
+}
+
+// örnek cümle kutusundaki bağlantılar, yıldızlar ve ortak kanji düğmeleri (çalışma kartı ve kelime sayfası)
+function bindExs() {
+  app.querySelectorAll('.ctxlink').forEach(function (b) { b.addEventListener('click', function () { openRead(b.dataset.cd, +b.dataset.ci); }); });
+  app.querySelectorAll('.sfav').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var p = b.dataset.p, on = !SFAVS[p];
+      if (!toggleSfav(p)) return;
+      app.querySelectorAll('.sfav').forEach(function (x) {
+        if (x.dataset.p !== p) return;
+        x.textContent = on ? '★' : '☆'; x.classList.toggle('on', on); x.setAttribute('aria-pressed', on);
+        x.title = on ? 'Beğendiklerimden çıkar' : 'Cümleyi beğendiklerime ekle';
+      });
+      toast(on ? '★ Cümle beğendiklerime eklendi' : 'Beğendiklerimden çıkarıldı');
+    });
+  });
+  app.querySelectorAll('.kw').forEach(function (b) { b.addEventListener('click', function () { openWord(b.dataset.gk, b.dataset.k); }); });
+  app.querySelectorAll('.kmore').forEach(function (b) {
+    b.addEventListener('click', function () {
+      (view.kopen || (view.kopen = {}))[view.name === 'study' || view.name === 'quiz' ? view.pos + b.dataset.k : b.dataset.k] = true;
+      var row = b.parentNode, first = row.querySelector('.kw[hidden]');
+      row.querySelectorAll('.kw[hidden]').forEach(function (x) { x.hidden = false; });
+      b.remove(); if (first) first.focus({ preventScroll: true });
+      checkGate();
+    });
+  });
+}
+
+// ---------- ortak tekrar ----------
+var REV_MIN = 5;
+function reviewKeys() {
+  var out = [];
+  WORDS.forEach(function (w, gk) { var s = stats.get(gk); if (s && s.r >= REV_MIN && status(gk) === 'r') out.push(gk); });
+  return out;
+}
+
+// Kartlar kelimenin ilk destesindeki kartıdır; ✓/✗ basışları normal kaydedilir (durum kelimeyle ortak)
+var REV = { id: 'rev', title: TT('共通復習'), jt: '共通復習', sents: [], cards: [] };
+function startReview() {
+  var ks = fkOrder(reviewKeys(), function (gk) { return [gk]; });
+  if (!prefs.more) ks = ks.slice(0, ROUND_MAX);
+  if (!ks.length) return;
+  go({ name: 'study', deck: REV, queue: ks.map(function (gk) { return CARD.get(WORDS.get(gk).decks[0] + '/' + gk); }), goal: Math.min(ROUND_MAX, ks.length), pos: 0, flipped: false, shownAt: Date.now(), hist: [], g: 0, r: 0, font: takeFont(), fk: false });
+}
+
+// Cevap bekletme: kart her ilk gösterildiğinde "Cevabı göster" prefs.waitSec saniye boyunca kapalı (buton, karta dokunma, Boşluk/Enter)
+var revealAt = 0, revealKey = null, revealTimer = 0;
+function armReveal(key) {
+  if (!prefs.wait) { revealAt = 0; return; }
+  if (key !== revealKey) { revealKey = key; revealAt = Date.now() + prefs.waitSec * 1000; }
+  var b = document.querySelector('.big.reveal'), left = revealAt - Date.now();
+  clearTimeout(revealTimer);
+  if (!b || left <= 0) return;
+  b.classList.add('wait'); b.setAttribute('aria-disabled', 'true');
+  b.style.setProperty('--wait', left + 'ms');
+  revealTimer = setTimeout(function () { b.classList.remove('wait'); b.removeAttribute('aria-disabled'); }, left);
+}
+function waiting() { return prefs.wait && Date.now() < revealAt; }
+
+// Kaydırma kilidi: kart çevrilince Öğrendim/Öğrenemedim sayfa sonuna kadar kaydırılana dek kapalı (buton ve 1/2/←/→)
+function gated() { return prefs.scrollGate && view.name === 'study' && view.flipped && !view.scrolled; }
+function checkGate() {
+  if (view.name !== 'study' || !view.flipped || view.scrolled) return;
+  var el = document.documentElement;
+  if (!prefs.scrollGate || window.innerHeight + window.scrollY >= el.scrollHeight - 4) view.scrolled = true;
+  document.querySelectorAll('.answerbar .big.good, .answerbar .big.bad').forEach(function (b) {
+    b.classList.toggle('gate', !view.scrolled);
+    if (view.scrolled) b.removeAttribute('aria-disabled'); else b.setAttribute('aria-disabled', 'true');
+  });
+}
+window.addEventListener('scroll', checkGate, { passive: true });
+window.addEventListener('resize', checkGate);
+function flip() {
+  if (view.name !== 'study' || view.flipped || waiting()) return;
+  view.flipped = true; view.flippedAt = Date.now(); view.scrolled = false; renderStudy();
+  var yes = document.getElementById('yes'); if (yes) yes.focus({ preventScroll: true });
+}
+function answer(ok) {
+  var v = view; if (v.name !== 'study' || !v.flipped) return;
+  if (gated()) { toast('Önce kartı sonuna kadar kaydır'); return; }
+  var card = v.queue[v.pos];
+  var w = record(card, ok, Date.now() - v.shownAt, v.extraShown, v.yaz ? 1 : 0, frontInfo(v)); // yazmada yanlış hep 1 kırmızı
+  v.hist.push({ pos: v.pos, ok: ok, ev: cur.e[cur.e.length - 1] });
+  v.taps = {};
+  if (ok) v.g++; else v.r++;
+  v.pos++; v.flipped = false; v.shownAt = Date.now();
+  if (v.pos >= v.queue.length) { endRound(v, false, w); return; }
+  zorYaz(v);
+  var reached = !v.done && v.pos >= v.goal;
+  if (reached) saveRound(v);
+  renderStudy(); window.scrollTo(0, 0);
+  if (reached) toast('Oturum tamamlandı ✓ · ' + v.goal + ' kart · istersen devam et, ✕ ile çık' + (w > 1 ? ' · ' + w + ' kırmızı eklendi' : ''));
+  else if (w > 1) toast('Öğrendiğin kelimeyi unuttun · ' + w + ' kırmızı eklendi');
+}
+function undo() {
+  var v = view; if (v.name !== 'study' || !v.hist.length) return;
+  var last = v.hist.pop();
+  unrecord(last.ev);
+  v.taps = {};
+  if (last.ok) v.g--; else v.r--;
+  v.pos = last.pos; zorYaz(v); v.flipped = true; v.scrolled = true; v.shownAt = Date.now();
+  renderStudy(); toast('Son cevap geri alındı');
+}
+function endRoundEarly() {
+  var v = view;
+  if (kilitli(v)) { toast('Önce bugünün Fukushū\'su: ' + fkKalan() + ' tur kaldı'); return; }
+  if (v.hist.length) endRound(v, true);
+  else if (v.deck === REV || v.evden) go({ name: 'home' });
+  else go({ name: 'deck', deck: v.deck });
+}
+function kartTus(e) {
+  if (e.metaKey || e.ctrlKey || e.altKey) return;
+  if (view.name !== 'study') return;
+  var k = e.key;
+  if (view.yaz && (!view.flipped || !yazAnlam(view, yazTur(view)))) { // yazarken tuşlar kutunundur; klavye dönüşümü sürerken Esc de
+    if (e.isComposing || e.keyCode === 229) return;
+    if (k === 'Escape') endRoundEarly();
+    else if (view.flipped && (k === 'Enter' || k === ' ') && !e.repeat && !(e.target.closest && e.target.closest('button, a, summary'))) { e.preventDefault(); yazIleri(); }
+    return;
+  }
+  if ((k === ' ' || k === 'Enter') && e.target.closest && e.target.closest('.tw, #ctxshow')) return; // kelime düğmesi kendi tıklamasını yapar
+  if (!view.flipped && (k === ' ' || k === 'Enter')) { e.preventDefault(); flip(); }
+  else if (view.flipped && (k === '1' || k === 'ArrowLeft')) { e.preventDefault(); answer(true); }
+  else if (view.flipped && (k === '2' || k === 'ArrowRight')) { e.preventDefault(); answer(false); }
+  else if (k === 'z' || k === 'Z' || k === 'Backspace') { e.preventDefault(); undo(); }
+  else if (k === 'Escape') { endRoundEarly(); }
+}
+
+EKRANLAR.study = { ciz: renderStudy, tus: kartTus };
+
+export { REV, REV_MIN, ROUND_MAX, WELL_D, answer, bindExs, endRoundEarly, exsHTML, fkOrder, renderStudy, reviewKeys, startReview, startRound, undo, zorBasla };
