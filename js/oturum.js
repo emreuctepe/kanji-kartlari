@@ -89,6 +89,8 @@ function dokunarak(v) { return v.name === 'study' && !v.yaz && (!!v.gkel || pref
 function cumleKilidi(v) { return v.cm.en + 1 < (v.gkel ? v.cm.n : Math.min(CUMLE_ZORUNLU, v.cm.n)); }
 function cumleGec(yon) {
   var v = view, m = v.cm, i = m.i + yon; if (i < 0 || i >= m.n) return;
+  if (v.gkel && !lsGet('kk.gunhint', 0)) lsSet('kk.gunhint', 1);
+  if (v.gkel && m.sf[m.i].t === 'tire' && !prefs.tire) { prefs.tire = true; savePrefs(); }
   m.i = i;
   if (i > m.en) { m.en = i; var s = v.gkel && m.sf[i]; if (s && s.t === 'cumle' && (s.i + 1) % CUMLE_ZORUNLU === 0) gunKelimesiYaz({ i: s.i, n: m.cn }); }
   render(); window.scrollTo(0, 0);
@@ -262,9 +264,11 @@ function cumleSayfasi(v, card, front, ek) {
 // v.cm burada sayfaları sayar: { i, en, n, sf: sayfalar, cn: cümle sayısı }; bas: kontrol noktasındaki cümle
 function gunSayfalari(v, card, front, ek) {
   var c = cumleListesi(card, front), sf = [{ t: 'kelime' }], kw = kanjiLinksHTML(card), m = v.cm || (v.cm = { i: 0, en: 0 }); if (ek) c.l.push(ek);
+  if (m.tire === undefined) m.tire = tireHTML(); // bir kez, ilk çeviriden sonra
   c.l.forEach(function (x, i) {
     var s = x.d.sents[x.oc[0]];
     sf.push({ t: 'cumle', i: i, x: x }); if (prefs.tr && s.t) sf.push({ t: 'ceviri', i: i, h: '<p class="tr">' + esc(s.t) + '</p>' }); if (prefs.en && s.e) sf.push({ t: 'ceviri', i: i, h: enHTML(s, 'p') });
+    if (!i && m.tire) sf.push({ t: 'tire', h: m.tire });
   });
   if (kw) sf.push({ t: 'tavsan', h: kw });
   sf.push({ t: 'cevap' });
@@ -274,30 +278,44 @@ function gunSayfalari(v, card, front, ek) {
   return sf[m.i];
 }
 function renderGun(v, card, cx, ek) {
-  var s = gunSayfalari(v, card, cx, ek), m = v.cm, son = s.t === 'cevap', h, kel = '<div class="bigword" lang="ja">' + rubyW(card.w, card.r) + '</div>';
+  var s = gunSayfalari(v, card, cx, ek), m = v.cm, son = s.t === 'cevap', h, kel = prefs.tate ? '<div class="tatebox"><div class="bigword" lang="ja">' + esc(card.w) + '</div><div class="reading" lang="ja">' + esc(card.r) + '</div></div>' : '<div class="bigword" lang="ja">' + rubyW(card.w, card.r) + '</div>';
   var say = s.t === 'cumle' || s.t === 'ceviri' ? '<span class="cmn">' + (s.t === 'cumle' ? 'Cümle ' : 'Çeviri ') + (s.i + 1) + ' / ' + m.cn + '</span>' : 'Günün kelimesi';
-  if (s.t === 'kelime') h = '<div class="front">' + kel + '<div class="meaning">' + esc(card.m) + '</div><div class="counts">' + (prefs.adapt ? '' : countsHTML(card.gk)) + sesHTML(card.r, 'Kelimeyi seslendir') + '</div>' + tireHTML() + '</div>';
+  if (s.t === 'kelime') h = '<div class="front">' + kel + '<div class="meaning">' + esc(card.m) + '</div><div class="counts">' + (prefs.adapt ? '' : countsHTML(card.gk)) + sesHTML(card.r, 'Kelimeyi seslendir') + '</div>' + (lsGet('kk.gunhint', 0) ? '' : '<div class="gunhint">Dokun: sonraki · sol kenar: önceki</div>') + '</div>';
   else if (s.t === 'cumle') h = '<div>' + cumleHTML(card, s.x, m.mainG, true) + '</div>';
   else if (s.t === 'ceviri') h = '<div><div class="ex">' + s.h + '</div></div>';
-  else if (s.t === 'tavsan') h = '<div>' + s.h + '</div>';
+  else if (s.t === 'tavsan' || s.t === 'tire') h = '<div>' + s.h + '</div>';
   else h = '<div class="front">' + kel + '<div class="meaning">' + esc(card.m) + '</div></div>';
   v.extraShown = !!ek && m.en >= m.n - 1;
   app.innerHTML = '<div class="study gkel' + fontAttrs(v) + '"><div class="studytop"><button class="iconbtn" id="quit" aria-label="Ana ekrana dön">✕</button><span class="muted tnum">' + say + '</span><button class="iconbtn" id="onceki" aria-label="Önceki sayfa"' + (m.i ? '' : ' disabled') + '>←</button></div>' +
     '<div class="progress"><i style="width:' + ((m.i + 1) / m.n * 100) + '%"></i></div><div class="card revealed s-' + s.t + '" id="card">' + h + '</div>' +
     (son ? '<div class="answerbar"><button class="big good" id="yes">✓ Öğrendim<small class="kbd">1</small></button><button class="big bad" id="no">✗ Öğrenemedim<small class="kbd">2</small></button></div>'
-      : '<div class="answerbar one"><button class="big reveal" id="cumle-ileri">Devam<small class="kbd">Boşluk</small></button></div>') + '</div>';
+      : '') + '</div>';
   var bas = function (id, f) { var b = document.getElementById(id); if (b) b.addEventListener('click', f); };
-  bas('quit', endRoundEarly); bas('onceki', function () { cumleGec(-1); }); bas('cumle-ileri', function () { cumleGec(1); });
+  bas('quit', endRoundEarly); bas('onceki', function () { cumleGec(-1); });
   bas('yes', function () { answer(true); }); bas('no', function () { answer(false); }); bas('card', cumleDokun);
-  bas('tire-tamam', function () { prefs.tire = true; savePrefs(); render(); });
-  bindExs(); gunSigdir();
+  bas('tire-tamam', function () { cumleGec(1); });
+  bindExs(); gunSigdirSon();
 }
-// sayfa ekrana sığmıyorsa yazı küçülür; cümle sayfasında düğmeler aynı boyda kalır
+// Sayfa ekrana sığmıyorsa Japonca yazı küçülür, düğmeler aynı boyda kalır; o da yetmezse bütün sayfa küçülür.
+// Dikey yazıda sütunların boyu kalan yer kadardır
 function gunSigdir() {
-  var k = document.querySelector('.gkel .card'), ic = k && (k.querySelector('.ex .ja') || k.firstElementChild); if (!ic) return;
-  var tate = k.querySelector('.tatebox, .tate'), z = 1; ic.style.zoom = '';
-  while (z > .3 && (k.scrollHeight > k.clientHeight + 1 || k.scrollWidth > k.clientWidth + 1 || tate && tate.scrollWidth > tate.clientWidth + 1)) ic.style.zoom = z = Math.round((z - .04) * 100) / 100;
+  var k = document.querySelector('.gkel .card'), kutu = k && k.firstElementChild; if (!kutu) return;
+  var tate = k.querySelector('.tatebox, .tate'), ic = k.querySelector('.ex .ja') || tate || kutu, st = getComputedStyle(k), yer = k.clientHeight - parseFloat(st.paddingTop) - parseFloat(st.paddingBottom) - 2, ek = 0;
+  kutu.style.zoom = ic.style.zoom = '';
+  if (tate) { tate.style.maxHeight = ''; ek = kutu.offsetHeight - tate.offsetHeight; }
+  function tasar(e) { return e.scrollHeight > e.clientHeight + 1 || e.scrollWidth > e.clientWidth + 1; }
+  function kucult(e, en) {
+    for (var z = 1; ; z -= .04) {
+      e.style.zoom = z < 1 ? z.toFixed(2) : ''; if (tate) tate.style.display = 'none';
+      if (e === tate) tate.style.maxHeight = Math.min(480, Math.max(60, yer - ek)) / z + 'px';
+      if (tate) { void k.offsetHeight; tate.style.display = ''; } // dikey kutunun eni boyu değişince kendiliğinden yenilenmiyor
+      if (z <= en || !tasar(k) && !(tate && tasar(tate))) return;
+    }
+  }
+  kucult(ic, ic === kutu ? .3 : .4); if (ic !== kutu && tasar(k)) kucult(kutu, .3);
 }
+// yeni çizilen dikey kutu ilk ölçümde eski enini verebiliyor: ekrana gelmeden hemen önce bir kez daha ölçülür
+function gunSigdirSon() { gunSigdir(); requestAnimationFrame(gunSigdir); }
 window.addEventListener('resize', gunSigdir);
 if (document.fonts && document.fonts.addEventListener) document.fonts.addEventListener('loadingdone', gunSigdir);
 
@@ -371,7 +389,7 @@ function renderStudy() {
       flip();
     });
     document.getElementById('reveal').addEventListener('click', flip);
-    if (v.gkel) gunSigdir();
+    if (v.gkel) gunSigdirSon();
     armReveal(v.queue[v.pos].ck + '#' + v.pos + '@' + v.shownAt);
   } else if (yz && !yazAnlam(v, yz)) {
     document.getElementById('ileri').addEventListener('click', yazIleri);

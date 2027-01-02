@@ -18,7 +18,7 @@ const KLASIK = {
 const D = ['#desteler', '[data-deck="jlpt"]', '[data-deck="jl3"]', '[data-deck="j3d1"]'];
 const SADE = {
   ana: s({}), desteler: s({}, '#desteler'), klasor: s({}, D[0], D[1]), deste: s({}, ...D), liste: s({}, ...D, '#liste'), kartOn: s({}, '#basla'), kartArka: s({}, '#basla', '#reveal'), kelime: s({}, '#basla', '#reveal', '.kw'),
-  gunKelime: s({ gunKelime: true }), gunKelimeArka: s({ gunKelime: true }, '#basla', '#reveal'), gunKelimeCumle: s({ gunKelime: true }, '#basla', '#reveal', '#cumle-ileri'), dokunIlk: s({ scrollGate: 'dokun' }, '#basla', '#reveal'),
+  gunKelime: s({ gunKelime: true }), gunKelimeArka: s({ gunKelime: true }, '#basla', '#reveal'), gunKelimeCumle: s({ gunKelime: true }, '#basla', '#reveal', '#card'), dokunIlk: s({ scrollGate: 'dokun' }, '#basla', '#reveal'),
   ayarlar: s({}, '#ayarlar'), ayarKart: s({}, '#ayarlar', '[data-g="kart"]'), ayarOkunus: s({}, '#ayarlar', '[data-g="okunus"]'), ayarGorunum: s({}, '#ayarlar', '[data-g="gorunum"]'), ayarDeste: s({}, '#ayarlar', '[data-g="desteler"]'), ayarGunluk: s({}, '#ayarlar', '[data-g="gunluk"]'), ayarKaydirma: s({}, '#ayarlar', '[data-g="kaydirma"]'), ayarKayit: s({}, '#ayarlar', '[data-g="kayit"]'),
   gunluk: [DOLU('sade', {}, { 'kk.kaysure': UZUN }), yol('#gunluk')], oyunlar: s({}, '#desteler', '[data-ek="oyunlar"]'), ara: [DOLU('sade'), async p => { await bas(p, '#ara'); await p.fill('#aq', 'okul'); await p.waitForTimeout(250); }],
   test: s({}, '#desteler', '[data-ek="all"]', '[data-b="tr"]', '#basla'), testSonuc: s({}, '#desteler', '[data-ek="all"]', '[data-b="tr"]', '#basla', '#qskip'), yazma: s({}, '#desteler', '[data-ek="yaz"]'), cumleler: s({}, '#desteler', '[data-ek="sents"]'),

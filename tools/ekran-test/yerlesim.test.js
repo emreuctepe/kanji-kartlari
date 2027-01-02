@@ -26,8 +26,8 @@ test('Kanji Kare: tahta ve klavye her boyda sığar', { concurrency: 3 }, async 
 // gerçek iPhone ölçüleri (Safari çubukları açık, ana ekrandan açılmış, SE) ve en küçükler: hiçbir sayfa kaymaz, kesilmez, düğmenin altına girmez
 const OLCU = { safari: [390, 664, 0, 0], kurulu: [390, 844, 47, 34], se: [375, 548, 0, 0], kucuk: [320, 454, 0, 0], yan: [844, 340, 0, 21] };
 test('günün kelimesi: her sayfa tek ekrana sığar', { concurrency: 5 }, async k => {
-  await Promise.all(Object.entries(OLCU).map(([ad, [width, height, ust, alt]]) => k.test(ad, async () => {
-    const p = await sayfa(t, s.adres, { boy: { width, height }, saklanan: E.DOLU('sade', { gunKelime: true, en: true, tire: false, fs: 1.3, tate: false }), koyu: ad === 'kurulu' });
+  await Promise.all(Object.entries(OLCU).flatMap(x => [[...x, false], [...x, true]]).map(([ad, [width, height, ust, alt], tate]) => k.test(ad + (tate ? ' dikey' : ''), async () => {
+    const p = await sayfa(t, s.adres, { boy: { width, height }, saklanan: E.DOLU('sade', { gunKelime: true, en: true, tire: false, fs: 1.3, tate }), koyu: ad === 'kurulu' });
     try {
       const c = await p.context().newCDPSession(p); await c.send('Emulation.setSafeAreaInsetsOverride', { insets: { top: ust, bottom: alt } });
       await p.waitForSelector(E.HAZIR); const kirmizi = await p.evaluate(() => { const S = JSON.parse(localStorage.getItem('kk.sessions')), m = new Map(); for (const s of Object.values(S).sort((a, b) => a.t0 - b.t0)) for (const e of s.e) m.set(s.k[e[1]].split('/').slice(1).join('/'), e[2]); return [...m].filter(x => !x[1]).map(x => x[0]).sort((a, b) => b.length - a.length); });
@@ -35,15 +35,15 @@ test('günün kelimesi: her sayfa tek ekrana sığar', { concurrency: 5 }, async
       for (const gk of [...kirmizi.slice(0, 2), ...kirmizi.slice(-2)]) {
         await p.evaluate(gk => { const x = JSON.parse(localStorage.getItem('kk.gunkel')); localStorage.setItem('kk.gunkel', JSON.stringify({ gun: x.gun, gk, i: 0, n: 0 })); }, gk); await p.reload(); await p.waitForSelector(E.HAZIR); await p.waitForTimeout(150);
         const bak = async () => { const r = await p.evaluate(() => {
-          const d = document.documentElement, k = document.querySelector('#card'), c = k.getBoundingClientRect(), b = document.querySelector('.answerbar').getBoundingClientRect(), y = document.querySelector('.studytop').getBoundingClientRect(), ic = k.firstElementChild.getBoundingClientRect(), o = [];
-          if (d.scrollHeight > innerHeight + 1 || d.scrollWidth > innerWidth + 1) o.push('sayfa kayıyor'); if (k.scrollHeight > k.clientHeight + 1 || k.scrollWidth > k.clientWidth + 1) o.push('kart taşıyor'); if (ic.top < c.top - 1 || ic.bottom > c.bottom + 1) o.push('içerik kesik'); if (b.bottom > innerHeight + 1 || b.top < c.bottom - 1 || y.bottom > c.top + 1) o.push('üst üste');
+          const d = document.documentElement, k = document.querySelector('#card'), c = k.getBoundingClientRect(), b = (document.querySelector('.answerbar') || { getBoundingClientRect: () => ({ top: innerHeight, bottom: innerHeight }) }).getBoundingClientRect(), y = document.querySelector('.studytop').getBoundingClientRect(), ic = k.firstElementChild.getBoundingClientRect(), o = [];
+          if (d.scrollHeight > innerHeight + 1 || d.scrollWidth > innerWidth + 1) o.push('sayfa kayıyor'); if (k.scrollHeight > k.clientHeight + 1 || k.scrollWidth > k.clientWidth + 1) o.push('kart taşıyor'); if (ic.top < c.top - 1 || ic.bottom > c.bottom + 1) o.push('içerik kesik'); if (b.bottom > innerHeight + 1 || b.top < c.bottom - 1 || y.bottom > c.top + 1) o.push('üst üste'); for (const e of k.querySelectorAll('.tatebox, .tate')) if (e.scrollWidth > e.clientWidth + 1 || e.scrollHeight > e.clientHeight + 1) o.push('dikey yazı kayıyor');
           const yz = k.querySelector('.ex .ja, .ex .tr, .ex .en, .bigword'); let z = parseFloat(getComputedStyle(yz || k).fontSize); for (let e = yz; e && e !== k; e = e.parentElement) z *= +e.style.zoom || 1;
           return { o, z, t: k.className.split('s-')[1] || 'on' }; });
           tur.add(r.t); enKucuk = Math.min(enKucuk, r.z); for (const m of [...r.o, ...(height > 500 ? await p.evaluate(denetle) : []).filter(m => !/^dokunma.* a /.test(m))]) sorun.push(`${gk} ${r.t}: ${m}`); };
         await E.bas(p, '#basla', 60); await p.waitForSelector('#reveal'); await bak(); await E.bas(p, '#reveal', 40); await bak();
-        while (await p.$('#cumle-ileri')) { if (await p.$('.kmore')) { await E.bas(p, '.kmore', 20); await bak(); } await E.bas(p, '#cumle-ileri', 20); await bak(); }
+        while (!await p.$('#yes')) { if (await p.$('.kmore')) { await E.bas(p, '.kmore', 20); await bak(); } await p.keyboard.press(' '); await p.waitForTimeout(25); await bak(); }
       }
-      assert.deepEqual(sorun, []); assert.deepEqual([...tur].sort(), ['cevap', 'ceviri', 'cumle', 'kelime', 'on', 'tavsan']); assert.ok(enKucuk >= (height > 500 ? 14 : 11), 'çok küçüldü: ' + enKucuk); assert.deepEqual(p.hatalar, []);
+      assert.deepEqual(sorun, []); assert.deepEqual([...tur].sort(), ['cevap', 'ceviri', 'cumle', 'kelime', 'on', 'tavsan', 'tire']); assert.ok(enKucuk >= (height > 500 ? 14 : 11), 'çok küçüldü: ' + enKucuk); assert.deepEqual(p.hatalar, []);
     } finally { await p.context().close(); }
   })));
 });

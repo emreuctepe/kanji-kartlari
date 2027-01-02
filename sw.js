@@ -2,10 +2,10 @@
 // böylece iki sürümün dosyaları karışmaz. Değişmeyen dosya yeniden inmez, eski sürümün önbelleğinden kopyalanır.
 // Aşağıdaki listeyi `node tools/build_sw.mjs` yazar: uygulamadaki herhangi bir dosya değişince çalıştır (testi: surum.test.js).
 /* liste */
-var SURUM = 'a66d28603f51e053';
+var SURUM = '1760378afbe19de8';
 var DOSYA = {
   'index.html': '183e56c4671fab97',
-  'style.css': 'fa228199c8f81dd3',
+  'style.css': '068e7277813b0f0b',
   'sade.css': '80f0a08a9a2e36a7',
   'okunus.js': '128f1e1fc95f9a99',
   'furigana.js': '3e0c48c07e9e897e',
@@ -35,7 +35,7 @@ var DOSYA = {
   'js/kelime.js': '7a9fe736ef851355',
   'js/klasorler.js': 'b09cdd71ab574495',
   'js/oku.js': 'ba275fcf38ec78f9',
-  'js/oturum.js': '893f2e54214f3747',
+  'js/oturum.js': 'c0d8ca5f78ce3d44',
   'js/parcali.js': 'e2d30cc4274af970',
   'js/plan.js': '8b46e091d4395c41',
   'js/sabitler.js': 'fa51aba6b26fd9d5',

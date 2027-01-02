@@ -30,7 +30,7 @@ describe('akış', { concurrency: 5 }, () => {
     assert.ok(koyu ? isik(r.zemin) < 40 && isik(r.yazi) > 200 : isik(r.zemin) > 240 && isik(r.yazi) < 60, JSON.stringify(r)); assert.ok(koyu ? kare(r.cubuk) < 40 : kare(r.cubuk) > 240, r.cubuk);
   }, { koyu: cihaz }));
   test('koyu renk ilk çizimde hazır: beyaz parlama yok', () => ac(DOLU('sade', { tema: 'koyu' }), async p => {
-    await p.route('**/js/ana.js', () => {}); await p.reload({ waitUntil: 'commit' }); await p.waitForSelector('#app');
+    await p.route('**/js/ana.js', () => {}); await p.reload({ waitUntil: 'commit' }); await p.waitForSelector('#app'); await p.waitForFunction(() => document.styleSheets.length && getComputedStyle(document.body).getPropertyValue('--bg'));
     assert.equal(await p.evaluate(() => getComputedStyle(document.body).backgroundColor), 'rgb(15, 16, 17)');
   }, { hatali: true }));
 
@@ -71,9 +71,9 @@ describe('akış', { concurrency: 5 }, () => {
       const en = await p.evaluate(() => { const S = JSON.parse(localStorage.getItem('kk.sessions')), m = {}; for (const s of Object.values(S)) for (const e of s.e) { const g = s.k[e[1]].split('/').slice(1).join('/'), x = m[g] || (m[g] = { r: 0, t: 0 }); if (!e[2]) x.r += e[5] || 1; const t = s.t0 + e[0]; if (t >= x.t) { x.t = t; x.son = e[2]; } } return Object.entries(m).filter(x => !x[1].son).sort((a, b) => b[1].r - a[1].r)[0][1].r === m[JSON.parse(localStorage.getItem('kk.gunkel')).gk].r; }); assert.ok(en, gk);
       await bas(p, '#ara'); assert.ok(await p.$('#aq')); await yenile(p); // kilit yok, ama ana ekranda o durur
       const n0 = await basisSayisi(p); await bas(p, '#basla'); await bas(p, '#reveal'); assert.ok(!await p.$('.ex')); await dokun(p, .8); const n = (await say(p))[1]; assert.ok(n > 6, 'cümle: ' + n); assert.ok(!await p.$('.tr')); await dokun(p, .8); assert.ok(await p.$('.s-ceviri .tr')); await dokun(p, .1); assert.ok(await p.$('.s-cumle'));
-      for (let i = 0; i < 10; i++) await bas(p, '#cumle-ileri', 40); assert.equal((await say(p))[0], 6); await bas(p, '#quit', 200); assert.match(await metin(p, '.s-orta .s-alt'), new RegExp(`5 / ${n} cümle`));
+      for (let i = 0; i < 10; i++) await dokun(p, .8); assert.equal((await say(p))[0], 6); await bas(p, '#quit', 200); assert.match(await metin(p, '.s-orta .s-alt'), new RegExp(`5 / ${n} cümle`));
       await yenile(p); await bas(p, '#basla', 300); assert.deepEqual(await say(p), [5, n]); const gorulen = new Set();
-      const sira = []; while (await p.$('#cumle-ileri')) { assert.ok(!await p.$('#yes')); sira.push((await p.getAttribute('#card', 'class')).split('s-')[1]); if (await p.$('.ex .ja')) gorulen.add(await p.$eval('.ex .ja', e => e.textContent)); await bas(p, '#cumle-ileri', 30); }
+      const sira = []; while (!await p.$('#yes')) { assert.ok(!await p.$('.answerbar')); sira.push((await p.getAttribute('#card', 'class')).split('s-')[1]); if (await p.$('.ex .ja')) gorulen.add(await p.$eval('.ex .ja', e => e.textContent)); await dokun(p, .8); }
       assert.equal(gorulen.size, n - 4); assert.equal(sira.at(-1), 'tavsan'); assert.ok(await p.$('.s-cevap')); await bas(p, '#no', 300);
       assert.match(await metin(p, '.s-orta .s-alt'), /tekrar|yeni/); await p.evaluate(() => dispatchEvent(new Event('pagehide'))); assert.equal(await basisSayisi(p), n0 + 1); assert.equal(await p.evaluate(() => localStorage.getItem('kk.rounds')), null);
       await yenile(p); assert.match(await metin(p, '.s-orta .s-alt'), /tekrar|yeni/);
@@ -83,7 +83,7 @@ describe('akış', { concurrency: 5 }, () => {
     const d = DOLU('sade'); let yarim;
     await ac(d, async p => { await bas(p, '#basla'); await cevapla(p, 3); await p.evaluate(() => dispatchEvent(new Event('pagehide'))); yarim = await kk(p); });
     await ac({ ...yarim, 'kk.prefs': { ...d['kk.prefs'], gunKelime: true } }, async p => {
-      assert.match(await metin(p, '.s-orta .s-alt'), /Günün kelimesi/); await bas(p, '#basla'); await bas(p, '#reveal'); while (await p.$('#cumle-ileri')) await bas(p, '#cumle-ileri', 20); await bas(p, '#yes', 200); assert.match(await metin(p, '.s-orta .s-alt'), /Yarım kaldı · 4 \/ 20/);
+      assert.match(await metin(p, '.s-orta .s-alt'), /Günün kelimesi/); await bas(p, '#basla'); await bas(p, '#reveal'); while (!await p.$('#yes')) await dokun(p, .8); await bas(p, '#yes', 200); assert.match(await metin(p, '.s-orta .s-alt'), /Yarım kaldı · 4 \/ 20/);
     });
     await ac({ ...d, 'kk.sessions': {}, 'kk.prefs': { ...d['kk.prefs'], gunKelime: true } }, async p => assert.match(await metin(p, '.s-orta .s-alt'), /20 yeni/));
   });

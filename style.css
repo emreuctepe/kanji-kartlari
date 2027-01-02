@@ -584,3 +584,9 @@ dialog.save::backdrop { background: rgba(0, 0, 0, .45); }
 .study.gkel .card { margin-inline: -24px; padding-inline: 24px; } .gkel .ex .sfav, .gkel .ex .ses { min-width: 3.4rem; min-height: 3.4rem; margin-block: 0; } .gkel .ex .sfav { margin-left: -1.2rem; margin-right: .2rem; } .gkel .ex .no { padding-block: 0; } .gkel .ex .ctxlink { min-height: 2.75rem; }
 @media (max-height: 30rem) { .gkel .extag { display: none; } .gkel .studytop { padding-block: 0; } .gkel .answerbar { padding-block: .4rem; } .gkel .big { min-height: 46px; padding-block: .4rem; } .gkel .card, .gkel .card.revealed { padding-block: .2rem; } .gkel .ex, .gkel .front { padding-block: 0; gap: .5rem; } .gkel .ex .ja { margin: 0; } }
 .card.s-cumle .ex .ja { line-height: 1.95; }
+@media (min-height: 30.01rem) { .study.gkel .card:last-child { padding-bottom: 1.4rem; } } .gkel .card { -webkit-tap-highlight-color: transparent; }
+.gunhint { font-size: .85rem; color: var(--muted); }
+.study.gkel .card .tatebox .bigword { white-space: nowrap; font-size: min(4rem, 16vw, 9vh); }
+.yedek .btn { min-height: 2.75rem; } .gkel #tire-tamam, .gkel .counts .ses { min-height: 2.75rem; min-width: 2.75rem; margin-block: 0; }
+.yedek { position: relative; z-index: 1; }
+.card.s-tire .tire { font-size: 1.1rem; text-align: center; line-height: 1.6; } .card.s-tire .tire .btn { display: block; margin: 1.2rem auto 0; }
