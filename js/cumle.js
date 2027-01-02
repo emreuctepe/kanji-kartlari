@@ -216,4 +216,4 @@ app.addEventListener('keydown', onCev, true);
 // dikey kutular her çizimde (kart çevirme dahil) yeniden işlenir
 new MutationObserver(function () { tateFix(app); }).observe(app, { childList: true, subtree: true });
 
-export { barHTML, countsHTML, ctxHTML, furiHTML, rubyW, sentenceHTML, tateC, trHTML };
+export { barHTML, countsHTML, ctxHTML, enHTML, furiHTML, rubyW, sentenceHTML, tateC, trHTML };

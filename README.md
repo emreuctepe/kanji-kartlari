@@ -13,6 +13,7 @@ olarak örtülür; "Her şeyi aç" hepsini geri getirir.
 cümleler tek tek gelir (sol kenar geri); ilk `CUMLE_ZORUNLU` cümle görülmeden cevap düğmeleri çıkmaz. Yazmada bu seçenek kaydırarak gibi çalışır.
 
 **Günün kelimesi** (Sade, `prefs.gunKelime`, `kk.gunkel`): günde bir kez, günün kartlarından önce, en çok ✗ alan kırmızı kelime; bütün cümleleri dokunarak geçilir.
+Her parça kendi sayfasındadır (kelime, cümle, çevirisi, …, tavşan deliği, cevap); sayfalar kaymaz, sığmayan küçülür (`gunSigdir`).
 Her `CUMLE_ZORUNLU` cümlede yer kaydedilir. Güne Fukushū ile başlama açıksa Fukushū önce gelir. Yarım kalan oturuma ve tur sayılarına karışmaz.
 
 **Bugün** (`js/plan.js`): Sade'nin tek Başla düğmesi önce vakti gelen tekrarları (en çok 12), sonra kalınan destenin yeni kelimelerini getirir.

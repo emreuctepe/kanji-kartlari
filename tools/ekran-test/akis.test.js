@@ -45,7 +45,7 @@ describe('akış', { concurrency: 5 }, () => {
     assert.match(await metin(p, '#devam'), /3 \/ 20/); await bas(p, '#devam'); await bas(p, '#quit'); await p.waitForTimeout(200); await yenile(p); assert.ok(!await p.$('#devam'));
   }));
   test('oturum: dünkü yarım oturum geri gelmez', () => ac({ ...DOLU('sade'), 'kk.oturum': { gun: '2026-12-14', d: 'all', q: ['jl1/車|くるま', 'jl1/本|ほん'], goal: 2 }, 'kk.oturumyer': { pos: 1, g: 1, r: 0, done: false } }, async p => assert.match(await metin(p, '.s-orta .s-alt'), /tekrar|yeni/)));
-  const say = p => metin(p, '.cmn').then(x => x.match(/(\d+) \/ (\d+)/).slice(1).map(Number));
+  const say = async p => { await p.waitForSelector('.cmn'); return metin(p, '.cmn').then(x => x.match(/(\d+) \/ (\d+)/).slice(1).map(Number)); };
   const dokun = async (p, oran) => { const r = await p.$eval('#card', e => { const r = e.getBoundingClientRect(); return [r.left, r.width]; }); await p.touchscreen.tap(r[0] + r[1] * oran, 130); await p.waitForTimeout(80); };
   for (const g of ['klasik', 'sade']) test(`dokunarak: ${g}, ilk 5 cümleden önce cevap yok, sonrası isteğe bağlı`, () => ac(DOLU(g, { scrollGate: 'dokun' }), async p => {
     if (g === 'sade') await bas(p, '#basla'); else { await bas(p, '[data-deck="all"]'); await bas(p, '#study-due'); }
@@ -70,11 +70,11 @@ describe('akış', { concurrency: 5 }, () => {
       const gk = (await oku(p, 'kk.gunkel')).gk, kelime = gk.split('|')[0]; assert.equal(await metin(p, '.s-kel'), kelime); assert.match(await metin(p, '.s-orta .s-alt'), /Günün kelimesi/);
       const en = await p.evaluate(() => { const S = JSON.parse(localStorage.getItem('kk.sessions')), m = {}; for (const s of Object.values(S)) for (const e of s.e) { const g = s.k[e[1]].split('/').slice(1).join('/'), x = m[g] || (m[g] = { r: 0, t: 0 }); if (!e[2]) x.r += e[5] || 1; const t = s.t0 + e[0]; if (t >= x.t) { x.t = t; x.son = e[2]; } } return Object.entries(m).filter(x => !x[1].son).sort((a, b) => b[1].r - a[1].r)[0][1].r === m[JSON.parse(localStorage.getItem('kk.gunkel')).gk].r; }); assert.ok(en, gk);
       await bas(p, '#ara'); assert.ok(await p.$('#aq')); await yenile(p); // kilit yok, ama ana ekranda o durur
-      const n0 = await basisSayisi(p); await bas(p, '#basla'); await bas(p, '#reveal'); const n = (await say(p))[1]; assert.ok(n > 6, 'cümle: ' + n);
-      for (let i = 1; i < 6; i++) await bas(p, '#cumle-ileri', 40); assert.equal((await say(p))[0], 6); await bas(p, '#quit', 200); assert.match(await metin(p, '.s-orta .s-alt'), new RegExp(`5 / ${n} cümle`));
+      const n0 = await basisSayisi(p); await bas(p, '#basla'); await bas(p, '#reveal'); assert.ok(!await p.$('.ex')); await dokun(p, .8); const n = (await say(p))[1]; assert.ok(n > 6, 'cümle: ' + n); assert.ok(!await p.$('.tr')); await dokun(p, .8); assert.ok(await p.$('.s-ceviri .tr')); await dokun(p, .1); assert.ok(await p.$('.s-cumle'));
+      for (let i = 0; i < 10; i++) await bas(p, '#cumle-ileri', 40); assert.equal((await say(p))[0], 6); await bas(p, '#quit', 200); assert.match(await metin(p, '.s-orta .s-alt'), new RegExp(`5 / ${n} cümle`));
       await yenile(p); await bas(p, '#basla', 300); assert.deepEqual(await say(p), [5, n]); const gorulen = new Set();
-      while (await p.$('#cumle-ileri')) { gorulen.add(await p.$eval('.ex .ja', e => e.textContent)); await bas(p, '#cumle-ileri', 30); } gorulen.add(await p.$eval('.ex .ja', e => e.textContent));
-      assert.equal(gorulen.size, n - 4); assert.deepEqual(await say(p), [n, n]); await bas(p, '#no', 300);
+      const sira = []; while (await p.$('#cumle-ileri')) { assert.ok(!await p.$('#yes')); sira.push((await p.getAttribute('#card', 'class')).split('s-')[1]); if (await p.$('.ex .ja')) gorulen.add(await p.$eval('.ex .ja', e => e.textContent)); await bas(p, '#cumle-ileri', 30); }
+      assert.equal(gorulen.size, n - 4); assert.equal(sira.at(-1), 'tavsan'); assert.ok(await p.$('.s-cevap')); await bas(p, '#no', 300);
       assert.match(await metin(p, '.s-orta .s-alt'), /tekrar|yeni/); await p.evaluate(() => dispatchEvent(new Event('pagehide'))); assert.equal(await basisSayisi(p), n0 + 1); assert.equal(await p.evaluate(() => localStorage.getItem('kk.rounds')), null);
       await yenile(p); assert.match(await metin(p, '.s-orta .s-alt'), /tekrar|yeni/);
     });
@@ -134,7 +134,7 @@ describe('akış', { concurrency: 5 }, () => {
     await ac(DOLU('sade'), async p => { await p.evaluate(() => { window.soz = []; speechSynthesis.speak = u => soz.push([u.text, u.lang]); }); await bas(p, '#basla'); await bas(p, '#reveal'); await bas(p, '.counts + .ses, .counts .ses, .ses'); await bas(p, '.ex .ses'); const l = await p.evaluate(() => soz); assert.equal(l.length, 2); assert.ok(l.every(x => /^ja/.test(x[1]))); assert.match(l[1][0], /。$/); });
     await ac(DOLU('sade', { ses: false }), async p => { await bas(p, '#basla'); await bas(p, '#reveal'); assert.ok(!await p.$('.ses')); });
   });
-  test('tire açıklaması yeni kullanıcıya bir kez', () => ac({}, async p => { await bas(p, '[data-grup="jl45"]'); await bas(p, '#basla'); await bas(p, '#reveal'); assert.ok(await p.$('.tire')); await bas(p, '#tire-tamam'); assert.ok(!await p.$('.tire')); await bas(p, '#yes'); await bas(p, '#reveal'); assert.ok(!await p.$('.tire')); }));
+  test('tire açıklaması yeni kullanıcıya bir kez', () => ac({}, async p => { await bas(p, '[data-grup="jl45"]'); await bas(p, '#basla'); await bas(p, '#reveal'); await p.waitForSelector('.tire'); await bas(p, '#tire-tamam'); assert.ok(!await p.$('.tire')); await bas(p, '#yes'); await bas(p, '#reveal'); assert.ok(!await p.$('.tire')); }));
   test('yedek hatırlatması: Sonra denince bir hafta çıkmaz', () => ac({ ...DOLU('sade'), 'kk.hatirlat': 1 }, async p => { await bas(p, '#yedek-sonra'); await yenile(p); assert.ok(!await p.$('.yedek')); }));
   test('zorunlu Fukushū açılışta başlar, çıkılamaz', () => ac(DOLU('klasik', { fkZor: true }), async p => { assert.ok(await p.$('.study')); await p.goBack(); await p.waitForTimeout(200); assert.ok(await p.$('.study')); }));
 

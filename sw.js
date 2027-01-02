@@ -2,10 +2,10 @@
 // böylece iki sürümün dosyaları karışmaz. Değişmeyen dosya yeniden inmez, eski sürümün önbelleğinden kopyalanır.
 // Aşağıdaki listeyi `node tools/build_sw.mjs` yazar: uygulamadaki herhangi bir dosya değişince çalıştır (testi: surum.test.js).
 /* liste */
-var SURUM = '5ceca747fb9aa69c';
+var SURUM = 'a66d28603f51e053';
 var DOSYA = {
   'index.html': '183e56c4671fab97',
-  'style.css': 'f1fda6fbfed7d251',
+  'style.css': 'fa228199c8f81dd3',
   'sade.css': '80f0a08a9a2e36a7',
   'okunus.js': '128f1e1fc95f9a99',
   'furigana.js': '3e0c48c07e9e897e',
@@ -21,7 +21,7 @@ var DOSYA = {
   'js/ayar-listesi.js': '2b58a9006fd21b87',
   'js/ayarlar.js': 'ae3a71ad9615fc14',
   'js/begeni.js': 'add029da82ee6c75',
-  'js/cumle.js': '47a4fefb4ac64681',
+  'js/cumle.js': '0d21e56aff38a256',
   'js/cumleler.js': '23c1e098cdbda603',
   'js/depo.js': '7362f1942d9ebd72',
   'js/deste.js': '78c11ccbb550ed62',
@@ -35,7 +35,7 @@ var DOSYA = {
   'js/kelime.js': '7a9fe736ef851355',
   'js/klasorler.js': 'b09cdd71ab574495',
   'js/oku.js': 'ba275fcf38ec78f9',
-  'js/oturum.js': '65e049913f7c3b47',
+  'js/oturum.js': '893f2e54214f3747',
   'js/parcali.js': 'e2d30cc4274af970',
   'js/plan.js': '8b46e091d4395c41',
   'js/sabitler.js': 'fa51aba6b26fd9d5',

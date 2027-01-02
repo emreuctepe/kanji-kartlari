@@ -10,13 +10,13 @@ import { EXAM_POOL, KELIME, TATO, WORDS, deckById, ilkKart, kartOf } from './ver
 import { kartParcalari } from './yukle.js';
 import { FOLDERS, unionDeck } from './klasorler.js';
 import { fontAttrs, fontTag, takeFont } from './yazitipi.js';
-import { countsHTML, ctxHTML, furiHTML, rubyW, tateC, trHTML } from './cumle.js';
+import { countsHTML, ctxHTML, enHTML, furiHTML, rubyW, tateC, trHTML } from './cumle.js';
 import { EKRANLAR, go, hazirla, render, view } from './ekran.js';
 import { taskTurs } from './gunluk.js';
 import { oku, sesHTML } from './ses.js';
 import { SFAVS, toggleSfav } from './begeni.js';
 import { renderYaz, yazAnlam, yazIleri, yazSonuc, yazTekrar, yazTur } from './yazma-ekran.js';
-import { kanjiLinksHTML, openWord } from './kelime.js';
+import { KW_OPEN, kanjiLinksHTML, openWord } from './kelime.js';
 import { ctxSrc, openRead } from './oku.js';
 import { saveDlg } from './kayit-penceresi.js';
 import { GUN_DESTE, gunKelimesiYaz, turBoyu, turKartlari } from './plan.js';
@@ -78,7 +78,7 @@ function baslat(t) {
 function gunKelimesiBasla(x) {
   hazirla(['kartlar'], function () {
     var c = ilkKart(x.gk), v = { name: 'study', deck: GUN_DESTE, evden: true, gkel: true, queue: [c], goal: 1, pos: 0, flipped: false, shownAt: Date.now(), hist: [], g: 0, r: 0, font: takeFont(), fk: false, cx: [{ c: c, o: c.occ[0] }] };
-    if (x.i) { v.flipped = true; v.cm = { i: x.i, en: x.i, n: x.n }; }
+    if (x.i) { v.flipped = true; v.cm = { bas: x.i }; }
     go(v);
   });
 }
@@ -90,7 +90,7 @@ function cumleKilidi(v) { return v.cm.en + 1 < (v.gkel ? v.cm.n : Math.min(CUMLE
 function cumleGec(yon) {
   var v = view, m = v.cm, i = m.i + yon; if (i < 0 || i >= m.n) return;
   m.i = i;
-  if (i > m.en) { m.en = i; if (v.gkel && (i + 1) % CUMLE_ZORUNLU === 0) gunKelimesiYaz({ i: i, n: m.n }); }
+  if (i > m.en) { m.en = i; var s = v.gkel && m.sf[i]; if (s && s.t === 'cumle' && (s.i + 1) % CUMLE_ZORUNLU === 0) gunKelimesiYaz({ i: s.i, n: m.cn }); }
   render(); window.scrollTo(0, 0);
 }
 function cumleDokun(e) {
@@ -232,7 +232,7 @@ function cumleListesi(card, front) {
   });
   return { l: list, head: head, mainG: mainG };
 }
-function cumleHTML(card, x, mainG) {
+function cumleHTML(card, x, mainG, cevirisiz) {
     var s = x.d.sents[x.oc[0]];
     var lbl = s.from ? esc(s.from) : esc(x.d.title) + ' · ' + s.n + '. cümle' + (x.d === card.deck ? '' : ' · diğer deste');
     var cs = prefs.ctxlink ? ctxSrc(x.d, x.oc[0]) : null;
@@ -241,7 +241,7 @@ function cumleHTML(card, x, mainG) {
     var star = !acik('fav') ? '' : '<button class="iconbtn sfav' + (sf ? ' on' : '') + '" data-p="' + esc(sp) + '" aria-pressed="' + !!sf + '" title="' + (sf ? 'Beğendiklerimden çıkar' : 'Cümleyi beğendiklerime ekle') + '">' + (sf ? '★' : '☆') + '</button>';
     var tag = s.g === mainG ? '<div class="extag">' + (view.deck === card.deck ? 'Bu destenin cümlesi' : 'Kartın destesindeki cümle') + '</div>' : '';
     return '<div class="ex">' + tag + '<div class="no">' + star + '<span class="yer">' + lbl +
-      (s.tid ? ' · <a href="https://tatoeba.org/tr/sentences/show/' + encodeURIComponent(s.tid) + '" target="_blank" rel="noopener">#' + esc(s.tid) + '</a>' : '') + '</span>' + sesHTML(sp, 'Cümleyi seslendir') + '</div><p class="ja' + tateC() + '" lang="ja">' + furiHTML(s.g, x.oc[1], x.oc[2], card.gk) + '</p>' + trHTML(s, 'p', card.gk) + '</div>';
+      (s.tid ? ' · <a href="https://tatoeba.org/tr/sentences/show/' + encodeURIComponent(s.tid) + '" target="_blank" rel="noopener">#' + esc(s.tid) + '</a>' : '') + '</span>' + sesHTML(sp, 'Cümleyi seslendir') + '</div><p class="ja' + tateC() + '" lang="ja">' + furiHTML(s.g, x.oc[1], x.oc[2], card.gk) + '</p>' + (cevirisiz ? '' : trHTML(s, 'p', card.gk)) + '</div>';
 }
 function exsHTML(card, front) {
   var c = cumleListesi(card, front), list = c.l, head = c.head, one = function (x) { return cumleHTML(card, x, c.mainG); };
@@ -254,9 +254,53 @@ function exsHTML(card, front) {
 function cumleSayfasi(v, card, front, ek) {
   var c = cumleListesi(card, front), m = v.cm || (v.cm = { i: 0, en: 0 }); if (ek) c.l.push(ek);
   m.n = c.l.length; m.i = Math.min(m.i, m.n - 1);
-  var not = v.gkel && (m.i + 1) % CUMLE_ZORUNLU === 0 && m.i < m.n - 1 ? ' · yerin kaydedildi' : !cumleKilidi(v) && m.i < m.n - 1 ? ' · dokun: sonraki' : '';
+  var not = !cumleKilidi(v) && m.i < m.n - 1 ? ' · dokun: sonraki' : '';
   return '<div class="exs"><div class="exn cmn tnum">Cümle ' + (m.i + 1) + ' / ' + m.n + not + '</div>' + cumleHTML(card, c.l[m.i], c.mainG) + (m.i ? '' : kanjiLinksHTML(card)) + '</div>';
 }
+// ---------- günün kelimesinin sayfaları ----------
+// Her parça kendi sayfasında, hiçbiri kaymaz: kelime, sonra her cümle ve çevirisi, tavşan deliği, en sonda cevap.
+// v.cm burada sayfaları sayar: { i, en, n, sf: sayfalar, cn: cümle sayısı }; bas: kontrol noktasındaki cümle
+function gunSayfalari(v, card, front, ek) {
+  var c = cumleListesi(card, front), sf = [{ t: 'kelime' }], kw = kanjiLinksHTML(card), m = v.cm || (v.cm = { i: 0, en: 0 }); if (ek) c.l.push(ek);
+  c.l.forEach(function (x, i) {
+    var s = x.d.sents[x.oc[0]];
+    sf.push({ t: 'cumle', i: i, x: x }); if (prefs.tr && s.t) sf.push({ t: 'ceviri', i: i, h: '<p class="tr">' + esc(s.t) + '</p>' }); if (prefs.en && s.e) sf.push({ t: 'ceviri', i: i, h: enHTML(s, 'p') });
+  });
+  if (kw) sf.push({ t: 'tavsan', h: kw });
+  sf.push({ t: 'cevap' });
+  m.sf = sf; m.n = sf.length; m.cn = c.l.length;
+  if (m.bas !== undefined) { m.i = m.en = Math.max(0, sf.findIndex(function (x) { return x.t === 'cumle' && x.i === m.bas; })); delete m.bas; }
+  m.i = Math.min(m.i, m.n - 1); m.mainG = c.mainG;
+  return sf[m.i];
+}
+function renderGun(v, card, cx, ek) {
+  var s = gunSayfalari(v, card, cx, ek), m = v.cm, son = s.t === 'cevap', h, kel = '<div class="bigword" lang="ja">' + rubyW(card.w, card.r) + '</div>';
+  var say = s.t === 'cumle' || s.t === 'ceviri' ? '<span class="cmn">' + (s.t === 'cumle' ? 'Cümle ' : 'Çeviri ') + (s.i + 1) + ' / ' + m.cn + '</span>' : 'Günün kelimesi';
+  if (s.t === 'kelime') h = '<div class="front">' + kel + '<div class="meaning">' + esc(card.m) + '</div><div class="counts">' + (prefs.adapt ? '' : countsHTML(card.gk)) + sesHTML(card.r, 'Kelimeyi seslendir') + '</div>' + tireHTML() + '</div>';
+  else if (s.t === 'cumle') h = '<div>' + cumleHTML(card, s.x, m.mainG, true) + '</div>';
+  else if (s.t === 'ceviri') h = '<div><div class="ex">' + s.h + '</div></div>';
+  else if (s.t === 'tavsan') h = '<div>' + s.h + '</div>';
+  else h = '<div class="front">' + kel + '<div class="meaning">' + esc(card.m) + '</div></div>';
+  v.extraShown = !!ek && m.en >= m.n - 1;
+  app.innerHTML = '<div class="study gkel' + fontAttrs(v) + '"><div class="studytop"><button class="iconbtn" id="quit" aria-label="Ana ekrana dön">✕</button><span class="muted tnum">' + say + '</span><button class="iconbtn" id="onceki" aria-label="Önceki sayfa"' + (m.i ? '' : ' disabled') + '>←</button></div>' +
+    '<div class="progress"><i style="width:' + ((m.i + 1) / m.n * 100) + '%"></i></div><div class="card revealed s-' + s.t + '" id="card">' + h + '</div>' +
+    (son ? '<div class="answerbar"><button class="big good" id="yes">✓ Öğrendim<small class="kbd">1</small></button><button class="big bad" id="no">✗ Öğrenemedim<small class="kbd">2</small></button></div>'
+      : '<div class="answerbar one"><button class="big reveal" id="cumle-ileri">Devam<small class="kbd">Boşluk</small></button></div>') + '</div>';
+  var bas = function (id, f) { var b = document.getElementById(id); if (b) b.addEventListener('click', f); };
+  bas('quit', endRoundEarly); bas('onceki', function () { cumleGec(-1); }); bas('cumle-ileri', function () { cumleGec(1); });
+  bas('yes', function () { answer(true); }); bas('no', function () { answer(false); }); bas('card', cumleDokun);
+  bas('tire-tamam', function () { prefs.tire = true; savePrefs(); render(); });
+  bindExs(); gunSigdir();
+}
+// sayfa ekrana sığmıyorsa yazı küçülür; cümle sayfasında düğmeler aynı boyda kalır
+function gunSigdir() {
+  var k = document.querySelector('.gkel .card'), ic = k && (k.querySelector('.ex .ja') || k.firstElementChild); if (!ic) return;
+  var tate = k.querySelector('.tatebox, .tate'), z = 1; ic.style.zoom = '';
+  while (z > .3 && (k.scrollHeight > k.clientHeight + 1 || k.scrollWidth > k.clientWidth + 1 || tate && tate.scrollWidth > tate.clientWidth + 1)) ic.style.zoom = z = Math.round((z - .04) * 100) / 100;
+}
+window.addEventListener('resize', gunSigdir);
+if (document.fonts && document.fonts.addEventListener) document.fonts.addEventListener('loadingdone', gunSigdir);
+
 // çevirilerdeki tireler: uygulamayı yeni açana bir kez
 function tireHTML() { return prefs.tire || !prefs.tr ? '' : '<p class="tire">Çevirideki tireler Türkçe ekleri ayırır: öğretmen-i, “öğretmeni” demektir. Japoncadaki を gibi eklerin yerini görmen için. <button class="btn" id="tire-tamam">Anladım</button></p>'; }
 function renderStudy() {
@@ -268,14 +312,15 @@ function renderStudy() {
   if (hide && !v.flipped) (v.hid || (v.hid = {}))[v.pos] = 1;
   var dk = dokunarak(v) && v.flipped, st = stats.get(card.gk), ek = kartOf(TATO.id, card.gk), ex = ek && ek.deck.sents[ek.occ[0][0]], cm = '';
   var ekVar = v.flipped && !!(ex && ex.var && st && st.r > 0) && d !== TATO && !(cx && cx.c.deck === TATO);
+  if (v.gkel && v.flipped) { renderGun(v, card, cx, ekVar && { d: ek.deck, oc: ek.occ[0] }); return; }
   if (dk) cm = cumleSayfasi(v, card, cx, ekVar && { d: ek.deck, oc: ek.occ[0] });
   var tek = dk && v.cm.i > 0; // kelime ve anlamı yalnız ilk sayfada
-  var h = '<div class="study' + fontAttrs(v) + '">';
+  var h = '<div class="study' + (v.gkel ? ' gkel' : '') + fontAttrs(v) + '">';
   h += '<div class="studytop"><button class="iconbtn" id="quit" aria-label="' + (kilitli(v) ? 'Fukushū bitmeden çıkılamaz' : 'Desteye dön') + '">' + (kilitli(v) ? '🔒' : '✕') + '</button>' +
     '<span class="title">' + (v.gkel ? '' : v.zor ? 'Fukushū ' + v.tur + '/' + TASK_TURS : v.yaz ? 'Yazma' : esc(d0.title)) + '</span><span class="muted tnum">' + (v.gkel ? 'Günün kelimesi' : v.done ? '✓ ' + (v.pos + 1) + ' / ' + v.queue.length : (v.pos + 1) + ' / ' + v.goal) + (v.sn ? ' · cümle ' + v.sn[v.pos] + '/' + v.sk : '') + '</span>' +
     '<span class="spacer"></span><span class="tally"><span class="g">✓ ' + v.g + '</span><span class="r">✗ ' + v.r + '</span></span>' +
     '<button class="iconbtn" id="undo"' + (v.hist.length ? '' : ' disabled') + ' title="Son cevabı geri al" aria-label="Son cevabı geri al">↶<span class="ga"> Geri al</span></button></div>';
-  h += '<div class="progress' + (v.done ? ' done' : '') + '"><i style="width:' + (v.gkel ? (dk ? (v.cm.i + 1) / v.cm.n * 100 : 0) : v.done ? (v.pos / v.queue.length * 100) : (v.pos / v.goal * 100)) + '%"></i></div>' + fontTag(v);
+  h += '<div class="progress' + (v.done ? ' done' : '') + '"><i style="width:' + (v.gkel ? 0 : v.done ? (v.pos / v.queue.length * 100) : (v.pos / v.goal * 100)) + '%"></i></div>' + fontTag(v);
   h += '<div class="card' + (v.flipped ? ' revealed' : '') + (tek ? ' tek' : '') + '" id="card"' + (v.flipped ? '' : ' role="button" tabindex="0" aria-label="Cevabı göster"') + '>';
   var tf = prefs.tate; // 縦書き: kelime, cümle ve okunuş sağdan sola dikey sütunlarda
   if (yz && !v.flipped) { renderYaz(v, card, cx, yz, h); return; }
@@ -326,6 +371,7 @@ function renderStudy() {
       flip();
     });
     document.getElementById('reveal').addEventListener('click', flip);
+    if (v.gkel) gunSigdir();
     armReveal(v.queue[v.pos].ck + '#' + v.pos + '@' + v.shownAt);
   } else if (yz && !yazAnlam(v, yz)) {
     document.getElementById('ileri').addEventListener('click', yazIleri);
@@ -360,6 +406,10 @@ function bindExs() {
   app.querySelectorAll('.kw').forEach(function (b) { b.addEventListener('click', function () { openWord(b.dataset.gk, b.dataset.k); }); });
   app.querySelectorAll('.kmore').forEach(function (b) {
     b.addEventListener('click', function () {
+      if (view.gkel) { // sayfa uzamasın: sıradaki kelimeler öncekilerin yerine gelir
+        var l = Array.prototype.slice.call(b.parentNode.querySelectorAll('.kw')), a = l.findIndex(function (x) { return !x.hidden; }) + KW_OPEN; if (a >= l.length) a = 0;
+        l.forEach(function (x, i) { x.hidden = i < a || i >= a + KW_OPEN; }); b.textContent = (Math.floor(a / KW_OPEN) + 1) + ' / ' + Math.ceil(l.length / KW_OPEN) + ' ›'; gunSigdir(); return;
+      }
       (view.kopen || (view.kopen = {}))[view.name === 'study' || view.name === 'quiz' ? view.pos + b.dataset.k : b.dataset.k] = true;
       var row = b.parentNode, first = row.querySelector('.kw[hidden]');
       row.querySelectorAll('.kw[hidden]').forEach(function (x) { x.hidden = false; });

@@ -575,3 +575,12 @@ dialog.save::backdrop { background: rgba(0, 0, 0, .45); }
 .card.tek { justify-content: center; } .card.tek .exs { margin: 0; border-top: 0; padding-top: 0; } .card.tek .ex .ja { font-size: calc(1.4rem * var(--sent-scale, 1)); }
 .cmn { text-align: center; }
 @media (min-width: 60rem) { .card.revealed.tek { display: flex; } .card.tek .ex .ja { font-size: calc(1.7rem * var(--sent-scale, 1)); } }
+/* günün kelimesi: tam ekran, sayfa hiç kaymaz; sığmayan içerik küçülür (oturum.js gunSigdir) */
+.study.gkel { position: fixed; inset: 0; z-index: 6; min-height: 0; overflow: hidden; background: var(--bg); padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+.gkel .studytop { position: static; justify-content: space-between; } .gkel .answerbar { position: static; padding-bottom: .9rem; }
+.gkel .card, .gkel .card.revealed { display: flex; flex: 1 1 0; min-height: 0; overflow: hidden; padding-block: .6rem; cursor: pointer; } .gkel .card > * { flex: none; width: 100%; margin: auto; position: static; }
+.gkel .ex { border: 0; } .card.s-cumle .ex .ja { font-size: calc(1.6rem * var(--sent-scale, 1)); } .card.s-ceviri .ex :is(.tr, .en) { font-size: calc(1.35rem * var(--sent-scale, 1)); line-height: 1.55; color: var(--text); text-align: center; }
+.gkel .klinks { border: 0; }
+.study.gkel .card { margin-inline: -24px; padding-inline: 24px; } .gkel .ex .sfav, .gkel .ex .ses { min-width: 3.4rem; min-height: 3.4rem; margin-block: 0; } .gkel .ex .sfav { margin-left: -1.2rem; margin-right: .2rem; } .gkel .ex .no { padding-block: 0; } .gkel .ex .ctxlink { min-height: 2.75rem; }
+@media (max-height: 30rem) { .gkel .extag { display: none; } .gkel .studytop { padding-block: 0; } .gkel .answerbar { padding-block: .4rem; } .gkel .big { min-height: 46px; padding-block: .4rem; } .gkel .card, .gkel .card.revealed { padding-block: .2rem; } .gkel .ex, .gkel .front { padding-block: 0; gap: .5rem; } .gkel .ex .ja { margin: 0; } }
+.card.s-cumle .ex .ja { line-height: 1.95; }
